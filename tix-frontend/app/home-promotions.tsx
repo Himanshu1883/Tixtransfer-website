@@ -1,9 +1,9 @@
 "use client";
+import { guideHref, publicHref, directoryKey } from "./urls";
 import Link from "next/link";
 import { EventImage } from "./catalog-image";
 import { useState, useRef } from "react";
 import {
-  ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   ArrowRight,
@@ -29,8 +29,8 @@ export function HomeHero() {
         <Finder />
         <div className="popular">
           <span>Popular</span>
-          {groups.competitions.slice(0, 4).map(e => [e.name, e.path]).map(([n, p]) => (
-            <Link href={"/en/" + p} key={p}>
+          {groups.competitions.slice(0, 4).map(e => [e.name, guideHref(e)]).map(([n, p]) => (
+            <Link href={p} key={p}>
               {n}
             </Link>
           ))}
@@ -62,7 +62,7 @@ export function EventRail({
       <div className="head">
         <h2>{title}</h2>
         <div className="railTools">
-          <Link href={url}>
+          <Link href={publicHref(url)}>
             {linkLabel} <ArrowRight size={14} />
           </Link>
           <button aria-label={"Previous " + title} onClick={() => move(-1)}>
@@ -81,7 +81,6 @@ export function EventRail({
               <time className="eventDate" dateTime={e.date}><CalendarDays size={14} aria-hidden="true"/>{date(e.date)}{e.time && " · "+e.time}</time>
               <h3>{e.title}</h3>
               <p><MapPin size={14} aria-hidden="true"/><span>{[e.venue, e.city].filter(Boolean).join(" · ") || "Venue to be confirmed"}</span></p>
-              <span className="ticketAction">View event <ArrowUpRight size={15}/></span>
             </div>
           </a>
         ))}
@@ -102,31 +101,31 @@ export function Picks() {
   );
   if (catalog.sections?.picks?.visible === false) return null;
   return (
-    <section>
+    <section className="eventPicks">
       <div className="head">
         <h2>{catalog.sections?.picks?.heading ?? 'Event picks'}</h2>
-        <Link href={catalog.sections?.picks?.cta_href || '/en/events'}>{catalog.sections?.picks?.cta_label || 'Event calendar'} →</Link>
+        <Link href={publicHref(catalog.sections?.picks?.cta_href || '/en/events')}>{catalog.sections?.picks?.cta_label || 'Event calendar'} →</Link>
       </div>
-      <div className="picktabs">
+      <div className="picktabs" role="group" aria-label="Event category">
         {["Football", "Concerts", "Other sports"].map((k) => (
           <button key={k} aria-pressed={tab === k} onClick={() => choose(k)}>
             {k}
           </button>
         ))}
       </div>
-      <div className="pickgrid photoPicks">
-        {picks.slice(0, 4).map((e) => (
-          <a key={e.slug} href={booking(e)}>
-            <span className="pickPhoto"><EventImage event={e} /></span>
-            <div>
-              <time className="eventDate" dateTime={e.date}>{date(e.date)}</time>
+      <div className="pickgrid">
+        {picks.slice(0, tab === "Concerts" ? 12 : 16).map((e) => (
+          <Link key={e.id} href={booking(e)}>
+            <div className="pickPhoto"><EventImage event={e}/><span className="pickCategory">{tab}</span></div>
+            <div className="pickCardBody">
+              <time className="pickCardDate" dateTime={e.date}><CalendarDays size={14} aria-hidden="true"/>{date(e.date)}{e.time && ' · '+e.time}</time>
               <strong>{e.title}</strong>
-              <small>{e.venue}</small>
+              <small><MapPin size={14} aria-hidden="true"/><span>{[e.venue,e.city].filter(Boolean).join(' · ') || 'Venue to be confirmed'}</span></small>
             </div>
-            <ArrowUpRight size={18} />
-          </a>
+          </Link>
         ))}
       </div>
+      {!picks.length && <p className="picksEmpty" role="status">No {tab.toLowerCase()} picks yet. <Link href="/en/advance-search">Explore the event calendar →</Link></p>}
     </section>
   );
 }

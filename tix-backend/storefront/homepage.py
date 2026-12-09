@@ -13,7 +13,7 @@ SECTIONS = {
     'football': ('Top football matches', 'events', 'football', 8),
     'concerts': ('Artists on tour', 'events', 'music', 8),
     'sports': ('More live sports', 'events', 'sport', 8),
-    'picks': ('Event picks', 'events', '', 12),
+    'picks': ('Event picks', 'events', '', 44),
     'cities': ('Top cities', 'guides', 'cities', 8),
     'venues': ('Popular venues', 'guides', 'venues', 4),
     'categories': ('Browse by category', 'guides', 'sports', 12),
@@ -90,10 +90,9 @@ def automatic_cards(key, events, specs=None):
     if kind == 'events':
         rows = [row for row in events if not group or event_kind(row) == group]
         if key == 'picks':
-            rows = [row for category in ('football', 'music', 'sport') for row in rows if event_kind(row) == category][:limit]
             # Each tab receives its own records even when there are many football fixtures.
-            rows = [row for category in ('football', 'music', 'sport') for row in [e for e in events if event_kind(e) == category][:4]]
-        return [{'ref': str(row['event_id']), 'id': str(row['event_id']), 'title': row['match_name'], 'image': row.get('bg_image') or row.get('team_image_a', '')} for row in rows[:limit]]
+            rows = [row for category in ('football', 'music', 'sport') for row in [e for e in events if event_kind(e) == category][:(12 if category == 'music' else 16)]]
+        return [{'ref': str(row['event_id']), 'id': str(row['event_id'])} for row in rows[:limit]]
     return [{'ref': 'text:' + str(index), 'title': title, 'body': body, 'image': ''}
         for index, (title, body) in enumerate(TEXT_DEFAULTS.get(key, []))]
 

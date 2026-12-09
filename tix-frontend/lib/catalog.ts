@@ -23,7 +23,6 @@ export function mapCatalog({events, tournaments, performers, venues, categories}
       const music = artistIds.has(a) || /concert|music/i.test(text(e, 'parent_category_name') + text(e, 'category_name'));
       return {
         id: text(e, 'event_id'), title: text(e, 'match_name'), slug: text(e, 'slug') || text(e, 'event_id'),
-        competitionName: text(e, 'tournament_name'),
         competition: tournamentKeys.get(text(e, 'tournament_id')) || slug(text(e, 'tournament_name')),
         home: music ? '' : performerKeys.get(a) || slug(text(e, 'team_name_a')),
         away: music ? '' : performerKeys.get(text(e, 'team_id_b')) || slug(text(e, 'team_name_b')),
@@ -75,7 +74,7 @@ async function loadSnapshot(path: string): Promise<Catalog> {
         }))}];
       }));
       // Hero popular links follow the same curated competitions as the homepage.
-      result.groups.competitions = result.sections.competitions.items.filter(card => card.path && card.name).map(card => ({name: card.name!, path: card.path!, detail: card.detail || '', image: card.image}));
+      result.groups.competitions = result.sections.competitions.items.filter(card => card.path && card.name).map(card => ({name: card.name!, path: card.path!, detail: card.detail || '', image: card.image, href: card.href}));
     }
     if (Array.isArray(data.city_entries)) {
       result.groups.cities = data.city_entries;
@@ -96,7 +95,10 @@ export const getEventCatalog = cache(async (id: string): Promise<Catalog> => {
     if (response.status === 404) return emptyCatalog();
     if (!response.ok) throw new Error(`Event HTTP ${response.status}`);
     const body = await response.json();
-    return mapCatalog({events: [body.data ?? body], tournaments: [], performers: [], venues: [], categories: []});
+    const event = body.data ?? body;
+    const route = await getPublicRoute('events/' + id);
+    if(route) event.slug = route.canonical.replace(/^\/en\//,'');
+    return mapCatalog({events: [event], tournaments: [], performers: [], venues: [], categories: []});
   } catch {
     return emptyCatalog(false);
   }
@@ -125,4 +127,15 @@ async function loadDiscovery(params: string): Promise<Catalog> {
 export const getDiscoveryCatalog = cache((params: string) => {
   const query = new URLSearchParams(params); query.sort();
   return sharedCatalog('discovery', 'discovery:' + query, 30, () => loadDiscovery(query.toString()), value => value.available && !!value.discovery);
+});
+
+export type PublicRoute = {kind:'directory'|'guide'|'event';target:string;canonical:string};
+export const getPublicRoute = cache(async (path:string):Promise<PublicRoute|null> => {
+  const result=await sharedCatalog('discovery','route:'+path,30,async()=>{
+    const response=await backendFetch('public/resolve/?'+new URLSearchParams({path}));
+    if(response.status===404)return {available:true,route:null};
+    if(!response.ok)throw new Error('Route lookup unavailable');
+    return {available:true,route:await response.json() as PublicRoute};
+  });
+  return result.route;
 });

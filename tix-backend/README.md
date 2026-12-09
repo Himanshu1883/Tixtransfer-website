@@ -94,3 +94,17 @@ explicit sync request. For production and scheduled daily sync, supervise
 `python manage.py catalog_sync_worker` continuously. The existing supplier schema is
 required; unrelated providers need an adapter. Keep Django's `SECRET_KEY` stable so
 stored API credentials remain decryptable. No real supplier connection is preconfigured.
+
+### Storefront URLs
+
+Storefront links use the live Tixtransfer URL patterns: `/en/premier-league-tickets`,
+`/en/arsenal-tickets`, `/en/concert/<artist>-tickets`, `/en/city/<city>-event-tickets`,
+and `/en/stadiums/<venue>`. Event links use descriptive tournament/match slugs.
+Duplicate event names receive `/event/<identifier>` so separate fixtures never share a booking target.
+Existing internal guide URLs and `/en/events/<id>` redirect to their public destinations.
+Directory/search aliases include `/en/tournament-tickets`, `/en/teams`, and `/en/advance-search`.
+
+The read-only route map is cached by snapshot revision; it does not rename catalog records or change saved CMS references.
+`storefront/reference_urls.json` records verified named links from the live site; unmatched catalog entries use the same URL patterns.
+Restart the storefront worker after code updates to refresh canonical links in homepage/layout snapshots.
+Public routes outside the rebuilt catalog (such as existing help/legal/account flows) are not recreated by this URL layer.

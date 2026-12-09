@@ -52,7 +52,7 @@ def discovery(request):
         raise ValidationError('Discovery request is too long.')
     revisions = list(PageSnapshot.objects.order_by('key').values_list('key', 'requested_revision', 'built_revision'))
     identity = json.dumps([revisions, sorted(request.query_params.lists())], sort_keys=True)
-    key = 'discovery:v3:' + hashlib.sha256(identity.encode()).hexdigest()
+    key = 'discovery:v4:' + hashlib.sha256(identity.encode()).hexdigest()
     shared = caches['storefront']
     try:
         body = shared.get(key)
@@ -60,6 +60,8 @@ def discovery(request):
         body = None
     if body is None:
         result = read_discovery(request)
+        from .routing import decorate
+        decorate(result.data.get("data"), result.data.get("entries"))
         body = json.dumps(result.data, cls=DjangoJSONEncoder, separators=(',', ':')).encode()
         try:
             shared.set(key, body, timeout=30)

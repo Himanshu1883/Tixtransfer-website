@@ -45,7 +45,7 @@ def build(key):
         events = upcoming_events(EventViewSet.queryset.all()).order_by('match_date', 'pk')
         selections = {}
         for predicate in (football_events_q(), music_events_q(), other_sports_q()):
-            for event in events.filter(predicate)[:8]:
+            for event in events.filter(predicate)[:16]:
                 selections.setdefault(event.pk, event)
         for event in events[:24]:
             if len(selections) >= 24:
@@ -64,4 +64,5 @@ def build(key):
         result['site'] = site_content()
         from .homepage import automatic_cards, SECTIONS
         result['navigation_groups'] = {group: automatic_cards(key, [], SECTIONS) for group,key in (('competitions','competitions'),('clubs','clubs'),('artists','artists'),('cities','cities'),('venues','venues'),('sports','categories'))}
-    return result
+    from .routing import decorate
+    return decorate(result)
