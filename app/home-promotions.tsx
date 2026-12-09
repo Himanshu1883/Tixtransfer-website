@@ -105,13 +105,11 @@ export function EventRail({
         {items.map((e) => (
           <a key={e.slug} href={booking(e)}>
             <img loading="lazy" alt="" src={e.image} />
-            {e.city && <span>{e.city}</span>}
             <div>
-              <small>{date(e.date)}</small>
+              <time className="eventDate" dateTime={e.date}>{date(e.date)}{e.time && " | "+e.time}</time>
               <h3>{e.title}</h3>
-              <p>
-                {e.venue} <ArrowUpRight size={14} />
-              </p>
+              <p>{[e.venue, e.city].filter(Boolean).join(" · ")}</p>
+              <span className="ticketAction">Browse tickets <ArrowUpRight size={14}/></span>
             </div>
           </a>
         ))}
@@ -144,7 +142,7 @@ export function Picks() {
       <div className="pickgrid">
         {picks.slice(0, 4).map((e) => (
           <a key={e.slug} href={booking(e)}>
-            <time>{date(e.date)}</time>
+            <time className="eventDate" dateTime={e.date}>{date(e.date)}</time>
             <div>
               <strong>{e.title}</strong>
               <small>{e.venue}</small>

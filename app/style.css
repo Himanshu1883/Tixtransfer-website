@@ -18,10 +18,12 @@
 }
 :root {
   --brand: #130061;
-  --ink: #211831;
-  --muted: #716b7b;
-  --border: #e6e3ee;
-  --accent: #ffdd44;
+  --ink: #240d2c;
+  --muted: #555555;
+  --border: #dde0f2;
+  --surface: #ffffff;
+  --tint: #e7e9f7;
+  --focus: #130061;
 }
 * {
   box-sizing: border-box;
@@ -62,7 +64,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid #ab8bff;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 .wrap,
@@ -135,7 +137,7 @@ select:focus-visible {
 }
 .mega a:hover,
 .suggest a:hover {
-  background: #f3efff;
+  background: var(--tint);
 }
 .mega .all {
   font-weight: 600;
@@ -148,12 +150,13 @@ select:focus-visible {
 .navcta,
 .finder button {
   border-radius: 999px;
-  background: var(--accent);
+  background: var(--brand);
+  border: 1px solid var(--brand);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  color: var(--brand);
+  color: var(--surface);
   font-weight: 700;
   padding: 10px 17px;
   font-size: 13px;
@@ -177,7 +180,7 @@ select:focus-visible {
   font-weight: 700;
 }
 .hero em {
-  color: var(--accent);
+  color: var(--surface);
   font-style: normal;
 }
 .hero p {
@@ -292,13 +295,13 @@ h2 {
 }
 .cards > a:hover,
 .tiles > a:hover {
-  border-color: #b3a1e7;
+  border-color: var(--brand);
   box-shadow: 0 6px 18px #13006110;
 }
 .photo {
   position: relative;
   aspect-ratio: 1.95;
-  background: #ece9f3;
+  background: var(--tint);
 }
 .photo img {
   width: 100%;
@@ -335,7 +338,7 @@ h2 {
 .cardbody small {
   font-size: 11px;
   font-weight: 600;
-  color: #5133a3;
+  color: var(--brand);
 }
 .tiles > a {
   display: flex;
@@ -366,11 +369,11 @@ h2 {
   padding: 9px 15px;
   border-radius: 22px;
   border: 1px solid var(--border);
-  background: #faf9fd;
+  background: #f9f9f9;
   font-size: 13px;
 }
 .plan {
-  background: #f4f1fc;
+  background: var(--tint);
   padding: 30px;
   border-radius: 22px;
 }
@@ -397,7 +400,7 @@ footer {
 }
 .banner {
   padding: 34px 0 38px;
-  background: linear-gradient(115deg, var(--brand), #382189);
+  background: linear-gradient(115deg, var(--brand), #2d1a58);
 }
 .banner nav {
   font-size: 12px;
@@ -435,7 +438,7 @@ footer {
   gap: 24px;
 }
 .row:hover {
-  background: #f8f6fc;
+  background: #f9f9f9;
 }
 .row .more {
   margin-left: auto;
@@ -466,7 +469,7 @@ footer {
   margin-bottom: 6px;
 }
 .foot p {
-  color: #e6ddff;
+  color: var(--tint);
   margin-top: 12px;
 }
 @media (max-width: 1020px) {

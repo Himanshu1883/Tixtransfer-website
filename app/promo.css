@@ -7,12 +7,11 @@
   transition: background-color 0.18s;
 }
 .mast.overlayNav.solidNav {
-  background: rgba(20, 6, 66, 0.97);
+  background: var(--brand);
   box-shadow: 0 2px 12px #18052b20;
 }
 .overlayNav .brand {
-  mix-blend-mode: screen;
-  filter: contrast(2.1);
+  border-radius: 4px;
 }
 .overlayNav .navwrap {
   height: 72px;
@@ -58,7 +57,7 @@
   width: 27px;
   height: 3px;
   border-radius: 2px;
-  background: var(--accent);
+  background: var(--surface);
 }
 .spotlight h1 {
   font-weight: 700;
@@ -107,7 +106,7 @@
 }
 .slides button[aria-pressed="true"]:after {
   width: 32px;
-  background: var(--accent);
+  background: var(--surface);
 }
 .banner {
   padding-top: 111px;
@@ -201,18 +200,7 @@
 .promoRail > a:after {
   content: "";
   z-index: -1;
-  background: linear-gradient(0deg, #120b23fa, #14082da1 45%, #10082208 86%);
-}
-.promoRail > a > span {
-  position: absolute;
-  top: 12px;
-  left: 13px;
-  border-radius: 20px;
-  background: white;
-  color: var(--brand);
-  font-weight: 600;
-  padding: 4px 10px;
-  font-size: 11px;
+  background: linear-gradient(0deg, #120b23fa 0%, #14082dc9 52%, #10082240 100%);
 }
 .promoRail > a > div {
   padding: 16px;
@@ -231,7 +219,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: #ffe877;
+  color: var(--surface);
   font-size: 12px;
 }
 .picktabs,
@@ -243,7 +231,7 @@
 .picktabs button,
 .whyLinks a {
   padding: 8px 15px;
-  background: #f4f1fa;
+  background: var(--tint);
   border-radius: 24px;
   font-weight: 600;
   font-size: 13px;
@@ -365,3 +353,38 @@
     scroll-behavior: auto;
   }
 }
+
+/* TixTransfer's purple primary controls reverse to white on interaction. */
+.navcta, .finder button {background:var(--brand);color:white;border:1px solid var(--brand)}
+.navcta {border-color:#ffffff85}
+.navcta:is(:hover,:focus-visible), .finder button:is(:hover,:focus-visible) {background:white;color:var(--brand);border-color:var(--brand)}
+.mast nav button:is(:hover,:focus-visible,[aria-expanded=true]), .hamb:is(:hover,:focus-visible), .popular a:is(:hover,:focus-visible), .whyLinks a:is(:hover,:focus-visible) {background:white;color:var(--brand);border-radius:16px}
+.mega a:is(:hover,:focus-visible), .suggest a:is(:hover,:focus-visible), .chips a:is(:hover,:focus-visible), .railTools button:is(:hover,:focus-visible), .picktabs button:is(:hover,:focus-visible) {background:var(--brand);color:white}
+.head a:is(:hover,:focus-visible), .pickgrid a:is(:hover,:focus-visible), .tiles a:is(:hover,:focus-visible) {color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.foot a:is(:hover,:focus-visible), .utility:is(:hover,:focus-visible), .banner nav a:is(:hover,:focus-visible), .promoRail a:is(:hover,:focus-visible) h3 {color:white;text-decoration:underline;text-underline-offset:3px}
+.mast :focus-visible, .spotlight :focus-visible, footer :focus-visible, .whyPanel :focus-visible {outline-color:white;box-shadow:0 0 0 2px var(--brand)}
+.finder input:focus-visible, .mega a:focus-visible, .suggest a:focus-visible {outline-color:var(--brand)}
+.slides button:not([aria-pressed=true]):hover:after {background:white}
+.whyLinks a:is(:hover,:focus-visible) {background:var(--tint)}
+
+:root {
+  --ticket-blue: #0137d5;
+  --date-aqua: #72fcfe;
+}
+
+.promoRail .eventDate, .promoRail .ticketAction {
+  color: var(--date-aqua);
+  font-size: 12px;
+  font-weight: 600;
+}
+.ticketAction, .row .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.promoRail .ticketAction { margin-top: 6px; }
+.row .date, .pickgrid .eventDate, .row .more { color: var(--ticket-blue); }
+.row .date small { color: inherit; }
+.promoRail a:is(:hover,:focus-visible) .ticketAction,
+.row:is(:hover,:focus-visible) .more { text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:600px){.row .more{font-size:0;gap:0}}
