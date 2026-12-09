@@ -55,13 +55,13 @@ export function Header({ groups }: { groups: Catalog["groups"] }) {
               </button>
               {open === k && (
                 <div className="mega">
-                  {groups[k].slice(0, 8).map((e) => (
+                  {groups[k].filter(e => e.name.trim()).slice(0, 8).map((e) => (
                     <Link key={e.path} href={"/en/" + e.path}>
                       {e.name}
                     </Link>
                   ))}
                   <Link className="all" href={"/en/" + k}>
-                    Browse all {label.toLowerCase()} →
+                    View all {label.toLowerCase()} →
                   </Link>
                 </div>
               )}

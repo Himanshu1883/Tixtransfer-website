@@ -48,8 +48,8 @@
   gap: 10px;
   text-transform: uppercase;
   font-size: 12px;
-  letter-spacing: 0.16em;
-  font-weight: 700;
+  letter-spacing: 0.1em;
+  font-weight: var(--weight-medium);
   margin: 0;
 }
 .kicker:before {
@@ -60,11 +60,10 @@
   background: var(--surface);
 }
 .spotlight h1 {
-  font-weight: 700;
   font-size: clamp(48px, 5.8vw, 88px);
   margin: 17px 0 22px;
-  letter-spacing: -0.055em;
-  line-height: 1;
+  letter-spacing: -0.035em;
+  line-height: 1.06;
 }
 .spotlight .finder {
   width: min(590px, 100%);
@@ -117,7 +116,7 @@
 .catalogNote {
   display: block;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   margin-top: 16px;
 }
 .promoHome > section {
@@ -151,7 +150,7 @@
 }
 .railTools a {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--weight-medium);
   color: var(--brand);
   margin-right: 5px;
 }
@@ -211,8 +210,8 @@
 }
 .promoRail h3 {
   font-size: clamp(17px, 1.55vw, 24px);
-  letter-spacing: -0.055em;
-  line-height: 1.1;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
   margin: 3px 0 8px;
 }
 .promoRail p {
@@ -233,7 +232,7 @@
   padding: 8px 15px;
   background: var(--tint);
   border-radius: 24px;
-  font-weight: 600;
+  font-weight: var(--weight-medium);
   font-size: 13px;
 }
 .picktabs button[aria-pressed="true"] {
@@ -270,7 +269,7 @@
   padding: 14px 0;
 }
 .homeFaq summary {
-  font-weight: 600;
+  font-weight: var(--weight-medium);
   cursor: pointer;
 }
 .homeFaq h2 {
@@ -358,10 +357,10 @@
 .navcta, .finder button {background:var(--brand);color:white;border:1px solid var(--brand)}
 .navcta {border-color:#ffffff85}
 .navcta:is(:hover,:focus-visible), .finder button:is(:hover,:focus-visible) {background:white;color:var(--brand);border-color:var(--brand)}
-.mast nav button:is(:hover,:focus-visible,[aria-expanded=true]), .hamb:is(:hover,:focus-visible), .popular a:is(:hover,:focus-visible), .whyLinks a:is(:hover,:focus-visible) {background:white;color:var(--brand);border-radius:16px}
-.mega a:is(:hover,:focus-visible), .suggest a:is(:hover,:focus-visible), .chips a:is(:hover,:focus-visible), .railTools button:is(:hover,:focus-visible), .picktabs button:is(:hover,:focus-visible) {background:var(--brand);color:white}
-.head a:is(:hover,:focus-visible), .pickgrid a:is(:hover,:focus-visible), .tiles a:is(:hover,:focus-visible) {color:var(--brand);text-decoration:underline;text-underline-offset:3px}
-.foot a:is(:hover,:focus-visible), .utility:is(:hover,:focus-visible), .banner nav a:is(:hover,:focus-visible), .promoRail a:is(:hover,:focus-visible) h3 {color:white;text-decoration:underline;text-underline-offset:3px}
+.popular a:is(:hover,:focus-visible), .whyLinks a:is(:hover,:focus-visible) {background:white;color:var(--brand);border-radius:16px}
+.suggest a:is(:hover,:focus-visible), .chips a:is(:hover,:focus-visible), .railTools button:is(:hover,:focus-visible), .picktabs button:is(:hover,:focus-visible) {background:var(--brand);color:white}
+.head a:is(:hover,:focus-visible), .pickgrid a:is(:hover,:focus-visible), .tiles a:is(:hover,:focus-visible) {color:var(--brand)}
+.foot a:is(:hover,:focus-visible), .utility:is(:hover,:focus-visible), .banner nav a:is(:hover,:focus-visible), .promoRail a:is(:hover,:focus-visible) h3 {color:white}
 .mast :focus-visible, .spotlight :focus-visible, footer :focus-visible, .whyPanel :focus-visible {outline-color:white;box-shadow:0 0 0 2px var(--brand)}
 .finder input:focus-visible, .mega a:focus-visible, .suggest a:focus-visible {outline-color:var(--brand)}
 .slides button:not([aria-pressed=true]):hover:after {background:white}
@@ -375,7 +374,7 @@
 .promoRail .eventDate, .promoRail .ticketAction {
   color: var(--date-aqua);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--weight-medium);
 }
 .ticketAction, .row .more {
   display: inline-flex;
@@ -385,6 +384,127 @@
 .promoRail .ticketAction { margin-top: 6px; }
 .row .date, .pickgrid .eventDate, .row .more { color: var(--ticket-blue); }
 .row .date small { color: inherit; }
-.promoRail a:is(:hover,:focus-visible) .ticketAction,
-.row:is(:hover,:focus-visible) .more { text-decoration: underline; text-underline-offset: 3px; }
+
 @media(max-width:600px){.row .more{font-size:0;gap:0}}
+
+.mast nav button, .mast .hamb, .mast .utility {
+  border-radius: 12px;
+}
+.mast .utility { padding: 8px 10px; }
+.mast nav button:is(:hover, :focus-visible, [aria-expanded="true"]),
+.mast :is(.hamb, .utility):is(:hover, :focus-visible) {
+  background: rgb(255 255 255 / 15%);
+  color: white;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 30%);
+  backdrop-filter: blur(12px);
+}
+.mega a:is(:hover, :focus-visible) {
+  background: var(--tint);
+  color: var(--brand);
+}
+
+.competitionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 8px;
+}
+.competitionCard {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.competitionMark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  background: #f4f2fc;
+  border-radius: 9px;
+  color: var(--brand);
+}
+.competitionMark img { width: 28px; height: 28px; object-fit: contain; }
+.competitionArrow { color: var(--muted); }
+.competitionCopy { overflow-wrap: anywhere; }
+.competitionCopy small { display: block; font-size: .75rem; color: var(--muted); }
+.competitionCopy strong { display: block; font-size: .9375rem; font-weight: var(--weight-heading); line-height: 1.3; }
+.competitionCard:is(:hover, :focus-visible) {
+  border-color: #a39bc8;
+  background: #f4f2ff;
+  color: var(--brand);
+}
+.competitionCard:is(:hover, :focus-visible) .competitionArrow { color: var(--brand); }
+@media (min-width: 1100px) {
+  .competitionGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.eventSchedule .filters {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  background: #f7f6fc;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.eventSchedule .filters label {
+  min-height: 44px;
+  border-radius: 10px;
+  padding: 8px 12px;
+  gap: 8px;
+  color: var(--brand);
+}
+.eventSchedule .filters label:focus-within { outline: 2px solid var(--brand); }
+.eventSchedule .filters :is(input,select):focus { outline: none; }
+.eventSchedule .filters :is(input,select) { color: var(--ink); background: transparent; }
+.eventSchedule .eventCity { position: relative; }
+.eventCity select { appearance: none; border: 0; padding: 4px 20px 4px 0; max-width: 15rem; }
+.eventCity svg:last-child { position: absolute; right: 12px; pointer-events: none; }
+.eventSchedule .eventSearch { order: 1; margin-left: auto; flex: 0 1 320px; }
+.clearFilters { color: var(--brand); background: transparent; padding: 6px 10px; }
+.eventSchedule .row {
+  display: grid;
+  grid-template-columns: 78px minmax(0,1fr) auto;
+  gap: 20px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.eventSchedule .row:is(:hover,:focus-visible) { background: #faf9ff; border-color: #aaa0cf; }
+.eventSchedule .date {
+  min-width: 0;
+  padding: 9px 4px;
+  text-align: center;
+  background: #f0edfc;
+  border-radius: 9px;
+  color: var(--brand);
+  font-size: 1rem;
+}
+.eventSchedule .date small { display: block; margin: 0; font-size: .75rem; }
+.eventSchedule .row strong { display: block; line-height: 1.3; }
+.eventSchedule .row .more { background: var(--brand); color: white; padding: 9px 14px; border-radius: 9px; }
+@media (max-width: 650px) {
+  .eventSchedule .eventSearch { order: -1; flex: 1 0 100%; }
+  .eventSchedule .filters label { min-width: 0; }
+  .eventSchedule .row { grid-template-columns: 54px minmax(0,1fr) auto; gap: 9px; padding: 10px; }
+  .eventSchedule .row .more { font-size: 0; gap: 0; padding: 8px; }
+}
+
+.eventPickers { display:flex; flex-wrap:wrap; gap:8px; max-width:100%; }
+.eventPicker { position:relative; max-width:100%; }
+.pickerToggle { display:flex; align-items:center; gap:8px; min-height:44px; padding:8px 14px; background:white; color:var(--brand); border:1px solid var(--border); border-radius:10px; font-size:.875rem; }
+.pickerToggle[aria-expanded=true] { border-color:var(--brand); background:#f2efff; }
+.pickerPanel { position:absolute; z-index:6; top:calc(100% + 6px); left:0; width:max-content; min-width:100%; max-width:85vw; max-height:min(360px,55vh); overflow:auto; padding:8px; background:white; border:1px solid var(--border); border-radius:14px; box-shadow:0 12px 32px #24134922; }
+.pickerPanel button { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:32px; background:white; border-radius:7px; padding:5px 9px; font-size:.875rem; }
+.pickerPanel > button { width:100%; }
+.pickerPanel button:is(:hover,:focus-visible,[aria-pressed=true]) { color:var(--brand); background:#efecff; }
+.monthNav { display:flex; align-items:center; justify-content:space-between; }
+.pickerPanel small { color:var(--muted); font-size:.75rem; }
+.calendarDays { display:grid; grid-template-columns:repeat(7,1fr); text-align:center; margin:8px 0; }
+.calendarDays button { justify-content:center; }
+.eventSchedule .row .competitionLabel { color:var(--brand); margin:0 0 3px; }
+@media(max-width:650px) { .eventPickers { position:relative; width:100%; } .eventPicker { position:static; } }

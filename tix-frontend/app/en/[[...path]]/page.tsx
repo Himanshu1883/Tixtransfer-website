@@ -6,6 +6,7 @@ import {
   Search,
   CalendarDays,
   Ticket,
+  Trophy,
 } from "lucide-react";
 import {
   sections,
@@ -78,7 +79,20 @@ function Home({ catalog }: { catalog: Catalog }) {
         </small>
         <section>
           <Head title="Top competitions" url="/en/competitions" />
-          <Tiles items={groups.competitions.slice(0, 8)} />
+          <div className="competitionGrid">
+            {groups.competitions.filter(e => e.name.trim()).slice(0, 8).map(e => (
+              <Link className="competitionCard" href={"/en/" + e.path} key={e.path}>
+                <span className="competitionMark" aria-hidden="true">
+                  {e.image ? <img src={e.image} alt="" loading="lazy" /> : <Trophy size={21} />}
+                </span>
+                <span className="competitionCopy">
+                  {e.detail && <small>{e.detail}</small>}
+                  <strong>{e.name}</strong>
+                </span>
+                <ArrowUpRight className="competitionArrow" size={17} aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
         </section>
         <EventRail
           title="Trending events"
@@ -178,6 +192,7 @@ function Home({ catalog }: { catalog: Catalog }) {
               ],
               [
                 Ticket,
+  Trophy,
                 "Browse tickets",
                 "Continue to TixTransfer for current ticket options.",
               ],
