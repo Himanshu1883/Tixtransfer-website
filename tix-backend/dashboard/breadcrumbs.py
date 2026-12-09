@@ -73,6 +73,10 @@ def build_breadcrumbs(request, context: dict) -> list[dict]:
         crumbs.append(_crumb('Music category pages' if url_name == 'music-category-pages' else 'Music tournament pages'))
         return crumbs
 
+    if url_name == 'storefront-homepage':
+        return [*crumbs, _crumb('Storefront editor')]
+    if url_name == 'storefront-settings':
+        return [*crumbs, _crumb('Storefront editor', 'storefront-homepage'), _crumb('Brand & site settings')]
     if url_name == 'catalog-config':
         return [*crumbs, _crumb('API & sync')]
 

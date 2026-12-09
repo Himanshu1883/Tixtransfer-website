@@ -590,8 +590,8 @@ class ApiConnection(models.Model):
         self.token_encrypted = cipher().encrypt(token.encode()).decode()
 
     def get_token(self):
-        from api.services.connection_secrets import cipher
-        return cipher().decrypt(self.token_encrypted.encode()).decode() if self.token_encrypted else ''
+        from api.services.connection_secrets import decrypt_token
+        return decrypt_token(self.token_encrypted)
 
 
 class CatalogSyncRun(models.Model):

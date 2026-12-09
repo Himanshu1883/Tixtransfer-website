@@ -90,6 +90,7 @@ def enqueue(connection, trigger='manual', scope='all', start_page=1):
         connection = ApiConnection.objects.select_for_update().get(pk=connection.pk)
         if not connection.enabled or not connection.token_encrypted:
             raise ValueError('Save and enable an API connection with a token first.')
+        connection.get_token()  # Fail before queueing if this deployment cannot decrypt the saved key.
         if trigger == 'scheduled' and (not connection.automated or (connection.next_run_at and connection.next_run_at > timezone.now())):
             return None, False
         from api.models import CatalogResetBackup
@@ -245,6 +246,9 @@ def execute(run):
                   if isinstance(exc, IntegrityError) else 'sync failed. Check connection settings and provider availability.')
         if isinstance(exc, OperationalError):
             detail = database_detail
+        from api.services.connection_secrets import ConnectionSecretError
+        if isinstance(exc, ConnectionSecretError):
+            detail = str(exc)  # Fixed local message; contains no provider response or secret.
         status_code = getattr(exc, 'status_code', None)
         if isinstance(status_code, int):
             explanations = {

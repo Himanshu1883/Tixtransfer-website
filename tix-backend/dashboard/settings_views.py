@@ -14,7 +14,14 @@ from dashboard.views import _base_context
 def reset_storefront_cache(request):
     from cms.public_cache import reset_storefront_cache as reset_cache
     if reset_cache():
-        return JsonResponse({'message': 'Storefront cache cleared.'})
+        from storefront.jobs import request_rebuild
+        from storefront.invalidation import enqueue_invalidation
+        from django.db import transaction
+        with transaction.atomic():
+            request_rebuild()
+            for tag in ('snapshot:home', 'snapshot:layout', 'discovery'):
+                enqueue_invalidation(tag)
+        return JsonResponse({'message': 'Storefront cache refresh queued.'})
     return JsonResponse({'message': 'Could not clear the storefront cache. Please retry.'}, status=503)
 
 
