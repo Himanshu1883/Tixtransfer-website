@@ -41,7 +41,7 @@ class Command(BaseCommand):
             f'Target CMS page: {page.slug} (id={page.pk}, published={page.is_published}); '
             f'{visible_references} visible reference sections before import.'
         )
-        data = json.loads((Path(__file__).resolve().parents[2] / 'seed/arsenal_reference_design.json').read_text())
+        data = json.loads((Path(__file__).resolve().parents[2] / 'content/arsenal_reference_design.json').read_text())
         self.stdout.write(f"{len(data['sections'])} editorial sections for {page.slug}; catalogue and hero unchanged.")
         if not options['apply']:
             return

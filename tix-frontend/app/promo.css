@@ -1,98 +1,145 @@
-/* Homepage and event discovery. */
+/* The navigation and hero share the top of the viewport on discovery pages. */
+.mast.overlayNav {
+  position: fixed;
+  inset: 0 0 auto;
+  border: 0;
+  background: linear-gradient(180deg, #0d052b9c, transparent);
+  transition: background-color 0.18s;
+}
+.mast.overlayNav.solidNav {
+  background: var(--brand);
+  box-shadow: 0 2px 12px #18052b20;
+}
+.overlayNav .brand {
+  border-radius: 4px;
+}
+.overlayNav .navwrap {
+  height: 72px;
+}
+.hero.spotlight,
+.banner {
+  border-radius: 0 0 clamp(30px, 5vw, 72px) clamp(30px, 5vw, 72px);
+}
 .hero.spotlight {
+  --shade: linear-gradient(90deg, #130932ef, #180d4382 49%, #130c3422);
   position: relative;
-  width: min(1280px, calc(100% - 48px));
-  margin: 24px auto 0;
-  border-radius: 18px;
-  background-size: cover;
-  background-position: center 44%;
-  color: #fff;
-  --shade: linear-gradient(90deg, #181328e8 0%, #211934a6 48%, #21193420 100%);
+  background-position: center 42%;
+  isolation: isolate;
+}
+.hero.spotlight.slide1 {
+  --shade: radial-gradient(
+    ellipse at center,
+    #15052dd6,
+    #16093669 68%,
+    #16093647
+  );
 }
 .spotlight .stage {
-  width: auto;
-  margin: 0;
-  padding: 56px 64px 60px;
-  min-height: 390px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
+  min-height: clamp(445px, 57vh, 640px);
+  padding: 110px 0 52px;
 }
 .spotlight .kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
   font-size: 12px;
-  letter-spacing: 0.06em;
-  font-weight: 400;
-  color: #e5e1ee;
-  margin: 0 0 16px;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+  margin: 0;
+}
+.kicker:before {
+  content: "";
+  width: 27px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--surface);
 }
 .spotlight h1 {
-  font-size: clamp(34px, 3.6vw, 48px);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  line-height: 1.14;
-  margin: 0;
-  max-width: 640px;
+  font-weight: 700;
+  font-size: clamp(48px, 5.8vw, 88px);
+  margin: 17px 0 22px;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+.spotlight .finder {
+  width: min(590px, 100%);
+  max-width: none;
+}
+.spotlight.slide1 .stage {
+  text-align: center;
+  align-items: center;
+}
+.spotlight.slide1 h1 {
+  font-size: clamp(40px, 4.6vw, 65px);
+  margin-bottom: 5px;
+  text-shadow: 0 2px 12px #0006;
 }
 .spotlight .intro {
   font-size: 15px;
-  line-height: 1.65;
-  font-weight: 400;
-  max-width: 430px;
-  color: #e7e3ec;
-  margin: 18px 0 26px;
+  margin: 10px 0 16px;
 }
-.spotlight .finder {
-  width: min(540px, 100%);
-  max-width: none;
+.spotlight .slides {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.slides button {
+  width: 37px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  background: none;
+}
+.slides button:after {
+  content: "";
+  width: 24px;
+  height: 4px;
+  border-radius: 5px;
+  background: #ffffff92;
+}
+.slides button[aria-pressed="true"]:after {
+  width: 32px;
+  background: var(--surface);
+}
+.banner {
+  padding-top: 111px;
+  background:
+    linear-gradient(100deg, #160a41eb, #230a7080),
+    url("/images/optimized-stadium-3-1600.webp") center 42% / cover;
 }
 .catalogNote {
   display: block;
-  font-size: 13px;
   color: var(--muted);
-  margin-top: 28px;
+  font-size: 11px;
+  margin-top: 16px;
 }
-.emptyCatalog {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 24px 28px;
-  background: #fafafa;
-  margin-top: 32px;
-}
-.emptyCatalog > svg {
-  width: 24px;
-  height: 24px;
-  color: var(--brand);
-  flex: none;
-  stroke-width: 1.5;
-}
-.emptyCatalog h2 {
-  font-size: 18px;
-  letter-spacing: -0.015em;
-}
-.emptyCatalog p {
-  font-size: 14px;
-  color: var(--muted);
-  margin-top: 4px;
-}
-.emptyCatalog > a {
-  margin-left: auto;
-  color: var(--brand);
-  font-size: 13px;
-  white-space: nowrap;
-}
-.promoHome > .emptyCatalog {
-  margin-block: 32px;
-}
-.promoHome > .homeFaq {
-  max-width: 840px;
-  margin: 56px auto;
+.promoHome > section {
+  margin: 39px 0;
 }
 .promoHome .tiles {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  overflow: auto;
+  scroll-snap-type: x proximity;
+  gap: 12px;
+  scrollbar-width: none;
+  padding-bottom: 6px;
+}
+.promoHome .tiles > a {
+  flex: 1 0 min(190px, 45%);
+  scroll-snap-align: start;
+  border-radius: 17px;
+}
+.promoHome .tiles img {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
 }
 .railTools,
 .railTools a,
@@ -104,112 +151,107 @@
 }
 .railTools a {
   font-size: 13px;
+  font-weight: 600;
   color: var(--brand);
-  margin-right: 6px;
+  margin-right: 5px;
 }
 .railTools button {
-  width: 36px;
-  height: 36px;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
   border: 1px solid var(--border);
-  border-radius: 8px;
-  background: #fff;
+  background: white;
   justify-content: center;
-}
-.railTools button:hover {
-  background: var(--tint);
 }
 .promoRail {
   display: flex;
-  gap: 18px;
+  gap: 14px;
   overflow-x: auto;
   scroll-snap-type: x proximity;
-  padding: 0 0 12px;
-  scrollbar-width: thin;
-  scrollbar-color: #d5d1df transparent;
+  scrollbar-width: none;
+  padding: 0 0 6px;
+}
+.promoHome .tiles::-webkit-scrollbar,
+.promoRail::-webkit-scrollbar {
+  display: none;
 }
 .promoRail > a {
-  flex: 0 0 calc((100% - 54px) / 4);
-  min-width: 0;
-  border: 1px solid var(--border);
-  border-radius: 12px;
+  position: relative;
+  isolation: isolate;
+  flex: 0 0 calc((100% - 42px) / 4);
+  min-height: clamp(168px, 15vw, 215px);
   overflow: hidden;
+  border-radius: 19px;
+  color: white;
+  display: flex;
+  align-items: flex-end;
   scroll-snap-align: start;
-  background: #fff;
-  transition: border-color 0.15s;
+  background: #221047;
 }
-.promoRail > a:hover {
-  border-color: #b8afca;
-}
-.promoRail img {
-  display: block;
+.promoRail img,
+.promoRail > a:after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
   width: 100%;
-  height: 160px;
   object-fit: cover;
+  z-index: -2;
+}
+.promoRail > a:after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(0deg, #120b23fa 0%, #14082dc9 52%, #10082240 100%);
 }
 .promoRail > a > div {
-  padding: 18px;
+  padding: 16px;
+  width: 100%;
+}
+.promoRail small {
+  font-size: 12px;
 }
 .promoRail h3 {
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: -0.015em;
-  margin: 8px 0;
+  font-size: clamp(17px, 1.55vw, 24px);
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+  margin: 3px 0 8px;
 }
 .promoRail p {
-  font-size: 12px;
-  color: var(--muted);
-}
-.promoRail .eventDate {
-  font-size: 11px;
-  color: var(--muted);
-}
-.ticketAction,
-.row .more {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 6px;
-}
-.promoRail .ticketAction {
-  margin-top: 16px;
+  justify-content: space-between;
+  color: var(--surface);
   font-size: 12px;
-  color: var(--brand);
-  font-weight: 500;
 }
-.picktabs {
+.picktabs,
+.whyLinks {
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
-  margin-top: 24px;
 }
-.picktabs button {
-  padding: 9px 16px;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-weight: 400;
+.picktabs button,
+.whyLinks a {
+  padding: 8px 15px;
+  background: var(--tint);
+  border-radius: 24px;
+  font-weight: 600;
   font-size: 13px;
 }
 .picktabs button[aria-pressed="true"] {
-  background: var(--tint);
-  border-color: #bbb1ce;
-  color: var(--brand);
+  background: var(--brand);
+  color: white;
 }
 .pickgrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0 32px;
-  margin-top: 14px;
+  gap: 0 25px;
+  margin-top: 12px;
 }
 .pickgrid a {
   display: flex;
   align-items: center;
-  gap: 18px;
-  padding: 20px 0;
+  gap: 14px;
+  padding: 14px 0;
   border-bottom: 1px solid var(--border);
-}
-.pickgrid strong {
-  font-size: 14px;
 }
 .pickgrid time,
 .pickgrid small {
@@ -218,174 +260,131 @@
 }
 .pickgrid small {
   display: block;
-  margin-top: 5px;
 }
 .pickgrid svg {
   margin-left: auto;
   flex: none;
-  color: var(--muted);
-}
-.homeFaq h2 {
-  margin-bottom: 20px;
 }
 .homeFaq details {
   border-bottom: 1px solid var(--border);
-  padding: 18px 0;
+  padding: 14px 0;
 }
 .homeFaq summary {
-  font-weight: 400;
+  font-weight: 600;
   cursor: pointer;
-  font-size: 15px;
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
 }
-.homeFaq summary::-webkit-details-marker {
-  display: none;
+.homeFaq h2 {
+  margin-bottom: 12px;
 }
-.homeFaq summary::after {
-  content: "+";
-  color: var(--muted);
-  font-size: 20px;
-  line-height: 1;
-}
-.homeFaq details[open] summary::after {
-  content: "−";
-}
-.homeFaq p {
-  margin-top: 12px;
-  font-size: 14px;
-  color: var(--muted);
-  max-width: 65ch;
+.homeFaq p,
+.whyPanel p {
+  margin-top: 8px;
 }
 .whyPanel {
-  padding: 32px;
-  background: #f7f6f9;
-  border: 1px solid var(--border);
-  border-radius: 14px;
+  background: var(--brand);
+  color: white;
+  border-radius: 22px;
+  padding: clamp(20px, 3vw, 38px);
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 28px;
+  justify-content: space-between;
+  gap: 18px;
 }
 .whyPanel p {
-  font-size: 14px;
   max-width: 55ch;
-  color: var(--muted);
-  margin-top: 12px;
-}
-.whyLinks {
-  gap: 10px;
-  flex-wrap: wrap;
 }
 .whyLinks a {
-  font-size: 13px;
-  padding: 11px 15px;
   background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 8px;
   color: var(--brand);
 }
-.whyLinks a:hover {
-  border-color: #b8afca;
-}
-@media (max-width: 1000px) {
-  .spotlight .stage {
-    padding: 48px;
-  }
-  .promoHome .tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .promoRail > a {
-    flex-basis: calc((100% - 36px) / 3);
-  }
-  .whyPanel {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-}
-@media (max-width: 600px) {
-  .hero.spotlight {
-    width: calc(100% - 24px);
-    margin-top: 12px;
-    border-radius: 14px;
-    --shade: linear-gradient(90deg, #181328eb, #21193499);
+@media (max-width: 760px) {
+  .overlayNav .navwrap {
+    height: 58px;
   }
   .spotlight .stage {
-    padding: 36px 22px 38px;
-    min-height: 365px;
+    min-height: 440px;
+    padding: 86px 0 46px;
   }
-  .spotlight h1 {
-    font-size: 34px;
-    letter-spacing: -0.035em;
-    line-height: 1.16;
+  .spotlight .popular {
+    flex-wrap: nowrap;
+    max-width: 100%;
+    overflow: auto;
+    scrollbar-width: none;
   }
-  .spotlight .kicker {
-    font-size: 11px;
-    margin-bottom: 14px;
-  }
-  .spotlight .intro {
-    font-size: 14px;
-    margin: 16px 0 24px;
-  }
-  .popular {
-    gap: 6px;
-    font-size: 11px;
-  }
-  .promoHome .tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .popular a {
+    white-space: nowrap;
   }
   .promoRail > a {
-    flex-basis: 80%;
-  }
-  .promoRail img {
-    height: 170px;
+    flex-basis: 65%;
   }
   .railTools button {
     display: none;
   }
   .railTools a {
-    font-size: 12px;
     white-space: nowrap;
   }
   .pickgrid {
     grid-template-columns: 1fr;
   }
-  .emptyCatalog {
-    padding: 20px;
-    gap: 14px;
-    align-items: flex-start;
-    flex-wrap: wrap;
-  }
-  .emptyCatalog > div {
-    flex: 1;
-    min-width: 180px;
-  }
-  .emptyCatalog > a {
-    margin-left: 38px;
-  }
-  .emptyCatalog h2 {
-    font-size: 17px;
-  }
-  .emptyCatalog p {
-    font-size: 13px;
-  }
   .whyPanel {
-    padding: 24px;
-    gap: 20px;
+    display: block;
   }
   .whyLinks {
-    gap: 8px;
+    margin-top: 15px;
   }
-  .whyLinks a {
-    font-size: 12px;
-    padding: 10px 12px;
+  .promoHome > section {
+    margin: 28px 0;
   }
-  .promoHome > .homeFaq {
-    margin-block: 40px;
+  .banner {
+    padding-top: 85px;
   }
-  .homeFaq summary {
-    font-size: 14px;
+  .spotlight .suggest {
+    text-align: left;
+  }
+  .promoHome .tiles > a {
+    flex-basis: 170px;
   }
 }
+@media (prefers-reduced-motion: reduce) {
+  .mast.overlayNav {
+    transition: none;
+  }
+  .promoRail {
+    scroll-behavior: auto;
+  }
+}
+
+/* TixTransfer's purple primary controls reverse to white on interaction. */
+.navcta, .finder button {background:var(--brand);color:white;border:1px solid var(--brand)}
+.navcta {border-color:#ffffff85}
+.navcta:is(:hover,:focus-visible), .finder button:is(:hover,:focus-visible) {background:white;color:var(--brand);border-color:var(--brand)}
+.mast nav button:is(:hover,:focus-visible,[aria-expanded=true]), .hamb:is(:hover,:focus-visible), .popular a:is(:hover,:focus-visible), .whyLinks a:is(:hover,:focus-visible) {background:white;color:var(--brand);border-radius:16px}
+.mega a:is(:hover,:focus-visible), .suggest a:is(:hover,:focus-visible), .chips a:is(:hover,:focus-visible), .railTools button:is(:hover,:focus-visible), .picktabs button:is(:hover,:focus-visible) {background:var(--brand);color:white}
+.head a:is(:hover,:focus-visible), .pickgrid a:is(:hover,:focus-visible), .tiles a:is(:hover,:focus-visible) {color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.foot a:is(:hover,:focus-visible), .utility:is(:hover,:focus-visible), .banner nav a:is(:hover,:focus-visible), .promoRail a:is(:hover,:focus-visible) h3 {color:white;text-decoration:underline;text-underline-offset:3px}
+.mast :focus-visible, .spotlight :focus-visible, footer :focus-visible, .whyPanel :focus-visible {outline-color:white;box-shadow:0 0 0 2px var(--brand)}
+.finder input:focus-visible, .mega a:focus-visible, .suggest a:focus-visible {outline-color:var(--brand)}
+.slides button:not([aria-pressed=true]):hover:after {background:white}
+.whyLinks a:is(:hover,:focus-visible) {background:var(--tint)}
+
+:root {
+  --ticket-blue: #0137d5;
+  --date-aqua: #72fcfe;
+}
+
+.promoRail .eventDate, .promoRail .ticketAction {
+  color: var(--date-aqua);
+  font-size: 12px;
+  font-weight: 600;
+}
+.ticketAction, .row .more {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.promoRail .ticketAction { margin-top: 6px; }
+.row .date, .pickgrid .eventDate, .row .more { color: var(--ticket-blue); }
+.row .date small { color: inherit; }
+.promoRail a:is(:hover,:focus-visible) .ticketAction,
+.row:is(:hover,:focus-visible) .more { text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:600px){.row .more{font-size:0;gap:0}}

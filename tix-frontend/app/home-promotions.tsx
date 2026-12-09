@@ -12,38 +12,59 @@ import { hero, booking, date, type Fixture } from "./data";
 import { useCatalog } from "./catalog-provider";
 export function HomeHero() {
   const { groups } = useCatalog();
+  const [slide, setSlide] = useState(0);
   return (
     <section
-      className="hero spotlight"
+      className={"hero spotlight slide" + slide}
       style={{ backgroundImage: "var(--shade),url(" + hero + ")" }}
       aria-label="Event search"
     >
       <div className="wrap stage">
-        <p className="kicker">Football · Concerts · Live events</p>
-        <h1>
-          Good times start
-          <br />
-          with a great ticket.
-        </h1>
-        <p className="intro">
-          Discover the matches, artists and places worth being there for.
-        </p>
-        <Finder />
-        {groups.competitions.length > 0 && (
-          <div className="popular">
-            <span>Popular</span>
-            {groups.competitions.slice(0, 4).map((e) => (
-              <Link href={"/en/" + e.path} key={e.path}>
-                {e.name}
-              </Link>
-            ))}
-          </div>
+        {slide === 0 ? (
+          <>
+            <p className="kicker">Football · Concerts · Live events</p>
+            <h1>
+              Find your next
+              <br />
+              <em>live event.</em>
+            </h1>
+          </>
+        ) : (
+          <>
+            <h1>
+              From stadium to stage.
+              <br />
+              <em>Find your tickets.</em>
+            </h1>
+            <p className="intro">
+              Search by team, artist or city to find a date that fits your
+              plans.
+            </p>
+          </>
         )}
+        <Finder />
+        <div className="popular">
+          <span>Popular</span>
+          {groups.competitions.slice(0, 4).map(e => [e.name, e.path]).map(([n, p]) => (
+            <Link href={"/en/" + p} key={p}>
+              {n}
+            </Link>
+          ))}
+        </div>
+      </div>
+      <div className="slides">
+        {["Event discovery", "Ticket search"].map((name, i) => (
+          <button
+            key={name}
+            aria-label={name}
+            aria-pressed={i === slide}
+            onClick={() => setSlide(i)}
+          />
+        ))}
       </div>
     </section>
   );
 }
-
 export function EventRail({
   title,
   items,
@@ -60,7 +81,6 @@ export function EventRail({
       behavior: "smooth",
     });
   }
-  if (!items.length) return null;
   return (
     <section>
       <div className="head">
@@ -82,15 +102,10 @@ export function EventRail({
           <a key={e.slug} href={booking(e)}>
             <img loading="lazy" alt="" src={e.image} />
             <div>
-              <time className="eventDate" dateTime={e.date}>
-                {date(e.date)}
-                {e.time && " | " + e.time}
-              </time>
+              <time className="eventDate" dateTime={e.date}>{date(e.date)}{e.time && " | "+e.time}</time>
               <h3>{e.title}</h3>
               <p>{[e.venue, e.city].filter(Boolean).join(" · ")}</p>
-              <span className="ticketAction">
-                Browse tickets <ArrowUpRight size={14} />
-              </span>
+              <span className="ticketAction">Browse tickets <ArrowUpRight size={14}/></span>
             </div>
           </a>
         ))}
@@ -108,7 +123,6 @@ export function Picks() {
         ? ["wimbledon", "formula-1", "six-nations"].includes(e.competition)
         : e.home,
   );
-  if (!events.length) return null;
   return (
     <section>
       <div className="head">
@@ -125,9 +139,7 @@ export function Picks() {
       <div className="pickgrid">
         {picks.slice(0, 4).map((e) => (
           <a key={e.slug} href={booking(e)}>
-            <time className="eventDate" dateTime={e.date}>
-              {date(e.date)}
-            </time>
+            <time className="eventDate" dateTime={e.date}>{date(e.date)}</time>
             <div>
               <strong>{e.title}</strong>
               <small>{e.venue}</small>

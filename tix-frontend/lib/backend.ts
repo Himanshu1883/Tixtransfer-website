@@ -8,6 +8,6 @@ export async function backendFetch(path: string, init: RequestInit = {}) {
   headers.set('x-api-key', key);
   headers.set('accept', 'application/json');
   return fetch(new URL('/api/' + path, base), {
-    ...init, headers, cache: 'no-store', redirect: 'error', signal: AbortSignal.timeout(15000),
+    ...init, headers, cache: 'no-store', redirect: 'error', signal: init.signal ?? AbortSignal.timeout(15000),
   });
 }

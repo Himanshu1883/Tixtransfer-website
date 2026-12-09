@@ -118,7 +118,7 @@ def configure_page(page, pack):
     labels = dict((page.extra or {}).get('labels') or {})
     import json
     from pathlib import Path
-    defaults = json.loads((Path(__file__).resolve().parents[1] / 'seed/music_ui_labels.json').read_text())
+    defaults = json.loads((Path(__file__).resolve().parents[1] / 'content/music_ui_labels.json').read_text())
     for key, value in {**defaults, **pack.get('labels', {})}.items():
         labels.setdefault(key, value)
     if labels != (page.extra or {}).get('labels'):

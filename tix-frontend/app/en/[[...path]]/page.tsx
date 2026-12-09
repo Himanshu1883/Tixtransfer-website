@@ -19,7 +19,9 @@ import {
 } from "../../data";
 import { Finder, Recent, Schedule, SearchResults } from "../../discovery";
 import { HomeHero, EventRail, Picks } from "../../home-promotions";
-import { getCatalog } from "../../../lib/catalog";
+import { getDiscoveryCatalog, getHomeCatalog } from "../../../lib/catalog";
+import { CatalogProvider } from "../../catalog-provider";
+import { GuideTiles } from "../../guide-tiles";
 import type { Catalog } from "../../data";
 type Props = {
   params: Promise<{ path?: string[] }>;
@@ -71,50 +73,27 @@ function Home({ catalog }: { catalog: Catalog }) {
     <>
       <HomeHero />
       <main className="wrap promoHome">
-        {(!available || !events.length) && (
-          <section className="emptyCatalog" aria-label="Catalog status">
-            <CalendarDays aria-hidden="true" />
-            <div>
-              <h2>
-                {available
-                  ? "More moments are on their way"
-                  : "We’ll be back shortly"}
-              </h2>
-              <p>
-                {available
-                  ? "New events are coming soon. Check back for upcoming dates."
-                  : "We couldn’t load the events. Please try again in a moment."}
-              </p>
-            </div>
-            <Link href="/en/events">
-              Explore events <span aria-hidden="true">→</span>
-            </Link>
-          </section>
-        )}
-        {groups.competitions.length > 0 && (
-          <section>
-            <Head title="Top competitions" url="/en/competitions" />
-            <Tiles items={groups.competitions.slice(0, 8)} />
-          </section>
-        )}
+        <small className="catalogNote">
+          {!available ? "Events are temporarily unavailable. Please try again shortly." : !events.length ? "New events are coming soon. Check back for upcoming dates." : "Explore upcoming events on TixTransfer."}
+        </small>
+        <section>
+          <Head title="Top competitions" url="/en/competitions" />
+          <Tiles items={groups.competitions.slice(0, 8)} />
+        </section>
         <EventRail
           title="Trending events"
           items={mixed(events).slice(0, 9)}
           url="/en/events"
         />
         <Recent />
-        {groups.clubs.length > 0 && (
-          <section>
-            <Head title="Top football clubs" url="/en/clubs" />
-            <Tiles items={groups.clubs.slice(0, 8)} />
-          </section>
-        )}
-        {groups.artists.length > 0 && (
-          <section>
-            <Head title="Top artists" url="/en/artists" />
-            <Tiles items={groups.artists.slice(0, 8)} />
-          </section>
-        )}
+        <section>
+          <Head title="Top football clubs" url="/en/clubs" />
+          <Tiles items={groups.clubs.slice(0, 8)} />
+        </section>
+        <section>
+          <Head title="Top artists" url="/en/artists" />
+          <Tiles items={groups.artists.slice(0, 8)} />
+        </section>
         <EventRail
           title="Top football matches"
           items={events.filter((e) => e.home).slice(0, 8)}
@@ -131,31 +110,23 @@ function Home({ catalog }: { catalog: Catalog }) {
           url="/en/events?category=sports"
         />
         <Picks />
-        {groups.cities.length > 0 && (
-          <section>
-            <Head title="Top cities" url="/en/cities" />
-            <Tiles items={groups.cities.slice(0, 8)} />
-          </section>
-        )}
-        {groups.venues.length > 0 && (
-          <section>
-            <Head title="Popular venues" url="/en/venues" />
-            <Tiles items={groups.venues.slice(0, 4)} />
-          </section>
-        )}
-        {(groups.sports.length > 0 || groups.artists.length > 0) && (
-          <section>
-            <Head title="Browse by category" />
-            <Tiles
-              items={[
-                ...groups.sports,
-                ...(groups.artists.length
-                  ? [{ name: "Concerts", path: "artists", detail: "Music" }]
-                  : []),
-              ]}
-            />
-          </section>
-        )}
+        <section>
+          <Head title="Top cities" url="/en/cities" />
+          <Tiles items={groups.cities.slice(0, 8)} />
+        </section>
+        <section>
+          <Head title="Popular venues" url="/en/venues" />
+          <Tiles items={groups.venues.slice(0, 4)} />
+        </section>
+        <section>
+          <Head title="Browse by category" />
+          <Tiles
+            items={[
+              ...groups.sports,
+              { name: "Concerts", path: "artists", detail: "Music" },
+            ]}
+          />
+        </section>
         <section className="homeFaq">
           <h2>Frequently asked questions</h2>
           {[
@@ -164,8 +135,8 @@ function Home({ catalog }: { catalog: Catalog }) {
               "Search for a team, artist or venue, or use the calendar to filter by city and date.",
             ],
             [
-              "How do I request tickets?",
-              "Open an event and send your preferred quantity and seating details. Our team will help with the available options.",
+              "Where can I check current ticket availability?",
+              "Open an event card to browse ticket options on TixTransfer.",
             ],
             [
               "Where are my recently viewed guides?",
@@ -208,7 +179,7 @@ function Home({ catalog }: { catalog: Catalog }) {
               [
                 Ticket,
                 "Browse tickets",
-                "Open an event and send us your ticket requirements.",
+                "Continue to TixTransfer for current ticket options.",
               ],
             ].map(([I, title, body]) => {
               const Icon = I as typeof Search;
@@ -227,9 +198,9 @@ function Home({ catalog }: { catalog: Catalog }) {
   );
 }
 export async function generateMetadata({ params }: Props) {
-  const { entries } = await getCatalog();
   const { path = [] } = await params;
   if (!path.length) return {};
+  const { entries } = await getDiscoveryCatalog(new URLSearchParams({path: path.join('/')}).toString());
   return {
     title:
       entries.find((e) => e.path === path.join("/"))?.name ||
@@ -237,19 +208,17 @@ export async function generateMetadata({ params }: Props) {
       "Event calendar",
   };
 }
-export default async function Page({ params, searchParams }: Props) {
-  const catalog = await getCatalog();
+export default async function Page(props: Props) {
+  const { path = [] } = await props.params;
+  const search = await props.searchParams;
+  const catalog = await (path.length ? getDiscoveryCatalog(new URLSearchParams({path: path.join('/'), q: search.q || '', category: search.category || ''}).toString()) : getHomeCatalog());
+  return <CatalogProvider catalog={catalog}><PageContent {...props} catalog={catalog} /></CatalogProvider>;
+}
+async function PageContent({ params, searchParams, catalog }: Props & { catalog: Catalog }) {
   const { entries, events, groups } = catalog;
   const { path = [] } = await params;
   if (!path.length) return <Home catalog={catalog} />;
-  if (!catalog.available)
-    return (
-      <main className="wrap inner">
-        <h1>Events temporarily unavailable</h1>
-        <p>Please try again shortly.</p>
-        <a href="/en/events">Try again</a>
-      </main>
-    );
+  if (!catalog.available) return <main className="wrap inner"><h1>Events temporarily unavailable</h1><p>Please try again shortly.</p><a href="/en/events">Try again</a></main>;
   const [kind] = path,
     entity = entries.find((e) => e.path === path.join("/"));
   if (
@@ -258,7 +227,7 @@ export default async function Page({ params, searchParams }: Props) {
   )
     notFound();
   const title = entity?.name || sections[kind] || "Find events";
-  const items = entity ? events.filter((e) => related(entity.path, e)) : events;
+  const items = events;
   return (
     <>
       <div className="banner">
@@ -294,7 +263,7 @@ export default async function Page({ params, searchParams }: Props) {
             category={(await searchParams).category}
           />
         ) : (
-          <Tiles items={groups[kind]} />
+          <GuideTiles />
         )}
       </main>
     </>

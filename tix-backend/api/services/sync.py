@@ -6,7 +6,8 @@ import time
 from django.conf import settings
 from cms.public_cache import batch_public_cache_invalidation
 
-from django.db import close_old_connections
+from django.db import close_old_connections, transaction
+from api.services.catalog_import import catalog_import
 from django.utils import timezone
 from django.utils.text import slugify
 
@@ -25,8 +26,8 @@ LogFn = Callable[[str], None]
 
 def _sync_batches(pages, client, *, tournaments=False, events=False):
     """Bound database work even when the provider ignores its page-size limit."""
-    size = max(1, min(100, int(getattr(settings, 'CATALOG_SYNC_BATCH_SIZE', 25))))
-    pause = max(0, min(10, float(getattr(settings, 'CATALOG_SYNC_BATCH_PAUSE_SECONDS', 0 if events else 1))))
+    size = max(1, min(100, int(getattr(settings, 'CATALOG_SYNC_BATCH_SIZE', 100))))
+    pause = max(0, min(10, float(getattr(settings, 'CATALOG_SYNC_BATCH_PAUSE_SECONDS', 0))))
     check = getattr(client, 'cancel_check', None)
     for rows, page, last in pages:
         if tournaments:
@@ -42,7 +43,9 @@ def _sync_batches(pages, client, *, tournaments=False, events=False):
         for offset in range(0, max(1, len(rows)), size):
             if callable(check):
                 check()
-            yield rows[offset:offset + size], page, last
+            from storefront.jobs import defer_rebuilds
+            with defer_rebuilds():
+                yield rows[offset:offset + size], page, last
             # No transaction is held during the pause; cancellation remains responsive.
             remaining = pause
             while remaining > 0:
@@ -480,11 +483,13 @@ def _event_from_item(item: dict, catalog: _CatalogIndex, now) -> Event | None:
     )
 
 
+@catalog_import()
 def sync_events(
     client: SeatsBrokersClient | None = None,
     log: LogFn | None = None,
     start_page: int = 1,
     on_unchanged: Callable[[int], None] | None = None,
+    on_saved=None,
     tournament_id: str | None = None,
     all_events: bool = False,
 ) -> int:
@@ -541,6 +546,8 @@ def sync_events(
             existing = Event.objects.only('catalog_locked', 'inventory_checked_at', *EVENT_UPDATE_FIELDS).in_bulk(
                 [event.pk for event in page_events])
             unchanged = []
+            additions, updates, membership = [], [], set()
+            save_started = time.monotonic()
             for event in page_events:
                 previous = existing.get(event.pk)
                 if previous and previous.catalog_locked:
@@ -556,28 +563,58 @@ def sync_events(
                 if previous and all(getattr(previous, field) == getattr(event, field)
                                     for field in fields):
                     unchanged.append(event.pk)
-                elif previous and {field for field in fields if getattr(previous, field) != getattr(event, field)} <= {'price_start_from', 'price_with_symbol', 'currency'}:
-                    # Supplier price refresh is inventory, not editorial content.
-                    from api.services.inventory_invalidation import invalidate_event_inventory
-                    from api.services.event_listing_price import invalidate_event_card_price_cache
-                    from cms.public_cache import bump_public_cache
-                    updated = Event.objects.filter(pk=event.pk, catalog_locked=False).update(
-                        price_start_from=event.price_start_from, price_with_symbol=event.price_with_symbol,
-                        currency=event.currency, synced_at=event.synced_at)
-                    if updated:
-                        invalidate_event_inventory(event.pk)
-                        invalidate_event_card_price_cache(event.pk)
-                        bump_public_cache(scope={'inventory': True})
                 else:
-                    defaults = {field: getattr(event, field) for field in EVENT_UPDATE_FIELDS}
-                    Event.objects.update_or_create(event_id=event.pk, defaults=defaults)
+                    if previous:
+                        updates.append(event)
+                    else:
+                        from api.services.catalog_reset import preserve_before_create
+                        preserve_before_create(Event, event)
+                        additions.append(event)
                 if event.category_id:
                     for performer_id in (event.performer_a_id, event.performer_b_id):
                         if performer_id:
-                            Performer.categories.through.objects.get_or_create(
-                                performer_id=performer_id, category_id=event.category_id)
+                            membership.add((performer_id, event.category_id))
                 count += 1
                 page_count += 1
+            with transaction.atomic():
+                # Respect locks applied while the supplier page was being downloaded.
+                writable = set(Event.objects.select_for_update().filter(
+                    pk__in=[event.pk for event in updates], catalog_locked=False).values_list('pk', flat=True))
+                updates = [event for event in updates if event.pk in writable]
+                Event.objects.bulk_create(additions, batch_size=100)
+                Event.objects.bulk_update(updates, EVENT_UPDATE_FIELDS, batch_size=100)
+                through = Performer.categories.through
+                if membership:
+                    present = set(through.objects.filter(
+                        performer_id__in={pid for pid, _ in membership},
+                        category_id__in={cid for _, cid in membership}
+                    ).values_list('performer_id', 'category_id'))
+                    through.objects.bulk_create([through(performer_id=pid, category_id=cid)
+                        for pid, cid in membership - present], ignore_conflicts=True, batch_size=100)
+                if additions or updates:
+                    from cms.public_cache import clear_stable_catalog_blobs, bump_public_cache
+                    from storefront.jobs import request_rebuild
+                    from api.services.event_listing_price import invalidate_event_card_price_cache
+                    from api.services.inventory_invalidation import invalidate_event_inventory
+                    for event in additions + updates:
+                        invalidate_event_card_price_cache(event.pk)
+                        # Preserve independently refreshed inventory when supplier content changes.
+                        old = existing.get(event.pk)
+                        if old and not old.inventory_checked_at and (
+                            old.price_start_from != event.price_start_from or old.currency != event.currency):
+                            invalidate_event_inventory(event.pk)
+                    content_changed = bool(additions) or any(
+                        any(getattr(existing[event.pk], field) != getattr(event, field)
+                            for field in fields if field not in {'price_start_from', 'price_with_symbol', 'currency'})
+                        for event in updates)
+                    if content_changed:
+                        clear_stable_catalog_blobs()
+                        bump_public_cache()
+                        request_rebuild()
+                    else:
+                        bump_public_cache(scope={'inventory': True})
+            if on_saved:
+                on_saved(len(additions), len(updates))
             if unchanged:
                 touched = Event.objects.filter(pk__in=unchanged, catalog_locked=False).update(synced_at=now)
                 if on_unchanged:
@@ -585,7 +622,7 @@ def sync_events(
             if log:
                 log(
                     f'Events page {_page_label(current_page, last_page)}: '
-                    f'+{page_count} synced (total {count}, skipped {skipped})'
+                    f'+{page_count} synced in {time.monotonic() - save_started:.2f}s (total {count}, skipped {skipped})'
                 )
 
     if log:
@@ -593,28 +630,58 @@ def sync_events(
     return count
 
 
+def _venue_defaults(item, existing=None):
+    blocks, block_categories, seat_categories = normalize_venue_blocks(item)
+    try:
+        external_numeric_id = int(item['s_id']) if item.get('s_id') is not None else None
+    except (TypeError, ValueError):
+        external_numeric_id = None
+    return {
+        'name': as_text(item.get('name')) or (existing.name if existing else ''),
+        'image': (existing.image if existing and existing.image_locked else
+                  as_text(item.get('venue_image')) or (existing.image if existing else '')),
+        'blocks': blocks, 'block_categories': block_categories,
+        'seat_categories': seat_categories, 'external_numeric_id': external_numeric_id,
+    }
+
+
 def upsert_venue(item: dict) -> Venue | None:
-    """Save one row of SeatsBrokers GET /api/venues (map, blocks, seat categories)."""
     venue_id = as_text(item.get('venue_id'))
     if not venue_id:
         return None
-    blocks, block_categories, seat_categories = normalize_venue_blocks(item)
-    s_id = item.get('s_id')
-    try:
-        external_numeric_id = int(s_id) if s_id is not None else None
-    except (TypeError, ValueError):
-        external_numeric_id = None
-    existing = Venue.objects.filter(venue_id=venue_id).first()
-    defaults = {
-        'name': as_text(item.get('name')) or (existing.name if existing else ''),
-        'image': as_text(item.get('venue_image')) or (existing.image if existing else ''),
-        'blocks': blocks,
-        'block_categories': block_categories,
-        'seat_categories': seat_categories,
-        'external_numeric_id': external_numeric_id,
-    }
-    venue, _ = Venue.objects.update_or_create(venue_id=venue_id, defaults=defaults)
+    existing = Venue.objects.filter(pk=venue_id).first()
+    venue, _ = Venue.objects.update_or_create(venue_id=venue_id, defaults=_venue_defaults(item, existing))
     return venue
+
+
+def _save_venue_batch(items):
+    """One read and batched writes; preserve editorial columns and reset backups."""
+    from api.services.catalog_reset import preserve_before_create
+    unique = {as_text(item.get('venue_id')): item for item in items if as_text(item.get('venue_id'))}
+    now = timezone.now()
+    with transaction.atomic():
+        existing = Venue.objects.select_for_update().defer('blocks', 'block_categories', 'seat_categories').in_bulk(unique)
+        added, updated = [], []
+        for pk, item in unique.items():
+            row = existing.get(pk) or Venue(venue_id=pk)
+            for field, value in _venue_defaults(item, existing.get(pk)).items():
+                setattr(row, field, value)
+            row.synced_at = now
+            if pk in existing:
+                updated.append(row)
+            else:
+                preserve_before_create(Venue, row)
+                added.append(row)
+        Venue.objects.bulk_create(added, batch_size=100)
+        Venue.objects.bulk_update(updated, ['name', 'image', 'blocks', 'block_categories',
+            'seat_categories', 'external_numeric_id', 'synced_at'], batch_size=100)
+        if unique:
+            from cms.public_cache import clear_stable_catalog_blobs, bump_public_cache
+            from storefront.jobs import request_rebuild
+            clear_stable_catalog_blobs()
+            bump_public_cache()
+            request_rebuild()
+    return len(added), len(updated)
 
 
 def sync_venue(venue_id: str, client: SeatsBrokersClient | None = None) -> Venue | None:
@@ -630,10 +697,12 @@ def sync_venue(venue_id: str, client: SeatsBrokersClient | None = None) -> Venue
     return upsert_venue(item) if item else None
 
 
+@catalog_import()
 def sync_venues(
     client: SeatsBrokersClient | None = None,
     log: LogFn | None = None,
     start_page: int = 1,
+    on_saved=None,
 ) -> int:
     client = client or SeatsBrokersClient()
     count = 0
@@ -643,27 +712,38 @@ def sync_venues(
     if log:
         log(f'Starting venues sync from page {start_page}…')
 
-    for items, current_page, last_page in _sync_batches(client.iter_venue_pages(start_page=start_page), client):
+    def timed_pages():
+        pages = iter(client.iter_venue_pages(start_page=start_page, page_limit=50))
+        while True:
+            started = time.monotonic()
+            try:
+                items, page, last = next(pages)
+            except StopIteration:
+                return
+            if log:
+                log(f'Fetched venues page {_page_label(page, last)}: {len(items)} rows in {time.monotonic() - started:.1f}s. Saving…')
+            yield items, page, last
+
+    for items, current_page, last_page in _sync_batches(timed_pages(), client):
         with batch_public_cache_invalidation():
             close_old_connections()
-            page_count = 0
-            for item in items:
-                if upsert_venue(item) is None:
-                    skipped += 1
-                    continue
-                count += 1
-                page_count += 1
+            started = time.monotonic()
+            added, replaced = _save_venue_batch(items)
+            page_count = added + replaced
+            skipped += sum(not as_text(item.get('venue_id')) for item in items)
+            count += page_count
+            if on_saved:
+                on_saved(added, replaced, [as_text(item.get('venue_id')) for item in items if as_text(item.get('venue_id'))])
             if log:
-                log(
-                    f'Venues page {_page_label(current_page, last_page)}: '
-                    f'+{page_count} synced (total {count}, skipped {skipped})'
-                )
+                log(f'Venues page {_page_label(current_page, last_page)}: '
+                    f'+{page_count} saved in {time.monotonic() - started:.2f}s (total {count}, skipped {skipped})')
 
     if log:
         log(f'Venues sync finished: {count} synced, {skipped} skipped.')
     return count
 
 
+@catalog_import()
 def sync_tournaments(client: SeatsBrokersClient | None = None, log: LogFn | None = None, *, categories_only=False) -> int:
     client = client or SeatsBrokersClient()
     count = 0
@@ -723,6 +803,7 @@ def sync_tournaments(client: SeatsBrokersClient | None = None, log: LogFn | None
     return count
 
 
+@catalog_import()
 def sync_performers(client=None, log=None):
     """The provider supplies performers inside event rows; save only performers."""
     client = client or SeatsBrokersClient()

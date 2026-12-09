@@ -11,18 +11,15 @@ export const metadata: Metadata = {
     "Explore football fixtures, concert tours, competitions, cities and venues with TixTransfer.",
 };
 export const dynamic = "force-dynamic";
-import { getCatalog } from "../lib/catalog";
-import { CatalogProvider } from "./catalog-provider";
+import { getLayoutCatalog } from "../lib/catalog";
 export default async function Layout({ children }: { children: React.ReactNode }) {
-  const catalog = await getCatalog();
+  const catalog = await getLayoutCatalog();
   return (
     <html lang="en">
       <body>
-        <CatalogProvider catalog={catalog}>
-        <Header />
+        <Header groups={catalog.groups} />
         {children}
         <Footer />
-        </CatalogProvider>
       </body>
     </html>
   );

@@ -51,7 +51,7 @@ class Command(BaseCommand):
         if options['compare_source']:
             import gzip
             from urllib.parse import urlsplit
-            source_path = Path(__file__).resolve().parents[2] / 'seed/source_sitemap_inventory.json.gz'
+            source_path = Path(__file__).resolve().parents[2] / 'content/source_sitemap_inventory.json.gz'
             with gzip.open(source_path, 'rt', encoding='utf-8') as source_file:
                 source = json.load(source_file)
             actual = {urlsplit(row['url']).path.rstrip('/'): row for row in data['pages']}

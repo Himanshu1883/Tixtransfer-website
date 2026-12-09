@@ -12,7 +12,7 @@ class Command(BaseCommand):
 
     @transaction.atomic
     def handle(self, *args, **options):
-        labels = json.loads((Path(__file__).resolve().parents[2] / 'seed/music_ui_labels.json').read_text())
+        labels = json.loads((Path(__file__).resolve().parents[2] / 'content/music_ui_labels.json').read_text())
         pages = SitePage.objects.filter(Q(slug='music-show-tickets') | Q(extra__entity_kind='music_show_category'))
         count = 0
         for page in pages:

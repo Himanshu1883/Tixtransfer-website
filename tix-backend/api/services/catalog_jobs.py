@@ -195,7 +195,14 @@ def execute(run):
         with batch_public_cache_invalidation(defer_catalog=True), preserve_editorial_fields(reset=run.scope == 'reset'):
             client = SeatsBrokersClient(connection=run.connection, cancel_check=check_stop)
             if run.scope in ('all', 'reset', 'venues'):
-                sync_venues(client, log=save_progress, start_page=run.start_page)
+                def venues_saved(added, replaced, identities):
+                    row = counts.setdefault('venues', {'synced': 0, 'added': 0, 'replaced': 0})
+                    row['synced'] += added + replaced
+                    row['added'] += added
+                    row['replaced'] += replaced
+                    for identity in identities:
+                        seen[('venues', identity)] = True
+                sync_venues(client, log=save_progress, start_page=run.start_page, on_saved=venues_saved)
             if run.scope == 'categories':
                 sync_tournaments(client, log=save_progress, categories_only=True)
             if run.scope == 'performers':
@@ -208,7 +215,14 @@ def execute(run):
                     row['synced'] += number
                     row['unchanged'] = row.get('unchanged', 0) + number
 
-                sync_events(client, log=save_progress, start_page=run.start_page, on_unchanged=record_unchanged)
+                def events_saved(added, replaced):
+                    row = counts.setdefault('events', {'synced': 0, 'added': 0, 'replaced': 0})
+                    row['synced'] += added + replaced
+                    row['added'] += added
+                    row['replaced'] += replaced
+
+                sync_events(client, log=save_progress, start_page=run.start_page,
+                    on_unchanged=record_unchanged, on_saved=events_saved)
                 if run.scope != 'reset' and getattr(settings, 'CATALOG_SYNC_IMPORT_EVENT_COPY', False):
                     _import_event_page_copy(save_progress, check_stop)
         if not CatalogSyncRun.objects.filter(pk=run.pk, status='running').update(status='completed', finished_at=timezone.now(), progress='Catalog sync completed.'):
@@ -231,6 +245,15 @@ def execute(run):
                   if isinstance(exc, IntegrityError) else 'sync failed. Check connection settings and provider availability.')
         if isinstance(exc, OperationalError):
             detail = database_detail
+        status_code = getattr(exc, 'status_code', None)
+        if isinstance(status_code, int):
+            explanations = {
+                401: 'Supplier authentication failed. Check the saved API key.',
+                403: 'Supplier denied the request. Check API permissions and supported request parameters.',
+                429: 'Supplier rate limit reached. Wait before retrying.',
+            }
+            detail = f'Supplier HTTP {status_code}: ' + explanations.get(
+                status_code, 'Supplier request failed. Check provider availability.')
         # Provider exceptions may contain headers/body/URLs. Never persist secrets or response text.
         stopped = CatalogSyncRun.objects.filter(pk=run.pk, status='stopping').update(status='cancelled', finished_at=timezone.now(), progress='Stopped by admin. Saved records and counts are retained.')
         if not stopped:

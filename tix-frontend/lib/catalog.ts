@@ -11,26 +11,8 @@ function image(r: Row, ...keys: string[]) {
   // Relative uploads are served by Django, not by Next's public directory.
   return new URL(value, process.env.BACKEND_PUBLIC_URL || process.env.BACKEND_URL).toString();
 }
-async function rows(endpoint: string): Promise<Row[]> {
-  const result: Row[] = [];
-  let query = '?per_page=100';
-  for (let page = 0; page < 1000; page++) {
-    const response = await backendFetch(endpoint + '/' + query);
-    if (!response.ok) throw new Error(`Catalog ${endpoint}: HTTP ${response.status}`);
-    const body = await response.json();
-    if (!Array.isArray(body.data)) throw new Error('Invalid catalog response');
-    result.push(...body.data);
-    if (!body.links?.next) return result;
-    // Follow only pagination parameters, never a host supplied in a response.
-    query = new URL(body.links.next, process.env.BACKEND_URL).search;
-  }
-  throw new Error('Catalog pagination limit exceeded');
-}
-export const getCatalog = cache(async (): Promise<Catalog> => {
-  try {
-    const [events, tournaments, performers, venues, categories] = await Promise.all(
-      ['events', 'tournaments', 'performers', 'venues', 'categories'].map(rows),
-    );
+
+export function mapCatalog({events, tournaments, performers, venues, categories}: Record<string, Row[]>): Catalog {
     const result = emptyCatalog();
     const tournamentKeys = new Map(tournaments.map(t => [text(t, 'tournament_id'), text(t, 'slug') || slug(text(t, 'tournament_name'))]));
     const performerKeys = new Map(performers.map(p => [text(p, 'performer_id'), slug(text(p, 'name'))]));
@@ -58,8 +40,53 @@ export const getCatalog = cache(async (): Promise<Catalog> => {
     result.groups.sports = categories.filter(c => !/concert|music/i.test(text(c, 'name'))).map(c => ({ name: text(c, 'name'), path: 'sports/' + slug(text(c, 'name')), detail: 'Category', image: image(c, 'bg_image') }));
     result.entries = Object.values(result.groups).flat();
     return result;
+}
+
+const getSnapshot = cache(async (path: string): Promise<Catalog> => {
+  try {
+    const response = await backendFetch(path, { signal: AbortSignal.timeout(3000) });
+    if (!response.ok) throw new Error(`Storefront HTTP ${response.status}`);
+    const { data } = await response.json();
+    for (const key of ['events', 'tournaments', 'performers', 'venues', 'categories']) {
+      if (!Array.isArray(data?.[key])) throw new Error('Invalid storefront snapshot');
+    }
+    return mapCatalog(data);
   } catch (error) {
-    console.error('Catalog connection failed:', error instanceof Error ? error.message : 'unknown error');
+    console.error('Storefront unavailable:', error instanceof Error ? error.message : 'unknown');
+    return emptyCatalog(false);
+  }
+});
+export const getLayoutCatalog = () => getSnapshot('public/layout/');
+export const getHomeCatalog = () => getSnapshot('public/pages/home/');
+export const getEventCatalog = cache(async (id: string): Promise<Catalog> => {
+  try {
+    const response = await backendFetch(`events/${encodeURIComponent(id)}/?view=ticket-header`);
+    if (response.status === 404) return emptyCatalog();
+    if (!response.ok) throw new Error(`Event HTTP ${response.status}`);
+    const body = await response.json();
+    return mapCatalog({events: [body.data ?? body], tournaments: [], performers: [], venues: [], categories: []});
+  } catch {
+    return emptyCatalog(false);
+  }
+});
+
+export const getDiscoveryCatalog = cache(async (params: string): Promise<Catalog> => {
+  try {
+    const query = new URLSearchParams(params);
+    const response = await backendFetch('app/discovery/?' + query, { signal: AbortSignal.timeout(5000) });
+    if (response.status === 404) return emptyCatalog();
+    if (!response.ok) throw new Error(`Discovery HTTP ${response.status}`);
+    const body = await response.json();
+    const catalog = mapCatalog(body.data);
+    catalog.entries = body.entries.map((entry: {name: string; path: string; detail: string; image?: string}) => ({
+      ...entry, image: entry.image ? new URL(entry.image, process.env.BACKEND_PUBLIC_URL || process.env.BACKEND_URL).toString() : '',
+    }));
+    catalog.groups = Object.fromEntries(Object.keys(catalog.groups).map(kind => [kind, catalog.entries.filter(e => e.path.startsWith(kind + '/'))]));
+    catalog.discovery = {path: body.meta.path, query: query.get('q') || '', category: query.get('category') || '',
+      nextOffset: body.meta.next_offset, cities: body.meta.cities};
+    return catalog;
+  } catch (error) {
+    console.error('Discovery unavailable:', error instanceof Error ? error.message : 'unknown');
     return emptyCatalog(false);
   }
 });

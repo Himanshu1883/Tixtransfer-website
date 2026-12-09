@@ -23,7 +23,7 @@ class Command(BaseCommand):
         if (page.extra or {}).get('performer_reference_version') == 3:
             self.stdout.write('Already imported; existing CMS edits preserved.')
             return
-        data = json.loads((Path(__file__).resolve().parents[2] / 'seed/ed_sheeran_reference_design.json').read_text())
+        data = json.loads((Path(__file__).resolve().parents[2] / 'content/ed_sheeran_reference_design.json').read_text())
         self.stdout.write(f"Target: {page.slug}. Import editorial layout only; catalogue, prices and hero facts remain dynamic.")
         if not options['apply']:
             return

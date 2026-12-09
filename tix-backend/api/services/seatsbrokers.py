@@ -14,7 +14,9 @@ from django.utils import timezone
 
 
 class SeatsBrokersError(Exception):
-    pass
+    def __init__(self, message, *, status_code=None):
+        super().__init__(message)
+        self.status_code = status_code
 
 
 class SeatsBrokersRejected(SeatsBrokersError):
@@ -75,13 +77,14 @@ class SeatsBrokersClient:
 
             self.cancel_check()
             if response.status_code == 401:
-                raise SeatsBrokersError('Invalid or missing API token (401).')
+                raise SeatsBrokersError('Invalid or missing API token (401).', status_code=401)
             if response.status_code >= 500 and attempt < max_attempts:
                 time.sleep(0.8 * attempt)
                 continue
             if not response.ok:
                 raise SeatsBrokersError(
-                    f'API request failed: {response.status_code} {response.text[:500]}'
+                    f'API request failed: {response.status_code} {response.text[:500]}',
+                    status_code=response.status_code,
                 )
             return response.json()
 
@@ -262,7 +265,7 @@ class SeatsBrokersClient:
             raise SeatsBrokersError(f'{method} {path} failed: {exc}') from exc
 
         if response.status_code == 401:
-            raise SeatsBrokersError('Invalid or missing API token (401).')
+            raise SeatsBrokersError('Invalid or missing API token (401).', status_code=401)
         try:
             payload = response.json()
         except ValueError:

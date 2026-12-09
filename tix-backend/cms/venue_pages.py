@@ -26,7 +26,7 @@ def venue_ticket_href(slug):
 @lru_cache(maxsize=1)
 def venue_source_paths():
     """Verified production paths shared by canonical, alternates and venue tabs."""
-    data = json.loads((Path(__file__).parent / 'seed/venue_source_paths.json').read_text())
+    data = json.loads((Path(__file__).parent / 'content/venue_source_paths.json').read_text())
     return {(row['slug'], row['view']): row['path'] for row in data['paths']}
 
 
@@ -128,7 +128,7 @@ def _copy_section_arabic(source_page, target_page, keys):
 
 def seating_slugs_missing_own_guide():
     """Venue slugs whose seating page has no guide of its own, while the ticket page does."""
-    data = json.loads((Path(__file__).parent / 'seed/venue_storefront_pages.json').read_text(encoding='utf-8'))
+    data = json.loads((Path(__file__).parent / 'content/venue_storefront_pages.json').read_text(encoding='utf-8'))
     return sorted(slug for slug, pack in data.items()
                   if (pack.get('detail') or {}).get('source_sections')
                   and not (pack.get('seating-plan') or {}).get('source_sections')
@@ -137,7 +137,7 @@ def seating_slugs_missing_own_guide():
 
 def fill_missing_seating_guides():
     """Add the ticket-page guide to seating pages that have none. Other venues are not rewritten."""
-    data = json.loads((Path(__file__).parent / 'seed/venue_storefront_pages.json').read_text(encoding='utf-8'))
+    data = json.loads((Path(__file__).parent / 'content/venue_storefront_pages.json').read_text(encoding='utf-8'))
     filled = []
     for slug in seating_slugs_missing_own_guide():
         pack = data[slug]
@@ -149,7 +149,7 @@ def fill_missing_seating_guides():
 @lru_cache(maxsize=1)
 def source_venue_aliases():
     """Exact verified source paths, not guessed stadium-name substitutions."""
-    data = json.loads((Path(__file__).parent / 'seed/venue_source_paths.json').read_text())
+    data = json.loads((Path(__file__).parent / 'content/venue_source_paths.json').read_text())
     return {(row['view'], row['slug']): row['catalog_slug'] for row in data['aliases']}
 
 
@@ -175,7 +175,8 @@ def resolve_venue_page(slug, view='detail'):
 
 def create_catalog_venue_pages(sender, instance, created, raw=False, **kwargs):
     from api.services.catalog_reset import reset_import_active
-    if reset_import_active():
+    from api.services.catalog_import import catalog_import_active
+    if reset_import_active() or catalog_import_active():
         return
     if not created or raw or not instance.name.strip():
         return

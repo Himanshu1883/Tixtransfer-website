@@ -4,9 +4,8 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
 import { sections, live } from "./data";
-import { useCatalog } from "./catalog-provider";
-export function Header() {
-  const { groups } = useCatalog();
+import type { Catalog } from "./data";
+export function Header({ groups }: { groups: Catalog["groups"] }) {
   const [open, set] = useState(""),
     [mobile, toggle] = useState(false);
   const path = usePathname();
@@ -14,9 +13,16 @@ export function Header() {
     set("");
     toggle(false);
   }, [path]);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 24);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, [path]);
   return (
     <header
-      className="mast"
+      className={"mast overlayNav" + (scrolled || mobile ? " solidNav" : "")}
       onMouseLeave={() => set("")}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) set("");

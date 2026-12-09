@@ -25,7 +25,7 @@ class Command(BaseCommand):
         data = CmsSeoSiteView().get(Request(RequestFactory().get('/api/cms/seo/site/'))).data['data']
         urls = {image for row in data['pages'] for image in row.get('images', [])}
         if options['include_source']:
-            path = Path(__file__).resolve().parents[2] / 'seed/source_sitemap_inventory.json.gz'
+            path = Path(__file__).resolve().parents[2] / 'content/source_sitemap_inventory.json.gz'
             with gzip.open(path, 'rt', encoding='utf-8') as source:
                 manifest = json.load(source)
             urls.update(image for sitemap in manifest['maps'] for row in sitemap['entries'] for image in row['images'])

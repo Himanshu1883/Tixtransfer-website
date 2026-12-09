@@ -9,12 +9,26 @@ import {
   CalendarDays,
 } from "lucide-react";
 import { booking, date, Fixture, Entry } from "./data";
+import { useDiscoveryPages } from "./discovery-paging";
 import { useCatalog } from "./catalog-provider";
 export function Finder() {
   const { entries } = useCatalog();
   const [q, set] = useState(""),
     [show, open] = useState(false);
-  const hits = q.trim()
+  const [suggestions, setSuggestions] = useState<Entry[] | null>(null);
+  useEffect(() => {
+    const controller = new AbortController();
+    setSuggestions(null);
+    if (!q.trim()) return;
+    const timer = setTimeout(async () => {
+      try {
+        const response = await fetch('/api/discovery?' + new URLSearchParams({mode: 'suggest', q: q.trim()}), {signal: controller.signal});
+        if (response.ok) setSuggestions((await response.json()).entries);
+      } catch {}
+    }, 200);
+    return () => {clearTimeout(timer); controller.abort();};
+  }, [q]);
+  const hits = suggestions?.slice(0, 5) ?? (q.trim()
     ? entries
         .filter((x) =>
           (x.name + " " + x.detail)
@@ -22,7 +36,7 @@ export function Finder() {
             .includes(q.trim().toLowerCase()),
         )
         .slice(0, 5)
-    : [];
+    : []);
   return (
     <form
       action="/en/events"
@@ -67,24 +81,23 @@ export function Recent({ entry }: { entry?: Entry }) {
   const { entries } = useCatalog();
   const [items, set] = useState<Entry[]>([]);
   useEffect(() => {
+    const controller = new AbortController();
     try {
-      const ids: string[] = JSON.parse(
-        localStorage.getItem("tix-recent") || "[]",
-      );
-      if (entry)
-        localStorage.setItem(
-          "tix-recent",
-          JSON.stringify(
-            [entry.path, ...ids.filter((x) => x !== entry.path)].slice(0, 6),
-          ),
-        );
-      else
-        set(
-          ids
-            .map((i) => entries.find((e) => e.path === i))
-            .filter((x): x is Entry => !!x),
-        );
+      const saved: unknown = JSON.parse(localStorage.getItem('tix-recent') || '[]');
+      const ids: string[] = Array.isArray(saved) ? saved.filter((value): value is string => typeof value === 'string' && value.length <= 300).slice(0, 6) : [];
+      if (entry) {
+        localStorage.setItem('tix-recent', JSON.stringify([entry.path, ...ids.filter(x => x !== entry.path)].slice(0, 6)));
+      } else if (ids.length) {
+        set(ids.map(id => entries.find(e => e.path === id)).filter((e): e is Entry => !!e));
+        fetch('/api/discovery?' + new URLSearchParams({mode: 'recent', paths: ids.join(',')}), {signal: controller.signal})
+          .then(async response => {
+            if (!response.ok) return;
+            const data = await response.json();
+            set(ids.map(id => (data.entries as Entry[]).find(e => e.path === id)).filter((e): e is Entry => !!e));
+          }).catch(() => {});
+      }
     } catch {}
+    return () => controller.abort();
   }, [entry, entries]);
   if (entry || !items.length) return null;
   return (
@@ -110,7 +123,10 @@ export function Schedule({
   const [q, set] = useState(query),
     [city, choose] = useState(""),
     [from, start] = useState("");
-  const rows = items
+  useEffect(() => {set(query); choose(''); start('');}, [query]);
+  const initial = useCatalog();
+  const {catalog, pending, error, sentinel, retry} = useDiscoveryPages(initial, q, city, from);
+  const rows = initial.discovery ? catalog.events : items
     .filter(
       (e) =>
         (
@@ -129,7 +145,7 @@ export function Schedule({
     )
     .sort((a, b) => a.date.localeCompare(b.date));
   return (
-    <section>
+    <section aria-busy={pending}>
       <h2>Event calendar</h2>
       <div className="filters">
         <label>
@@ -147,7 +163,7 @@ export function Schedule({
           onChange={(e) => choose(e.target.value)}
         >
           <option value="">All cities</option>
-          {[...new Set(items.map((e) => e.city))].sort().map((c) => (
+          {(initial.discovery?.cities || [...new Set(items.map((e) => e.city))].sort()).map((c) => (
             <option key={c}>{c}</option>
           ))}
         </select>
@@ -178,7 +194,9 @@ export function Schedule({
           </span>
         </a>
       ))}
-      {!rows.length && <p>No dates match this selection.</p>}
+      <div ref={sentinel} aria-hidden="true" />
+      {error && <p role="status">Couldn’t load results. <button onClick={retry}>Try again</button></p>}
+      {!rows.length && !pending && !error && <p>No dates match this selection.</p>}
       <small className="note">
         Event dates are provided by the organizer and may change.
       </small>

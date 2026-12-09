@@ -1,7 +1,7 @@
 export const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export type Entry = { name: string; path: string; detail: string; image?: string };
 export type Fixture = { id: string; title: string; slug: string; competition: string; home: string; away: string; artist: string; date: string; time: string; venue: string; city: string; image: string; category: string };
-export type Catalog = { events: Fixture[]; groups: Record<string, Entry[]>; entries: Entry[]; available: boolean };
+export type Catalog = { events: Fixture[]; groups: Record<string, Entry[]>; entries: Entry[]; available: boolean; discovery?: { path: string; query: string; category: string; nextOffset: number | null; cities: string[] } };
 export const sections: Record<string, string> = { competitions: 'Competitions', clubs: 'Football clubs', artists: 'Artists', sports: 'Sports', cities: 'Cities', venues: 'Venues' };
 export const hero = '/images/optimized-stadium-3-1600.webp';
 export const live = 'https://www.tixtransfer.com/en';

@@ -145,5 +145,6 @@ def refresh_cms_entity_pages_for_performer(performer: Performer) -> None:
 def after_performer_saved(performer: Performer) -> None:
     propagate_performer_to_events(performer)
     from api.services.catalog_reset import reset_import_active
-    if not reset_import_active():
+    from api.services.catalog_import import catalog_import_active
+    if not reset_import_active() and not catalog_import_active():
         refresh_cms_entity_pages_for_performer(performer)

@@ -218,6 +218,7 @@ INSTALLED_APPS = [
     'checkout',
     'listings',
     'notifications',
+    'storefront.apps.StorefrontConfig',
 ]
 
 MIDDLEWARE = [

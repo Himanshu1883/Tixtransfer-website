@@ -18,6 +18,7 @@ from django.contrib import admin
 from django.urls import include, path
 from django.views.generic import RedirectView
 
+from storefront.discovery import discovery
 from api.views import CatalogSearchView
 from api.views.health import CacheHealthView
 from cms.media_serve import serve_cms_media
@@ -31,6 +32,8 @@ urlpatterns = [
     path('django-admin/', admin.site.urls),
     path('admin/', include('dashboard.urls')),
     path('search/', CatalogSearchView.as_view(), name='site-search'),
+    path('api/app/discovery/', discovery, name='storefront-discovery'),
+    path('api/public/', include('storefront.urls')),
     path('api/cms/', include('cms.urls')),
     path('api/', include('checkout.urls')),
     path('api/', include('api.urls')),
