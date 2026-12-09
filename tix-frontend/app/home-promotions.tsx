@@ -114,11 +114,12 @@ export function Picks() {
           </button>
         ))}
       </div>
-      <div className="pickgrid">
+      <div className="pickgrid photoPicks">
         {picks.slice(0, 4).map((e) => (
           <a key={e.slug} href={booking(e)}>
-            <time className="eventDate" dateTime={e.date}>{date(e.date)}</time>
+            <span className="pickPhoto"><EventImage event={e} /></span>
             <div>
+              <time className="eventDate" dateTime={e.date}>{date(e.date)}</time>
               <strong>{e.title}</strong>
               <small>{e.venue}</small>
             </div>

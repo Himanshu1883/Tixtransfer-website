@@ -23,6 +23,7 @@ export function mapCatalog({events, tournaments, performers, venues, categories}
       const music = artistIds.has(a) || /concert|music/i.test(text(e, 'parent_category_name') + text(e, 'category_name'));
       return {
         id: text(e, 'event_id'), title: text(e, 'match_name'), slug: text(e, 'slug') || text(e, 'event_id'),
+        competitionName: text(e, 'tournament_name'),
         competition: tournamentKeys.get(text(e, 'tournament_id')) || slug(text(e, 'tournament_name')),
         home: music ? '' : performerKeys.get(a) || slug(text(e, 'team_name_a')),
         away: music ? '' : performerKeys.get(text(e, 'team_id_b')) || slug(text(e, 'team_name_b')),

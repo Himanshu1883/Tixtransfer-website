@@ -9,6 +9,7 @@ import {
   CalendarDays,
 } from "lucide-react";
 import { booking, date, Fixture, Entry } from "./data";
+import { EventFilters } from "./event-filters";
 import { useDiscoveryPages } from "./discovery-paging";
 import { useCatalog } from "./catalog-provider";
 export function Finder() {
@@ -148,47 +149,31 @@ export function Schedule({
     )
     .sort((a, b) => a.date.localeCompare(b.date));
   return (
-    <section aria-busy={pending}>
+    <section className="eventSchedule" aria-busy={pending}>
       <div className="head"><h2>Event calendar</h2><span className="resultCount" aria-live="polite">{pending ? "Updating events…" : `${rows.length} events shown`}</span></div>
       <div className="filters">
-        <label>
+        <label className="eventSearch">
           <Search size={17} />
           <input
             aria-label="Filter events"
-            placeholder="Filter events"
+            placeholder="Search events, teams or venues"
             value={q}
             onChange={(e) => set(e.target.value)}
           />
         </label>
-        <select
-          aria-label="City"
-          value={city}
-          onChange={(e) => choose(e.target.value)}
-        >
-          <option value="">All cities</option>
-          {(initial.discovery?.cities || [...new Set(items.map((e) => e.city))].sort()).map((c) => (
-            <option key={c}>{c}</option>
-          ))}
-        </select>
-        <label>
-          <CalendarDays size={16} />
-          <input
-            aria-label="From date"
-            type="date"
-            value={from}
-            onChange={(e) => start(e.target.value)}
-          />
-        </label>
+        <EventFilters cities={initial.discovery?.cities || [...new Set(items.map(e => e.city))].sort()}
+          city={city} from={from} choose={choose} start={start} />
       </div>
       {(q || city || from) && <button className="clearFilters" onClick={() => {set('');choose('');start('');}}>Clear filters</button>}
       {pending && <p className="loadingState" role="status">Finding matching events…</p>}
       {rows.map((e) => (
         <a className="row" key={e.slug} href={booking(e)}>
           <span className="date">
-            {date(e.date)}
-            <small>{e.time}</small>
+            {date(e.date).replace(/ \d{4}$/, "")}
+            <small>{e.date.slice(0,4)}</small>
           </span>
           <span>
+            {e.competitionName && <small className="competitionLabel">{e.competitionName}</small>}
             <strong>{e.title}</strong>
             <small>
               <MapPin size={13} /> {e.venue} · {e.city}

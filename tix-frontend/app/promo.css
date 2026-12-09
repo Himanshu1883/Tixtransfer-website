@@ -475,7 +475,7 @@
   border-radius: 14px;
 }
 .eventSchedule .row:is(:hover,:focus-visible) { background: #faf9ff; border-color: #aaa0cf; }
-.eventSchedule .date {
+.eventSchedule .row .date {
   min-width: 0;
   padding: 9px 4px;
   text-align: center;

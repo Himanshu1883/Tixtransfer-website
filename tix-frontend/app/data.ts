@@ -1,6 +1,6 @@
 export const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export type Entry = { name: string; path: string; detail: string; image?: string };
-export type Fixture = { id: string; title: string; slug: string; competition: string; home: string; away: string; artist: string; date: string; time: string; venue: string; city: string; image: string; category: string; imageOverride?: boolean; kind?: 'football' | 'music' | 'sport' | 'other' };
+export type Fixture = { id: string; title: string; slug: string; competition: string; competitionName?: string; home: string; away: string; artist: string; date: string; time: string; venue: string; city: string; image: string; category: string; imageOverride?: boolean; kind?: 'football' | 'music' | 'sport' | 'other' };
 export type HomeCard = {ref: string; image_override?: boolean; href?: string; id?: string; title?: string; body?: string; image?: string; name?: string; path?: string; detail?: string};
 export type HomeSection = {sort_order?: number; cta_label?: string; cta_href?: string; heading: string; body: string; visible: boolean; mode: string; kind: string; items: HomeCard[]};
 export function sectionEvents(catalog: Catalog, key: string, fallback: Fixture[]): Fixture[] {

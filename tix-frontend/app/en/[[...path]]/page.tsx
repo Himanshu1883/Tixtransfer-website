@@ -59,6 +59,20 @@ function Tiles({ items }: { items: Entry[] }) {
     </div>
   );
 }
+function PhotoGuides({ items, kind }: { items: Entry[]; kind: "cities" | "venues" | "categories" }) {
+  const photos = kind === "categories"
+    ? ["coverage-fans.jpg", "hero-crowd-tiers.jpg", "hero-stadium-wide.jpg"]
+    : ["optimized-stadium-1-640.webp", "optimized-stadium-4-640.webp", "optimized-stadium-2-640.webp", "optimized-stadium-6-640.webp"];
+  return <div className={"photoGuides " + kind}>
+    {items.map((entry, index) => <Link href={"/en/" + entry.path} key={entry.path}>
+      <span className="guidePhoto" style={{backgroundImage: `url("/images/${photos[index % photos.length]}")`}}>
+        {entry.image && <GuideImage src={entry.image} path={entry.path} />}
+      </span>
+      <span className="photoCaption"><small>{entry.detail}</small><strong>{entry.name}</strong></span>
+      <ArrowUpRight size={16} aria-hidden="true" />
+    </Link>)}
+  </div>;
+}
 function Home({ catalog }: { catalog: Catalog }) {
   const { events, groups, available } = catalog;
   const heading = (key: string, fallback: string) => catalog.sections?.[key]?.heading ?? fallback;
@@ -87,9 +101,9 @@ function Home({ catalog }: { catalog: Catalog }) {
     {key: 'concerts', order: catalog.sections?.['concerts']?.sort_order ?? 60, node: (show('concerts') && <EventRail linkLabel={catalog.sections?.['concerts']?.cta_label || 'View all'} title={heading('concerts','Artists on tour')} items={fixtures('concerts',mixed(events.filter(e => e.artist)))} url={catalog.sections?.['concerts']?.cta_href || '/en/events?category=concerts'} />)},
     {key: 'sports', order: catalog.sections?.['sports']?.sort_order ?? 70, node: (show('sports') && <EventRail linkLabel={catalog.sections?.['sports']?.cta_label || 'View all'} title={heading('sports','More live sports')} items={fixtures('sports',mixed(events.filter(e => e.kind === 'sport')))} url={catalog.sections?.['sports']?.cta_href || '/en/events?category=sports'} />)},
     {key: 'picks', order: catalog.sections?.['picks']?.sort_order ?? 80, node: (<Picks />)},
-    {key: 'cities', order: catalog.sections?.['cities']?.sort_order ?? 90, node: (show('cities') && <section><Head label={catalog.sections?.['cities']?.cta_label || 'View all'} title={heading('cities','Top cities')} url={catalog.sections?.['cities']?.cta_href || '/en/cities'} /><Tiles items={guides('cities',groups.cities.slice(0,8))} /></section>)},
-    {key: 'venues', order: catalog.sections?.['venues']?.sort_order ?? 100, node: (show('venues') && <section><Head label={catalog.sections?.['venues']?.cta_label || 'View all'} title={heading('venues','Popular venues')} url={catalog.sections?.['venues']?.cta_href || '/en/venues'} /><Tiles items={guides('venues',groups.venues.slice(0,4))} /></section>)},
-    {key: 'categories', order: catalog.sections?.['categories']?.sort_order ?? 110, node: (show('categories') && <section><Head label={catalog.sections?.['categories']?.cta_label || 'View all'} title={heading('categories','Browse by category')} url={catalog.sections?.categories?.cta_href || undefined} /><Tiles items={guides('categories',[...groups.sports,{name:'Concerts',path:'artists',detail:'Music'}])} /></section>)},
+    {key: 'cities', order: catalog.sections?.['cities']?.sort_order ?? 90, node: (show('cities') && <section><Head label={catalog.sections?.['cities']?.cta_label || 'View all'} title={heading('cities','Top cities')} url={catalog.sections?.['cities']?.cta_href || '/en/cities'} /><PhotoGuides kind="cities" items={guides('cities',groups.cities.slice(0,8))} /></section>)},
+    {key: 'venues', order: catalog.sections?.['venues']?.sort_order ?? 100, node: (show('venues') && <section><Head label={catalog.sections?.['venues']?.cta_label || 'View all'} title={heading('venues','Popular venues')} url={catalog.sections?.['venues']?.cta_href || '/en/venues'} /><PhotoGuides kind="venues" items={guides('venues',groups.venues.slice(0,4))} /></section>)},
+    {key: 'categories', order: catalog.sections?.['categories']?.sort_order ?? 110, node: (show('categories') && <section><Head label={catalog.sections?.['categories']?.cta_label || 'View all'} title={heading('categories','Browse by category')} url={catalog.sections?.categories?.cta_href || undefined} /><PhotoGuides kind="categories" items={guides('categories',[...groups.sports,{name:'Concerts',path:'artists',detail:'Music'}])} /></section>)},
     {key: 'faq', order: catalog.sections?.['faq']?.sort_order ?? 120, node: (show('faq') && <section className="homeFaq"><h2>{heading('faq','Frequently asked questions')}</h2>{faq.map((card,index) => <details key={index}><summary>{card.title}</summary><p>{card.body}</p></details>)}</section>)},
     {key: 'why', order: catalog.sections?.['why']?.sort_order ?? 130, node: (show('why') && <section className="whyPanel"><div><h2>{heading('why','Why TixTransfer?')}</h2><p>{catalog.sections?.why?.body ?? 'Plan a matchday or concert trip around your club, your artist or your destination.'}</p></div><div className="whyLinks">{why.map((card,index) => <Link key={index} href={card.body || '/en'}>{card.title}</Link>)}</div></section>)},
     {key: 'plan', order: catalog.sections?.['plan']?.sort_order ?? 140, node: (show('plan') && <section className="plan"><h2>{heading('plan','Plan your event')}</h2><div>{plan.map((card,index) => {const Icon=[Search,CalendarDays,Ticket][index % 3];return <article key={index}><Icon /><h3>{card.title}</h3><p>{card.body}</p></article>;})}</div></section>)}
