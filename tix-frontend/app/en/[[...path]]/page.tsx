@@ -66,7 +66,7 @@ function PhotoGuides({ items, kind }: { items: Entry[]; kind: "cities" | "venues
     ? ["coverage-fans.jpg", "hero-crowd-tiers.jpg", "hero-stadium-wide.jpg"]
     : ["optimized-stadium-1-640.webp", "optimized-stadium-4-640.webp", "optimized-stadium-2-640.webp", "optimized-stadium-6-640.webp"];
   return <div className={"photoGuides " + kind}>
-    {items.map((entry, index) => <Link href={"/en/" + entry.path} key={entry.path}>
+    {items.map((entry, index) => <Link href={guideHref(entry)} key={entry.path}>
       <span className="guidePhoto" style={{backgroundImage: `url("/images/${photos[index % photos.length]}")`}}>
         {entry.image && <GuideImage src={entry.image} path={entry.path} />}
       </span>
