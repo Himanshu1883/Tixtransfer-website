@@ -3,6 +3,7 @@ from contextlib import contextmanager
 from datetime import timedelta
 from zoneinfo import ZoneInfo
 import time
+import hashlib
 from django.conf import settings
 from django.db import connections, transaction, IntegrityError, OperationalError
 from django.db.models.signals import post_save
@@ -46,17 +47,19 @@ def catalog_lock():
     # Separate connection: sync helpers close old ORM connections between pages.
     db = connections['default'].copy(alias='catalog_lock')
     acquired = False
+    database_name = str(connections['default'].settings_dict['NAME'])
+    lock_name = 'catalog_sync_' + hashlib.sha256(database_name.encode()).hexdigest()[:32]
     try:
         if db.vendor != 'mysql':
             raise RuntimeError('Catalog workers require MySQL advisory locks.')
         with db.cursor() as cursor:
-            cursor.execute("SELECT GET_LOCK('1boxoffice_catalog_sync', 0)")
+            cursor.execute("SELECT GET_LOCK(%s, 0)", [lock_name])
             acquired = cursor.fetchone()[0] == 1
         yield acquired
     finally:
         if acquired:
             with db.cursor() as cursor:
-                cursor.execute("SELECT RELEASE_LOCK('1boxoffice_catalog_sync')")
+                cursor.execute("SELECT RELEASE_LOCK(%s)", [lock_name])
         db.close()
 
 

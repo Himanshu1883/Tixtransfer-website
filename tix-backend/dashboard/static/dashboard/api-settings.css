@@ -1,0 +1,268 @@
+.main.main--api-settings {
+  --api-border: #e5e7ed;
+}
+.main--api-settings .api-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 1px solid var(--api-border);
+  background: #fff;
+  border-radius: 12px;
+  font-size: 12px;
+}
+.api-summary > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.api-summary > span {
+  color: #697080;
+}
+.api-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a5a9b2;
+}
+.api-dot.is-ready {
+  background: #278463;
+}
+.api-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.main--api-settings .card.api-card {
+  padding: 24px;
+  border: 1px solid var(--api-border);
+  box-shadow: none;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.api-section-heading {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.api-step {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  border: 1px solid var(--api-border);
+  border-radius: 8px;
+  color: #666c7a;
+  font-size: 12px;
+}
+.main--api-settings .api-card h2 {
+  font:
+    400 16px/1.4 Poppins,
+    sans-serif;
+  margin: 0 0 6px;
+  letter-spacing: -0.02em;
+}
+.api-section-heading p,
+.main--api-settings .api-note,
+.api-help {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #687082;
+  margin: 0;
+}
+.api-field {
+  margin-bottom: 20px;
+}
+.api-field label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 12px;
+  font-weight: 400;
+}
+.api-field input:not([type="checkbox"]) {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid #cfd4de;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font:
+    400 12px Poppins,
+    sans-serif;
+  background: #fff;
+}
+.api-field .api-help {
+  margin-top: 7px;
+}
+.api-checkbox {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  column-gap: 9px;
+  align-items: start;
+}
+.api-checkbox input {
+  width: 16px;
+  height: 16px;
+  margin: 2px 0;
+  accent-color: #39305f;
+}
+.api-checkbox label {
+  margin: 0;
+}
+.api-checkbox .api-help,
+.api-checkbox .errorlist {
+  grid-column: 2;
+}
+.api-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 22px 0 14px;
+}
+.api-actions form {
+  margin: 0;
+}
+.main--api-settings .btn {
+  font:
+    400 12px Poppins,
+    sans-serif;
+  min-height: 38px;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+.api-count-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.api-count-grid > div {
+  padding: 14px;
+  background: #f8f9fb;
+  border: 1px solid #eef0f4;
+  border-radius: 9px;
+}
+.api-count-grid span {
+  display: block;
+  color: #687082;
+  font-size: 10px;
+}
+.api-count-grid strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 400;
+  color: #273044;
+  margin-top: 5px;
+}
+.api-worker {
+  border-top: 1px solid var(--api-border);
+  padding-top: 18px;
+  margin-top: 20px;
+}
+.api-worker > p:first-child {
+  font-size: 12px;
+  margin: 0 0 7px;
+}
+.api-details {
+  margin-top: 20px;
+}
+.api-details > summary {
+  font:
+    400 13px Poppins,
+    sans-serif;
+  cursor: pointer;
+  padding: 4px 0;
+}
+.api-details[open] > summary {
+  margin-bottom: 18px;
+}
+.main--api-settings table {
+  font-size: 11px;
+}
+.main--api-settings th {
+  font-weight: 400;
+  color: #687082;
+}
+.api-maintenance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  font-size: 12px;
+}
+.api-maintenance input {
+  padding: 10px;
+  border: 1px solid #cfd4de;
+  border-radius: 8px;
+}
+.main--api-settings .errorlist {
+  color: #ae2537;
+  font-size: 11px;
+  list-style: none;
+  padding: 0;
+  margin: 6px 0;
+}
+.api-card :focus-visible {
+  outline: 2px solid #63518b;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .api-layout {
+    grid-template-columns: 1fr;
+  }
+  .main--api-settings .api-summary {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+@media (max-width: 600px) {
+  .main--api-settings .card.api-card {
+    padding: 18px;
+  }
+  .api-count-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .api-field input:not([type="checkbox"]) {
+    font-size: 16px;
+  }
+  .api-maintenance {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+.main.main--api-settings .top h1 {
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+.main--api-settings .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+@media (max-width: 600px) {
+  .main.main--api-settings > .top {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .main.main--api-settings > .top > div:first-child {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+  .main.main--api-settings .top h1 {
+    font-size: 21px;
+  }
+  .main--api-settings .page-settings-access {
+    flex-wrap: wrap;
+  }
+  .main--api-settings .page-settings-access a {
+    font-size: 11px;
+  }
+}

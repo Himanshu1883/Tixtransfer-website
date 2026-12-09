@@ -74,7 +74,7 @@ def build_breadcrumbs(request, context: dict) -> list[dict]:
         return crumbs
 
     if url_name == 'catalog-config':
-        return [*crumbs, _crumb('Config')]
+        return [*crumbs, _crumb('API & sync')]
 
     if url_name in ('audit-logs', 'audit-log-detail'):
         return [*crumbs, _crumb('Audit logs', 'audit-logs')] + ([_crumb('Record details')] if url_name == 'audit-log-detail' else [])

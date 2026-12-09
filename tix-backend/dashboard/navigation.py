@@ -89,7 +89,7 @@ def admin_navigation(active, is_admin, is_support=False):
                link('request-ticket', 'Ticket request page', 'ticket')]
     settings = [*users, link('site-locales', 'Languages & locales', 'globe'), link('auth', 'Login & signup pages', 'key')]
     if is_admin:
-        settings.extend([link('catalog-config', 'Integrations', 'settings'),
+        settings.extend([link('catalog-config', 'API & sync', 'settings'),
                          link('settings-currencies', 'Currencies', 'globe'),
                          link('cms-api-map', 'API reference', 'grid'), audits])
     groups = [

@@ -14,16 +14,9 @@ export function Header() {
     set("");
     toggle(false);
   }, [path]);
-  const [scrolled, setScrolled] = useState(false);
-  useEffect(() => {
-    const update = () => setScrolled(window.scrollY > 24);
-    update();
-    window.addEventListener("scroll", update, { passive: true });
-    return () => window.removeEventListener("scroll", update);
-  }, [path]);
   return (
     <header
-      className={"mast overlayNav" + (scrolled || mobile ? " solidNav" : "")}
+      className="mast"
       onMouseLeave={() => set("")}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) set("");

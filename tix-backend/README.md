@@ -16,7 +16,7 @@ content types, and permission definitions are retained. No old administrator was
 source .venv/bin/activate
 python manage.py check
 python manage.py migrate
-python manage.py createsuperuser
+python manage.py create_admin --email you@example.com --password YOUR_PASSWORD
 python manage.py runserver
 ```
 
@@ -80,3 +80,17 @@ Event cards open local detail pages with ticket requests submitted to Django. Re
 do not reserve inventory or take payment. Checkout/account screens are not present in
 this frontend yet; the corresponding backend APIs remain available for future UI work.
 Footer legal/support links still point to the existing public TixTransfer website.
+
+## Supplier API setup
+
+Open `/admin/config/` (Settings → API & sync) with a backend administrator account.
+Paste the SeatsBrokers-compatible base URL and API key, then choose **Save & sync**.
+Credentials are encrypted in `api_connections`; sync runs and progress are stored in
+`catalog_sync_runs`. A blank key field preserves the stored key. Sync updates catalog
+records by provider ID without clearing existing data.
+
+Local `.env` uses `CATALOG_SYNC_AUTOSTART=1`, which starts a one-shot worker after an
+explicit sync request. For production and scheduled daily sync, supervise
+`python manage.py catalog_sync_worker` continuously. The existing supplier schema is
+required; unrelated providers need an adapter. Keep Django's `SECRET_KEY` stable so
+stored API credentials remain decryptable. No real supplier connection is preconfigured.

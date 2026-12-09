@@ -1,5 +1,6 @@
 from urllib.parse import urlsplit
 from django import forms
+from django.conf import settings
 from django.contrib import messages
 from django.http import JsonResponse
 from django.shortcuts import redirect, render
@@ -14,13 +15,13 @@ from dashboard.views import _base_context
 
 
 class ConnectionForm(forms.ModelForm):
-    token = forms.CharField(required=False, widget=forms.PasswordInput(render_value=False), label='API bearer token', help_text='Leave blank to keep the saved token. The saved token is never displayed.')
+    token = forms.CharField(required=False, widget=forms.PasswordInput(render_value=False), label='API key', help_text='Paste your provider API key. Leave blank to keep the saved key; it is never shown again.')
 
     class Meta:
         model = ApiConnection
         fields = ['name', 'base_url', 'token', 'enabled', 'automated']
         labels = {'base_url': 'API base URL', 'automated': 'Enable automated sync'}
-        help_texts = {'base_url': 'Use an endpoint compatible with the current catalog provider API (events, tournaments and venues).', 'automated': 'The catalog worker must be running. Runs daily at 12:00 AM IST (Asia/Kolkata).'}
+        help_texts = {'base_url': 'SeatsBrokers-compatible base URL, for example https://sandbox-externalapi.seatsbrokers.com. Do not include /api/events.', 'automated': 'The catalog worker must be running. Runs daily at 12:00 AM IST (Asia/Kolkata).'}
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -93,7 +94,7 @@ def catalog_config(request):
             except ValueError as exc:
                 messages.error(request, str(exc))
             return redirect('dashboard:catalog-config')
-        if action == 'save':
+        if action in ('save', 'save_sync'):
             form = ConnectionForm(request.POST, instance=connection)
             if form.is_valid():
                 connection = form.save(commit=False)
@@ -106,13 +107,20 @@ def catalog_config(request):
                     pending.update(status='cancelled', finished_at=timezone.now(), progress='Connection disabled before sync started.')
                 elif not connection.automated:
                     pending.filter(trigger='scheduled').update(status='cancelled', finished_at=timezone.now(), progress='Scheduled sync disabled before it started.')
-                messages.success(request, 'Connection saved. Changes apply to the next sync; an active sync keeps its original connection.')
+                if action == 'save_sync':
+                    try:
+                        run, created = enqueue(connection)
+                        messages.success(request, f'Connection saved. Sync #{run.pk} queued.' if created else f'Connection saved. Sync #{run.pk} is already {run.status}.')
+                    except ValueError as exc:
+                        messages.warning(request, f'Connection saved. {exc}')
+                else:
+                    messages.success(request, 'Connection saved. You can start a sync when ready.')
                 return redirect('dashboard:catalog-config')
     from api.services.catalog_reset import MODELS
     backup = CatalogResetBackup.objects.values('pk', 'created_at', 'restored', 'completed').order_by('-pk').first()
     return render(request, 'dashboard/catalog_config.html', _base_context(request,
-        active='catalog-config', title='Catalog configuration', form=form, connection=connection,
-        runs=snapshot(connection), cron_rows=cron_rows(connection), catalog_counts={m._meta.verbose_name_plural: m.objects.count() for m in MODELS}, reset_backup=backup))
+        active='catalog-config', title='API & sync', form=form, connection=connection,
+        runs=snapshot(connection), cron_rows=cron_rows(connection), catalog_counts={m._meta.verbose_name_plural: m.objects.count() for m in MODELS}, reset_backup=backup, local_worker_autostart=settings.CATALOG_SYNC_AUTOSTART))
 
 
 @never_cache

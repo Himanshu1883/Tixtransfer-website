@@ -33,7 +33,7 @@ npm run dev
 
 Local environment files are already configured on this development machine.
 The frontend is http://localhost:3002; administration is http://127.0.0.1:8000/admin/.
-Create your first administrator with `python manage.py createsuperuser` in tix-backend.
+Create your first administrator with `python manage.py create_admin --email you@example.com --password YOUR_PASSWORD` in tix-backend.
 The backend connects to the local `tixtransfer` MySQL database, whose business tables are empty.
 Credentials and databases are not included in Git.
 

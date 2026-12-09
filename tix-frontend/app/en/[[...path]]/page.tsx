@@ -71,27 +71,50 @@ function Home({ catalog }: { catalog: Catalog }) {
     <>
       <HomeHero />
       <main className="wrap promoHome">
-        <small className="catalogNote">
-          {!available ? "Events are temporarily unavailable. Please try again shortly." : !events.length ? "New events are coming soon. Check back for upcoming dates." : "Explore upcoming events on TixTransfer."}
-        </small>
-        <section>
-          <Head title="Top competitions" url="/en/competitions" />
-          <Tiles items={groups.competitions.slice(0, 8)} />
-        </section>
+        {(!available || !events.length) && (
+          <section className="emptyCatalog" aria-label="Catalog status">
+            <CalendarDays aria-hidden="true" />
+            <div>
+              <h2>
+                {available
+                  ? "More moments are on their way"
+                  : "We’ll be back shortly"}
+              </h2>
+              <p>
+                {available
+                  ? "New events are coming soon. Check back for upcoming dates."
+                  : "We couldn’t load the events. Please try again in a moment."}
+              </p>
+            </div>
+            <Link href="/en/events">
+              Explore events <span aria-hidden="true">→</span>
+            </Link>
+          </section>
+        )}
+        {groups.competitions.length > 0 && (
+          <section>
+            <Head title="Top competitions" url="/en/competitions" />
+            <Tiles items={groups.competitions.slice(0, 8)} />
+          </section>
+        )}
         <EventRail
           title="Trending events"
           items={mixed(events).slice(0, 9)}
           url="/en/events"
         />
         <Recent />
-        <section>
-          <Head title="Top football clubs" url="/en/clubs" />
-          <Tiles items={groups.clubs.slice(0, 8)} />
-        </section>
-        <section>
-          <Head title="Top artists" url="/en/artists" />
-          <Tiles items={groups.artists.slice(0, 8)} />
-        </section>
+        {groups.clubs.length > 0 && (
+          <section>
+            <Head title="Top football clubs" url="/en/clubs" />
+            <Tiles items={groups.clubs.slice(0, 8)} />
+          </section>
+        )}
+        {groups.artists.length > 0 && (
+          <section>
+            <Head title="Top artists" url="/en/artists" />
+            <Tiles items={groups.artists.slice(0, 8)} />
+          </section>
+        )}
         <EventRail
           title="Top football matches"
           items={events.filter((e) => e.home).slice(0, 8)}
@@ -108,23 +131,31 @@ function Home({ catalog }: { catalog: Catalog }) {
           url="/en/events?category=sports"
         />
         <Picks />
-        <section>
-          <Head title="Top cities" url="/en/cities" />
-          <Tiles items={groups.cities.slice(0, 8)} />
-        </section>
-        <section>
-          <Head title="Popular venues" url="/en/venues" />
-          <Tiles items={groups.venues.slice(0, 4)} />
-        </section>
-        <section>
-          <Head title="Browse by category" />
-          <Tiles
-            items={[
-              ...groups.sports,
-              { name: "Concerts", path: "artists", detail: "Music" },
-            ]}
-          />
-        </section>
+        {groups.cities.length > 0 && (
+          <section>
+            <Head title="Top cities" url="/en/cities" />
+            <Tiles items={groups.cities.slice(0, 8)} />
+          </section>
+        )}
+        {groups.venues.length > 0 && (
+          <section>
+            <Head title="Popular venues" url="/en/venues" />
+            <Tiles items={groups.venues.slice(0, 4)} />
+          </section>
+        )}
+        {(groups.sports.length > 0 || groups.artists.length > 0) && (
+          <section>
+            <Head title="Browse by category" />
+            <Tiles
+              items={[
+                ...groups.sports,
+                ...(groups.artists.length
+                  ? [{ name: "Concerts", path: "artists", detail: "Music" }]
+                  : []),
+              ]}
+            />
+          </section>
+        )}
         <section className="homeFaq">
           <h2>Frequently asked questions</h2>
           {[
@@ -133,8 +164,8 @@ function Home({ catalog }: { catalog: Catalog }) {
               "Search for a team, artist or venue, or use the calendar to filter by city and date.",
             ],
             [
-              "Where can I check current ticket availability?",
-              "Open an event card to browse ticket options on TixTransfer.",
+              "How do I request tickets?",
+              "Open an event and send your preferred quantity and seating details. Our team will help with the available options.",
             ],
             [
               "Where are my recently viewed guides?",
@@ -177,7 +208,7 @@ function Home({ catalog }: { catalog: Catalog }) {
               [
                 Ticket,
                 "Browse tickets",
-                "Continue to TixTransfer for current ticket options.",
+                "Open an event and send us your ticket requirements.",
               ],
             ].map(([I, title, body]) => {
               const Icon = I as typeof Search;
@@ -211,7 +242,14 @@ export default async function Page({ params, searchParams }: Props) {
   const { entries, events, groups } = catalog;
   const { path = [] } = await params;
   if (!path.length) return <Home catalog={catalog} />;
-  if (!catalog.available) return <main className="wrap inner"><h1>Events temporarily unavailable</h1><p>Please try again shortly.</p><a href="/en/events">Try again</a></main>;
+  if (!catalog.available)
+    return (
+      <main className="wrap inner">
+        <h1>Events temporarily unavailable</h1>
+        <p>Please try again shortly.</p>
+        <a href="/en/events">Try again</a>
+      </main>
+    );
   const [kind] = path,
     entity = entries.find((e) => e.path === path.join("/"));
   if (
