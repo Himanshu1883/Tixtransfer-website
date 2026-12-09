@@ -1,47 +1,31 @@
 "use client";
 import Link from "next/link";
+import { EventImage } from "./catalog-image";
 import { useState, useRef } from "react";
 import {
   ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   ArrowRight,
+  CalendarDays,
+  MapPin,
 } from "lucide-react";
 import { Finder } from "./discovery";
-import { hero, booking, date, type Fixture } from "./data";
+import { hero, booking, date, sectionEvents, type Fixture, type HomeCard } from "./data";
 import { useCatalog } from "./catalog-provider";
 export function HomeHero() {
-  const { groups } = useCatalog();
-  const [slide, setSlide] = useState(0);
+  const { groups, sections, site } = useCatalog();
+  const selected: HomeCard | undefined = sections?.hero?.items?.[0] || (sections?.hero ? undefined : {ref:'text:0',title:'Find your next',body:'live event.'});
+  if (sections?.hero?.visible === false || !selected) return null;
   return (
     <section
-      className={"hero spotlight slide" + slide}
-      style={{ backgroundImage: "var(--shade),url(" + hero + ")" }}
+      className="hero spotlight centeredHero"
+      style={{ backgroundImage: "var(--shade),url(" + (selected.image || hero) + ")" }}
       aria-label="Event search"
     >
       <div className="wrap stage">
-        {slide === 0 ? (
-          <>
-            <p className="kicker">Football · Concerts · Live events</p>
-            <h1>
-              Find your next
-              <br />
-              <em>live event.</em>
-            </h1>
-          </>
-        ) : (
-          <>
-            <h1>
-              From stadium to stage.
-              <br />
-              <em>Find your tickets.</em>
-            </h1>
-            <p className="intro">
-              Search by team, artist or city to find a date that fits your
-              plans.
-            </p>
-          </>
-        )}
+        <p className="kicker">{typeof site?.hero_kicker === 'string' ? site.hero_kicker : 'Football · Concerts · Live events'}</p>
+        <h1>{selected.title}<br /><em>{selected.body}</em></h1>
         <Finder />
         <div className="popular">
           <span>Popular</span>
@@ -52,16 +36,6 @@ export function HomeHero() {
           ))}
         </div>
       </div>
-      <div className="slides">
-        {["Event discovery", "Ticket search"].map((name, i) => (
-          <button
-            key={name}
-            aria-label={name}
-            aria-pressed={i === slide}
-            onClick={() => setSlide(i)}
-          />
-        ))}
-      </div>
     </section>
   );
 }
@@ -69,16 +43,18 @@ export function EventRail({
   title,
   items,
   url,
+  linkLabel = "View all",
 }: {
   title: string;
   items: Fixture[];
   url: string;
+  linkLabel?: string;
 }) {
   const rail = useRef<HTMLDivElement>(null);
   function move(direction: number) {
     rail.current?.scrollBy({
       left: direction * (rail.current.clientWidth * 0.8),
-      behavior: "smooth",
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
     });
   }
   return (
@@ -87,7 +63,7 @@ export function EventRail({
         <h2>{title}</h2>
         <div className="railTools">
           <Link href={url}>
-            View all <ArrowRight size={14} />
+            {linkLabel} <ArrowRight size={14} />
           </Link>
           <button aria-label={"Previous " + title} onClick={() => move(-1)}>
             <ChevronLeft size={16} />
@@ -100,12 +76,12 @@ export function EventRail({
       <div ref={rail} className="promoRail">
         {items.map((e) => (
           <a key={e.slug} href={booking(e)}>
-            <img loading="lazy" alt="" src={e.image} />
-            <div>
-              <time className="eventDate" dateTime={e.date}>{date(e.date)}{e.time && " | "+e.time}</time>
+            <div className="eventPhoto"><EventImage event={e} /><span className="eventCategory">{e.category ? e.category.replaceAll('-', ' ') : 'Live event'}</span></div>
+            <div className="eventInfo">
+              <time className="eventDate" dateTime={e.date}><CalendarDays size={14} aria-hidden="true"/>{date(e.date)}{e.time && " · "+e.time}</time>
               <h3>{e.title}</h3>
-              <p>{[e.venue, e.city].filter(Boolean).join(" · ")}</p>
-              <span className="ticketAction">Browse tickets <ArrowUpRight size={14}/></span>
+              <p><MapPin size={14} aria-hidden="true"/><span>{[e.venue, e.city].filter(Boolean).join(" · ") || "Venue to be confirmed"}</span></p>
+              <span className="ticketAction">View event <ArrowUpRight size={15}/></span>
             </div>
           </a>
         ))}
@@ -114,20 +90,22 @@ export function EventRail({
   );
 }
 export function Picks() {
-  const { events } = useCatalog();
+  const catalog = useCatalog();
   const [tab, choose] = useState("Football");
+  const events = sectionEvents(catalog, 'picks', catalog.events);
   const picks = events.filter((e) =>
     tab === "Concerts"
       ? e.artist
       : tab === "Other sports"
-        ? ["wimbledon", "formula-1", "six-nations"].includes(e.competition)
-        : e.home,
+        ? e.kind === "sport"
+        : e.kind === "football",
   );
+  if (catalog.sections?.picks?.visible === false) return null;
   return (
     <section>
       <div className="head">
-        <h2>Event picks</h2>
-        <Link href="/en/events">Event calendar →</Link>
+        <h2>{catalog.sections?.picks?.heading ?? 'Event picks'}</h2>
+        <Link href={catalog.sections?.picks?.cta_href || '/en/events'}>{catalog.sections?.picks?.cta_label || 'Event calendar'} →</Link>
       </div>
       <div className="picktabs">
         {["Football", "Concerts", "Other sports"].map((k) => (

@@ -37,6 +37,8 @@ def request_rebuild(**kwargs):
     if pending is not None:
         pending['dirty'] = True
         return
+    from .invalidation import enqueue_invalidation
+    enqueue_invalidation('discovery')
     for key in KEYS:
         row, created = PageSnapshot.objects.get_or_create(key=key)
         if not created:
@@ -45,8 +47,8 @@ def request_rebuild(**kwargs):
 
 def install_receivers():
     from api.models import Category, Event, Performer, Tournament, Venue
-    from cms.models import EventLifecycle, LocaleString
-    for model in (Category, Event, Performer, Tournament, Venue, EventLifecycle, LocaleString):
+    from cms.models import EventLifecycle, LocaleString, SitePage, PageSection, SectionItem
+    for model in (Category, Event, Performer, Tournament, Venue, EventLifecycle, LocaleString, SitePage, PageSection, SectionItem):
         for signal, label in ((post_save, 'save'), (post_delete, 'delete')):
             signal.connect(request_rebuild, sender=model, weak=False,
                 dispatch_uid=f'storefront.{model._meta.label_lower}.{label}')
@@ -75,11 +77,17 @@ def rebuild_pending():
                 row.save(update_fields=['error'])
                 logging.getLogger(__name__).error('Storefront build failed: key=%s type=%s', key, row.error)
                 continue
+            changed = row.digest != hashlib.sha256(body).hexdigest()
             row.body = body
             row.digest = hashlib.sha256(body).hexdigest()
             row.built_revision = row.requested_revision
             row.built_at = timezone.now()
             row.error = ''
             row.save()
+            from .invalidation import enqueue_invalidation
+            if changed:
+                enqueue_invalidation('snapshot:' + key.split('/')[1])
+            if key == 'en/layout':
+                enqueue_invalidation('discovery')
             completed += 1
     return completed

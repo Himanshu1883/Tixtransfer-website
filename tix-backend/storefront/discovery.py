@@ -1,5 +1,10 @@
 """Bounded dynamic discovery reads, separate from prebuilt public page endpoints."""
-import re
+import hashlib
+import json
+from django.core.cache import caches
+from django.core.serializers.json import DjangoJSONEncoder
+from django.http import HttpResponse
+from redis.exceptions import RedisError
 from django.db.models import Q
 from rest_framework.decorators import api_view, permission_classes
 from rest_framework.permissions import AllowAny
@@ -43,6 +48,29 @@ def filtered_events(guide):
 @api_view(['GET'])
 @permission_classes([AllowAny])
 def discovery(request):
+    if len(request.META.get('QUERY_STRING', '')) > 2400:
+        raise ValidationError('Discovery request is too long.')
+    revisions = list(PageSnapshot.objects.order_by('key').values_list('key', 'requested_revision', 'built_revision'))
+    identity = json.dumps([revisions, sorted(request.query_params.lists())], sort_keys=True)
+    key = 'discovery:v3:' + hashlib.sha256(identity.encode()).hexdigest()
+    shared = caches['storefront']
+    try:
+        body = shared.get(key)
+    except (RedisError, OSError):
+        body = None
+    if body is None:
+        result = read_discovery(request)
+        body = json.dumps(result.data, cls=DjangoJSONEncoder, separators=(',', ':')).encode()
+        try:
+            shared.set(key, body, timeout=30)
+        except (RedisError, OSError):
+            pass
+    response = HttpResponse(body, content_type='application/json')
+    response['Cache-Control'] = 'no-store'
+    return response
+
+
+def read_discovery(request):
     """Fixed 24-row windows; no supplier calls or whole-catalog serialization."""
     path = request.query_params.get('path', 'events').strip('/')
     parts = path.split('/')
@@ -79,6 +107,22 @@ def discovery(request):
             'meta': {'next_offset': None, 'limit': 6, 'cities': [], 'path': path}})
         response['Cache-Control'] = 'no-store'
         return response
+    if mode == 'navigation':
+        guide = GuideEntry.objects.filter(pk=path, kind__in=('competitions', 'clubs')).first()
+        if guide is None:
+            raise NotFound()
+        qs = filtered_events(guide)
+        data = {'events': [], 'tournaments': [], 'performers': [], 'venues': [], 'categories': []}
+        entries = []
+        if guide.kind == 'competitions':
+            ids = set()
+            for values in qs.values_list('performer_a_id', 'performer_b_id', 'team_id_a', 'team_id_b').distinct():
+                ids.update(str(value) for value in values if value)
+            entries = [entry(row) for row in GuideEntry.objects.filter(kind='clubs', source_id__in=ids).order_by('name', 'pk')[:100]]
+        else:
+            data['events'] = project(EventListSerializer, qs.order_by('lifecycle_start', 'pk')[:12], EVENT_FIELDS)
+        return Response({'data': data, 'entries': entries, 'meta': {
+            'next_offset': None, 'limit': 100 if guide.kind == 'competitions' else 12, 'cities': [], 'path': path}})
     if mode:
         raise ValidationError('Invalid discovery mode.')
     guide = GuideEntry.objects.filter(pk=path).first() if len(parts) == 2 else None
@@ -97,11 +141,12 @@ def discovery(request):
     else:
         qs = filtered_events(guide)
         category = request.query_params.get('category', '')
-        music = Q(performer_a__schema_type__in=['person', 'music_group']) | Q(category_name__iregex='concert|music') | Q(parent_category_name__iregex='concert|music')
+        from .taxonomy import music_events_q, other_sports_q
+        music = music_events_q()
         if category == 'concerts':
             qs = qs.filter(music)
         elif category == 'sports':
-            qs = qs.exclude(music).filter(team_name_a='')
+            qs = qs.filter(other_sports_q())
         elif category:
             raise ValidationError('Invalid event category.')
         # Facets are scoped to this guide/category, not to just the loaded result page.

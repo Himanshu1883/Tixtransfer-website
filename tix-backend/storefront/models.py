@@ -20,3 +20,13 @@ class GuideEntry(models.Model):
     name = models.CharField(max_length=255, db_index=True)
     detail = models.CharField(max_length=255, blank=True)
     image = models.CharField(max_length=1024, blank=True)
+
+
+class CacheInvalidation(models.Model):
+    """Coalesced durable delivery; failed webhooks remain pending across restarts."""
+    tag = models.CharField(max_length=40, primary_key=True)
+    token = models.CharField(max_length=32)
+    delivered_token = models.CharField(max_length=32, blank=True)
+    attempts = models.PositiveIntegerField(default=0)
+    retry_at = models.DateTimeField(null=True)
+    error = models.CharField(max_length=80, blank=True)

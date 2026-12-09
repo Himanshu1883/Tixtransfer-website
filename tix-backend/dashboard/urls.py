@@ -1,3 +1,4 @@
+from dashboard.storefront_settings import storefront_settings
 from dashboard.cms.analytics_views import analytics_settings
 from dashboard.contact_enquiries import contact_enquiries
 from dashboard.cms.meta_bulk import meta_bulk
@@ -45,7 +46,11 @@ from dashboard.cms.job_views import bulk_jobs
 
 from dashboard.cms.trust_views import trust_content
 
+from dashboard.storefront_homepage import homepage_sections
+
 urlpatterns = [
+    path('storefront/settings/', storefront_settings, name='storefront-settings'),
+    path('storefront/homepage/', homepage_sections, name='storefront-homepage'),
     path("settings/analytics/", analytics_settings, name="analytics-settings"),
     path('contact-enquiries/', contact_enquiries, name='contact-enquiries'),
     path('settings/storefront-cache/reset/', settings_views.reset_storefront_cache, name='reset-storefront-cache'),

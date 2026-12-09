@@ -6,13 +6,16 @@ import {
   ArrowRight,
   ArrowUpRight,
   MapPin,
+  CalendarDays,
 } from "lucide-react";
 import { booking, date, Fixture, Entry } from "./data";
-import { EventFilters } from "./event-filters";
 import { useDiscoveryPages } from "./discovery-paging";
 import { useCatalog } from "./catalog-provider";
 export function Finder() {
-  const { entries } = useCatalog();
+  const { entries, site } = useCatalog();
+  return <SearchBox entries={entries} placeholder={typeof site?.search_placeholder === 'string' ? site.search_placeholder : undefined} />;
+}
+export function SearchBox({entries = [], placeholder = 'Search events, teams or artists', compact = false}: {entries?: Entry[]; placeholder?: string; compact?: boolean}) {
   const [q, set] = useState(""),
     [show, open] = useState(false);
   const [suggestions, setSuggestions] = useState<Entry[] | null>(null);
@@ -40,7 +43,7 @@ export function Finder() {
   return (
     <form
       action="/en/events"
-      className="finder"
+      className={"finder" + (compact ? " compactFinder" : "")}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) open(false);
       }}
@@ -53,7 +56,7 @@ export function Finder() {
         aria-label="Search events, teams and artists"
         name="q"
         autoComplete="off"
-        placeholder="Search events, teams or artists"
+        placeholder={placeholder}
         value={q}
         onFocus={() => open(true)}
         onChange={(e) => {
@@ -61,8 +64,8 @@ export function Finder() {
           open(true);
         }}
       />
-      <button>
-        Search <ArrowRight size={17} />
+      <button aria-label="Search events">
+        {compact ? <Search size={18} /> : <>Search <ArrowRight size={17} /></>}
       </button>
       {show && hits.length > 0 && (
         <div className="suggest">
@@ -78,7 +81,7 @@ export function Finder() {
   );
 }
 export function Recent({ entry }: { entry?: Entry }) {
-  const { entries } = useCatalog();
+  const { entries, sections } = useCatalog();
   const [items, set] = useState<Entry[]>([]);
   useEffect(() => {
     const controller = new AbortController();
@@ -99,10 +102,10 @@ export function Recent({ entry }: { entry?: Entry }) {
     } catch {}
     return () => controller.abort();
   }, [entry, entries]);
-  if (entry || !items.length) return null;
+  if (entry || !items.length || sections?.recent?.visible === false) return null;
   return (
     <section>
-      <h2>Recently viewed</h2>
+      <h2>{sections?.recent?.heading ?? 'Recently viewed'}</h2>
       <div className="chips">
         {items.map((e) => (
           <Link href={"/en/" + e.path} key={e.path}>
@@ -145,43 +148,60 @@ export function Schedule({
     )
     .sort((a, b) => a.date.localeCompare(b.date));
   return (
-    <section className="eventSchedule" aria-busy={pending}>
-      <h2>Event calendar</h2>
+    <section aria-busy={pending}>
+      <div className="head"><h2>Event calendar</h2><span className="resultCount" aria-live="polite">{pending ? "Updating events…" : `${rows.length} events shown`}</span></div>
       <div className="filters">
-        <label className="eventSearch">
+        <label>
           <Search size={17} />
           <input
             aria-label="Filter events"
-            placeholder="Search events, teams or venues"
+            placeholder="Filter events"
             value={q}
             onChange={(e) => set(e.target.value)}
           />
         </label>
-        <EventFilters cities={initial.discovery?.cities || [...new Set(items.map(e => e.city))].sort()}
-          city={city} from={from} choose={choose} start={start} />
-        {(q || city || from) && <button type="button" className="clearFilters" onClick={() => { set(""); choose(""); start(""); }}>Clear filters</button>}
+        <select
+          aria-label="City"
+          value={city}
+          onChange={(e) => choose(e.target.value)}
+        >
+          <option value="">All cities</option>
+          {(initial.discovery?.cities || [...new Set(items.map((e) => e.city))].sort()).map((c) => (
+            <option key={c}>{c}</option>
+          ))}
+        </select>
+        <label>
+          <CalendarDays size={16} />
+          <input
+            aria-label="From date"
+            type="date"
+            value={from}
+            onChange={(e) => start(e.target.value)}
+          />
+        </label>
       </div>
+      {(q || city || from) && <button className="clearFilters" onClick={() => {set('');choose('');start('');}}>Clear filters</button>}
+      {pending && <p className="loadingState" role="status">Finding matching events…</p>}
       {rows.map((e) => (
         <a className="row" key={e.slug} href={booking(e)}>
           <span className="date">
-            {date(e.date).replace(/ \d{4}$/, "")}
-            <small>{e.date.slice(0, 4)}</small>
+            {date(e.date)}
+            <small>{e.time}</small>
           </span>
           <span>
-            {e.competitionName && <small className="competitionLabel">{e.competitionName}</small>}
             <strong>{e.title}</strong>
             <small>
               <MapPin size={13} /> {e.venue} · {e.city}
             </small>
           </span>
           <span className="more">
-            Browse tickets <ArrowUpRight size={16} />
+            View event <ArrowUpRight size={16} />
           </span>
         </a>
       ))}
       <div ref={sentinel} aria-hidden="true" />
-      {error && <p role="status">Couldn’t load results. <button onClick={retry}>Try again</button></p>}
-      {!rows.length && !pending && !error && <p>No dates match this selection.</p>}
+      {error && <div className="emptyState" role="status"><h3>We couldn’t load these events</h3><p>Your filters are saved. Try loading the results again.</p><button onClick={retry}>Try again</button></div>}
+      {!rows.length && !pending && !error && <div className="emptyState"><CalendarDays size={28} aria-hidden="true"/><h3>No matching events yet</h3><p>Try another date or city, or browse the full event calendar.</p><button onClick={() => {set('');choose('');start('');}}>Clear filters</button><Link href="/en/events">Browse all events →</Link></div>}
       <small className="note">
         Event dates are provided by the organizer and may change.
       </small>

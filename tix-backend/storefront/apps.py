@@ -6,5 +6,6 @@ class StorefrontConfig(AppConfig):
     name = 'storefront'
 
     def ready(self):
+        from . import checks  # noqa: F401
         from .jobs import install_receivers
         install_receivers()

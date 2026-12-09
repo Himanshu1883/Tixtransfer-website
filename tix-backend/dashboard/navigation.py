@@ -34,10 +34,8 @@ def admin_navigation(active, is_admin, is_support=False):
     all_events_page = {'href': reverse('dashboard:company-page-editor', args=['events']), 'title': 'All events',
                        'icon': 'calendar', 'tone': '', 'active': active == 'events-cms', 'children': [], 'expanded': False}
     page_sections = [
-        {'title': 'Homepage', 'items': [link('homepage', 'Homepage', 'home'),
-                                        link('popular-tournaments', 'Popular tournaments', 'trophy'),
-                                        link('popular-teams', 'Popular teams', 'users')]},
-        {'title': 'Site layout', 'items': [link('topbar', 'Topbar', 'topbar'), link('footer', 'Footer', 'footer'),
+        {'title': 'Homepage', 'items': [*([link('storefront-homepage', 'Storefront editor', 'home'), link('storefront-settings', 'Brand & site settings', 'settings')] if is_admin else []), link('homepage', 'Legacy homepage templates', 'home')]},
+        {'title': 'Site layout', 'items': [link('storefront-homepage', 'Header navigation', 'topbar') | {'href': reverse('dashboard:storefront-homepage') + '?section=header', 'active': False}, link('storefront-homepage', 'Footer links', 'footer') | {'href': reverse('dashboard:storefront-homepage') + '?section=footer_support', 'active': False},
                                            link('common-sections', 'Common Sections', 'layers')]},
         {'title': 'Hubs & landing pages', 'items': [more_tickets,
                                                     link('sports-category-pages', 'Sports category pages', 'globe'),

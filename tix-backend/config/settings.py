@@ -733,3 +733,20 @@ PUBLIC_READ_LONG_CACHE_ENABLED = os.environ.get('PUBLIC_READ_LONG_CACHE_ENABLED'
 CMS_CACHE_OBSERVABILITY = _env_bool('CMS_CACHE_OBSERVABILITY', default=False)
 
 CMS_FILL_LOCK_SECONDS = float(os.environ.get('CMS_FILL_LOCK_SECONDS', '30'))
+
+
+# Shared storefront content cache and signed invalidation delivery.
+STOREFRONT_REDIS_URL = os.getenv('STOREFRONT_REDIS_URL', _redis_url)
+STOREFRONT_CACHE_PREFIX = os.getenv('STOREFRONT_CACHE_PREFIX', 'tt:local:storefront:v1')
+STOREFRONT_REVALIDATE_URL = os.getenv('STOREFRONT_REVALIDATE_URL', '')
+STOREFRONT_REVALIDATE_SECRET = os.getenv('STOREFRONT_REVALIDATE_SECRET', '')
+STOREFRONT_SHARED_CACHE_REQUIRED = _env_bool('STOREFRONT_SHARED_CACHE_REQUIRED', default=not DEBUG)
+CACHES['storefront'] = ({
+    'BACKEND': 'django.core.cache.backends.redis.RedisCache',
+    'LOCATION': STOREFRONT_REDIS_URL,
+    'KEY_PREFIX': STOREFRONT_CACHE_PREFIX + ':django',
+    'OPTIONS': {'socket_connect_timeout': 0.3, 'socket_timeout': 0.5},
+} if STOREFRONT_REDIS_URL else {
+    'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+    'LOCATION': 'tixtransfer-storefront-dev',
+})

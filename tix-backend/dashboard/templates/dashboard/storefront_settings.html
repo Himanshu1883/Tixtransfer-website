@@ -1,0 +1,7 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}Site settings · Tixtransfer{% endblock %}{% block heading %}Brand & site settings{% endblock %}{% block subtitle %}Manage the branding, shared copy and default photography used by this storefront.{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/storefront-editor.css' %}">{% endblock %}
+{% block main_class %} sf-workspace{% endblock %}
+{% block content %}<div class="sf-toolbar"><a class="btn secondary" href="{% url 'dashboard:storefront-homepage' %}">Homepage & menus</a><a class="btn secondary" href="{% url 'dashboard:cms-media' %}">Media library</a></div>
+<form method="post" enctype="multipart/form-data">{% csrf_token %}{{ form.non_field_errors }}
+{% for group in field_groups %}<section class="sf-panel"><h2>{{ group.title }}</h2><div class="sf-grid">{% for field in group.fields %}<div class="sf-field">{{ field.label_tag }}{{ field }}{{ field.errors }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</div>{% endfor %}</div></section>{% endfor %}<div class="sf-save"><button class="btn" type="submit">Save site settings</button><span class="sf-muted">Changes publish through the background worker.</span></div></form>{% endblock %}

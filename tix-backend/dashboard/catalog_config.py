@@ -34,10 +34,24 @@ class ConnectionForm(forms.ModelForm):
             raise forms.ValidationError('Use an HTTPS base URL without credentials, query parameters or a fragment.')
         return value
 
+    def clean_token(self):
+        value = self.cleaned_data.get('token', '').strip()
+        if value.lower().startswith('bearer '):
+            value = value[7:].strip()
+        if value.lower().startswith('authorization:'):
+            raise forms.ValidationError('Paste only the API key, without the Authorization header.')
+        return value
+
     def clean(self):
         data = super().clean()
         if not data.get('token') and not self.instance.token_encrypted:
             self.add_error('token', 'Enter the API token for this connection.')
+        elif not data.get('token'):
+            from api.services.connection_secrets import ConnectionSecretError
+            try:
+                self.instance.get_token()
+            except ConnectionSecretError as exc:
+                self.add_error('token', str(exc))
         return data
 
 

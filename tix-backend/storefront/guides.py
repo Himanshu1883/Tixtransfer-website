@@ -23,10 +23,10 @@ def rebuild_guides():
     for row in TournamentListSerializer(Tournament.objects.select_related('category').order_by('pk'), many=True, context={'locale': 'en'}).data:
         add('competitions', row['tournament_id'], row['tournament_name'], row.get('category_name', ''),
             row.get('bg_image') or row.get('tournament_image', ''), row.get('slug', ''))
-    for row in Performer.objects.order_by('pk').values('performer_id', 'name', 'schema_type', 'image', 'bg_image'):
-        kind = 'clubs' if row['schema_type'] == 'sports_team' else 'artists' if row['schema_type'] in ('person', 'music_group') else ''
-        if kind:
-            add(kind, row['performer_id'], row['name'], 'Club' if kind == 'clubs' else 'Artist', row['image'] or row['bg_image'])
+    from .taxonomy import performer_groups
+    for kind, performers in performer_groups().items():
+        for performer in performers:
+            add(kind, performer.pk, performer.name, 'Club' if kind == 'clubs' else 'Artist', performer.image or performer.bg_image)
     for row in Venue.objects.order_by('pk').values('venue_id', 'name', 'city_name', 'image', 'bg_image'):
         add('venues', row['venue_id'], row['name'], row['city_name'], row['image'] or row['bg_image'])
     cities = set(Venue.objects.exclude(city_name='').values_list('city_name', flat=True))

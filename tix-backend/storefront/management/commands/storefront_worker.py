@@ -2,6 +2,7 @@ import time
 from django.core.management.base import BaseCommand
 from django.db import close_old_connections
 from storefront.jobs import request_rebuild, rebuild_pending
+from storefront.invalidation import deliver_pending
 
 
 class Command(BaseCommand):
@@ -21,7 +22,9 @@ class Command(BaseCommand):
             if time.monotonic() - last_refresh >= 60:
                 request_rebuild()
                 last_refresh = time.monotonic()
+            deliver_pending()
             count = rebuild_pending()
+            deliver_pending()
             if options['once']:
                 self.stdout.write(f'Built {count} storefront snapshots.')
                 return
