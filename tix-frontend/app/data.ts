@@ -1,5 +1,5 @@
 export const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-export type Entry = { name: string; path: string; detail: string; image?: string };
+export type Entry = { href?: string; name: string; path: string; detail: string; image?: string };
 export type Fixture = { id: string; title: string; slug: string; competition: string; home: string; away: string; artist: string; date: string; time: string; venue: string; city: string; image: string; category: string; imageOverride?: boolean; kind?: 'football' | 'music' | 'sport' | 'other' };
 export type HomeCard = {ref: string; image_override?: boolean; href?: string; id?: string; title?: string; body?: string; image?: string; name?: string; path?: string; detail?: string};
 export type HomeSection = {sort_order?: number; cta_label?: string; cta_href?: string; heading: string; body: string; visible: boolean; mode: string; kind: string; items: HomeCard[]};
@@ -13,7 +13,7 @@ export function sectionEvents(catalog: Catalog, key: string, fallback: Fixture[]
 }
 export function sectionGuides(catalog: Catalog, key: string, fallback: Entry[]): Entry[] {
   const section = catalog.sections?.[key];
-  return section ? section.items.filter(card => card.path && card.name).map(card => ({name: card.name!, path: card.path!, detail: card.detail || '', image: card.image})) : fallback;
+  return section ? section.items.filter(card => card.path && card.name).map(card => ({name: card.name!, path: card.path!, detail: card.detail || '', image: card.image, href: card.href})) : fallback;
 }
 export type StorefrontSite = { [key: string]: string | Record<string, StorefrontMenu>; menus: Record<string, StorefrontMenu> };
 export type StorefrontMenu = {heading: string; visible: boolean; items: {title: string; href: string}[]};
@@ -36,7 +36,7 @@ export function related(path: string, e: Fixture) {
     default: return true;
   }
 }
-export function booking(e: Fixture) { return '/en/events/' + encodeURIComponent(e.id); }
+export function booking(e: Fixture) { return '/en/' + (e.slug || 'events/' + encodeURIComponent(e.id)); }
 export function date(iso: string) {
   if (!iso) return 'Date to be confirmed';
   const value = new Date(iso + 'T12:00:00Z');

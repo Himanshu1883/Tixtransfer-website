@@ -254,3 +254,34 @@ footer {background:var(--navigation-footer-background);color:var(--inverse);marg
 .mast .navMega .cascadeChoice[data-selected=true]>a{color:var(--navigation-footer-background)}
 .mast .navMega :is(a,button):focus-visible{outline:2px solid var(--navigation-footer-background);outline-offset:-2px;box-shadow:none}
 .mast .navMega a:is(:hover,:focus-visible) small{color:var(--muted)}
+
+/* Compact editorial cards distinguish picks from the image rails. */
+.eventPicks{padding:0;background:transparent;border:0;border-radius:0}
+.eventPicks .head{margin-bottom:22px}
+.eventPicks .picktabs{display:inline-flex;flex-wrap:wrap;padding:4px;gap:4px;margin-bottom:24px;background:var(--surface);border:1px solid var(--border);border-radius:12px}
+.eventPicks .picktabs button{background:transparent;color:var(--muted);border-radius:8px;padding:10px 18px}
+.eventPicks .picktabs button:is([aria-pressed=true],:hover,:focus-visible){background:var(--navigation-footer-background);color:white}
+.eventPicks .pickgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.eventPicks .pickgrid>a{min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden;background:var(--surface);border:1px solid var(--border);border-radius:16px;transition:border-color .15s,box-shadow .15s}
+.eventPicks .pickgrid>a:is(:hover,:focus-visible){color:var(--ink);text-decoration:none;border-color:var(--navigation-footer-background);box-shadow:var(--shadow)}
+.pickPhoto{position:relative;aspect-ratio:16/5;overflow:hidden;background:var(--night)}
+.pickPhoto>img{width:100%;height:100%;object-fit:cover;display:block}.pickPhoto>.eventBackdrop{filter:brightness(.65)}
+.pickPhoto .eventBadge img{width:100%;height:100%;object-fit:contain}
+.pickCategory{position:absolute;left:14px;top:14px;background:var(--surface);color:var(--navigation-footer-background);border-radius:6px;padding:4px 9px;font-size:.6875rem}
+.pickCardBody{display:flex;flex-direction:column;flex:1;padding:18px;gap:12px;min-width:0}
+.eventPicks .pickCardDate{display:flex;align-items:center;gap:6px;font-size:.6875rem;color:var(--muted);line-height:1.5}
+.eventPicks .pickCardBody strong{font-size:.9375rem;line-height:1.5;font-weight:500}
+.eventPicks .pickCardBody small{display:flex;align-items:flex-start;gap:5px;color:var(--muted);font-size:.75rem;line-height:1.5;margin:0 0 6px}
+.eventPicks .pickCardBody svg{flex:none;margin:0}.eventPicks .pickCardBody small svg{margin-top:2px}
+.pickCardAction{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:14px;border-top:1px solid var(--border);color:var(--navigation-footer-background);font-size:.75rem;font-weight:500}
+.picksEmpty{padding:20px;color:var(--muted);font-size:.875rem}.picksEmpty a{color:var(--brand)}
+@media(max-width:1050px){.eventPicks .pickgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.eventPicks .pickgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pickCardBody{padding:14px}.eventPicks .head{flex-wrap:wrap}.eventPicks .picktabs{display:flex}.eventPicks .picktabs button{flex:1;padding:9px 8px;font-size:.75rem}}
+@media(max-width:480px){.eventPicks .pickgrid{grid-template-columns:1fr}.pickPhoto{aspect-ratio:32/9}}
+@media(prefers-reduced-motion:reduce){.eventPicks .pickgrid>a{transition:none}}
+
+/* Navy-tinted stadium backdrop; static for touch and reduced-motion users. */
+footer{min-height:80vh;display:flex;align-items:center;background-color:var(--navigation-footer-background);background-image:linear-gradient(180deg,rgba(18,19,97,.88),rgba(18,19,97,.96)),url('/images/optimized-stadium-3-1600.webp');background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed}
+footer .foot{padding-block:80px}
+footer .foot a:hover{color:white;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px),(hover:none),(prefers-reduced-motion:reduce){footer{background-attachment:scroll}footer .foot{padding-block:56px}}

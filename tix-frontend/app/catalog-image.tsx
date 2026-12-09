@@ -16,7 +16,6 @@ export function GuideImage({ src, path }: { src?: string; path: string }) {
 
 export function EventImage({ event }: { event: Fixture }) {
   const [failed, setFailed] = useState('');
-  const [badgeFailed,setBadgeFailed] = useState(false);
   const {site} = useCatalog();
   const configured = site?.[(event.kind === 'music' ? 'music' : event.kind === 'football' ? 'football' : 'sport') + '_image'];
   const fallback = typeof configured === 'string' && configured ? configured : event.kind === 'music' && /oasis/i.test(event.title + event.artist)
@@ -25,6 +24,5 @@ export function EventImage({ event }: { event: Fixture }) {
   // Supplier team artwork is a badge, not a landscape event photograph.
   const photo = event.image && (event.imageOverride || !/\/teams\//i.test(event.image)) ? event.image : fallback;
   const src = failed === photo ? fallback : photo;
-  const badge = !event.imageOverride && /\/teams\/[^/?]+\.(png|jpe?g|webp)(?:\?|$)/i.test(event.image) ? event.image : '';
-  return <><img loading="lazy" alt="" className={badge ? 'eventBackdrop' : undefined} src={src} onError={() => setFailed(photo)} />{badge && !badgeFailed && <span className="eventBadge"><img src={badge} alt="" loading="lazy" onError={()=>setBadgeFailed(true)} /></span>}</>;
+  return <img loading="lazy" alt="" src={src} onError={() => setFailed(photo)} />;
 }

@@ -7,7 +7,7 @@ import { Header, Footer } from "./navigation";
 export async function generateMetadata(): Promise<Metadata> {
   const {site} = await getLayoutCatalog();
   const brand = typeof site?.brand_name === 'string' ? site.brand_name : 'TixTransfer';
-  return {title: {default: typeof site?.seo_title === 'string' ? site.seo_title : 'TixTransfer | Football, concerts and live events', template: `%s | ${brand}`}, description: typeof site?.seo_description === 'string' ? site.seo_description : 'Explore football fixtures, concert tours, competitions, cities and venues with TixTransfer.'};
+  return {metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.tixtransfer.com'), title: {default: typeof site?.seo_title === 'string' ? site.seo_title : 'TixTransfer | Football, concerts and live events', template: `%s | ${brand}`}, description: typeof site?.seo_description === 'string' ? site.seo_description : 'Explore football fixtures, concert tours, competitions, cities and venues with TixTransfer.'};
 }
 export const dynamic = "force-dynamic";
 import { getLayoutCatalog } from "../lib/catalog";

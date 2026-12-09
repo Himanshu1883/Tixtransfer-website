@@ -1,10 +1,10 @@
 "use client";
+import { guideHref, publicHref, directoryKey } from "./urls";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   Search,
   ArrowRight,
-  ArrowUpRight,
   MapPin,
   CalendarDays,
 } from "lucide-react";
@@ -42,7 +42,7 @@ export function SearchBox({entries = [], placeholder = 'Search events, teams or 
     : []);
   return (
     <form
-      action="/en/events"
+      action="/en/advance-search"
       className={"finder" + (compact ? " compactFinder" : "")}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) open(false);
@@ -70,7 +70,7 @@ export function SearchBox({entries = [], placeholder = 'Search events, teams or 
       {show && hits.length > 0 && (
         <div className="suggest">
           {hits.map((e) => (
-            <Link key={e.path} href={"/en/" + e.path}>
+            <Link key={e.path} href={guideHref(e)}>
               {e.name}
               <small>{e.detail}</small>
             </Link>
@@ -108,7 +108,7 @@ export function Recent({ entry }: { entry?: Entry }) {
       <h2>{sections?.recent?.heading ?? 'Recently viewed'}</h2>
       <div className="chips">
         {items.map((e) => (
-          <Link href={"/en/" + e.path} key={e.path}>
+          <Link href={guideHref(e)} key={e.path}>
             {e.name} ↗
           </Link>
         ))}
@@ -194,14 +194,11 @@ export function Schedule({
               <MapPin size={13} /> {e.venue} · {e.city}
             </small>
           </span>
-          <span className="more">
-            View event <ArrowUpRight size={16} />
-          </span>
         </a>
       ))}
       <div ref={sentinel} aria-hidden="true" />
       {error && <div className="emptyState" role="status"><h3>We couldn’t load these events</h3><p>Your filters are saved. Try loading the results again.</p><button onClick={retry}>Try again</button></div>}
-      {!rows.length && !pending && !error && <div className="emptyState"><CalendarDays size={28} aria-hidden="true"/><h3>No matching events yet</h3><p>Try another date or city, or browse the full event calendar.</p><button onClick={() => {set('');choose('');start('');}}>Clear filters</button><Link href="/en/events">Browse all events →</Link></div>}
+      {!rows.length && !pending && !error && <div className="emptyState"><CalendarDays size={28} aria-hidden="true"/><h3>No matching events yet</h3><p>Try another date or city, or browse the full event calendar.</p><button onClick={() => {set('');choose('');start('');}}>Clear filters</button><Link href="/en/advance-search">Browse all events →</Link></div>}
       <small className="note">
         Event dates are provided by the organizer and may change.
       </small>
@@ -226,7 +223,7 @@ export function SearchResults({
       {hits.length > 0 && (
         <div className="chips">
           {hits.map((e) => (
-            <Link key={e.path} href={"/en/" + e.path}>
+            <Link key={e.path} href={guideHref(e)}>
               {e.name} →
             </Link>
           ))}

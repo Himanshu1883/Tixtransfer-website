@@ -1,4 +1,5 @@
 "use client";
+import { guideHref, publicHref, directoryKey } from "./urls";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
@@ -32,9 +33,9 @@ export function Header({groups, site}: {groups: Catalog['groups']; site?: Storef
   const logo = copy(site,'logo','/tixtransfer.png');
   const entries = Object.values(groups).flat();
   const columnsFor = (href: string) => {
-    if (href === '/en/sports/football' || href === '/en/competitions') return ['competitions','clubs'];
-    if (href === '/en/sports') return ['sports','competitions'];
-    const key = href.startsWith('/en/') ? href.slice(4) : '';
+    if (href === '/en/sports/football' || directoryKey(href) === 'competitions') return ['competitions','clubs'];
+    if (directoryKey(href) === 'sports') return ['sports','competitions'];
+    const key = directoryKey(href);
     return key in groups ? [key] : [];
   };
   const closeMenus = () => {setOpen('');setMobile(false);};
@@ -47,19 +48,19 @@ export function Header({groups, site}: {groups: Catalog['groups']; site?: Storef
       <div className="wrap navItems">{links.map(({href,title},index) => {
         const id='nav-'+index;
         const columns=columnsFor(href);
-        const cascade=href==='/en/competitions' || href==='/en/sports/football';
-        if(!columns.length) return <Link key={id} href={href} onClick={closeMenus} aria-current={path===href ? 'page' : undefined}>{title}</Link>;
+        const cascade=directoryKey(href)==='competitions' || href==='/en/sports/football';
+        if(!columns.length) return <Link key={id} href={publicHref(href)} onClick={closeMenus} aria-current={path===href ? 'page' : undefined}>{title}</Link>;
         return <div className="navGroup" key={id} onMouseEnter={()=>{if(matchMedia('(hover: hover)').matches && !mobile)setOpen(id);}}>
           <button ref={element=>{triggers.current[id]=element;}} aria-expanded={open===id} aria-controls={id+'-panel'} aria-current={path===href ? 'page' : undefined} onClick={()=>setOpen(open===id ? '' : id)}>{title}<ChevronDown size={14} aria-hidden="true"/></button>
           {open===id && cascade ? <CompetitionMenu entries={groups.competitions} close={closeMenus} id={id+'-panel'} /> : open===id && <div id={id+'-panel'} className={'mega navMega'+(columns.length===1?' singleColumn':'')}>
-            <div className="megaIntro"><div><small>Explore</small><h2>{title}</h2></div><Link href={href} onClick={closeMenus}>View all <ArrowRight size={15} aria-hidden="true"/></Link></div>
-            <div className="megaColumns">{columns.map(key=><section key={key}><h3>{sections[key] || title}</h3><div className="megaLinks">{groups[key].slice(0,8).map(entry=><Link href={'/en/'+entry.path} key={entry.path} onClick={closeMenus}><GuideImage src={entry.image} path={entry.path}/><span>{entry.name}</span><ArrowUpRight size={13} aria-hidden="true"/></Link>)}</div><Link className="megaBrowse" href={'/en/'+key} onClick={closeMenus}>Browse all {(sections[key]||title).toLowerCase()} <ArrowRight size={14} aria-hidden="true"/></Link></section>)}</div>
+            <div className="megaIntro"><div><small>Explore</small><h2>{title}</h2></div><Link href={publicHref(href)} onClick={closeMenus}>View all <ArrowRight size={15} aria-hidden="true"/></Link></div>
+            <div className="megaColumns">{columns.map(key=><section key={key}><h3>{sections[key] || title}</h3><div className="megaLinks">{groups[key].slice(0,8).map(entry=><Link href={guideHref(entry)} key={entry.path} onClick={closeMenus}><GuideImage src={entry.image} path={entry.path}/><span>{entry.name}</span><ArrowUpRight size={13} aria-hidden="true"/></Link>)}</div><Link className="megaBrowse" href={publicHref('/en/'+key)} onClick={closeMenus}>Browse all {(sections[key]||title).toLowerCase()} <ArrowRight size={14} aria-hidden="true"/></Link></section>)}</div>
           </div>}
         </div>;
       })}</div>
     </nav>
       {copy(site,'help_label','Help') && <a className="utility" href={copy(site,'help_url',live+'/faq')}>{copy(site,'help_label','Help')}</a>}
-      {copy(site,'cta_label','Find tickets') && <Link className="navcta" href={copy(site,'cta_url','/en/events')}>{copy(site,'cta_label','Find tickets')} <ArrowUpRight size={15} aria-hidden="true" /></Link>}
+      {copy(site,'cta_label','Find tickets') && <Link className="navcta" href={publicHref(copy(site,'cta_url','/en/events'))}>{copy(site,'cta_label','Find tickets')} <ArrowUpRight size={15} aria-hidden="true" /></Link>}
       <button ref={toggle} className="hamb" aria-label={mobile ? 'Close navigation' : 'Open navigation'} aria-expanded={mobile} aria-controls="storefront-navigation" onClick={()=>{setMobile(!mobile);setOpen('');}}>{mobile ? <X size={22}/> : <Menu size={22}/>}</button>
     </div>
   </header>;
@@ -75,7 +76,7 @@ export function Footer({site}: {site?: StorefrontSite}) {
   return <footer><div className="foot wrap"><div><Link href="/en">{logo ? <img className="brand" alt={brand} src={logo} /> : <span>{brand}</span>}</Link><p>{copy(site,'tagline','Football, concerts and live events.')}</p></div>
     {Object.entries(defaults).map(([key,fallback]) => {
       const menu = site?.menus?.[key] || fallback;
-      return menu.visible ? <div key={key}><h3>{menu.heading}</h3>{menu.items.map((item,index) => <Link key={index} href={item.href}>{item.title}</Link>)}</div> : null;
+      return menu.visible ? <div key={key}><h3>{menu.heading}</h3>{menu.items.map((item,index) => <Link key={index} href={publicHref(item.href)}>{item.title}</Link>)}</div> : null;
     })}
   </div></footer>;
 }

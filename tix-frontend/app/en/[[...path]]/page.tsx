@@ -1,7 +1,9 @@
+import { EventDetail } from "../../event-detail";
 import { Fragment, type ReactNode } from "react";
+import { guideHref, publicHref, directoryKey } from "../../urls";
 import { GuideImage } from "../../catalog-image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -23,7 +25,7 @@ import {
 } from "../../data";
 import { Finder, Recent, Schedule, SearchResults } from "../../discovery";
 import { HomeHero, EventRail, Picks } from "../../home-promotions";
-import { getDiscoveryCatalog, getHomeCatalog } from "../../../lib/catalog";
+import { getDiscoveryCatalog, getHomeCatalog, getPublicRoute, getEventCatalog } from "../../../lib/catalog";
 import { CatalogProvider } from "../../catalog-provider";
 import { GuideTiles } from "../../guide-tiles";
 import type { Catalog } from "../../data";
@@ -36,7 +38,7 @@ function Head({ title, url, label = "View all" }: { title: string; url?: string;
     <div className="head">
       <h2>{title}</h2>
       {url && (
-        <Link href={url}>
+        <Link href={publicHref(url)}>
           {label} <ArrowRight size={15} />
         </Link>
       )}
@@ -47,7 +49,7 @@ function Tiles({ items }: { items: Entry[] }) {
   return (
     <div className="tiles">
       {items.map((e) => (
-        <Link href={"/en/" + e.path} key={e.path}>
+        <Link href={guideHref(e)} key={e.path}>
           <GuideImage src={e.image} path={e.path} />
           <div>
             <small>{e.detail}</small>
@@ -91,7 +93,7 @@ function Home({ catalog }: { catalog: Catalog }) {
     {key: 'venues', order: catalog.sections?.['venues']?.sort_order ?? 100, node: (show('venues') && <section><Head label={catalog.sections?.['venues']?.cta_label || 'View all'} title={heading('venues','Popular venues')} url={catalog.sections?.['venues']?.cta_href || '/en/venues'} /><Tiles items={guides('venues',groups.venues.slice(0,4))} /></section>)},
     {key: 'categories', order: catalog.sections?.['categories']?.sort_order ?? 110, node: (show('categories') && <section><Head label={catalog.sections?.['categories']?.cta_label || 'View all'} title={heading('categories','Browse by category')} url={catalog.sections?.categories?.cta_href || undefined} /><Tiles items={guides('categories',[...groups.sports,{name:'Concerts',path:'artists',detail:'Music'}])} /></section>)},
     {key: 'faq', order: catalog.sections?.['faq']?.sort_order ?? 120, node: (show('faq') && <section className="homeFaq"><h2>{heading('faq','Frequently asked questions')}</h2>{faq.map((card,index) => <details key={index}><summary>{card.title}</summary><p>{card.body}</p></details>)}</section>)},
-    {key: 'why', order: catalog.sections?.['why']?.sort_order ?? 130, node: (show('why') && <section className="whyPanel"><div><h2>{heading('why','Why TixTransfer?')}</h2><p>{catalog.sections?.why?.body ?? 'Plan a matchday or concert trip around your club, your artist or your destination.'}</p></div><div className="whyLinks">{why.map((card,index) => <Link key={index} href={card.body || '/en'}>{card.title}</Link>)}</div></section>)},
+    {key: 'why', order: catalog.sections?.['why']?.sort_order ?? 130, node: (show('why') && <section className="whyPanel"><div><h2>{heading('why','Why TixTransfer?')}</h2><p>{catalog.sections?.why?.body ?? 'Plan a matchday or concert trip around your club, your artist or your destination.'}</p></div><div className="whyLinks">{why.map((card,index) => <Link key={index} href={publicHref(card.body || '/en')}>{card.title}</Link>)}</div></section>)},
     {key: 'plan', order: catalog.sections?.['plan']?.sort_order ?? 140, node: (show('plan') && <section className="plan"><h2>{heading('plan','Plan your event')}</h2><div>{plan.map((card,index) => {const Icon=[Search,CalendarDays,Ticket][index % 3];return <article key={index}><Icon /><h3>{card.title}</h3><p>{card.body}</p></article>;})}</div></section>)}
   ];
   for (const [key,section] of Object.entries(catalog.sections || {})) {
@@ -104,27 +106,33 @@ function Home({ catalog }: { catalog: Catalog }) {
   </main></>;
 }
 export async function generateMetadata({ params }: Props) {
-  const { path = [] } = await params;
-  if (!path.length) return {};
-  const { entries } = await getDiscoveryCatalog(new URLSearchParams({path: path.join('/')}).toString());
-  return {
-    title:
-      entries.find((e) => e.path === path.join("/"))?.name ||
-      sections[path[0]] ||
-      "Event calendar",
-  };
+  const {path=[]}=await params;
+  if(!path.length)return {alternates:{canonical:'/en'}};
+  const route=await getPublicRoute(path.join('/'));
+  if(!route)return {};
+  const catalog=route.kind==='event' ? await getEventCatalog(route.target) : await getDiscoveryCatalog(new URLSearchParams({path:route.target}).toString());
+  return {title:route.kind==='event' ? catalog.events[0]?.title : catalog.entries.find(e=>e.path===route.target)?.name || sections[route.target] || 'Event calendar',alternates:{canonical:route.canonical}};
 }
 export default async function Page(props: Props) {
-  const { path = [] } = await props.params;
-  const search = await props.searchParams;
-  const catalog = await (path.length ? getDiscoveryCatalog(new URLSearchParams({path: path.join('/'), q: search.q || '', category: search.category || ''}).toString()) : getHomeCatalog());
-  return <CatalogProvider catalog={catalog}><PageContent {...props} catalog={catalog} /></CatalogProvider>;
+  const {path=[]}=await props.params;
+  const search=await props.searchParams;
+  if(!path.length){const catalog=await getHomeCatalog();return <CatalogProvider catalog={catalog}><Home catalog={catalog}/></CatalogProvider>;}
+  const route=await getPublicRoute(path.join('/'));
+  if(!route)notFound();
+  if(route.canonical!=='/en/'+path.join('/')){
+    const query=new URLSearchParams();
+    for(const [key,value] of Object.entries(search))if(typeof value==='string')query.set(key,value);
+    permanentRedirect(route.canonical+(query.size?'?'+query:''));
+  }
+  if(route.kind==='event')return <EventDetail id={route.target}/>;
+  const catalog=await getDiscoveryCatalog(new URLSearchParams({path:route.target,q:search.q||'',category:search.category||''}).toString());
+  return <CatalogProvider catalog={catalog}><PageContent {...props} params={Promise.resolve({path:route.target.split('/')})} catalog={catalog}/></CatalogProvider>;
 }
 async function PageContent({ params, searchParams, catalog }: Props & { catalog: Catalog }) {
   const { entries, events, groups } = catalog;
   const { path = [] } = await params;
   if (!path.length) return <Home catalog={catalog} />;
-  if (!catalog.available) return <main id="main-content" tabIndex={-1} className="wrap inner"><h1>Events temporarily unavailable</h1><p>Please try again shortly.</p><a href="/en/events">Try again</a></main>;
+  if (!catalog.available) return <main id="main-content" tabIndex={-1} className="wrap inner"><h1>Events temporarily unavailable</h1><p>Please try again shortly.</p><a href="/en/advance-search">Try again</a></main>;
   const [kind] = path,
     entity = entries.find((e) => e.path === path.join("/"));
   if (
@@ -140,7 +148,7 @@ async function PageContent({ params, searchParams, catalog }: Props & { catalog:
         <div className="wrap">
           <nav>
             <Link href="/en">Home</Link> /{" "}
-            <Link href={"/en/" + kind}>{sections[kind] || "Events"}</Link>
+            <Link href={publicHref("/en/" + kind)}>{sections[kind] || "Events"}</Link>
           </nav>
           <h1>{title}</h1>
           {entity && <p>{entity.detail}</p>}
@@ -154,7 +162,7 @@ async function PageContent({ params, searchParams, catalog }: Props & { catalog:
             <section>
               <Head
                 title={"More " + sections[kind].toLowerCase()}
-                url={"/en/" + kind}
+                url={publicHref("/en/" + kind)}
               />
               <Tiles
                 items={groups[kind]
