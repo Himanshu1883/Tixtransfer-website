@@ -1,0 +1,482 @@
+{
+  "slug": "venues",
+  "seo_title": "Venue Tickets — Stadiums & Arenas | 1BoxOffice",
+  "seo_description": "Browse stadium and arena tickets. Start from the ground you want to be inside, then find the match or event that takes you there.",
+  "breadcrumbs": [
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/categories/more",
+      "label": "More Tickets"
+    },
+    {
+      "href": "/venues",
+      "label": "Venues"
+    }
+  ],
+  "hero": {
+    "heading": "Browse Stadiums",
+    "subheading": "Venue tickets",
+    "background_image_url": "https://images.pexels.com/photos/16460735/pexels-photo-16460735.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "extra": {
+      "heading_tag": "h1",
+      "subheading_tag": "p",
+      "search_endpoint": "/api/search/",
+      "search_placeholder": "Search by stadium, city or team…"
+    }
+  },
+  "sections": [
+    {
+      "key": "content-intro",
+      "sort_order": 15,
+      "heading": "Stadium directory",
+      "subheading": "Premier League cathedral",
+      "body": "Every great sporting memory is tied to a place. The slope of the stands at Anfield, the bowl of noise at the Etihad, the wide sweep of a World Cup stadium on opening night — the ground shapes the day as much as the fixture does. Browsing by venue lets you start from the stadium you want to be inside, then find the match or event that takes you there.\n\n1BoxOffice lists tickets across hundreds of grounds in England, Europe and beyond. Demand is tied to the venue as much as the team — a sold-out ground with a small away allocation clears its resale listings fast, so knowing which stadium you are aiming for is the first step to a ticket that suits you.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "entity-grid",
+      "sort_order": 20,
+      "heading": "Search by stadium",
+      "subheading": "Sort by",
+      "body": "",
+      "extra": {
+        "layout": "entity_grid",
+        "source": "catalog",
+        "sort_label": "A to Z"
+      }
+    },
+    {
+      "key": "premier-league-grounds",
+      "sort_order": 30,
+      "heading": "Premier League and English Grounds",
+      "subheading": "England",
+      "body": "The English game fills more weekends than any other, and its grounds carry the steepest resale demand when a marquee visitor is in town. These stadium pages let you buy by ground:",
+      "background_image_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/manchester_united_old_trafford-0e4fac02.jpg",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "background_image": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/manchester_united_old_trafford-0e4fac02.jpg",
+        "bg_image": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/manchester_united_old_trafford-0e4fac02.jpg"
+      },
+      "items": [
+        {
+          "title": "Anfield tickets for Liverpool home fixtures on Merseyside",
+          "href": "/venues/anfield",
+          "sort_order": 10
+        },
+        {
+          "title": "Emirates Stadium tickets for Arsenal in north London",
+          "href": "/venues/emirates-stadium",
+          "sort_order": 20
+        },
+        {
+          "title": "Etihad Stadium tickets for Manchester City fixtures",
+          "href": "/venues/etihad-stadium",
+          "sort_order": 30
+        },
+        {
+          "title": "Elland Road tickets for Leeds United in West Yorkshire",
+          "href": "/venues/elland-road",
+          "sort_order": 40
+        },
+        {
+          "title": "City Ground tickets for Nottingham Forest on the banks of the Trent",
+          "href": "/venues/city-ground",
+          "sort_order": 50
+        },
+        {
+          "title": "Craven Cottage tickets for Fulham beside the Thames",
+          "href": "/venues/craven-cottage",
+          "sort_order": 60
+        },
+        {
+          "title": "Amex Stadium tickets for Brighton and Hove Albion",
+          "href": "/venues/amex-stadium",
+          "sort_order": 70
+        },
+        {
+          "title": "Cardiff City Stadium tickets for fixtures in the Welsh capital",
+          "href": "/venues/cardiff-city-stadium",
+          "sort_order": 80
+        }
+      ]
+    },
+    {
+      "key": "european-grounds",
+      "sort_order": 40,
+      "heading": "Top European Grounds",
+      "subheading": "Europe",
+      "body": "Continental football brings its own cathedrals, and many of them sell hard for the big domestic nights and European ties. These pages cover some of the most sought-after grounds across Germany, Italy and Spain:",
+      "background_image_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/pexels-photo-27110089-b392aa9d.jpg",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "background_image": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/pexels-photo-27110089-b392aa9d.jpg",
+        "bg_image": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/pexels-photo-27110089-b392aa9d.jpg"
+      },
+      "items": [
+        {
+          "title": "Allianz Arena tickets for Bayern Munich in Bavaria",
+          "href": "/venues/allianz-arena",
+          "sort_order": 10
+        },
+        {
+          "title": "Allianz Stadium tickets for Juventus in Turin",
+          "href": "/venues/allianz-stadium",
+          "sort_order": 20
+        },
+        {
+          "title": "Deutsche Bank Park tickets for Eintracht Frankfurt",
+          "href": "/venues/deutsche-bank-park",
+          "sort_order": 30
+        },
+        {
+          "title": "Stadio Diego Armando Maradona tickets for Napoli in southern Italy",
+          "href": "/venues/stadio-diego-armando-maradona",
+          "sort_order": 40
+        },
+        {
+          "title": "Estadio Mestalla tickets for Valencia on the Spanish coast",
+          "href": "/venues/estadio-mestalla",
+          "sort_order": 50
+        },
+        {
+          "title": "Estadio La Cartuja tickets for major fixtures and finals in Seville",
+          "href": "/venues/estadio-la-cartuja",
+          "sort_order": 60
+        }
+      ]
+    },
+    {
+      "key": "world-cup-stadiums",
+      "sort_order": 50,
+      "heading": "World Cup 2026 Stadiums",
+      "subheading": "",
+      "body": "The 2026 FIFA World Cup runs across the United States, Mexico and Canada, with group fixtures and knockouts spread over sixteen host cities. Demand clusters on the largest grounds and the cities fans already know — start from the stadium you plan to visit:",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "subheading_tag": "h3"
+      },
+      "items": [
+        {
+          "title": "Estadio Azteca tickets for opening matches in Mexico City",
+          "href": "/venues/estadio-azteca",
+          "sort_order": 10
+        },
+        {
+          "title": "AT&T Stadium tickets for knockout fixtures near Dallas",
+          "href": "/venues/at-t-stadium",
+          "sort_order": 20
+        },
+        {
+          "title": "Arrowhead Stadium tickets for matches in Kansas City",
+          "href": "/venues/arrowhead-stadium",
+          "sort_order": 30
+        },
+        {
+          "title": "Gillette Stadium tickets for fixtures near Boston",
+          "href": "/venues/gillette-stadium",
+          "sort_order": 40
+        },
+        {
+          "title": "BC Place tickets for matches in Vancouver",
+          "href": "/venues/bc-place",
+          "sort_order": 50
+        },
+        {
+          "title": "BMO Field tickets for fixtures in Toronto",
+          "href": "/venues/bmo-field",
+          "sort_order": 60
+        }
+      ]
+    },
+    {
+      "key": "arenas",
+      "sort_order": 60,
+      "heading": "Arenas and Multi-Purpose Venues",
+      "subheading": "",
+      "body": "Not every venue is a football ground. Indoor arenas host concerts, comedy, combat sport and family shows across the year, and a single building often stages very different events week to week. In the region, the Coca-Cola Arena tickets page in Dubai is a good example, running music, live comedy and sport under one roof. For the full spread of live entertainment, the music and show tickets calendar sits alongside the venue directory.",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "subheading_tag": "h3"
+      },
+      "items": []
+    },
+    {
+      "key": "seating-guide",
+      "sort_order": 70,
+      "heading": "How Seating Works Across Venues",
+      "subheading": "",
+      "body": "Check the venue seating map on the listing. Central seats give the clearest view, while the ends carry more atmosphere.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "venue-checklist",
+      "sort_order": 80,
+      "heading": "What to Check for Your Chosen Venue",
+      "subheading": "",
+      "body": "Confirm the kick-off time, delivery method, bag policy and transport links before you travel.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "how-to-buy",
+      "sort_order": 90,
+      "heading": "How to Buy Venue Tickets on 1BoxOffice",
+      "subheading": "How to buy",
+      "body": "",
+      "extra": {
+        "layout": "steps",
+        "source": "cms",
+        "footer": "1BoxOffice is a verified resale marketplace established in 2006, backed by a 150% money-back guarantee and vetted sellers, so your purchase is protected from search to entry whichever venue you choose."
+      },
+      "steps": [
+        [
+          "Find your venue",
+          "Search the stadium or arena on 1BoxOffice and open its page to see every event on there. Each listing shows the seating category, section and current price before you commit."
+        ],
+        [
+          "Create or log in to your account",
+          "Register at 1BoxOffice register if you are buying for the first time. Existing customers log in directly. An account is required to complete checkout and receive your tickets."
+        ],
+        [
+          "Pick your section",
+          "Filter by seating category and price, then check the section against the venue map. Home, away and neutral areas are listed separately at grounds that segregate support."
+        ],
+        [
+          "Review before checkout",
+          "Confirm the event, venue and date, check the delivery method and verify the start time against your travel plans. Kick-off times can move for broadcast."
+        ],
+        [
+          "Compare before you settle",
+          "Weigh a few listings in the same section against one another rather than taking the first result. A small step between categories can buy a much better view."
+        ],
+        [
+          "Add to your basket",
+          "Confirm the category and quantity, then add your chosen seats to the basket ready for checkout."
+        ],
+        [
+          "Complete payment",
+          "All major credit and debit cards are accepted. The 150% money-back guarantee applies automatically to every order if the ticket fails to grant entry."
+        ],
+        [
+          "Track your order",
+          "Follow delivery status and manage your booking through track order. Digital tickets arrive ahead of the event."
+        ]
+      ]
+    },
+    {
+      "key": "buying-tips",
+      "sort_order": 100,
+      "heading": "Tips for Buying by Venue",
+      "subheading": "Smart buying",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "heading_highlight": "Venue",
+        "bullets": [
+          "Learn the ground's layout first, since knowing which stand holds the home end helps you pick the atmosphere you want.",
+          "Weigh the ends against the sides, as seats behind the goals often carry the noise at a lower price than the halfway line.",
+          "Check transport before you buy, because a well-connected ground makes a late kick-off far easier to get home from.",
+          "Watch the listings across the cycle, as prices for a venue can move sharply once a marquee visitor is confirmed.",
+          "Read the delivery note in full, since some grounds rely on mobile transfer that only lands close to the event."
+        ]
+      }
+    },
+    {
+      "key": "international-fans",
+      "sort_order": 105,
+      "heading": "Venue Tickets for International Fans",
+      "subheading": "Travel",
+      "body": "Planning a trip around a stadium adds moving parts, and delivery is the one to sort first. Mobile and e-ticket listings suit international buyers best because they do not depend on a postal address, while physical tickets need a dispatch window that lines up with your arrival. If a specific ground is drawing you in, its venue page shows the events it stages so you can build the trip around the right date.",
+      "cta_label": "Browse sports tickets",
+      "cta_href": "/sports-tickets",
+      "extra": {
+        "source": "cms",
+        "heading_tag": "h2",
+        "layout": "sticky_sidebar",
+        "body_secondary": "Country makes a useful starting point too — to plan a longer visit, browsing tickets by country shows what is on around a chosen venue, so a single fixture can anchor a full trip.",
+        "image_badge": "Plan your trip",
+        "image_alt": "International fans planning a trip to a stadium"
+      }
+    },
+    {
+      "key": "reviews",
+      "sort_order": 108,
+      "heading": "What Fans Say About Us",
+      "subheading": "Verified Reviews",
+      "body": "",
+      "extra": {
+        "rating": "4.0",
+        "source": "Trustpilot",
+        "rating_label": "Rated 4.0 / 5",
+        "review_count": 330,
+        "content_source": "cms"
+      }
+    },
+    {
+      "key": "faqs",
+      "sort_order": 110,
+      "heading": "Frequently Asked Questions About Venue Tickets",
+      "subheading": "FAQ",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "footer": "Data sourced from venue and competition event information and 1BoxOffice marketplace listings."
+      }
+    },
+    {
+      "key": "why-us",
+      "sort_order": 120,
+      "heading": "Why Fans Choose 1boxoffice For Live Event Tickets",
+      "subheading": "Our Benefits",
+      "body": "",
+      "background_image_url": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "cta_label": "Join Now",
+      "cta_href": "/register",
+      "extra": {
+        "layout": "benefits_grid",
+        "source": "cms",
+        "bg_image": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400"
+      },
+      "items": [
+        {
+          "title": "20+ Years Online",
+          "body": "We have been online helping fans for more than 20+ years.",
+          "sort_order": 10
+        },
+        {
+          "title": "SSL Secure Checkout",
+          "body": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "sort_order": 20
+        },
+        {
+          "title": "Fast Secure Delivery",
+          "body": "All tickets are guaranteed to be delivered on time so you don't miss the events!",
+          "sort_order": 30
+        },
+        {
+          "title": "150% Ticket Guarantee",
+          "body": "Your tickets are guaranteed no matter what.",
+          "sort_order": 40
+        },
+        {
+          "title": "Trusted and Verified Tickets",
+          "body": "Providing your audience with a secure and reliable experience.",
+          "sort_order": 50
+        },
+        {
+          "title": "Top-rated Support and Transparency",
+          "body": "Ensuring clear communication and collaboration.",
+          "sort_order": 60
+        }
+      ]
+    },
+    {
+      "key": "browse-routes",
+      "sort_order": 130,
+      "heading": "Related Pages",
+      "subheading": "Explore more",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [
+        {
+          "title": "Sports tickets",
+          "body": "Browse the full sporting calendar.",
+          "href": "/sports-tickets",
+          "sort_order": 10,
+          "extra": {
+            "cta_label": "Explore"
+          }
+        },
+        {
+          "title": "Event tickets by city",
+          "body": "Plan a trip around a destination.",
+          "href": "/cities",
+          "sort_order": 20,
+          "extra": {
+            "cta_label": "Explore"
+          }
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "Are venue tickets on 1BoxOffice guaranteed?",
+      "Yes. Every order is covered by a 150% money-back guarantee, and sellers are verified before their listings go live."
+    ],
+    [
+      "Can I browse tickets by stadium or arena?",
+      "Yes. Each venue has its own page listing the events it stages, so you can start from the ground you want and find a match or show there."
+    ],
+    [
+      "Which venues host the World Cup 2026?",
+      "The tournament is staged across the United States, Mexico and Canada, at grounds including Estadio Azteca, AT&T Stadium, Arrowhead Stadium and BC Place. Each host venue has its own page."
+    ],
+    [
+      "How do I know which section to choose?",
+      "Check the venue's seating map on the listing. Central seats give the clearest view, while the ends carry more atmosphere, and segregated grounds separate home and away support."
+    ],
+    [
+      "Are home and away fans separated at every venue?",
+      "It depends on the sport and the ground. Most football stadiums segregate support, while many other venues run unsegregated crowds. Check the section note on the listing."
+    ],
+    [
+      "How are venue tickets delivered?",
+      "Delivery methods include mobile transfer, physical tickets, print-at-home barcodes and box office collection. The method is stated on each listing."
+    ],
+    [
+      "Can I buy tickets for a sold-out venue?",
+      "Yes. The resale marketplace lists tickets held by other buyers, so you can find seats for an event that has sold out through its own channels."
+    ],
+    [
+      "Do venue tickets include hospitality?",
+      "Only hospitality listings include catering and hosted areas. A standard category ticket admits you to the venue, so check the listing if a hosted package is what you are after."
+    ],
+    [
+      "Can international fans buy venue tickets?",
+      "Yes. Mobile and e-ticket listings suit international buyers best because delivery does not rely on a postal address, which matters when travelling to a ground abroad."
+    ],
+    [
+      "What should I check before travelling to a venue?",
+      "Confirm the kick-off time, delivery method, bag policy and transport links. Carry a valid photo ID and arrive early, since major fixtures draw big crowds and tight security."
+    ],
+    [
+      "Do arenas host more than football?",
+      "Yes. Indoor arenas stage concerts, comedy, combat sport and family shows, often in the same week. The venue page lists whatever is scheduled there."
+    ],
+    [
+      "When is the best time to buy venue tickets?",
+      "Prices can climb as a marquee fixture nears and the best sections sell through. Watching a venue's listings across the cycle helps you buy when a fair price and section line up."
+    ],
+    [
+      "Can I buy tickets for a group in the same section?",
+      "Buying multiple tickets from one listing gives the best chance of sitting together. Larger groups may need to split across two adjacent listings in the same section."
+    ],
+    [
+      "Are there venues in the Middle East?",
+      "Yes. Regional venues such as the Coca-Cola Arena in Dubai host music, comedy and sport across the year, and each carries its own listings page."
+    ],
+    [
+      "What happens if an event at a venue is postponed?",
+      "The 150% money-back guarantee protects your order, and a rescheduled event is handled according to the terms attached to the purchase. Keep your confirmation and watch for the new date."
+    ]
+  ],
+  "hero_heading": "Browse Stadiums"
+}

@@ -1,0 +1,1535 @@
+{
+  "slug": "premier-league-tickets",
+  "format": "storefront_sections_v1",
+  "seo_title": "Premier League Tickets 2026/27 Season | 1BoxOffice",
+  "seo_description": "Buy Premier League tickets for the 2026/27 season, all 20 clubs from matchweek one to 38 on 1BoxOffice. Verified sellers, 150% guarantee.",
+  "hero_heading": "Premier League Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "Premier League Tickets",
+      "body": "Buy Premier League tickets for the 2026/27 season and you are buying into the most watched football league in the world. Twenty clubs, 380 matches and a title race that opens on Friday 21 August 2026 when the champions raise the curtain at the Emirates. Every fixture from matchweek one to the final round on Sunday 30 May 2027 is listed here, with seats available even after club channels sell out.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buy Premier League tickets for the 2026/27 season and you are buying into the most watched football league in the world. Twenty clubs, 380 matches and a title race that opens on Friday 21 August 2026 when the champions raise the curtain at the Emirates. Every fixture from matchweek one to the final round on Sunday 30 May 2027 is listed here, with seats available even after club channels sell out.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/tournaments/premier-league.webp"
+    },
+    {
+      "key": "intro-marketplace",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order. This page covers everything a buyer needs before committing: current resale price ranges for all 20 clubs, how sales windows work, where to sit and how to complete a purchase in minutes. If you want to compare the league against other competitions first, the full football tickets hub lists every league and cup we stock.",
+          "level": null,
+          "links": [
+            {
+              "label": "football tickets",
+              "href": "https://www.1boxoffice.com/en/football-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order. This page covers everything a buyer needs before committing: current resale price ranges for all 20 clubs, how sales windows work, where to sit and how to complete a purchase in minutes. If you want to compare the league against other competitions first, the full football tickets hub lists every league and cup we stock."
+    },
+    {
+      "key": "ticket-prices-by-club",
+      "heading": "Premier League Ticket Prices by Club for 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Premier League ticket prices vary more by club than by anything else. A longside seat at a Big Six ground can cost three times the equivalent seat at a promoted club, because resale prices track scarcity rather than face value. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season, from the lowest-priced upper-tier seats to central longside positions. It is the fastest way to budget a trip, whether you are comparing two London grounds for the same weekend or pricing a first visit to a promoted club. Every club name links to that club's dedicated ticket page with live fixture listings, and each row also links the stadium's ticket page and its seating plan so you can check the ground before choosing a block.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Stadium",
+              "Seating Plan",
+              "Demand Level",
+              "Typical Resale Range"
+            ],
+            [
+              "Arsenal",
+              "Emirates Stadium",
+              "Emirates seating plan",
+              "Very high",
+              "£95 – £450+"
+            ],
+            [
+              "Aston Villa",
+              "Villa Park",
+              "Villa Park seating plan",
+              "High",
+              "£60 – £250+"
+            ],
+            [
+              "AFC Bournemouth",
+              "Vitality Stadium",
+              "Vitality Stadium seating plan",
+              "High",
+              "£60 – £240+"
+            ],
+            [
+              "Brentford",
+              "Gtech Community Stadium",
+              "Gtech seating plan",
+              "High",
+              "£55 – £220+"
+            ],
+            [
+              "Brighton & Hove Albion",
+              "Amex Stadium",
+              "Amex Stadium seating plan",
+              "Moderate",
+              "£50 – £200+"
+            ],
+            [
+              "Chelsea",
+              "Stamford Bridge",
+              "Stamford Bridge seating plan",
+              "Very high",
+              "£80 – £380+"
+            ],
+            [
+              "Coventry City",
+              "Coventry Building Society Arena",
+              "CBS Arena seating plan",
+              "Moderate",
+              "£45 – £190+"
+            ],
+            [
+              "Crystal Palace",
+              "Selhurst Park",
+              "Selhurst Park seating plan",
+              "Moderate",
+              "£50 – £200+"
+            ],
+            [
+              "Everton",
+              "Hill Dickinson Stadium",
+              "Hill Dickinson seating plan",
+              "High",
+              "£55 – £230+"
+            ],
+            [
+              "Fulham",
+              "Craven Cottage",
+              "Craven Cottage seating plan",
+              "High",
+              "£55 – £230+"
+            ],
+            [
+              "Hull City",
+              "MKM Stadium",
+              "MKM Stadium seating plan",
+              "Moderate",
+              "£40 – £170+"
+            ],
+            [
+              "Ipswich Town",
+              "Portman Road",
+              "Portman Road seating plan",
+              "Moderate",
+              "£45 – £180+"
+            ],
+            [
+              "Leeds United",
+              "Elland Road",
+              "Elland Road seating plan",
+              "High",
+              "£60 – £260+"
+            ],
+            [
+              "Liverpool",
+              "Anfield",
+              "Anfield seating plan",
+              "Very high",
+              "£90 – £420+"
+            ],
+            [
+              "Manchester City",
+              "Etihad Stadium",
+              "Etihad seating plan",
+              "Very high",
+              "£75 – £350+"
+            ],
+            [
+              "Manchester United",
+              "Old Trafford",
+              "Old Trafford seating plan",
+              "Very high",
+              "£85 – £400+"
+            ],
+            [
+              "Newcastle United",
+              "St James' Park",
+              "St James' Park seating plan",
+              "Very high",
+              "£70 – £300+"
+            ],
+            [
+              "Nottingham Forest",
+              "City Ground",
+              "City Ground seating plan",
+              "High",
+              "£55 – £220+"
+            ],
+            [
+              "Sunderland",
+              "Stadium of Light",
+              "Stadium of Light seating plan",
+              "High",
+              "£45 – £190+"
+            ],
+            [
+              "Tottenham Hotspur",
+              "Tottenham Hotspur Stadium",
+              "Spurs stadium seating plan",
+              "Very high",
+              "£75 – £350+"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Arsenal",
+              "href": "https://www.1boxoffice.com/en/arsenal-tickets"
+            },
+            {
+              "label": "Emirates Stadium",
+              "href": "https://www.1boxoffice.com/en/emirates-stadium-tickets"
+            },
+            {
+              "label": "Emirates seating plan",
+              "href": "https://www.1boxoffice.com/en/emirates-stadium/seating-plan"
+            },
+            {
+              "label": "Aston Villa",
+              "href": "https://www.1boxoffice.com/en/aston-villa-tickets"
+            },
+            {
+              "label": "Villa Park",
+              "href": "https://www.1boxoffice.com/en/villa-park-stadium-tickets"
+            },
+            {
+              "label": "Villa Park seating plan",
+              "href": "https://www.1boxoffice.com/en/villa-park-stadium/seating-plan"
+            },
+            {
+              "label": "AFC Bournemouth",
+              "href": "https://www.1boxoffice.com/en/afc-bournemouth-tickets"
+            },
+            {
+              "label": "Vitality Stadium",
+              "href": "https://www.1boxoffice.com/en/vitality-stadium-tickets"
+            },
+            {
+              "label": "Vitality Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/vitality-stadium/seating-plan"
+            },
+            {
+              "label": "Brentford",
+              "href": "https://www.1boxoffice.com/en/brentford-fc-tickets"
+            },
+            {
+              "label": "Gtech Community Stadium",
+              "href": "https://www.1boxoffice.com/en/gtech-community-stadium-tickets"
+            },
+            {
+              "label": "Gtech seating plan",
+              "href": "https://www.1boxoffice.com/en/gtech-community-stadium/seating-plan"
+            },
+            {
+              "label": "Brighton & Hove Albion",
+              "href": "https://www.1boxoffice.com/en/brighton-hove-albion-fc-tickets"
+            },
+            {
+              "label": "Amex Stadium",
+              "href": "https://www.1boxoffice.com/en/amex-community-stadium-tickets"
+            },
+            {
+              "label": "Amex Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/amex-community-stadium/seating-plan"
+            },
+            {
+              "label": "Chelsea",
+              "href": "https://www.1boxoffice.com/en/chelsea-tickets"
+            },
+            {
+              "label": "Stamford Bridge",
+              "href": "https://www.1boxoffice.com/en/stamford-bridge-stadium-tickets"
+            },
+            {
+              "label": "Stamford Bridge seating plan",
+              "href": "https://www.1boxoffice.com/en/stamford-bridge-stadium/seating-plan"
+            },
+            {
+              "label": "Coventry City",
+              "href": "https://www.1boxoffice.com/en/coventry-city-tickets"
+            },
+            {
+              "label": "Coventry Building Society Arena",
+              "href": "https://www.1boxoffice.com/en/coventry-building-society-arena-tickets"
+            },
+            {
+              "label": "CBS Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/coventry-building-society-arena/seating-plan"
+            },
+            {
+              "label": "Crystal Palace",
+              "href": "https://www.1boxoffice.com/en/crystal-palace-tickets"
+            },
+            {
+              "label": "Selhurst Park",
+              "href": "https://www.1boxoffice.com/en/selhurst-park-stadium-tickets"
+            },
+            {
+              "label": "Selhurst Park seating plan",
+              "href": "https://www.1boxoffice.com/en/selhurst-park-stadium/seating-plan"
+            },
+            {
+              "label": "Everton",
+              "href": "https://www.1boxoffice.com/en/everton-tickets"
+            },
+            {
+              "label": "Hill Dickinson Stadium",
+              "href": "https://www.1boxoffice.com/en/hill-dickinson-stadium-tickets"
+            },
+            {
+              "label": "Hill Dickinson seating plan",
+              "href": "https://www.1boxoffice.com/en/hill-dickinson-stadium/seating-plan"
+            },
+            {
+              "label": "Fulham",
+              "href": "https://www.1boxoffice.com/en/fulham-fc-tickets"
+            },
+            {
+              "label": "Craven Cottage",
+              "href": "https://www.1boxoffice.com/en/craven-cottage-stadium-tickets"
+            },
+            {
+              "label": "Craven Cottage seating plan",
+              "href": "https://www.1boxoffice.com/en/craven-cottage-stadium/seating-plan"
+            },
+            {
+              "label": "Hull City",
+              "href": "https://www.1boxoffice.com/en/hull-city-tickets"
+            },
+            {
+              "label": "MKM Stadium",
+              "href": "https://www.1boxoffice.com/en/mkm-stadium-tickets"
+            },
+            {
+              "label": "MKM Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/mkm-stadium/seating-plan"
+            },
+            {
+              "label": "Ipswich Town",
+              "href": "https://www.1boxoffice.com/en/ipswich-town-tickets"
+            },
+            {
+              "label": "Portman Road",
+              "href": "https://www.1boxoffice.com/en/portman-road-stadium-tickets"
+            },
+            {
+              "label": "Portman Road seating plan",
+              "href": "https://www.1boxoffice.com/en/portman-road-stadium/seating-plan"
+            },
+            {
+              "label": "Leeds United",
+              "href": "https://www.1boxoffice.com/en/leeds-united-tickets"
+            },
+            {
+              "label": "Elland Road",
+              "href": "https://www.1boxoffice.com/en/elland-road-tickets"
+            },
+            {
+              "label": "Elland Road seating plan",
+              "href": "https://www.1boxoffice.com/en/elland-road/seating-plan"
+            },
+            {
+              "label": "Liverpool",
+              "href": "https://www.1boxoffice.com/en/liverpool-tickets"
+            },
+            {
+              "label": "Anfield",
+              "href": "https://www.1boxoffice.com/en/anfield-stadium-tickets"
+            },
+            {
+              "label": "Anfield seating plan",
+              "href": "https://www.1boxoffice.com/en/anfield-stadium/seating-plan"
+            },
+            {
+              "label": "Manchester City",
+              "href": "https://www.1boxoffice.com/en/manchester-city-tickets"
+            },
+            {
+              "label": "Etihad Stadium",
+              "href": "https://www.1boxoffice.com/en/etihad-stadium-tickets"
+            },
+            {
+              "label": "Etihad seating plan",
+              "href": "https://www.1boxoffice.com/en/etihad-stadium/seating-plan"
+            },
+            {
+              "label": "Manchester United",
+              "href": "https://www.1boxoffice.com/en/manchester-united-tickets"
+            },
+            {
+              "label": "Old Trafford",
+              "href": "https://www.1boxoffice.com/en/old-trafford-stadium-tickets"
+            },
+            {
+              "label": "Old Trafford seating plan",
+              "href": "https://www.1boxoffice.com/en/old-trafford-stadium/seating-plan"
+            },
+            {
+              "label": "Newcastle United",
+              "href": "https://www.1boxoffice.com/en/newcastle-united-tickets"
+            },
+            {
+              "label": "St James' Park",
+              "href": "https://www.1boxoffice.com/en/st-james-park-stadium-tickets"
+            },
+            {
+              "label": "St James' Park seating plan",
+              "href": "https://www.1boxoffice.com/en/st-james-park-stadium/seating-plan"
+            },
+            {
+              "label": "Nottingham Forest",
+              "href": "https://www.1boxoffice.com/en/nottingham-forest-tickets"
+            },
+            {
+              "label": "City Ground",
+              "href": "https://www.1boxoffice.com/en/city-ground-stadium-tickets"
+            },
+            {
+              "label": "City Ground seating plan",
+              "href": "https://www.1boxoffice.com/en/city-ground-stadium/seating-plan"
+            },
+            {
+              "label": "Sunderland",
+              "href": "https://www.1boxoffice.com/en/sunderland-tickets"
+            },
+            {
+              "label": "Stadium of Light",
+              "href": "https://www.1boxoffice.com/en/stadium-of-light-tickets"
+            },
+            {
+              "label": "Stadium of Light seating plan",
+              "href": "https://www.1boxoffice.com/en/stadium-of-light/seating-plan"
+            },
+            {
+              "label": "Tottenham Hotspur",
+              "href": "https://www.1boxoffice.com/en/tottenham-hotspur-tickets"
+            },
+            {
+              "label": "Tottenham Hotspur Stadium",
+              "href": "https://www.1boxoffice.com/en/tottenham-hotspur-stadium-tickets"
+            },
+            {
+              "label": "Spurs stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/tottenham-hotspur-stadium/seating-plan"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Derbies, matches against title rivals and fixtures at smaller grounds with limited supply sit at the upper end of every range. Hospitality and premium seating carry separate pricing, covered further down this page.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Premier League ticket prices vary more by club than by anything else. A longside seat at a Big Six ground can cost three times the equivalent seat at a promoted club, because resale prices track scarcity rather than face value. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season, from the lowest-priced upper-tier seats to central longside positions. It is the fastest way to budget a trip, whether you are comparing two London grounds for the same weekend or pricing a first visit to a promoted club. Every club name links to that club's dedicated ticket page with live fixture listings, and each row also links the stadium's ticket page and its seating plan so you can check the ground before choosing a block.\n\nClub | Stadium | Seating Plan | Demand Level | Typical Resale Range\nArsenal | Emirates Stadium | Emirates seating plan | Very high | £95 – £450+\nAston Villa | Villa Park | Villa Park seating plan | High | £60 – £250+\nAFC Bournemouth | Vitality Stadium | Vitality Stadium seating plan | High | £60 – £240+\nBrentford | Gtech Community Stadium | Gtech seating plan | High | £55 – £220+\nBrighton & Hove Albion | Amex Stadium | Amex Stadium seating plan | Moderate | £50 – £200+\nChelsea | Stamford Bridge | Stamford Bridge seating plan | Very high | £80 – £380+\nCoventry City | Coventry Building Society Arena | CBS Arena seating plan | Moderate | £45 – £190+\nCrystal Palace | Selhurst Park | Selhurst Park seating plan | Moderate | £50 – £200+\nEverton | Hill Dickinson Stadium | Hill Dickinson seating plan | High | £55 – £230+\nFulham | Craven Cottage | Craven Cottage seating plan | High | £55 – £230+\nHull City | MKM Stadium | MKM Stadium seating plan | Moderate | £40 – £170+\nIpswich Town | Portman Road | Portman Road seating plan | Moderate | £45 – £180+\nLeeds United | Elland Road | Elland Road seating plan | High | £60 – £260+\nLiverpool | Anfield | Anfield seating plan | Very high | £90 – £420+\nManchester City | Etihad Stadium | Etihad seating plan | Very high | £75 – £350+\nManchester United | Old Trafford | Old Trafford seating plan | Very high | £85 – £400+\nNewcastle United | St James' Park | St James' Park seating plan | Very high | £70 – £300+\nNottingham Forest | City Ground | City Ground seating plan | High | £55 – £220+\nSunderland | Stadium of Light | Stadium of Light seating plan | High | £45 – £190+\nTottenham Hotspur | Tottenham Hotspur Stadium | Spurs stadium seating plan | Very high | £75 – £350+\n\nPrices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Derbies, matches against title rivals and fixtures at smaller grounds with limited supply sit at the upper end of every range. Hospitality and premium seating carry separate pricing, covered further down this page."
+    },
+    {
+      "key": "average-prices",
+      "heading": "How Much Are Premier League Tickets on Average?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A standard Premier League match ticket on the resale market typically costs between £60 and £150 for mid-table fixtures, while high-demand matches involving the highest-profile clubs regularly clear £200 for ordinary seats. The lowest resale entry points sit around £40 to £50 for fixtures between newly promoted or lower-demand clubs. Club-sold tickets at face value are lower, but for most matches those sell out to members long before general availability.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Five factors move the price of any given seat. Seat location matters most: central longside positions command the highest prices, while upper-tier corners and rows behind the goal cost least. Opposition quality comes next, since any visit from a title contender lifts every band. Fixture timing plays its part, with Boxing Day rounds and end-of-season deciders carrying a premium. Competition context matters too, because a match with title or relegation stakes prices differently in April than in September. Finally, hospitality tiers operate on a separate scale entirely.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A standard Premier League match ticket on the resale market typically costs between £60 and £150 for mid-table fixtures, while high-demand matches involving the highest-profile clubs regularly clear £200 for ordinary seats. The lowest resale entry points sit around £40 to £50 for fixtures between newly promoted or lower-demand clubs. Club-sold tickets at face value are lower, but for most matches those sell out to members long before general availability.\n\nFive factors move the price of any given seat. Seat location matters most: central longside positions command the highest prices, while upper-tier corners and rows behind the goal cost least. Opposition quality comes next, since any visit from a title contender lifts every band. Fixture timing plays its part, with Boxing Day rounds and end-of-season deciders carrying a premium. Competition context matters too, because a match with title or relegation stakes prices differently in April than in September. Finally, hospitality tiers operate on a separate scale entirely."
+    },
+    {
+      "key": "no-membership",
+      "heading": "Can You Buy Premier League Tickets Without a Membership?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes. Membership requirements only apply to club sales channels, not to the resale market. Most Premier League clubs sell home match tickets through members-only windows or ballots, and at the largest clubs those windows clear the entire allocation before any general sale opens. That leaves non-members, overseas fans and anyone deciding late with no route through the club's own site at all.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A resale marketplace removes that barrier. Listings on 1BoxOffice come from verified sellers, which means season ticket holders and members releasing seats they cannot use. No membership, ballot entry or purchase history is required to buy. This matters most for matches between the leading clubs, where club channels rarely reach open sale in the first place, and for buyers planning a trip around a specific fixture rather than following one club week to week.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Yes. Membership requirements only apply to club sales channels, not to the resale market. Most Premier League clubs sell home match tickets through members-only windows or ballots, and at the largest clubs those windows clear the entire allocation before any general sale opens. That leaves non-members, overseas fans and anyone deciding late with no route through the club's own site at all.\n\nA resale marketplace removes that barrier. Listings on 1BoxOffice come from verified sellers, which means season ticket holders and members releasing seats they cannot use. No membership, ballot entry or purchase history is required to buy. This matters most for matches between the leading clubs, where club channels rarely reach open sale in the first place, and for buyers planning a trip around a specific fixture rather than following one club week to week."
+    },
+    {
+      "key": "when-on-sale",
+      "heading": "When Do Premier League Tickets Go On Sale?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Clubs release home tickets in phases, usually starting four to eight weeks before each match. Season ticket holders and premium members get first access, followed by ordinary members, with any general sale coming last. For most fixtures at the larger grounds, the general sale phase never arrives because members absorb the full allocation. Away allocations are handled separately, distributed by the visiting club to its own supporters, usually through loyalty-point schemes.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Resale listings work differently. Seats for marquee fixtures often appear months in advance, as soon as the fixture list is published, and inventory keeps moving right up to kick-off as sellers release seats they can no longer use. The 2026/27 fixture list came out on 19 June 2026, so listings for the whole season are already live. Buyers who want specific blocks or seats together should move early; buyers hunting value often do better closer to matchday, when sellers with unsold seats reduce prices.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The calendar also has a rhythm worth learning. August and September fixtures price gently because the table has no stakes yet, which makes the opening months the strongest value window of the season. Prices climb through the festive rounds, when demand from holiday visitors meets a packed schedule, then peak in April and May once every fixture carries title, European or relegation consequences. A buyer flexible on dates can save a meaningful amount simply by choosing the same ground in September rather than March.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Clubs release home tickets in phases, usually starting four to eight weeks before each match. Season ticket holders and premium members get first access, followed by ordinary members, with any general sale coming last. For most fixtures at the larger grounds, the general sale phase never arrives because members absorb the full allocation. Away allocations are handled separately, distributed by the visiting club to its own supporters, usually through loyalty-point schemes.\n\nResale listings work differently. Seats for marquee fixtures often appear months in advance, as soon as the fixture list is published, and inventory keeps moving right up to kick-off as sellers release seats they can no longer use. The 2026/27 fixture list came out on 19 June 2026, so listings for the whole season are already live. Buyers who want specific blocks or seats together should move early; buyers hunting value often do better closer to matchday, when sellers with unsold seats reduce prices.\n\nThe calendar also has a rhythm worth learning. August and September fixtures price gently because the table has no stakes yet, which makes the opening months the strongest value window of the season. Prices climb through the festive rounds, when demand from holiday visitors meets a packed schedule, then peak in April and May once every fixture carries title, European or relegation consequences. A buyer flexible on dates can save a meaningful amount simply by choosing the same ground in September rather than March."
+    },
+    {
+      "key": "sold-out-guide",
+      "heading": "How to Get Tickets for Sold Out Premier League Matches",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most Premier League fixtures are declared sold out through club channels weeks before kick-off, yet thousands of seats still change hands for every match. The supply comes from season ticket holders, whose seats cover the majority of every ground. When work, travel or family plans rule out a matchday, those supporters list their seats for resale, and that inventory is what fills a marketplace after the club's own allocation is gone.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing that supply is the skill. Listings for a sold out fixture tend to arrive in two waves: an early wave when the fixture date is confirmed for broadcast, since a moved kick-off forces some ticket holders out, then a late wave in the final week as remaining plans fall through. Buyers with flexible seating preferences can hold out for the late wave, while anyone needing a specific block or several seats together should take the early wave. Either way, a sold out sign on a club site is the start of the search, not the end of it.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Most Premier League fixtures are declared sold out through club channels weeks before kick-off, yet thousands of seats still change hands for every match. The supply comes from season ticket holders, whose seats cover the majority of every ground. When work, travel or family plans rule out a matchday, those supporters list their seats for resale, and that inventory is what fills a marketplace after the club's own allocation is gone.\n\nTiming that supply is the skill. Listings for a sold out fixture tend to arrive in two waves: an early wave when the fixture date is confirmed for broadcast, since a moved kick-off forces some ticket holders out, then a late wave in the final week as remaining plans fall through. Buyers with flexible seating preferences can hold out for the late wave, while anyone needing a specific block or several seats together should take the early wave. Either way, a sold out sign on a club site is the start of the search, not the end of it."
+    },
+    {
+      "key": "standout-matches",
+      "heading": "EPL Tickets for the Standout Matches of 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Searches for EPL tickets spike around a predictable set of fixtures each season, and 2026/27 offers a strong opening hand. The champions begin their title defence at home to newly promoted Coventry City on Friday 21 August, the first top-flight meeting between the sides in decades. The opening weekend also brings two London derbies, with Brentford hosting Tottenham and Fulham welcoming Chelsea to Craven Cottage.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Beyond matchweek one, the fixtures that clear resale inventory fastest follow a familiar pattern. The North West derby between Liverpool and Manchester United, the Manchester derby, the North London derby and Merseyside's meeting between Everton and Liverpool sell out club channels within minutes of release. Newcastle against Sunderland returns to the calendar as a top-flight Wear-Tyne derby, one of the fiercest rivalries in English football. Promoted clubs add their own pressure points, since Hull City hosting Manchester United on the opening Saturday is exactly the kind of fixture where a 25,000-capacity ground meets national demand.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "EPL ticket prices for these matches sit at the top of every club's range, and hospitality often becomes the only remaining route in the final week. If a specific derby is the reason for your trip, buy as soon as listings appear rather than waiting for prices to soften. For rivalry fixtures they rarely do.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "One scheduling note for anyone planning around English Premier League broadcast slots: the marquee fixtures almost always move from the standard Saturday 3pm slot into televised windows on Friday night, Saturday evening or Sunday afternoon. Confirmed kick-off times are announced in batches several weeks ahead, so treat any Saturday 3pm listing for a derby as provisional until the broadcast picks are published.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Searches for EPL tickets spike around a predictable set of fixtures each season, and 2026/27 offers a strong opening hand. The champions begin their title defence at home to newly promoted Coventry City on Friday 21 August, the first top-flight meeting between the sides in decades. The opening weekend also brings two London derbies, with Brentford hosting Tottenham and Fulham welcoming Chelsea to Craven Cottage.\n\nBeyond matchweek one, the fixtures that clear resale inventory fastest follow a familiar pattern. The North West derby between Liverpool and Manchester United, the Manchester derby, the North London derby and Merseyside's meeting between Everton and Liverpool sell out club channels within minutes of release. Newcastle against Sunderland returns to the calendar as a top-flight Wear-Tyne derby, one of the fiercest rivalries in English football. Promoted clubs add their own pressure points, since Hull City hosting Manchester United on the opening Saturday is exactly the kind of fixture where a 25,000-capacity ground meets national demand.\n\nEPL ticket prices for these matches sit at the top of every club's range, and hospitality often becomes the only remaining route in the final week. If a specific derby is the reason for your trip, buy as soon as listings appear rather than waiting for prices to soften. For rivalry fixtures they rarely do.\n\nOne scheduling note for anyone planning around English Premier League broadcast slots: the marquee fixtures almost always move from the standard Saturday 3pm slot into televised windows on Friday night, Saturday evening or Sunday afternoon. Confirmed kick-off times are announced in batches several weeks ahead, so treat any Saturday 3pm listing for a derby as provisional until the broadcast picks are published."
+    },
+    {
+      "key": "hospitality",
+      "heading": "Premier League Hospitality and VIP Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hospitality tickets bundle a premium seat with lounge access, dining and matchday extras, and they occupy a separate market from standard seating. Entry-level hospitality at most clubs starts around £250 to £400 per person for lounge access with a padded seat, while mid-tier packages with fine dining run £400 to £800. Top-end experiences at the leading clubs, including pitch-view restaurants and directors-box-adjacent seating, can exceed £1,500 for marquee fixtures.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "VIP packages make sense in three situations. They are often the last inventory standing for derbies and title deciders, so a buyer priced out of standard resale can still attend. They suit corporate entertaining, where the lounge and dining matter as much as the football. And they remove matchday friction for international visitors, since packages typically include dedicated entrances, in-seat service and clear arrival instructions. Availability and inclusions vary by club and fixture, so read each listing's notes before ordering.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Hospitality tickets bundle a premium seat with lounge access, dining and matchday extras, and they occupy a separate market from standard seating. Entry-level hospitality at most clubs starts around £250 to £400 per person for lounge access with a padded seat, while mid-tier packages with fine dining run £400 to £800. Top-end experiences at the leading clubs, including pitch-view restaurants and directors-box-adjacent seating, can exceed £1,500 for marquee fixtures.\n\nVIP packages make sense in three situations. They are often the last inventory standing for derbies and title deciders, so a buyer priced out of standard resale can still attend. They suit corporate entertaining, where the lounge and dining matter as much as the football. And they remove matchday friction for international visitors, since packages typically include dedicated entrances, in-seat service and clear arrival instructions. Availability and inclusions vary by club and fixture, so read each listing's notes before ordering."
+    },
+    {
+      "key": "seat-guide",
+      "heading": "Choosing Your Seats at a Premier League Ground",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Premier League stadiums differ in size and shape, but the seating logic is consistent across the league. The table below is a reliable guide to what each area suits, whichever ground you are visiting.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Area",
+              "What It Suits",
+              "Pricing Bracket",
+              "General Guidance"
+            ],
+            [
+              "Longside lower",
+              "First-time visitors wanting the classic view",
+              "High",
+              "Central blocks between the penalty areas offer the most balanced view of play"
+            ],
+            [
+              "Longside upper",
+              "Tactical watchers and value seekers",
+              "Medium",
+              "Elevation shows the full shape of the game at a lower price than the tier below"
+            ],
+            [
+              "Behind the goal",
+              "Atmosphere seekers",
+              "Lower to medium",
+              "Home ends behind the goal generate the loudest support at most grounds"
+            ],
+            [
+              "Corner blocks",
+              "Budget-conscious buyers",
+              "Lowest",
+              "Angled views but the most affordable entry point for high-demand fixtures"
+            ],
+            [
+              "Premium and hospitality",
+              "Special occasions and corporate groups",
+              "Highest",
+              "Halfway-line positions with lounge access, sold as packages"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Neutral buyers are safest in longside blocks, where mixed audiences are common and dress codes are relaxed. Supporters of the visiting club have their own rules to follow, covered in the next section.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Premier League stadiums differ in size and shape, but the seating logic is consistent across the league. The table below is a reliable guide to what each area suits, whichever ground you are visiting.\n\nArea | What It Suits | Pricing Bracket | General Guidance\nLongside lower | First-time visitors wanting the classic view | High | Central blocks between the penalty areas offer the most balanced view of play\nLongside upper | Tactical watchers and value seekers | Medium | Elevation shows the full shape of the game at a lower price than the tier below\nBehind the goal | Atmosphere seekers | Lower to medium | Home ends behind the goal generate the loudest support at most grounds\nCorner blocks | Budget-conscious buyers | Lowest | Angled views but the most affordable entry point for high-demand fixtures\nPremium and hospitality | Special occasions and corporate groups | Highest | Halfway-line positions with lounge access, sold as packages\n\nNeutral buyers are safest in longside blocks, where mixed audiences are common and dress codes are relaxed. Supporters of the visiting club have their own rules to follow, covered in the next section."
+    },
+    {
+      "key": "away-tickets",
+      "heading": "Premier League Away Tickets and Allocations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Away supporters sit in a dedicated section at every Premier League ground, usually a corner or a block behind one goal. League rules entitle visiting clubs to an allocation of up to 3,000 seats, which the away club then distributes to its own supporters, almost always through loyalty-point schemes that reward fans with long attendance records. Away ticket prices have been capped at £30 in recent seasons under an agreement between the clubs.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "That distribution model explains why away end seats rarely appear on the resale market: they are named, tracked by the issuing club and tied to supporter records. Fans following the away side who cannot access the allocation should be cautious, because wearing away colours or celebrating visibly in home areas breaches ground regulations at every Premier League stadium and stewards will eject supporters who do. The practical alternative is to attend the reverse fixture at your own club's ground, where your side plays at home and the full stadium is open to you.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Away supporters sit in a dedicated section at every Premier League ground, usually a corner or a block behind one goal. League rules entitle visiting clubs to an allocation of up to 3,000 seats, which the away club then distributes to its own supporters, almost always through loyalty-point schemes that reward fans with long attendance records. Away ticket prices have been capped at £30 in recent seasons under an agreement between the clubs.\n\nThat distribution model explains why away end seats rarely appear on the resale market: they are named, tracked by the issuing club and tied to supporter records. Fans following the away side who cannot access the allocation should be cautious, because wearing away colours or celebrating visibly in home areas breaches ground regulations at every Premier League stadium and stewards will eject supporters who do. The practical alternative is to attend the reverse fixture at your own club's ground, where your side plays at home and the full stadium is open to you."
+    },
+    {
+      "key": "delivery-entry",
+      "heading": "Ticket Delivery and Entry at Premier League Stadiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Premier League match tickets are now digital at nearly every club, and the delivery method attached to each listing tells you exactly what to expect. Check the listing notes before ordering, then follow the seller's transfer instructions once the order is confirmed.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Delivery Type",
+              "What to Check"
+            ],
+            [
+              "Mobile transfer",
+              "The ticket arrives through the club's app or a transfer link; keep your phone charged and screenshots are not accepted at the turnstile"
+            ],
+            [
+              "Pass wallet delivery",
+              "Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal at the ground"
+            ],
+            [
+              "Season card entry",
+              "Some sellers provide entry via a physical card collected or couriered; confirm the handover method in the listing notes"
+            ],
+            [
+              "E-ticket PDF",
+              "A minority of fixtures use printable PDFs; print at home or save an offline copy on your phone"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Whatever the format, carry photo ID, arrive at least 45 minutes before kick-off for high-demand fixtures and check the club's bag policy before travelling. Most grounds restrict bags larger than A4 and some operate no-bag policies for the highest-demand matches.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Premier League match tickets are now digital at nearly every club, and the delivery method attached to each listing tells you exactly what to expect. Check the listing notes before ordering, then follow the seller's transfer instructions once the order is confirmed.\n\nDelivery Type | What to Check\nMobile transfer | The ticket arrives through the club's app or a transfer link; keep your phone charged and screenshots are not accepted at the turnstile\nPass wallet delivery | Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal at the ground\nSeason card entry | Some sellers provide entry via a physical card collected or couriered; confirm the handover method in the listing notes\nE-ticket PDF | A minority of fixtures use printable PDFs; print at home or save an offline copy on your phone\n\nWhatever the format, carry photo ID, arrive at least 45 minutes before kick-off for high-demand fixtures and check the club's bag policy before travelling. Most grounds restrict bags larger than A4 and some operate no-bag policies for the highest-demand matches."
+    },
+    {
+      "key": "how-to-buy",
+      "heading": "How to Buy Premier League Tickets on 1BoxOffice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The purchase process takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Find your fixture Browse the Premier League listings or go straight to a club page from the price table above, then select the match you want to attend.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Create an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.",
+          "level": null,
+          "links": [
+            {
+              "label": "1BoxOffice register",
+              "href": "https://www.1boxoffice.com/en/register"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Select your seat Compare sections, blocks and prices on the listing page, using the seating guidance above to match the area to your budget and viewing preference.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes before proceeding to payment.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 5",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 6",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Track your order Follow delivery progress through the track order page, and contact support if your matchday plans change.",
+          "level": null,
+          "links": [
+            {
+              "label": "track order",
+              "href": "https://www.1boxoffice.com/en/track-order"
+            }
+          ]
+        }
+      ],
+      "body": "The purchase process takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.\n\nStep 1\n\nFind your fixture Browse the Premier League listings or go straight to a club page from the price table above, then select the match you want to attend.\n\nStep 2\n\nCreate an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.\n\nStep 3\n\nSelect your seat Compare sections, blocks and prices on the listing page, using the seating guidance above to match the area to your budget and viewing preference.\n\nStep 4\n\nReview your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes before proceeding to payment.\n\nStep 5\n\nComplete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.\n\nStep 6\n\nTrack your order Follow delivery progress through the track order page, and contact support if your matchday plans change."
+    },
+    {
+      "key": "value-tips",
+      "heading": "Tips for Better-Value Premier League Tickets",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Target midweek rounds. The 2026/27 calendar includes five midweek matchweeks, and Tuesday or Wednesday fixtures consistently price below the same pairing on a Saturday afternoon.",
+            "Pick the fixture, not the club. Watching a Big Six side away at a mid-table ground usually costs far less than the same team at home, and the atmosphere often runs hotter.",
+            "Watch the final 72 hours. Sellers holding unsold seats reduce prices as kick-off approaches, which makes last minute buying a genuine value play for all but the derby fixtures.",
+            "Sit one tier higher. Upper-tier central seats regularly cost 30 to 40% less than the lower-tier block directly beneath them, with a view many regulars actually prefer.",
+            "Consider the promoted clubs. Coventry City, Ipswich Town and Hull City offer the lowest entry points in the league this season, including when the leading clubs come to visit."
+          ],
+          "links": []
+        }
+      ],
+      "body": "- Target midweek rounds. The 2026/27 calendar includes five midweek matchweeks, and Tuesday or Wednesday fixtures consistently price below the same pairing on a Saturday afternoon.\n- Pick the fixture, not the club. Watching a Big Six side away at a mid-table ground usually costs far less than the same team at home, and the atmosphere often runs hotter.\n- Watch the final 72 hours. Sellers holding unsold seats reduce prices as kick-off approaches, which makes last minute buying a genuine value play for all but the derby fixtures.\n- Sit one tier higher. Upper-tier central seats regularly cost 30 to 40% less than the lower-tier block directly beneath them, with a view many regulars actually prefer.\n- Consider the promoted clubs. Coventry City, Ipswich Town and Hull City offer the lowest entry points in the league this season, including when the leading clubs come to visit."
+    },
+    {
+      "key": "international-buyers",
+      "heading": "Premier League Tickets for International Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "International buyers make up a large share of demand for Premier League football tickets, and digital delivery has removed the old friction of shipping physical tickets abroad. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Dubai, Riyadh or Kuwait City receives tickets the same way as a buyer in Manchester. Complete the transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two planning points matter more for visitors than for locals. First, request seats together at the point of purchase, since listings state whether seats are contiguous and splitting a family across blocks is difficult to fix later. Second, allow for fixture-date movement. Broadcast selections shift Premier League kick-off times and dates at several weeks' notice, so book refundable accommodation and avoid same-day flights either side of the match.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "International buyers make up a large share of demand for Premier League football tickets, and digital delivery has removed the old friction of shipping physical tickets abroad. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Dubai, Riyadh or Kuwait City receives tickets the same way as a buyer in Manchester. Complete the transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout.\n\nTwo planning points matter more for visitors than for locals. First, request seats together at the point of purchase, since listings state whether seats are contiguous and splitting a family across blocks is difficult to fix later. Second, allow for fixture-date movement. Broadcast selections shift Premier League kick-off times and dates at several weeks' notice, so book refundable accommodation and avoid same-day flights either side of the match."
+    },
+    {
+      "key": "season-overview",
+      "heading": "The 2026/27 Premier League Season",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2026/27 campaign is the 35th Premier League season and runs later than usual, opening on Friday 21 August 2026 to allow player recovery after the summer's World Cup and closing on Sunday 30 May 2027 with all ten final-round matches kicking off simultaneously. The calendar is built from 33 weekend rounds and five midweek rounds across 38 matchweeks, and over the Christmas and New Year period no two rounds are scheduled within 60 hours of each other, which spreads the festive fixtures buyers prize most.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Key Detail",
+              "2026/27 Season"
+            ],
+            [
+              "Opening fixture",
+              "Arsenal v Coventry City, Friday 21 August 2026"
+            ],
+            [
+              "Opening matchweek",
+              "21 to 23 August 2026"
+            ],
+            [
+              "Format",
+              "20 clubs, 38 matchweeks, 380 matches"
+            ],
+            [
+              "Match rounds",
+              "33 weekend rounds and 5 midweek rounds"
+            ],
+            [
+              "Final matchweek",
+              "Sunday 30 May 2027, all matches simultaneous"
+            ],
+            [
+              "Promoted clubs",
+              "Coventry City, Ipswich Town and Hull City"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Coventry City return to the top flight as Championship winners, joined by Ipswich Town and Hull City, the latter through the play-off final at Wembley. They replace West Ham United, Burnley and Wolverhampton Wanderers, whose relegations reshaped the fixture list and removed three London and Midlands away days from the calendar. For ticket buyers the practical effect is three grounds new to the season's rotation, each with capacity between roughly 25,000 and 33,000, which concentrates demand whenever a big club visits.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The 2026/27 campaign is the 35th Premier League season and runs later than usual, opening on Friday 21 August 2026 to allow player recovery after the summer's World Cup and closing on Sunday 30 May 2027 with all ten final-round matches kicking off simultaneously. The calendar is built from 33 weekend rounds and five midweek rounds across 38 matchweeks, and over the Christmas and New Year period no two rounds are scheduled within 60 hours of each other, which spreads the festive fixtures buyers prize most.\n\nKey Detail | 2026/27 Season\nOpening fixture | Arsenal v Coventry City, Friday 21 August 2026\nOpening matchweek | 21 to 23 August 2026\nFormat | 20 clubs, 38 matchweeks, 380 matches\nMatch rounds | 33 weekend rounds and 5 midweek rounds\nFinal matchweek | Sunday 30 May 2027, all matches simultaneous\nPromoted clubs | Coventry City, Ipswich Town and Hull City\n\nCoventry City return to the top flight as Championship winners, joined by Ipswich Town and Hull City, the latter through the play-off final at Wembley. They replace West Ham United, Burnley and Wolverhampton Wanderers, whose relegations reshaped the fixture list and removed three London and Midlands away days from the calendar. For ticket buyers the practical effect is three grounds new to the season's rotation, each with capacity between roughly 25,000 and 33,000, which concentrates demand whenever a big club visits."
+    },
+    {
+      "key": "previous-season",
+      "heading": "How the 2025/26 Season Shaped Demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Arsenal won the 2025/26 title with 85 points, their fourth Premier League crown and first since 2004, sealing it before lifting the trophy on the final day. Manchester City finished second on 78 points, with Manchester United, Aston Villa and Liverpool completing an all-English quintet in the Champions League places after the league earned a fifth spot through UEFA's performance rankings. Erling Haaland took a third Golden Boot with 27 goals.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Those outcomes feed directly into 2026/27 pricing. A champion defending a first title in a generation lifts demand for every home fixture at the Emirates, while five clubs balancing European group nights with domestic weekends create midweek congestion and fixture movement that buyers should plan around. Bournemouth and Sunderland reaching the Europa League, plus Brighton in the Conference League, adds continental pull at three more grounds.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Arsenal won the 2025/26 title with 85 points, their fourth Premier League crown and first since 2004, sealing it before lifting the trophy on the final day. Manchester City finished second on 78 points, with Manchester United, Aston Villa and Liverpool completing an all-English quintet in the Champions League places after the league earned a fifth spot through UEFA's performance rankings. Erling Haaland took a third Golden Boot with 27 goals.\n\nThose outcomes feed directly into 2026/27 pricing. A champion defending a first title in a generation lifts demand for every home fixture at the Emirates, while five clubs balancing European group nights with domestic weekends create midweek congestion and fixture movement that buyers should plan around. Bournemouth and Sunderland reaching the Europa League, plus Brighton in the Conference League, adds continental pull at three more grounds."
+    },
+    {
+      "key": "winners-table",
+      "heading": "Premier League Winners by Club",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Seven clubs have won the Premier League since its formation in 1992, when the top division broke away from the Football League structure that had run English football since 1888. The title count after 34 completed seasons stands as follows.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Premier League Titles",
+              "Most Recent"
+            ],
+            [
+              "Manchester United",
+              "13",
+              "2012/13"
+            ],
+            [
+              "Manchester City",
+              "8",
+              "2023/24"
+            ],
+            [
+              "Chelsea",
+              "5",
+              "2016/17"
+            ],
+            [
+              "Arsenal",
+              "4",
+              "2025/26"
+            ],
+            [
+              "Liverpool",
+              "2",
+              "2024/25"
+            ],
+            [
+              "Blackburn Rovers",
+              "1",
+              "1994/95"
+            ],
+            [
+              "Leicester City",
+              "1",
+              "2015/16"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The league was widely known as the Premiership in its early years, a name still used in searches today. Whatever you call it, the concentration of titles among a handful of clubs explains the pricing pattern in the table at the top of this page: the clubs that win are the clubs whose tickets cost most.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Seven clubs have won the Premier League since its formation in 1992, when the top division broke away from the Football League structure that had run English football since 1888. The title count after 34 completed seasons stands as follows.\n\nClub | Premier League Titles | Most Recent\nManchester United | 13 | 2012/13\nManchester City | 8 | 2023/24\nChelsea | 5 | 2016/17\nArsenal | 4 | 2025/26\nLiverpool | 2 | 2024/25\nBlackburn Rovers | 1 | 1994/95\nLeicester City | 1 | 2015/16\n\nThe league was widely known as the Premiership in its early years, a name still used in searches today. Whatever you call it, the concentration of titles among a handful of clubs explains the pricing pattern in the table at the top of this page: the clubs that win are the clubs whose tickets cost most."
+    },
+    {
+      "key": "faqs",
+      "heading": "Frequently Asked Questions About Premier League Tickets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1. Where can I buy English Premier League tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "English Premier League tickets are sold through club channels, which usually require membership, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "2. Is it safe to buy Premier League tickets from a resale marketplace?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "3. How much are Premier League tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Standard resale seats typically cost £40 to £150 for regular fixtures, rising past £200 for matches at the highest-profile clubs, with exact ranges by club shown in the pricing table on this page."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "4. How much are EPL tickets for derby matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Derby fixtures sit at the top of each club's range, so expect £150 to £500 for standard seats at matches like the Manchester derby or the North London derby, with hospitality often the only availability in the final days."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "5. What is the average price of a Premier League ticket?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Across a full season of resale activity the average standard seat lands between £80 and £120, pulled upwards by Big Six fixtures and downwards by midweek matches at lower-demand grounds."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "6. Can I buy Premier League tickets without a membership?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale purchases require no club membership, ballot entry or purchase history, which makes the resale market the standard route for non-members and international visitors."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "7. When do Premier League tickets go on sale?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Clubs open sales in phases four to eight weeks before each match, starting with season ticket holders and members, while resale listings for the whole 2026/27 season went live once the fixture list was published on 19 June 2026."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "8. Do Premier League ticket prices change with team form?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale prices respond to form throughout the season, so a title run or relegation battle can add meaning to a fixture and lift its price weeks before kick-off, while dead-rubber matches in May often soften."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "9. Can I buy last minute Premier League tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though derby fixtures are the exception where late availability is thin and prices stay firm."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "10. How do I get tickets for sold out Premier League matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A sell-out through club channels does not mean no seats exist, because season ticket holders who cannot attend release their seats to the resale market, which is where most availability for the most in-demand fixtures comes from."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "11. Can I buy Premier League tickets for a group?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to guarantee everyone sits together."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "12. Are there lower-priced Premier League tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The most affordable routes are midweek fixtures, upper-tier and corner seats, matches at promoted clubs and purchases made in the final 72 hours before kick-off when sellers reduce unsold inventory."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "13. Which Premier League tickets are easiest to get?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Fixtures between mid-table clubs outside the derby calendar carry the widest availability and the softest prices, particularly midweek rounds and early-season matches before the table takes shape."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "14. What do Premier League hospitality tickets include?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Typical packages combine a premium padded seat with lounge access, food and drink before and after the match and a dedicated stadium entrance, with exact inclusions varying by club and tier."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "15. What is included with Premier League VIP tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "VIP tiers add fine dining, halfway-line or pitch-view positions, in-seat service and sometimes appearances by former players, sitting above standard hospitality in both experience and price."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "16. How are Premier League tickets delivered?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Most orders arrive digitally by mobile transfer or wallet pass, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "17. Can international fans buy Premier League tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive tickets the same way as UK buyers, with no residency or membership requirement."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "18. Where do away fans sit at Premier League matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Visiting supporters occupy a dedicated section, usually a corner or a block behind one goal, and fans backing the away side should buy only in that section since away colours are not permitted in home areas."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "19. Can children attend Premier League matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, every club welcomes children with a valid ticket, most grounds set family areas aside and clubs publish minimum age guidance for certain stands, so check the club's matchday information before buying for very young fans."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20. When does the 2026/27 Premier League season start?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The season opens on Friday 21 August 2026 with Arsenal hosting Coventry City and runs to Sunday 30 May 2027, when all ten final-round matches kick off at the same time."
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Season dates, fixture details and club information sourced from the Premier League's published fixture calendar, club matchday guides and Sky Sports fixture coverage. 1BoxOffice is an independent resale marketplace and is not affiliated with the Premier League or any of its member clubs.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "1. Where can I buy English Premier League tickets?\n\n- English Premier League tickets are sold through club channels, which usually require membership, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed.\n\n2. Is it safe to buy Premier League tickets from a resale marketplace?\n\n- Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006.\n\n3. How much are Premier League tickets?\n\n- Standard resale seats typically cost £40 to £150 for regular fixtures, rising past £200 for matches at the highest-profile clubs, with exact ranges by club shown in the pricing table on this page.\n\n4. How much are EPL tickets for derby matches?\n\n- Derby fixtures sit at the top of each club's range, so expect £150 to £500 for standard seats at matches like the Manchester derby or the North London derby, with hospitality often the only availability in the final days.\n\n5. What is the average price of a Premier League ticket?\n\n- Across a full season of resale activity the average standard seat lands between £80 and £120, pulled upwards by Big Six fixtures and downwards by midweek matches at lower-demand grounds.\n\n6. Can I buy Premier League tickets without a membership?\n\n- Yes, resale purchases require no club membership, ballot entry or purchase history, which makes the resale market the standard route for non-members and international visitors.\n\n7. When do Premier League tickets go on sale?\n\n- Clubs open sales in phases four to eight weeks before each match, starting with season ticket holders and members, while resale listings for the whole 2026/27 season went live once the fixture list was published on 19 June 2026.\n\n8. Do Premier League ticket prices change with team form?\n\n- Yes, resale prices respond to form throughout the season, so a title run or relegation battle can add meaning to a fixture and lift its price weeks before kick-off, while dead-rubber matches in May often soften.\n\n9. Can I buy last minute Premier League tickets?\n\n- Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though derby fixtures are the exception where late availability is thin and prices stay firm.\n\n10. How do I get tickets for sold out Premier League matches?\n\n- A sell-out through club channels does not mean no seats exist, because season ticket holders who cannot attend release their seats to the resale market, which is where most availability for the most in-demand fixtures comes from.\n\n11. Can I buy Premier League tickets for a group?\n\n- Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to guarantee everyone sits together.\n\n12. Are there lower-priced Premier League tickets?\n\n- The most affordable routes are midweek fixtures, upper-tier and corner seats, matches at promoted clubs and purchases made in the final 72 hours before kick-off when sellers reduce unsold inventory.\n\n13. Which Premier League tickets are easiest to get?\n\n- Fixtures between mid-table clubs outside the derby calendar carry the widest availability and the softest prices, particularly midweek rounds and early-season matches before the table takes shape.\n\n14. What do Premier League hospitality tickets include?\n\n- Typical packages combine a premium padded seat with lounge access, food and drink before and after the match and a dedicated stadium entrance, with exact inclusions varying by club and tier.\n\n15. What is included with Premier League VIP tickets?\n\n- VIP tiers add fine dining, halfway-line or pitch-view positions, in-seat service and sometimes appearances by former players, sitting above standard hospitality in both experience and price.\n\n16. How are Premier League tickets delivered?\n\n- Most orders arrive digitally by mobile transfer or wallet pass, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases.\n\n17. Can international fans buy Premier League tickets?\n\n- Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive tickets the same way as UK buyers, with no residency or membership requirement.\n\n18. Where do away fans sit at Premier League matches?\n\n- Visiting supporters occupy a dedicated section, usually a corner or a block behind one goal, and fans backing the away side should buy only in that section since away colours are not permitted in home areas.\n\n19. Can children attend Premier League matches?\n\n- Yes, every club welcomes children with a valid ticket, most grounds set family areas aside and clubs publish minimum age guidance for certain stands, so check the club's matchday information before buying for very young fans.\n\n20. When does the 2026/27 Premier League season start?\n\n- The season opens on Friday 21 August 2026 with Arsenal hosting Coventry City and runs to Sunday 30 May 2027, when all ten final-round matches kick off at the same time.\n\nSeason dates, fixture details and club information sourced from the Premier League's published fixture calendar, club matchday guides and Sky Sports fixture coverage. 1BoxOffice is an independent resale marketplace and is not affiliated with the Premier League or any of its member clubs."
+    },
+    {
+      "key": "related-competitions",
+      "heading": "English Football Competitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Premier League clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "FA Cup Tickets",
+            "Carabao Cup Tickets",
+            "FA Community Shield Tickets",
+            "UEFA Champions League Tickets",
+            "UEFA Europa League Tickets",
+            "UEFA Conference League Tickets",
+            "EFL Championship Tickets"
+          ],
+          "links": [
+            {
+              "label": "FA Cup Tickets",
+              "href": "https://www.1boxoffice.com/en/fa-cup-tickets"
+            },
+            {
+              "label": "Carabao Cup Tickets",
+              "href": "https://www.1boxoffice.com/en/efl-cup-tickets"
+            },
+            {
+              "label": "FA Community Shield Tickets",
+              "href": "https://www.1boxoffice.com/en/fa-community-shield-tickets"
+            },
+            {
+              "label": "UEFA Champions League Tickets",
+              "href": "https://www.1boxoffice.com/en/champions-league-tickets"
+            },
+            {
+              "label": "UEFA Europa League Tickets",
+              "href": "https://www.1boxoffice.com/en/europa-league-tickets"
+            },
+            {
+              "label": "UEFA Conference League Tickets",
+              "href": "https://www.1boxoffice.com/en/conference-league-tickets"
+            },
+            {
+              "label": "EFL Championship Tickets",
+              "href": "https://www.1boxoffice.com/en/efl-championship-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "Premier League clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.\n\n- FA Cup Tickets\n- Carabao Cup Tickets\n- FA Community Shield Tickets\n- UEFA Champions League Tickets\n- UEFA Europa League Tickets\n- UEFA Conference League Tickets\n- EFL Championship Tickets"
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [
+    [
+      "1. Where can I buy English Premier League tickets?",
+      "English Premier League tickets are sold through club channels, which usually require membership, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed."
+    ],
+    [
+      "2. Is it safe to buy Premier League tickets from a resale marketplace?",
+      "Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006."
+    ],
+    [
+      "3. How much are Premier League tickets?",
+      "Standard resale seats typically cost £40 to £150 for regular fixtures, rising past £200 for matches at the highest-profile clubs, with exact ranges by club shown in the pricing table on this page."
+    ],
+    [
+      "4. How much are EPL tickets for derby matches?",
+      "Derby fixtures sit at the top of each club's range, so expect £150 to £500 for standard seats at matches like the Manchester derby or the North London derby, with hospitality often the only availability in the final days."
+    ],
+    [
+      "5. What is the average price of a Premier League ticket?",
+      "Across a full season of resale activity the average standard seat lands between £80 and £120, pulled upwards by Big Six fixtures and downwards by midweek matches at lower-demand grounds."
+    ],
+    [
+      "6. Can I buy Premier League tickets without a membership?",
+      "Yes, resale purchases require no club membership, ballot entry or purchase history, which makes the resale market the standard route for non-members and international visitors."
+    ],
+    [
+      "7. When do Premier League tickets go on sale?",
+      "Clubs open sales in phases four to eight weeks before each match, starting with season ticket holders and members, while resale listings for the whole 2026/27 season went live once the fixture list was published on 19 June 2026."
+    ],
+    [
+      "8. Do Premier League ticket prices change with team form?",
+      "Yes, resale prices respond to form throughout the season, so a title run or relegation battle can add meaning to a fixture and lift its price weeks before kick-off, while dead-rubber matches in May often soften."
+    ],
+    [
+      "9. Can I buy last minute Premier League tickets?",
+      "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though derby fixtures are the exception where late availability is thin and prices stay firm."
+    ],
+    [
+      "10. How do I get tickets for sold out Premier League matches?",
+      "A sell-out through club channels does not mean no seats exist, because season ticket holders who cannot attend release their seats to the resale market, which is where most availability for the most in-demand fixtures comes from."
+    ],
+    [
+      "11. Can I buy Premier League tickets for a group?",
+      "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to guarantee everyone sits together."
+    ],
+    [
+      "12. Are there lower-priced Premier League tickets?",
+      "The most affordable routes are midweek fixtures, upper-tier and corner seats, matches at promoted clubs and purchases made in the final 72 hours before kick-off when sellers reduce unsold inventory."
+    ],
+    [
+      "13. Which Premier League tickets are easiest to get?",
+      "Fixtures between mid-table clubs outside the derby calendar carry the widest availability and the softest prices, particularly midweek rounds and early-season matches before the table takes shape."
+    ],
+    [
+      "14. What do Premier League hospitality tickets include?",
+      "Typical packages combine a premium padded seat with lounge access, food and drink before and after the match and a dedicated stadium entrance, with exact inclusions varying by club and tier."
+    ],
+    [
+      "15. What is included with Premier League VIP tickets?",
+      "VIP tiers add fine dining, halfway-line or pitch-view positions, in-seat service and sometimes appearances by former players, sitting above standard hospitality in both experience and price."
+    ],
+    [
+      "16. How are Premier League tickets delivered?",
+      "Most orders arrive digitally by mobile transfer or wallet pass, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases."
+    ],
+    [
+      "17. Can international fans buy Premier League tickets?",
+      "Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive tickets the same way as UK buyers, with no residency or membership requirement."
+    ],
+    [
+      "18. Where do away fans sit at Premier League matches?",
+      "Visiting supporters occupy a dedicated section, usually a corner or a block behind one goal, and fans backing the away side should buy only in that section since away colours are not permitted in home areas."
+    ],
+    [
+      "19. Can children attend Premier League matches?",
+      "Yes, every club welcomes children with a valid ticket, most grounds set family areas aside and clubs publish minimum age guidance for certain stands, so check the club's matchday information before buying for very young fans."
+    ],
+    [
+      "20. When does the 2026/27 Premier League season start?",
+      "The season opens on Friday 21 August 2026 with Arsenal hosting Coventry City and runs to Sunday 30 May 2027, when all ten final-round matches kick off at the same time."
+    ]
+  ],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/premier-league-tickets",
+    "fetched_at": "2026-10-07T07:08:54.131337+00:00",
+    "sha256": "8d6b67454a51aedfb4e48cfc56fda4cf95c275b898f77993abccce78884f3d1f",
+    "section_count": 22,
+    "editorial_status": "available",
+    "table_count": 5
+  }
+}

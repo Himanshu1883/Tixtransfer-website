@@ -1,0 +1,59 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}{{ category.name }}{% endblock %}
+{% block subtitle %}{% if category.parent %}Subcategory of {{ category.parent.name }}{% else %}Parent category{% endif %}{% endblock %}
+{% block content %}
+<div class="toolbar">
+  <a class="btn" href="{% url 'dashboard:category-edit' category.pk %}">Edit category</a>
+</div>
+{% if children %}
+<p class="section-title">Subcategories</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Tournaments</th></tr></thead>
+    <tbody>
+      {% for child in children %}
+        <tr>
+          <td><a href="{% url 'dashboard:category-detail' child.pk %}">{{ child.name }}</a></td>
+          <td>{{ child.tournament_count }}</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+<p class="section-title">Tournaments</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Matches</th></tr></thead>
+    <tbody>
+      {% for tournament in tournaments %}
+        <tr>
+          <td><a href="{% url 'dashboard:tournament-detail' tournament.pk %}">{{ tournament.tournament_name }}</a></td>
+          <td>{{ tournament.total_match }}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="2" class="muted">No tournaments in this category.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<p class="section-title">Events</p>
+{% include "dashboard/includes/filters.html" %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Event</th><th>Date</th><th>Venue</th></tr></thead>
+    <tbody>
+      {% for event in events %}
+        <tr>
+          <td><a href="{% url 'dashboard:event-detail' event.pk %}">{{ event.match_name }}</a></td>
+          <td>{{ event.match_date }}</td>
+          <td>{{ event.stadium_name }}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="3" class="muted">No events yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "dashboard/includes/pager.html" %}
+{% endblock %}

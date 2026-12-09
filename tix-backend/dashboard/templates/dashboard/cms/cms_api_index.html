@@ -1,0 +1,50 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block heading %}API explorer{% endblock %}
+{% block subtitle %}Documentation and live requests · Admin workspace{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/api-explorer.css' %}">{% endblock %}
+{% block content %}
+{{ rows|json_script:"api-explorer-data" }}
+<div class="ax">
+  <div class="ax-base">
+    <label for="ax-base-url">Base URL</label>
+    <input id="ax-base-url" type="url" autocomplete="off" spellcheck="false" placeholder="Auto-detected from this server">
+    <button type="button" id="ax-base-reset">Use current server</button>
+  </div>
+  <details class="ax-auth" open><summary>Authorization <span>Keys stay in this tab’s memory only</span></summary>
+    <div class="ax-auth-fields">
+      <label>API key <input id="ax-key" type="password" autocomplete="off" placeholder="Paste x-api-key"></label>
+      <label>Customer access token <input id="ax-token" type="password" autocomplete="off" placeholder="Bearer token for account APIs"></label>
+      <button type="button" id="ax-reveal">Show</button><button type="button" id="ax-clear">Clear credentials</button>
+    </div>
+  </details>
+  <div class="ax-workspace">
+    <aside class="ax-nav" aria-label="API endpoints">
+      <div class="ax-nav-tools"><label for="ax-search">Find an endpoint</label><input id="ax-search" type="search" placeholder="Search name, path, method…"><select id="ax-group" aria-label="API type"><option value="">All API types</option>{% for group in api_groups %}<option>{{ group }}</option>{% endfor %}</select><small id="ax-count"></small></div>
+      <div id="ax-endpoints"></div>
+    </aside>
+    <main class="ax-main">
+      <section class="ax-doc"><div class="ax-eyebrow" id="ax-category"></div><h2 id="ax-name"></h2><p id="ax-description"></p><div class="ax-doc-meta"><span id="ax-auth-description"></span><a id="ax-editor" hidden>Open CMS editor ↗</a></div><div class="ax-contract"><span>PARAMETERS & CONTRACT</span><p id="ax-parameters"></p></div></section>
+      <section class="ax-panel"><div class="ax-panel-title"><h3>Request</h3><button type="button" id="ax-curl">Copy cURL</button></div>
+        <div class="ax-request-line"><select id="ax-method" aria-label="HTTP method"></select><code id="ax-path"></code></div>
+        <form id="ax-form">
+          <div id="ax-path-params" class="ax-path-params"></div>
+          <label>Query parameters <input id="ax-query" placeholder="page=1&per_page=12" autocomplete="off"></label>
+          <details class="ax-extra"><summary>Additional headers <span>JSON object · optional</span></summary><textarea id="ax-headers" rows="3" spellcheck="false" placeholder='{"X-Cart-Token": "…"}'>{}</textarea></details>
+          <label id="ax-body-label">Request body <span>JSON</span><textarea id="ax-body" rows="7" spellcheck="false">{}</textarea></label>
+          <label class="ax-consent" id="ax-consent-label" hidden><input type="checkbox" id="ax-consent">This is a real request and may update data, send email, or start a payment workflow.</label>
+          <div class="ax-actions"><button class="ax-send" type="submit" id="ax-send">Send request →</button><button type="button" id="ax-cancel" disabled>Cancel</button><span id="ax-feedback" role="status" aria-live="polite">Ready when you are</span></div>
+        </form>
+      </section>
+      <section class="ax-panel ax-response"><div class="ax-panel-title"><h3>Response</h3><div id="ax-metrics" aria-live="polite"></div></div>
+        <div class="ax-response-tools"><button id="ax-show-body" type="button" aria-pressed="true">Body</button><button id="ax-show-headers" type="button" aria-pressed="false">Headers</button><button id="ax-copy" type="button" disabled>Copy response</button><button id="ax-use-token" type="button" hidden>Use access token</button><a id="ax-download" hidden download="api-response">Download file</a></div>
+        <pre id="ax-output" tabindex="0">Send a request to inspect its response here.
+
+Status, duration, response size and headers appear after each request.</pre>
+      </section>
+    </main>
+  </div>
+</div>
+<noscript>Enable JavaScript to browse and test the API endpoints.</noscript>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/api-explorer.js' %}" defer></script>{% endblock %}

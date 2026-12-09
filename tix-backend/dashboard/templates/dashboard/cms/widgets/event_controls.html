@@ -1,0 +1,21 @@
+<div class="event-toolbar-editor" id="{{ widget.attrs.id }}" role="group" aria-label="Event filters and views">
+  {% include marker.template_name with widget=marker %}
+  <p class="muted">Choose which controls visitors see in this section. Lower order numbers appear first. Labels are returned in the requested language.</p>
+  <label for="{{ default_view.attrs.id }}">Default event view</label>
+  {% include default_view.template_name with widget=default_view %}
+  {% for row in rows %}
+  <fieldset class="event-toolbar-row"><legend>{{ row.name }}{% if row.group == 'views' %} view{% else %} filter{% endif %}</legend>
+    <div class="event-toolbar-fields">
+    {% for control in row.widgets %}
+      <label for="{{ control.attrs.id }}" class="event-toolbar-field">
+        <span>{% if forloop.counter == 1 %}Show{% elif forloop.counter == 2 %}Order{% elif forloop.counter == 3 %}English label{% elif forloop.counter == 4 %}العربية · Arabic label{% elif forloop.counter == 5 %}English search placeholder{% else %}العربية · Search placeholder{% endif %}</span>
+        {% include control.template_name with widget=control %}
+      </label>
+    {% endfor %}
+    </div>
+  </fieldset>
+  {% endfor %}
+</div>
+<style>
+.hp-edit-field:has(.event-toolbar-editor),.ce-field:has(.event-toolbar-editor){grid-column:1/-1}.event-toolbar-editor{width:100%;min-width:0}.event-toolbar-row{margin:14px 0;padding:14px;border:1px solid var(--line,#dfe4ed);border-radius:12px;background:#fafbfe}.event-toolbar-row legend{padding:0 6px;font-size:13px}.event-toolbar-fields{display:grid;grid-template-columns:60px 72px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:end}.event-toolbar-field{display:flex;flex-direction:column;gap:6px;font-size:12px;min-width:0}.event-toolbar-field input:not([type=checkbox]){box-sizing:border-box;width:100%;min-height:38px;border:1px solid var(--line,#dfe4ed);border-radius:8px;background:white;padding:8px}.event-toolbar-field input[type=checkbox]{width:18px;height:18px;accent-color:#c91f29;margin:10px 0}.event-toolbar-field:nth-child(n+5){grid-column:span 2}.event-toolbar-editor input:focus-visible,.event-toolbar-editor select:focus-visible{outline:2px solid #17804b;outline-offset:2px}@media(max-width:700px){.event-toolbar-fields{grid-template-columns:1fr 1fr}.event-toolbar-field:nth-child(n+5){grid-column:auto}}
+</style>

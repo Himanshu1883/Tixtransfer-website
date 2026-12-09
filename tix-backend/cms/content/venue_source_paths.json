@@ -1,0 +1,2651 @@
+{
+  "paths": [
+    {
+      "slug": "emirates-stadium",
+      "view": "detail",
+      "path": "/emirates-stadium-tickets"
+    },
+    {
+      "slug": "emirates-stadium",
+      "view": "seating-plan",
+      "path": "/emirates-stadium/seating-plan"
+    },
+    {
+      "slug": "zayed-sports-city-stadium",
+      "view": "detail",
+      "path": "/zayed-sports-city-stadium-tickets"
+    },
+    {
+      "slug": "zayed-sports-city-stadium",
+      "view": "seating-plan",
+      "path": "/zayed-sports-city-stadium/seating-plan"
+    },
+    {
+      "slug": "yas-marina-circuit",
+      "view": "detail",
+      "path": "/yas-marina-circuit-tickets"
+    },
+    {
+      "slug": "yas-marina-circuit",
+      "view": "seating-plan",
+      "path": "/yas-marina-circuit/seating-plan"
+    },
+    {
+      "slug": "wwk-arena",
+      "view": "detail",
+      "path": "/wwk-arena-tickets"
+    },
+    {
+      "slug": "wwk-arena",
+      "view": "seating-plan",
+      "path": "/wwk-arena/seating-plan"
+    },
+    {
+      "slug": "wembley-stadium",
+      "view": "detail",
+      "path": "/wembley-stadium-tickets"
+    },
+    {
+      "slug": "wembley-stadium",
+      "view": "seating-plan",
+      "path": "/wembley-stadium/seating-plan"
+    },
+    {
+      "slug": "volksparkstadion-hamburg",
+      "view": "detail",
+      "path": "/volksparkstadion-hamburg-stadium-tickets"
+    },
+    {
+      "slug": "volksparkstadion-hamburg",
+      "view": "seating-plan",
+      "path": "/volksparkstadion-hamburg-stadium/seating-plan"
+    },
+    {
+      "slug": "vitality-stadium",
+      "view": "detail",
+      "path": "/vitality-stadium-tickets"
+    },
+    {
+      "slug": "vitality-stadium",
+      "view": "seating-plan",
+      "path": "/vitality-stadium/seating-plan"
+    },
+    {
+      "slug": "villa-park",
+      "view": "detail",
+      "path": "/villa-park-stadium-tickets"
+    },
+    {
+      "slug": "villa-park",
+      "view": "seating-plan",
+      "path": "/villa-park-stadium/seating-plan"
+    },
+    {
+      "slug": "veltins-arena",
+      "view": "detail",
+      "path": "/veltins-arena-tickets"
+    },
+    {
+      "slug": "veltins-arena",
+      "view": "seating-plan",
+      "path": "/veltins-arena/seating-plan"
+    },
+    {
+      "slug": "velodrome",
+      "view": "detail",
+      "path": "/velodrome-tickets"
+    },
+    {
+      "slug": "vazgen-sargsyan-republican-stadium",
+      "view": "detail",
+      "path": "/vazgen-sargsyan-republican-stadium-tickets"
+    },
+    {
+      "slug": "vazgen-sargsyan-republican-stadium",
+      "view": "seating-plan",
+      "path": "/vazgen-sargsyan-republican-stadium/seating-plan"
+    },
+    {
+      "slug": "ullevaal-stadion",
+      "view": "detail",
+      "path": "/ullevaal-stadium-tickets"
+    },
+    {
+      "slug": "ullevaal-stadion",
+      "view": "seating-plan",
+      "path": "/ullevaal-stadium/seating-plan"
+    },
+    {
+      "slug": "turf-moor",
+      "view": "detail",
+      "path": "/turf-moor-tickets"
+    },
+    {
+      "slug": "turf-moor",
+      "view": "seating-plan",
+      "path": "/turf-moor/seating-plan"
+    },
+    {
+      "slug": "tupras-stadium",
+      "view": "detail",
+      "path": "/tupras-stadium-tickets"
+    },
+    {
+      "slug": "tupras-stadium",
+      "view": "seating-plan",
+      "path": "/tupras-stadium/seating-plan"
+    },
+    {
+      "slug": "tose-proeski-arena",
+      "view": "detail",
+      "path": "/tose-proeski-arena-stadium-tickets"
+    },
+    {
+      "slug": "tose-proeski-arena",
+      "view": "seating-plan",
+      "path": "/tose-proeski-arena-stadium/seating-plan"
+    },
+    {
+      "slug": "tottenham-hotspur-stadium",
+      "view": "detail",
+      "path": "/tottenham-hotspur-stadium-tickets"
+    },
+    {
+      "slug": "tottenham-hotspur-stadium",
+      "view": "seating-plan",
+      "path": "/tottenham-hotspur-stadium/seating-plan"
+    },
+    {
+      "slug": "the-weserstadion",
+      "view": "detail",
+      "path": "/the-weserstadion-tickets"
+    },
+    {
+      "slug": "the-weserstadion",
+      "view": "seating-plan",
+      "path": "/the-weserstadion/seating-plan"
+    },
+    {
+      "slug": "tarczynski-arena",
+      "view": "detail",
+      "path": "/tarczynski-arena-wroclaw-stadium-tickets"
+    },
+    {
+      "slug": "tarczynski-arena",
+      "view": "seating-plan",
+      "path": "/tarczynski-arena-wroclaw-stadium/seating-plan"
+    },
+    {
+      "slug": "ta-qali-national-stadium",
+      "view": "detail",
+      "path": "/ta-qali-national-stadium-tickets"
+    },
+    {
+      "slug": "ta-qali-national-stadium",
+      "view": "seating-plan",
+      "path": "/ta-qali-national-stadium/seating-plan"
+    },
+    {
+      "slug": "strawberry-arena",
+      "view": "detail",
+      "path": "/strawberry-arena-tickets"
+    },
+    {
+      "slug": "strawberry-arena",
+      "view": "seating-plan",
+      "path": "/strawberry-arena/seating-plan"
+    },
+    {
+      "slug": "stamford-bridge",
+      "view": "detail",
+      "path": "/stamford-bridge-stadium-tickets"
+    },
+    {
+      "slug": "stamford-bridge",
+      "view": "seating-plan",
+      "path": "/stamford-bridge-stadium/seating-plan"
+    },
+    {
+      "slug": "stadium-of-light",
+      "view": "detail",
+      "path": "/stadium-of-light-tickets"
+    },
+    {
+      "slug": "stadium-of-light",
+      "view": "seating-plan",
+      "path": "/stadium-of-light/seating-plan"
+    },
+    {
+      "slug": "stadium-de-toulouse",
+      "view": "detail",
+      "path": "/stadium-de-toulouse-tickets"
+    },
+    {
+      "slug": "stadium-de-toulouse",
+      "view": "seating-plan",
+      "path": "/stadium-de-toulouse/seating-plan"
+    },
+    {
+      "slug": "stadio-via-del-mare",
+      "view": "detail",
+      "path": "/stadio-via-del-mare-tickets"
+    },
+    {
+      "slug": "stadio-via-del-mare",
+      "view": "seating-plan",
+      "path": "/stadio-via-del-mare/seating-plan"
+    },
+    {
+      "slug": "stadio-renato-dall-ara",
+      "view": "detail",
+      "path": "/stadio-renato-dall-ara-tickets"
+    },
+    {
+      "slug": "stadio-renato-dall-ara",
+      "view": "seating-plan",
+      "path": "/stadio-renato-dall-ara/seating-plan"
+    },
+    {
+      "slug": "stadio-olimpico",
+      "view": "detail",
+      "path": "/stadio-olimpico-stadium-tickets"
+    },
+    {
+      "slug": "stadio-olimpico",
+      "view": "seating-plan",
+      "path": "/stadio-olimpico-stadium/seating-plan"
+    },
+    {
+      "slug": "stadio-luigi-ferraris",
+      "view": "detail",
+      "path": "/stadio-luigi-ferraris-tickets"
+    },
+    {
+      "slug": "stadio-luigi-ferraris",
+      "view": "seating-plan",
+      "path": "/stadio-luigi-ferraris/seating-plan"
+    },
+    {
+      "slug": "stadio-giuseppe-sinigaglia",
+      "view": "detail",
+      "path": "/stadio-giuseppe-sinigaglia-tickets"
+    },
+    {
+      "slug": "stadio-giuseppe-sinigaglia",
+      "view": "seating-plan",
+      "path": "/stadio-giuseppe-sinigaglia/seating-plan"
+    },
+    {
+      "slug": "stadio-giovanni-zini",
+      "view": "detail",
+      "path": "/stadio-giovanni-zini-tickets"
+    },
+    {
+      "slug": "stadio-giovanni-zini",
+      "view": "seating-plan",
+      "path": "/stadio-giovanni-zini/seating-plan"
+    },
+    {
+      "slug": "stadio-friuli",
+      "view": "detail",
+      "path": "/stadio-friuli-tickets"
+    },
+    {
+      "slug": "stadio-brianteo",
+      "view": "detail",
+      "path": "/stadio-brianteo-tickets"
+    },
+    {
+      "slug": "stadio-brianteo",
+      "view": "seating-plan",
+      "path": "/stadio-brianteo/seating-plan"
+    },
+    {
+      "slug": "stadio-artemio-franchi",
+      "view": "detail",
+      "path": "/stadio-artemio-franchi-tickets"
+    },
+    {
+      "slug": "stadio-artemio-franchi",
+      "view": "seating-plan",
+      "path": "/stadio-artemio-franchi/seating-plan"
+    },
+    {
+      "slug": "stade-pierre-mauroy",
+      "view": "detail",
+      "path": "/stade-pierre-mauroy-tickets"
+    },
+    {
+      "slug": "stade-pierre-mauroy",
+      "view": "seating-plan",
+      "path": "/stade-pierre-mauroy/seating-plan"
+    },
+    {
+      "slug": "stade-de-la-beaujoire",
+      "view": "detail",
+      "path": "/stade-de-la-beaujoire-tickets"
+    },
+    {
+      "slug": "stade-de-la-beaujoire",
+      "view": "seating-plan",
+      "path": "/stade-de-la-beaujoire/seating-plan"
+    },
+    {
+      "slug": "stade-bollaert-delelis",
+      "view": "detail",
+      "path": "/stade-bollaert-delelis-tickets"
+    },
+    {
+      "slug": "stade-bollaert-delelis",
+      "view": "seating-plan",
+      "path": "/stade-bollaert-delelis/seating-plan"
+    },
+    {
+      "slug": "st-james-park",
+      "view": "detail",
+      "path": "/st-james-park-stadium-tickets"
+    },
+    {
+      "slug": "st-james-park",
+      "view": "seating-plan",
+      "path": "/st-james-park-stadium/seating-plan"
+    },
+    {
+      "slug": "st-marys-stadium",
+      "view": "detail",
+      "path": "/st-marys-stadium-tickets"
+    },
+    {
+      "slug": "st-marys-stadium",
+      "view": "seating-plan",
+      "path": "/st-marys-stadium/seating-plan"
+    },
+    {
+      "slug": "spotify-camp-nou",
+      "view": "detail",
+      "path": "/spotify-camp-nou-tickets"
+    },
+    {
+      "slug": "spotify-camp-nou",
+      "view": "seating-plan",
+      "path": "/spotify-camp-nou/seating-plan"
+    },
+    {
+      "slug": "signal-iduna-park",
+      "view": "detail",
+      "path": "/signal-iduna-park-stadium-tickets"
+    },
+    {
+      "slug": "signal-iduna-park",
+      "view": "seating-plan",
+      "path": "/signal-iduna-park-stadium/seating-plan"
+    },
+    {
+      "slug": "selhurst-park-stadium",
+      "view": "detail",
+      "path": "/selhurst-park-stadium-tickets"
+    },
+    {
+      "slug": "selhurst-park-stadium",
+      "view": "seating-plan",
+      "path": "/selhurst-park-stadium/seating-plan"
+    },
+    {
+      "slug": "sardegna-cagliari",
+      "view": "detail",
+      "path": "/sardegna-cagliari-tickets"
+    },
+    {
+      "slug": "sardegna-cagliari",
+      "view": "seating-plan",
+      "path": "/sardegna-cagliari/seating-plan"
+    },
+    {
+      "slug": "santiago-bernabeu",
+      "view": "detail",
+      "path": "/santiago-bernabeu-stadium-tickets"
+    },
+    {
+      "slug": "santiago-bernabeu",
+      "view": "seating-plan",
+      "path": "/santiago-bernabeu-stadium/seating-plan"
+    },
+    {
+      "slug": "san-siro",
+      "view": "detail",
+      "path": "/san-siro-stadium-tickets"
+    },
+    {
+      "slug": "san-siro",
+      "view": "seating-plan",
+      "path": "/san-siro-stadium/seating-plan"
+    },
+    {
+      "slug": "san-marino-stadium",
+      "view": "detail",
+      "path": "/san-marino-stadium-tickets"
+    },
+    {
+      "slug": "san-marino-stadium",
+      "view": "seating-plan",
+      "path": "/san-marino-stadium/seating-plan"
+    },
+    {
+      "slug": "san-mames-stadium",
+      "view": "detail",
+      "path": "/san-mames-stadium-tickets"
+    },
+    {
+      "slug": "san-mames-stadium",
+      "view": "seating-plan",
+      "path": "/san-mames-stadium/seating-plan"
+    },
+    {
+      "slug": "roazhon-park",
+      "view": "detail",
+      "path": "/roazhon-park-tickets"
+    },
+    {
+      "slug": "roazhon-park",
+      "view": "seating-plan",
+      "path": "/roazhon-park/seating-plan"
+    },
+    {
+      "slug": "riyadh-air-metropolitano",
+      "view": "detail",
+      "path": "/riyadh-air-metropolitano-stadium-tickets"
+    },
+    {
+      "slug": "riyadh-air-metropolitano",
+      "view": "seating-plan",
+      "path": "/riyadh-air-metropolitano-stadium/seating-plan"
+    },
+    {
+      "slug": "rheinpark-stadion",
+      "view": "detail",
+      "path": "/rheinpark-stadion-tickets"
+    },
+    {
+      "slug": "rheinpark-stadion",
+      "view": "seating-plan",
+      "path": "/rheinpark-stadion/seating-plan"
+    },
+    {
+      "slug": "rhein-neckar-arena",
+      "view": "detail",
+      "path": "/rhein-neckar-arena-tickets"
+    },
+    {
+      "slug": "rhein-neckar-arena",
+      "view": "seating-plan",
+      "path": "/rhein-neckar-arena/seating-plan"
+    },
+    {
+      "slug": "rhein-energie-stadion",
+      "view": "detail",
+      "path": "/rhein-energie-stadion-tickets"
+    },
+    {
+      "slug": "rhein-energie-stadion",
+      "view": "seating-plan",
+      "path": "/rhein-energie-stadion/seating-plan"
+    },
+    {
+      "slug": "red-bull-arena-leipzig",
+      "view": "detail",
+      "path": "/red-bull-arena-leipzig-tickets"
+    },
+    {
+      "slug": "red-bull-arena-leipzig",
+      "view": "seating-plan",
+      "path": "/red-bull-arena-leipzig/seating-plan"
+    },
+    {
+      "slug": "rcde-stadium",
+      "view": "detail",
+      "path": "/rcde-stadium-tickets"
+    },
+    {
+      "slug": "rcde-stadium",
+      "view": "seating-plan",
+      "path": "/rcde-stadium/seating-plan"
+    },
+    {
+      "slug": "rashid-stadium",
+      "view": "detail",
+      "path": "/rashid-stadium-tickets"
+    },
+    {
+      "slug": "rashid-stadium",
+      "view": "seating-plan",
+      "path": "/rashid-stadium/seating-plan"
+    },
+    {
+      "slug": "rajko-mitic-stadium",
+      "view": "detail",
+      "path": "/rajko-mitic-stadium-tickets"
+    },
+    {
+      "slug": "rajko-mitic-stadium",
+      "view": "seating-plan",
+      "path": "/rajko-mitic-stadium/seating-plan"
+    },
+    {
+      "slug": "puskas-arena",
+      "view": "detail",
+      "path": "/puskas-arena-tickets"
+    },
+    {
+      "slug": "puskas-arena",
+      "view": "seating-plan",
+      "path": "/puskas-arena/seating-plan"
+    },
+    {
+      "slug": "portman-road-stadium",
+      "view": "detail",
+      "path": "/portman-road-stadium-tickets"
+    },
+    {
+      "slug": "portman-road-stadium",
+      "view": "seating-plan",
+      "path": "/portman-road-stadium/seating-plan"
+    },
+    {
+      "slug": "poljud-stadium",
+      "view": "detail",
+      "path": "/poljud-stadium-tickets"
+    },
+    {
+      "slug": "poljud-stadium",
+      "view": "seating-plan",
+      "path": "/poljud-stadium/seating-plan"
+    },
+    {
+      "slug": "podgorica-city-stadium",
+      "view": "detail",
+      "path": "/podgorica-city-stadium-tickets"
+    },
+    {
+      "slug": "podgorica-city-stadium",
+      "view": "seating-plan",
+      "path": "/podgorica-city-stadium/seating-plan"
+    },
+    {
+      "slug": "pge-narodowy",
+      "view": "detail",
+      "path": "/pge-narodowy-tickets"
+    },
+    {
+      "slug": "pge-narodowy",
+      "view": "seating-plan",
+      "path": "/pge-narodowy/seating-plan"
+    },
+    {
+      "slug": "parc-des-princes",
+      "view": "detail",
+      "path": "/parc-des-princes-stadium-tickets"
+    },
+    {
+      "slug": "parc-des-princes",
+      "view": "seating-plan",
+      "path": "/parc-des-princes-stadium/seating-plan"
+    },
+    {
+      "slug": "opel-arena",
+      "view": "detail",
+      "path": "/opel-arena-tickets"
+    },
+    {
+      "slug": "opel-arena",
+      "view": "seating-plan",
+      "path": "/opel-arena/seating-plan"
+    },
+    {
+      "slug": "olympic-grande-torino-stadium",
+      "view": "detail",
+      "path": "/olympic-grande-torino-stadium-tickets"
+    },
+    {
+      "slug": "olympic-grande-torino-stadium",
+      "view": "seating-plan",
+      "path": "/olympic-grande-torino-stadium/seating-plan"
+    },
+    {
+      "slug": "olympiastadion-berlin",
+      "view": "detail",
+      "path": "/olympiastadion-berlin-stadium-tickets"
+    },
+    {
+      "slug": "olympiastadion-berlin",
+      "view": "seating-plan",
+      "path": "/olympiastadion-berlin-stadium/seating-plan"
+    },
+    {
+      "slug": "old-trafford",
+      "view": "detail",
+      "path": "/old-trafford-stadium-tickets"
+    },
+    {
+      "slug": "old-trafford",
+      "view": "seating-plan",
+      "path": "/old-trafford-stadium/seating-plan"
+    },
+    {
+      "slug": "nou-estadi-encamp",
+      "view": "detail",
+      "path": "/nou-estadi-encamp-tickets"
+    },
+    {
+      "slug": "nou-estadi-encamp",
+      "view": "seating-plan",
+      "path": "/nou-estadi-encamp/seating-plan"
+    },
+    {
+      "slug": "molineux-stadium",
+      "view": "detail",
+      "path": "/molineux-stadium-tickets"
+    },
+    {
+      "slug": "molineux-stadium",
+      "view": "seating-plan",
+      "path": "/molineux-stadium/seating-plan"
+    },
+    {
+      "slug": "millerntor-stadion",
+      "view": "detail",
+      "path": "/millerntor-stadion-tickets"
+    },
+    {
+      "slug": "millerntor-stadion",
+      "view": "seating-plan",
+      "path": "/millerntor-stadion/seating-plan"
+    },
+    {
+      "slug": "mhparena",
+      "view": "detail",
+      "path": "/mhparena-tickets"
+    },
+    {
+      "slug": "mhparena",
+      "view": "seating-plan",
+      "path": "/mhparena/seating-plan"
+    },
+    {
+      "slug": "merkur-spiel-arena",
+      "view": "detail",
+      "path": "/merkur-spiel-arena-stadium-tickets"
+    },
+    {
+      "slug": "merkur-spiel-arena",
+      "view": "seating-plan",
+      "path": "/merkur-spiel-arena-stadium/seating-plan"
+    },
+    {
+      "slug": "mendizorrotza-stadium",
+      "view": "detail",
+      "path": "/mendizorrotza-stadium-tickets"
+    },
+    {
+      "slug": "mendizorrotza-stadium",
+      "view": "seating-plan",
+      "path": "/mendizorrotza-stadium/seating-plan"
+    },
+    {
+      "slug": "marcantonio-bentegodi",
+      "view": "detail",
+      "path": "/marcantonio-bentegodi-stadium-tickets"
+    },
+    {
+      "slug": "marcantonio-bentegodi",
+      "view": "seating-plan",
+      "path": "/marcantonio-bentegodi-stadium/seating-plan"
+    },
+    {
+      "slug": "mapei-stadium-citta-del-tricolore",
+      "view": "detail",
+      "path": "/mapei-stadium-citta-del-tricolore-tickets"
+    },
+    {
+      "slug": "mapei-stadium-citta-del-tricolore",
+      "view": "seating-plan",
+      "path": "/mapei-stadium-citta-del-tricolore/seating-plan"
+    },
+    {
+      "slug": "lusail-stadium",
+      "view": "detail",
+      "path": "/lusail-stadium-tickets"
+    },
+    {
+      "slug": "lusail-stadium",
+      "view": "seating-plan",
+      "path": "/lusail-stadium/seating-plan"
+    },
+    {
+      "slug": "london-stadium",
+      "view": "detail",
+      "path": "/london-stadium-tickets"
+    },
+    {
+      "slug": "london-stadium",
+      "view": "seating-plan",
+      "path": "/london-stadium/seating-plan"
+    },
+    {
+      "slug": "king-power-stadium",
+      "view": "detail",
+      "path": "/king-power-stadium-tickets"
+    },
+    {
+      "slug": "king-power-stadium",
+      "view": "seating-plan",
+      "path": "/king-power-stadium/seating-plan"
+    },
+    {
+      "slug": "king-baudouin-stadium",
+      "view": "detail",
+      "path": "/king-baudouin-stadium-tickets"
+    },
+    {
+      "slug": "king-baudouin-stadium",
+      "view": "seating-plan",
+      "path": "/king-baudouin-stadium/seating-plan"
+    },
+    {
+      "slug": "johan-cruijff-arena",
+      "view": "detail",
+      "path": "/johan-cruijff-arena-tickets"
+    },
+    {
+      "slug": "johan-cruijff-arena",
+      "view": "seating-plan",
+      "path": "/johan-cruijff-arena/seating-plan"
+    },
+    {
+      "slug": "hill-dickinson-stadium",
+      "view": "detail",
+      "path": "/hill-dickinson-stadium-tickets"
+    },
+    {
+      "slug": "hill-dickinson-stadium",
+      "view": "seating-plan",
+      "path": "/hill-dickinson-stadium/seating-plan"
+    },
+    {
+      "slug": "helsinki-olympic-stadium",
+      "view": "detail",
+      "path": "/helsinki-olympic-stadium-tickets"
+    },
+    {
+      "slug": "helsinki-olympic-stadium",
+      "view": "seating-plan",
+      "path": "/helsinki-olympic-stadium/seating-plan"
+    },
+    {
+      "slug": "gtech-community-stadium",
+      "view": "detail",
+      "path": "/gtech-community-stadium-tickets"
+    },
+    {
+      "slug": "gtech-community-stadium",
+      "view": "seating-plan",
+      "path": "/gtech-community-stadium/seating-plan"
+    },
+    {
+      "slug": "gsp-stadium",
+      "view": "detail",
+      "path": "/gsp-stadium-tickets"
+    },
+    {
+      "slug": "gsp-stadium",
+      "view": "seating-plan",
+      "path": "/gsp-stadium/seating-plan"
+    },
+    {
+      "slug": "groupama-stadium",
+      "view": "detail",
+      "path": "/groupama-stadium-tickets"
+    },
+    {
+      "slug": "groupama-stadium",
+      "view": "seating-plan",
+      "path": "/groupama-stadium/seating-plan"
+    },
+    {
+      "slug": "goodison-park",
+      "view": "detail",
+      "path": "/goodison-park-stadium-tickets"
+    },
+    {
+      "slug": "goodison-park",
+      "view": "seating-plan",
+      "path": "/goodison-park-stadium/seating-plan"
+    },
+    {
+      "slug": "fadil-vokrri-stadium",
+      "view": "detail",
+      "path": "/fadil-vokrri-stadium-tickets"
+    },
+    {
+      "slug": "fadil-vokrri-stadium",
+      "view": "seating-plan",
+      "path": "/fadil-vokrri-stadium/seating-plan"
+    },
+    {
+      "slug": "europa-park-stadium",
+      "view": "detail",
+      "path": "/europa-park-stadium-tickets"
+    },
+    {
+      "slug": "europa-park-stadium",
+      "view": "seating-plan",
+      "path": "/europa-park-stadium/seating-plan"
+    },
+    {
+      "slug": "etihad-stadium",
+      "view": "detail",
+      "path": "/etihad-stadium-tickets"
+    },
+    {
+      "slug": "etihad-stadium",
+      "view": "seating-plan",
+      "path": "/etihad-stadium/seating-plan"
+    },
+    {
+      "slug": "etihad-arena",
+      "view": "detail",
+      "path": "/etihad-arena-tickets"
+    },
+    {
+      "slug": "etihad-arena",
+      "view": "seating-plan",
+      "path": "/etihad-arena/seating-plan"
+    },
+    {
+      "slug": "etihad",
+      "view": "detail",
+      "path": "/etihad-stadium-tickets"
+    },
+    {
+      "slug": "etihad",
+      "view": "seating-plan",
+      "path": "/etihad-stadium/seating-plan"
+    },
+    {
+      "slug": "estadio-son-moix",
+      "view": "detail",
+      "path": "/estadio-son-moix-tickets"
+    },
+    {
+      "slug": "estadio-son-moix",
+      "view": "seating-plan",
+      "path": "/estadio-son-moix/seating-plan"
+    },
+    {
+      "slug": "estadio-san-mames",
+      "view": "detail",
+      "path": "/san-mames-stadium-tickets"
+    },
+    {
+      "slug": "estadio-san-mames",
+      "view": "seating-plan",
+      "path": "/san-mames-stadium/seating-plan"
+    },
+    {
+      "slug": "estadio-ramon-sanchez",
+      "view": "detail",
+      "path": "/estadio-ramon-sanchez-tickets"
+    },
+    {
+      "slug": "estadio-ramon-sanchez",
+      "view": "seating-plan",
+      "path": "/estadio-ramon-sanchez/seating-plan"
+    },
+    {
+      "slug": "estadio-mestalla",
+      "view": "detail",
+      "path": "/estadio-mestalla-tickets"
+    },
+    {
+      "slug": "estadio-mestalla",
+      "view": "seating-plan",
+      "path": "/estadio-mestalla/seating-plan"
+    },
+    {
+      "slug": "estadio-martinez-valero",
+      "view": "detail",
+      "path": "/estadio-martinez-valero-tickets"
+    },
+    {
+      "slug": "estadio-martinez-valero",
+      "view": "seating-plan",
+      "path": "/estadio-martinez-valero/seating-plan"
+    },
+    {
+      "slug": "estadio-la-cartuja",
+      "view": "detail",
+      "path": "/estadio-la-cartuja-tickets"
+    },
+    {
+      "slug": "estadio-la-cartuja",
+      "view": "seating-plan",
+      "path": "/estadio-la-cartuja/seating-plan"
+    },
+    {
+      "slug": "estadio-el-sadar",
+      "view": "detail",
+      "path": "/estadio-el-sadar-tickets"
+    },
+    {
+      "slug": "estadio-el-sadar",
+      "view": "seating-plan",
+      "path": "/estadio-el-sadar/seating-plan"
+    },
+    {
+      "slug": "estadio-de-vallecas",
+      "view": "detail",
+      "path": "/estadio-de-vallecas-tickets"
+    },
+    {
+      "slug": "estadio-de-vallecas",
+      "view": "seating-plan",
+      "path": "/estadio-de-vallecas/seating-plan"
+    },
+    {
+      "slug": "estadio-de-montilivi",
+      "view": "detail",
+      "path": "/estadio-de-montilivi-tickets"
+    },
+    {
+      "slug": "estadio-de-montilivi",
+      "view": "seating-plan",
+      "path": "/estadio-de-montilivi/seating-plan"
+    },
+    {
+      "slug": "estadio-de-la-ceramica",
+      "view": "detail",
+      "path": "/estadio-de-la-ceramica-tickets"
+    },
+    {
+      "slug": "estadio-de-la-ceramica",
+      "view": "seating-plan",
+      "path": "/estadio-de-la-ceramica/seating-plan"
+    },
+    {
+      "slug": "estadio-de-balaidos",
+      "view": "detail",
+      "path": "/estadio-de-balaidos-tickets"
+    },
+    {
+      "slug": "estadio-de-balaidos",
+      "view": "seating-plan",
+      "path": "/estadio-de-balaidos/seating-plan"
+    },
+    {
+      "slug": "estadio-coliseum-alfonso-perez",
+      "view": "detail",
+      "path": "/estadio-coliseum-alfonso-perez-tickets"
+    },
+    {
+      "slug": "estadio-coliseum-alfonso-perez",
+      "view": "seating-plan",
+      "path": "/estadio-coliseum-alfonso-perez/seating-plan"
+    },
+    {
+      "slug": "estadio-ciudad-de-valencia",
+      "view": "detail",
+      "path": "/estadio-ciudad-de-valencia-tickets"
+    },
+    {
+      "slug": "estadio-ciudad-de-valencia",
+      "view": "seating-plan",
+      "path": "/estadio-ciudad-de-valencia/seating-plan"
+    },
+    {
+      "slug": "estadio-carlos-tartiere",
+      "view": "detail",
+      "path": "/estadio-carlos-tartiere-tickets"
+    },
+    {
+      "slug": "estadio-carlos-tartiere",
+      "view": "seating-plan",
+      "path": "/estadio-carlos-tartiere/seating-plan"
+    },
+    {
+      "slug": "estadio-anoeta",
+      "view": "detail",
+      "path": "/estadio-anoeta-tickets"
+    },
+    {
+      "slug": "estadio-anoeta",
+      "view": "seating-plan",
+      "path": "/estadio-anoeta/seating-plan"
+    },
+    {
+      "slug": "ernst-happel-stadium",
+      "view": "detail",
+      "path": "/ernst-happel-stadium-tickets"
+    },
+    {
+      "slug": "ernst-happel-stadium",
+      "view": "seating-plan",
+      "path": "/ernst-happel-stadium/seating-plan"
+    },
+    {
+      "slug": "elland-road",
+      "view": "detail",
+      "path": "/elland-road-tickets"
+    },
+    {
+      "slug": "elland-road",
+      "view": "seating-plan",
+      "path": "/elland-road/seating-plan"
+    },
+    {
+      "slug": "dubocica-stadium",
+      "view": "detail",
+      "path": "/dubocica-stadium-tickets"
+    },
+    {
+      "slug": "dubocica-stadium",
+      "view": "seating-plan",
+      "path": "/dubocica-stadium/seating-plan"
+    },
+    {
+      "slug": "doosan-arena",
+      "view": "detail",
+      "path": "/doosan-arena-stadium-tickets"
+    },
+    {
+      "slug": "doosan-arena",
+      "view": "seating-plan",
+      "path": "/doosan-arena-stadium/seating-plan"
+    },
+    {
+      "slug": "diego-armando-maradona",
+      "view": "detail",
+      "path": "/diego-armando-maradona-tickets"
+    },
+    {
+      "slug": "diego-armando-maradona",
+      "view": "seating-plan",
+      "path": "/diego-armando-maradona/seating-plan"
+    },
+    {
+      "slug": "deutsche-bank-park",
+      "view": "detail",
+      "path": "/deutsche-bank-park-stadium-tickets"
+    },
+    {
+      "slug": "deutsche-bank-park",
+      "view": "seating-plan",
+      "path": "/deutsche-bank-park-stadium/seating-plan"
+    },
+    {
+      "slug": "craven-cottage",
+      "view": "detail",
+      "path": "/craven-cottage-stadium-tickets"
+    },
+    {
+      "slug": "craven-cottage",
+      "view": "seating-plan",
+      "path": "/craven-cottage-stadium/seating-plan"
+    },
+    {
+      "slug": "coventry-building-society-arena",
+      "view": "detail",
+      "path": "/coventry-building-society-arena-tickets"
+    },
+    {
+      "slug": "coventry-building-society-arena",
+      "view": "seating-plan",
+      "path": "/coventry-building-society-arena/seating-plan"
+    },
+    {
+      "slug": "city-ground",
+      "view": "detail",
+      "path": "/city-ground-stadium-tickets"
+    },
+    {
+      "slug": "city-ground",
+      "view": "seating-plan",
+      "path": "/city-ground-stadium/seating-plan"
+    },
+    {
+      "slug": "cardiff-city-stadium",
+      "view": "detail",
+      "path": "/cardiff-city-stadium-tickets"
+    },
+    {
+      "slug": "cardiff-city-stadium",
+      "view": "seating-plan",
+      "path": "/cardiff-city-stadium/seating-plan"
+    },
+    {
+      "slug": "borussia-park",
+      "view": "detail",
+      "path": "/borussia-park-tickets"
+    },
+    {
+      "slug": "borussia-park",
+      "view": "seating-plan",
+      "path": "/borussia-park/seating-plan"
+    },
+    {
+      "slug": "bilino-polje-stadium",
+      "view": "detail",
+      "path": "/bilino-polje-stadium-tickets"
+    },
+    {
+      "slug": "bilino-polje-stadium",
+      "view": "seating-plan",
+      "path": "/bilino-polje-stadium/seating-plan"
+    },
+    {
+      "slug": "bay-arena",
+      "view": "detail",
+      "path": "/bay-arena-tickets"
+    },
+    {
+      "slug": "bay-arena",
+      "view": "seating-plan",
+      "path": "/bay-arena/seating-plan"
+    },
+    {
+      "slug": "aviva-stadium",
+      "view": "detail",
+      "path": "/aviva-stadium-tickets"
+    },
+    {
+      "slug": "aviva-stadium",
+      "view": "seating-plan",
+      "path": "/aviva-stadium/seating-plan"
+    },
+    {
+      "slug": "astana-arena",
+      "view": "detail",
+      "path": "/astana-arena-stadium-tickets"
+    },
+    {
+      "slug": "astana-arena",
+      "view": "seating-plan",
+      "path": "/astana-arena-stadium/seating-plan"
+    },
+    {
+      "slug": "arena-garibaldi",
+      "view": "detail",
+      "path": "/arena-garibaldi-tickets"
+    },
+    {
+      "slug": "arena-garibaldi",
+      "view": "seating-plan",
+      "path": "/arena-garibaldi/seating-plan"
+    },
+    {
+      "slug": "anfield",
+      "view": "detail",
+      "path": "/anfield-stadium-tickets"
+    },
+    {
+      "slug": "anfield",
+      "view": "seating-plan",
+      "path": "/anfield-stadium/seating-plan"
+    },
+    {
+      "slug": "amex-community-stadium",
+      "view": "detail",
+      "path": "/amex-community-stadium-tickets"
+    },
+    {
+      "slug": "amex-community-stadium",
+      "view": "seating-plan",
+      "path": "/amex-community-stadium/seating-plan"
+    },
+    {
+      "slug": "allianz-stadium",
+      "view": "detail",
+      "path": "/allianz-stadium-tickets"
+    },
+    {
+      "slug": "allianz-stadium",
+      "view": "seating-plan",
+      "path": "/allianz-stadium/seating-plan"
+    },
+    {
+      "slug": "allianz-stadion",
+      "view": "detail",
+      "path": "/allianz-stadium-tickets"
+    },
+    {
+      "slug": "allianz-stadion",
+      "view": "seating-plan",
+      "path": "/allianz-stadium/seating-plan"
+    },
+    {
+      "slug": "allianz-riviera",
+      "view": "detail",
+      "path": "/allianz-riviera-tickets"
+    },
+    {
+      "slug": "allianz-riviera",
+      "view": "seating-plan",
+      "path": "/allianz-riviera/seating-plan"
+    },
+    {
+      "slug": "allianz-arena",
+      "view": "detail",
+      "path": "/allianz-arena-stadium-tickets"
+    },
+    {
+      "slug": "allianz-arena",
+      "view": "seating-plan",
+      "path": "/allianz-arena-stadium/seating-plan"
+    },
+    {
+      "slug": "al-nahyan-stadium",
+      "view": "detail",
+      "path": "/al-nahyan-stadium-tickets"
+    },
+    {
+      "slug": "al-nahyan-stadium",
+      "view": "seating-plan",
+      "path": "/al-nahyan-stadium/seating-plan"
+    },
+    {
+      "slug": "air-albania-stadium",
+      "view": "detail",
+      "path": "/air-albania-stadium-tickets"
+    },
+    {
+      "slug": "air-albania-stadium",
+      "view": "seating-plan",
+      "path": "/air-albania-stadium/seating-plan"
+    },
+    {
+      "slug": "a-le-coq-arena",
+      "view": "detail",
+      "path": "/a-le-coq-arena-tickets"
+    },
+    {
+      "slug": "a-le-coq-arena",
+      "view": "seating-plan",
+      "path": "/a-le-coq-arena/seating-plan"
+    },
+    {
+      "slug": "mkm-stadium",
+      "view": "detail",
+      "path": "/mkm-stadium-tickets"
+    },
+    {
+      "slug": "metlife-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/metlife-stadium-tickets"
+    },
+    {
+      "slug": "akron-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/akron-stadium-tickets"
+    },
+    {
+      "slug": "akron-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/akron-stadium/seating-plan"
+    },
+    {
+      "slug": "arrowhead-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/arrowhead-stadium-tickets"
+    },
+    {
+      "slug": "arrowhead-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/arrowhead-stadium/seating-plan"
+    },
+    {
+      "slug": "atandt-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/atandt-stadium-tickets"
+    },
+    {
+      "slug": "atandt-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/atandt-stadium/seating-plan"
+    },
+    {
+      "slug": "bbva-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/bbva-stadium-tickets"
+    },
+    {
+      "slug": "bbva-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/bbva-stadium/seating-plan"
+    },
+    {
+      "slug": "bc-place-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/bc-place-stadium-tickets"
+    },
+    {
+      "slug": "bc-place-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/bc-place-stadium/seating-plan"
+    },
+    {
+      "slug": "bmo-field-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/bmo-field-stadium/seating-plan"
+    },
+    {
+      "slug": "estadio-azteca-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/estadio-azteca-stadium-tickets"
+    },
+    {
+      "slug": "estadio-azteca-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/estadio-azteca-stadium/seating-plan"
+    },
+    {
+      "slug": "gillette-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/gillette-stadium-tickets"
+    },
+    {
+      "slug": "gillette-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/gillette-stadium/seating-plan"
+    },
+    {
+      "slug": "hard-rock-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/hard-rock-stadium-tickets"
+    },
+    {
+      "slug": "hard-rock-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/hard-rock-stadium/seating-plan"
+    },
+    {
+      "slug": "levis-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/levis-stadium-tickets"
+    },
+    {
+      "slug": "levis-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/levis-stadium/seating-plan"
+    },
+    {
+      "slug": "lincoln-financial-field-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/lincoln-financial-field-stadium-tickets"
+    },
+    {
+      "slug": "lincoln-financial-field-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/lincoln-financial-field-stadium/seating-plan"
+    },
+    {
+      "slug": "lumen-field-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/lumen-field-stadium-tickets"
+    },
+    {
+      "slug": "lumen-field-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/lumen-field-stadium/seating-plan"
+    },
+    {
+      "slug": "mercedes-benz-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/mercedes-benz-stadium-tickets"
+    },
+    {
+      "slug": "mercedes-benz-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/mercedes-benz-stadium/seating-plan"
+    },
+    {
+      "slug": "metlife-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/metlife-stadium/seating-plan"
+    },
+    {
+      "slug": "nrg-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/nrg-stadium-tickets"
+    },
+    {
+      "slug": "nrg-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/nrg-stadium/seating-plan"
+    },
+    {
+      "slug": "sofi-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/sofi-stadium-tickets"
+    },
+    {
+      "slug": "sofi-stadium",
+      "view": "seating-plan",
+      "path": "/football-world-cup/sofi-stadium/seating-plan"
+    },
+    {
+      "slug": "bmo-field-stadium",
+      "view": "detail",
+      "path": "/football-world-cup/bmo-field-stadium-tickets"
+    }
+  ],
+  "aliases": [
+    {
+      "view": "detail",
+      "slug": "emirates-stadium",
+      "catalog_slug": "emirates-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "emirates-stadium",
+      "catalog_slug": "emirates-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "zayed-sports-city-stadium",
+      "catalog_slug": "zayed-sports-city-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "zayed-sports-city-stadium",
+      "catalog_slug": "zayed-sports-city-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "yas-marina-circuit",
+      "catalog_slug": "yas-marina-circuit"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "yas-marina-circuit",
+      "catalog_slug": "yas-marina-circuit"
+    },
+    {
+      "view": "detail",
+      "slug": "wwk-arena",
+      "catalog_slug": "wwk-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "wwk-arena",
+      "catalog_slug": "wwk-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "wembley-stadium",
+      "catalog_slug": "wembley-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "wembley-stadium",
+      "catalog_slug": "wembley-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "volksparkstadion-hamburg-stadium",
+      "catalog_slug": "volksparkstadion-hamburg"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "volksparkstadion-hamburg-stadium",
+      "catalog_slug": "volksparkstadion-hamburg"
+    },
+    {
+      "view": "detail",
+      "slug": "vitality-stadium",
+      "catalog_slug": "vitality-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "vitality-stadium",
+      "catalog_slug": "vitality-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "villa-park-stadium",
+      "catalog_slug": "villa-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "villa-park-stadium",
+      "catalog_slug": "villa-park"
+    },
+    {
+      "view": "detail",
+      "slug": "veltins-arena",
+      "catalog_slug": "veltins-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "veltins-arena",
+      "catalog_slug": "veltins-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "velodrome",
+      "catalog_slug": "velodrome"
+    },
+    {
+      "view": "detail",
+      "slug": "vazgen-sargsyan-republican-stadium",
+      "catalog_slug": "vazgen-sargsyan-republican-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "vazgen-sargsyan-republican-stadium",
+      "catalog_slug": "vazgen-sargsyan-republican-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "ullevaal-stadium",
+      "catalog_slug": "ullevaal-stadion"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "ullevaal-stadium",
+      "catalog_slug": "ullevaal-stadion"
+    },
+    {
+      "view": "detail",
+      "slug": "turf-moor",
+      "catalog_slug": "turf-moor"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "turf-moor",
+      "catalog_slug": "turf-moor"
+    },
+    {
+      "view": "detail",
+      "slug": "tupras-stadium",
+      "catalog_slug": "tupras-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "tupras-stadium",
+      "catalog_slug": "tupras-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "tose-proeski-arena-stadium",
+      "catalog_slug": "tose-proeski-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "tose-proeski-arena-stadium",
+      "catalog_slug": "tose-proeski-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "tottenham-hotspur-stadium",
+      "catalog_slug": "tottenham-hotspur-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "tottenham-hotspur-stadium",
+      "catalog_slug": "tottenham-hotspur-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "the-weserstadion",
+      "catalog_slug": "the-weserstadion"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "the-weserstadion",
+      "catalog_slug": "the-weserstadion"
+    },
+    {
+      "view": "detail",
+      "slug": "tarczynski-arena-wroclaw-stadium",
+      "catalog_slug": "tarczynski-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "tarczynski-arena-wroclaw-stadium",
+      "catalog_slug": "tarczynski-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "ta-qali-national-stadium",
+      "catalog_slug": "ta-qali-national-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "ta-qali-national-stadium",
+      "catalog_slug": "ta-qali-national-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "strawberry-arena",
+      "catalog_slug": "strawberry-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "strawberry-arena",
+      "catalog_slug": "strawberry-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "stamford-bridge-stadium",
+      "catalog_slug": "stamford-bridge"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stamford-bridge-stadium",
+      "catalog_slug": "stamford-bridge"
+    },
+    {
+      "view": "detail",
+      "slug": "stadium-of-light",
+      "catalog_slug": "stadium-of-light"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadium-of-light",
+      "catalog_slug": "stadium-of-light"
+    },
+    {
+      "view": "detail",
+      "slug": "stadium-de-toulouse",
+      "catalog_slug": "stadium-de-toulouse"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadium-de-toulouse",
+      "catalog_slug": "stadium-de-toulouse"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-via-del-mare",
+      "catalog_slug": "stadio-via-del-mare"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-via-del-mare",
+      "catalog_slug": "stadio-via-del-mare"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-renato-dall-ara",
+      "catalog_slug": "stadio-renato-dall-ara"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-renato-dall-ara",
+      "catalog_slug": "stadio-renato-dall-ara"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-olimpico-stadium",
+      "catalog_slug": "stadio-olimpico"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-olimpico-stadium",
+      "catalog_slug": "stadio-olimpico"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-luigi-ferraris",
+      "catalog_slug": "stadio-luigi-ferraris"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-luigi-ferraris",
+      "catalog_slug": "stadio-luigi-ferraris"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-giuseppe-sinigaglia",
+      "catalog_slug": "stadio-giuseppe-sinigaglia"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-giuseppe-sinigaglia",
+      "catalog_slug": "stadio-giuseppe-sinigaglia"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-giovanni-zini",
+      "catalog_slug": "stadio-giovanni-zini"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-giovanni-zini",
+      "catalog_slug": "stadio-giovanni-zini"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-friuli",
+      "catalog_slug": "stadio-friuli"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-brianteo",
+      "catalog_slug": "stadio-brianteo"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-brianteo",
+      "catalog_slug": "stadio-brianteo"
+    },
+    {
+      "view": "detail",
+      "slug": "stadio-artemio-franchi",
+      "catalog_slug": "stadio-artemio-franchi"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stadio-artemio-franchi",
+      "catalog_slug": "stadio-artemio-franchi"
+    },
+    {
+      "view": "detail",
+      "slug": "stade-pierre-mauroy",
+      "catalog_slug": "stade-pierre-mauroy"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stade-pierre-mauroy",
+      "catalog_slug": "stade-pierre-mauroy"
+    },
+    {
+      "view": "detail",
+      "slug": "stade-de-la-beaujoire",
+      "catalog_slug": "stade-de-la-beaujoire"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stade-de-la-beaujoire",
+      "catalog_slug": "stade-de-la-beaujoire"
+    },
+    {
+      "view": "detail",
+      "slug": "stade-bollaert-delelis",
+      "catalog_slug": "stade-bollaert-delelis"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "stade-bollaert-delelis",
+      "catalog_slug": "stade-bollaert-delelis"
+    },
+    {
+      "view": "detail",
+      "slug": "st-james-park-stadium",
+      "catalog_slug": "st-james-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "st-james-park-stadium",
+      "catalog_slug": "st-james-park"
+    },
+    {
+      "view": "detail",
+      "slug": "st-marys-stadium",
+      "catalog_slug": "st-marys-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "st-marys-stadium",
+      "catalog_slug": "st-marys-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "spotify-camp-nou",
+      "catalog_slug": "spotify-camp-nou"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "spotify-camp-nou",
+      "catalog_slug": "spotify-camp-nou"
+    },
+    {
+      "view": "detail",
+      "slug": "signal-iduna-park-stadium",
+      "catalog_slug": "signal-iduna-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "signal-iduna-park-stadium",
+      "catalog_slug": "signal-iduna-park"
+    },
+    {
+      "view": "detail",
+      "slug": "selhurst-park-stadium",
+      "catalog_slug": "selhurst-park-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "selhurst-park-stadium",
+      "catalog_slug": "selhurst-park-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "sardegna-cagliari",
+      "catalog_slug": "sardegna-cagliari"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "sardegna-cagliari",
+      "catalog_slug": "sardegna-cagliari"
+    },
+    {
+      "view": "detail",
+      "slug": "santiago-bernabeu-stadium",
+      "catalog_slug": "santiago-bernabeu"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "santiago-bernabeu-stadium",
+      "catalog_slug": "santiago-bernabeu"
+    },
+    {
+      "view": "detail",
+      "slug": "san-siro-stadium",
+      "catalog_slug": "san-siro"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "san-siro-stadium",
+      "catalog_slug": "san-siro"
+    },
+    {
+      "view": "detail",
+      "slug": "san-marino-stadium",
+      "catalog_slug": "san-marino-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "san-marino-stadium",
+      "catalog_slug": "san-marino-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "roazhon-park",
+      "catalog_slug": "roazhon-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "roazhon-park",
+      "catalog_slug": "roazhon-park"
+    },
+    {
+      "view": "detail",
+      "slug": "riyadh-air-metropolitano-stadium",
+      "catalog_slug": "riyadh-air-metropolitano"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "riyadh-air-metropolitano-stadium",
+      "catalog_slug": "riyadh-air-metropolitano"
+    },
+    {
+      "view": "detail",
+      "slug": "rheinpark-stadion",
+      "catalog_slug": "rheinpark-stadion"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rheinpark-stadion",
+      "catalog_slug": "rheinpark-stadion"
+    },
+    {
+      "view": "detail",
+      "slug": "rhein-neckar-arena",
+      "catalog_slug": "rhein-neckar-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rhein-neckar-arena",
+      "catalog_slug": "rhein-neckar-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "rhein-energie-stadion",
+      "catalog_slug": "rhein-energie-stadion"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rhein-energie-stadion",
+      "catalog_slug": "rhein-energie-stadion"
+    },
+    {
+      "view": "detail",
+      "slug": "red-bull-arena-leipzig",
+      "catalog_slug": "red-bull-arena-leipzig"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "red-bull-arena-leipzig",
+      "catalog_slug": "red-bull-arena-leipzig"
+    },
+    {
+      "view": "detail",
+      "slug": "rcde-stadium",
+      "catalog_slug": "rcde-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rcde-stadium",
+      "catalog_slug": "rcde-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "rashid-stadium",
+      "catalog_slug": "rashid-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rashid-stadium",
+      "catalog_slug": "rashid-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "rajko-mitic-stadium",
+      "catalog_slug": "rajko-mitic-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "rajko-mitic-stadium",
+      "catalog_slug": "rajko-mitic-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "puskas-arena",
+      "catalog_slug": "puskas-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "puskas-arena",
+      "catalog_slug": "puskas-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "portman-road-stadium",
+      "catalog_slug": "portman-road-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "portman-road-stadium",
+      "catalog_slug": "portman-road-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "poljud-stadium",
+      "catalog_slug": "poljud-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "poljud-stadium",
+      "catalog_slug": "poljud-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "podgorica-city-stadium",
+      "catalog_slug": "podgorica-city-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "podgorica-city-stadium",
+      "catalog_slug": "podgorica-city-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "pge-narodowy",
+      "catalog_slug": "pge-narodowy"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "pge-narodowy",
+      "catalog_slug": "pge-narodowy"
+    },
+    {
+      "view": "detail",
+      "slug": "parc-des-princes-stadium",
+      "catalog_slug": "parc-des-princes"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "parc-des-princes-stadium",
+      "catalog_slug": "parc-des-princes"
+    },
+    {
+      "view": "detail",
+      "slug": "opel-arena",
+      "catalog_slug": "opel-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "opel-arena",
+      "catalog_slug": "opel-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "olympic-grande-torino-stadium",
+      "catalog_slug": "olympic-grande-torino-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "olympic-grande-torino-stadium",
+      "catalog_slug": "olympic-grande-torino-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "olympiastadion-berlin-stadium",
+      "catalog_slug": "olympiastadion-berlin"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "olympiastadion-berlin-stadium",
+      "catalog_slug": "olympiastadion-berlin"
+    },
+    {
+      "view": "detail",
+      "slug": "old-trafford-stadium",
+      "catalog_slug": "old-trafford"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "old-trafford-stadium",
+      "catalog_slug": "old-trafford"
+    },
+    {
+      "view": "detail",
+      "slug": "nou-estadi-encamp",
+      "catalog_slug": "nou-estadi-encamp"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "nou-estadi-encamp",
+      "catalog_slug": "nou-estadi-encamp"
+    },
+    {
+      "view": "detail",
+      "slug": "molineux-stadium",
+      "catalog_slug": "molineux-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "molineux-stadium",
+      "catalog_slug": "molineux-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "millerntor-stadion",
+      "catalog_slug": "millerntor-stadion"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "millerntor-stadion",
+      "catalog_slug": "millerntor-stadion"
+    },
+    {
+      "view": "detail",
+      "slug": "mhparena",
+      "catalog_slug": "mhparena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "mhparena",
+      "catalog_slug": "mhparena"
+    },
+    {
+      "view": "detail",
+      "slug": "merkur-spiel-arena-stadium",
+      "catalog_slug": "merkur-spiel-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "merkur-spiel-arena-stadium",
+      "catalog_slug": "merkur-spiel-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "mendizorrotza-stadium",
+      "catalog_slug": "mendizorrotza-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "mendizorrotza-stadium",
+      "catalog_slug": "mendizorrotza-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "marcantonio-bentegodi-stadium",
+      "catalog_slug": "marcantonio-bentegodi"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "marcantonio-bentegodi-stadium",
+      "catalog_slug": "marcantonio-bentegodi"
+    },
+    {
+      "view": "detail",
+      "slug": "mapei-stadium-citta-del-tricolore",
+      "catalog_slug": "mapei-stadium-citta-del-tricolore"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "mapei-stadium-citta-del-tricolore",
+      "catalog_slug": "mapei-stadium-citta-del-tricolore"
+    },
+    {
+      "view": "detail",
+      "slug": "lusail-stadium",
+      "catalog_slug": "lusail-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "lusail-stadium",
+      "catalog_slug": "lusail-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "london-stadium",
+      "catalog_slug": "london-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "london-stadium",
+      "catalog_slug": "london-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "king-power-stadium",
+      "catalog_slug": "king-power-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "king-power-stadium",
+      "catalog_slug": "king-power-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "king-baudouin-stadium",
+      "catalog_slug": "king-baudouin-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "king-baudouin-stadium",
+      "catalog_slug": "king-baudouin-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "johan-cruijff-arena",
+      "catalog_slug": "johan-cruijff-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "johan-cruijff-arena",
+      "catalog_slug": "johan-cruijff-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "hill-dickinson-stadium",
+      "catalog_slug": "hill-dickinson-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "hill-dickinson-stadium",
+      "catalog_slug": "hill-dickinson-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "helsinki-olympic-stadium",
+      "catalog_slug": "helsinki-olympic-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "helsinki-olympic-stadium",
+      "catalog_slug": "helsinki-olympic-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "gtech-community-stadium",
+      "catalog_slug": "gtech-community-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "gtech-community-stadium",
+      "catalog_slug": "gtech-community-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "gsp-stadium",
+      "catalog_slug": "gsp-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "gsp-stadium",
+      "catalog_slug": "gsp-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "groupama-stadium",
+      "catalog_slug": "groupama-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "groupama-stadium",
+      "catalog_slug": "groupama-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "goodison-park-stadium",
+      "catalog_slug": "goodison-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "goodison-park-stadium",
+      "catalog_slug": "goodison-park"
+    },
+    {
+      "view": "detail",
+      "slug": "fadil-vokrri-stadium",
+      "catalog_slug": "fadil-vokrri-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "fadil-vokrri-stadium",
+      "catalog_slug": "fadil-vokrri-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "europa-park-stadium",
+      "catalog_slug": "europa-park-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "europa-park-stadium",
+      "catalog_slug": "europa-park-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "etihad-arena",
+      "catalog_slug": "etihad-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "etihad-arena",
+      "catalog_slug": "etihad-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-son-moix",
+      "catalog_slug": "estadio-son-moix"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-son-moix",
+      "catalog_slug": "estadio-son-moix"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-ramon-sanchez",
+      "catalog_slug": "estadio-ramon-sanchez"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-ramon-sanchez",
+      "catalog_slug": "estadio-ramon-sanchez"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-mestalla",
+      "catalog_slug": "estadio-mestalla"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-mestalla",
+      "catalog_slug": "estadio-mestalla"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-martinez-valero",
+      "catalog_slug": "estadio-martinez-valero"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-martinez-valero",
+      "catalog_slug": "estadio-martinez-valero"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-la-cartuja",
+      "catalog_slug": "estadio-la-cartuja"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-la-cartuja",
+      "catalog_slug": "estadio-la-cartuja"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-el-sadar",
+      "catalog_slug": "estadio-el-sadar"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-el-sadar",
+      "catalog_slug": "estadio-el-sadar"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-de-vallecas",
+      "catalog_slug": "estadio-de-vallecas"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-de-vallecas",
+      "catalog_slug": "estadio-de-vallecas"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-de-montilivi",
+      "catalog_slug": "estadio-de-montilivi"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-de-montilivi",
+      "catalog_slug": "estadio-de-montilivi"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-de-la-ceramica",
+      "catalog_slug": "estadio-de-la-ceramica"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-de-la-ceramica",
+      "catalog_slug": "estadio-de-la-ceramica"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-de-balaidos",
+      "catalog_slug": "estadio-de-balaidos"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-de-balaidos",
+      "catalog_slug": "estadio-de-balaidos"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-coliseum-alfonso-perez",
+      "catalog_slug": "estadio-coliseum-alfonso-perez"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-coliseum-alfonso-perez",
+      "catalog_slug": "estadio-coliseum-alfonso-perez"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-ciudad-de-valencia",
+      "catalog_slug": "estadio-ciudad-de-valencia"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-ciudad-de-valencia",
+      "catalog_slug": "estadio-ciudad-de-valencia"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-carlos-tartiere",
+      "catalog_slug": "estadio-carlos-tartiere"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-carlos-tartiere",
+      "catalog_slug": "estadio-carlos-tartiere"
+    },
+    {
+      "view": "detail",
+      "slug": "estadio-anoeta",
+      "catalog_slug": "estadio-anoeta"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "estadio-anoeta",
+      "catalog_slug": "estadio-anoeta"
+    },
+    {
+      "view": "detail",
+      "slug": "ernst-happel-stadium",
+      "catalog_slug": "ernst-happel-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "ernst-happel-stadium",
+      "catalog_slug": "ernst-happel-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "elland-road",
+      "catalog_slug": "elland-road"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "elland-road",
+      "catalog_slug": "elland-road"
+    },
+    {
+      "view": "detail",
+      "slug": "dubocica-stadium",
+      "catalog_slug": "dubocica-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "dubocica-stadium",
+      "catalog_slug": "dubocica-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "doosan-arena-stadium",
+      "catalog_slug": "doosan-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "doosan-arena-stadium",
+      "catalog_slug": "doosan-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "diego-armando-maradona",
+      "catalog_slug": "diego-armando-maradona"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "diego-armando-maradona",
+      "catalog_slug": "diego-armando-maradona"
+    },
+    {
+      "view": "detail",
+      "slug": "deutsche-bank-park-stadium",
+      "catalog_slug": "deutsche-bank-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "deutsche-bank-park-stadium",
+      "catalog_slug": "deutsche-bank-park"
+    },
+    {
+      "view": "detail",
+      "slug": "craven-cottage-stadium",
+      "catalog_slug": "craven-cottage"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "craven-cottage-stadium",
+      "catalog_slug": "craven-cottage"
+    },
+    {
+      "view": "detail",
+      "slug": "coventry-building-society-arena",
+      "catalog_slug": "coventry-building-society-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "coventry-building-society-arena",
+      "catalog_slug": "coventry-building-society-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "city-ground-stadium",
+      "catalog_slug": "city-ground"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "city-ground-stadium",
+      "catalog_slug": "city-ground"
+    },
+    {
+      "view": "detail",
+      "slug": "cardiff-city-stadium",
+      "catalog_slug": "cardiff-city-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "cardiff-city-stadium",
+      "catalog_slug": "cardiff-city-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "borussia-park",
+      "catalog_slug": "borussia-park"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "borussia-park",
+      "catalog_slug": "borussia-park"
+    },
+    {
+      "view": "detail",
+      "slug": "bilino-polje-stadium",
+      "catalog_slug": "bilino-polje-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "bilino-polje-stadium",
+      "catalog_slug": "bilino-polje-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "bay-arena",
+      "catalog_slug": "bay-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "bay-arena",
+      "catalog_slug": "bay-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "aviva-stadium",
+      "catalog_slug": "aviva-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "aviva-stadium",
+      "catalog_slug": "aviva-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "astana-arena-stadium",
+      "catalog_slug": "astana-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "astana-arena-stadium",
+      "catalog_slug": "astana-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "arena-garibaldi",
+      "catalog_slug": "arena-garibaldi"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "arena-garibaldi",
+      "catalog_slug": "arena-garibaldi"
+    },
+    {
+      "view": "detail",
+      "slug": "anfield-stadium",
+      "catalog_slug": "anfield"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "anfield-stadium",
+      "catalog_slug": "anfield"
+    },
+    {
+      "view": "detail",
+      "slug": "amex-community-stadium",
+      "catalog_slug": "amex-community-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "amex-community-stadium",
+      "catalog_slug": "amex-community-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "allianz-riviera",
+      "catalog_slug": "allianz-riviera"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "allianz-riviera",
+      "catalog_slug": "allianz-riviera"
+    },
+    {
+      "view": "detail",
+      "slug": "allianz-arena-stadium",
+      "catalog_slug": "allianz-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "allianz-arena-stadium",
+      "catalog_slug": "allianz-arena"
+    },
+    {
+      "view": "detail",
+      "slug": "al-nahyan-stadium",
+      "catalog_slug": "al-nahyan-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "al-nahyan-stadium",
+      "catalog_slug": "al-nahyan-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "air-albania-stadium",
+      "catalog_slug": "air-albania-stadium"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "air-albania-stadium",
+      "catalog_slug": "air-albania-stadium"
+    },
+    {
+      "view": "detail",
+      "slug": "a-le-coq-arena",
+      "catalog_slug": "a-le-coq-arena"
+    },
+    {
+      "view": "seating-plan",
+      "slug": "a-le-coq-arena",
+      "catalog_slug": "a-le-coq-arena"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Delete{% endblock %}
+{% block content %}
+<div class="table-wrap" style="padding:14px 12px;max-width:460px">
+  <p>Delete {{ object_label }}? This cannot be undone.{% if not managed_user %} Nested items are removed with it.{% endif %}</p>
+  <form method="post">
+    {% csrf_token %}
+    <div class="toolbar" style="margin-bottom:0">
+      <button class="btn" type="submit">Delete</button>
+      <a class="btn secondary" href="{{ cancel_url }}">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,683 @@
+{
+  "slug": "about-us",
+  "title": "About Us",
+  "seo_title": "About 1BoxOffice | Trusted Ticket Marketplace Since 2006",
+  "seo_description": "1BoxOffice connects fans with verified tickets for football, F1, concerts and live events worldwide. 150% money-back guarantee. Est. 2006.",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/about-us",
+    "scraped_at": "2026-10-07",
+    "content_status": "verified",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "About us",
+      "subheading": "A Premier Ticketing Platform with a Global Presence",
+      "body": "1BoxOffice was established in 2006, and it stands tall as a leading player in the online ticketing industry. Over the years, we’ve earned a reputation for being a reliable and customer-centric platform, offering a wide range of event tickets, including sports such as football, rugby, tennis, cricket, UFC, music concerts, firework nights, and more.\n\nOur journey has been marked by a commitment to excellence, innovation, and a global outlook.",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 10,
+      "background_image_url": "https://www.1boxoffice.com/images/club-logo/Arsenal-landscape.png"
+    },
+    {
+      "key": "foundation-and-evolution",
+      "heading": "Foundation and Evolution",
+      "subheading": "Our story",
+      "body": "1BoxOffice was conceived with a clear vision: provide a comprehensive and user-friendly platform for people seeking tickets to events around the world.\n\nFrom day one, our goal has been not only to facilitate secure transactions but to create an experience that resonates with fans globally.\n\nAs a privately owned entity, 1BoxOffice adapts quickly to the evolving dynamics of the ticketing industry. We continually embrace technological advancements to ensure a seamless, transparent, and secure online ticketing experience. This drive to stay ahead of the curve has contributed significantly to our sustained success.\n\nThis strategic base reflects our global ambition and enables us to coordinate distributed operations, partner networks, and multi-language support that serve customers across continents.",
+      "extra": {
+        "source": "cms",
+        "layout": "text"
+      },
+      "items": [],
+      "sort_order": 20
+    },
+    {
+      "key": "our-presence-across-the-globe",
+      "heading": "Our Presence Across The Globe",
+      "subheading": "Global reach",
+      "body": "We support customers and partners across multiple regions through distributed teams and trusted suppliers.",
+      "extra": {
+        "source": "cms",
+        "layout": "country_flags"
+      },
+      "items": [
+        {
+          "title": "United Kingdom",
+          "body": "",
+          "href": "",
+          "badge": "🇬🇧",
+          "extra": {},
+          "slug": "country-united-kingdom",
+          "sort_order": 10
+        },
+        {
+          "title": "United States",
+          "body": "",
+          "href": "",
+          "badge": "🇺🇸",
+          "extra": {},
+          "slug": "country-united-states",
+          "sort_order": 20
+        },
+        {
+          "title": "France",
+          "body": "",
+          "href": "",
+          "badge": "🇫🇷",
+          "extra": {},
+          "slug": "country-france",
+          "sort_order": 30
+        },
+        {
+          "title": "Germany",
+          "body": "",
+          "href": "",
+          "badge": "🇩🇪",
+          "extra": {},
+          "slug": "country-germany",
+          "sort_order": 40
+        },
+        {
+          "title": "Italy",
+          "body": "",
+          "href": "",
+          "badge": "🇮🇹",
+          "extra": {},
+          "slug": "country-italy",
+          "sort_order": 50
+        },
+        {
+          "title": "Spain",
+          "body": "",
+          "href": "",
+          "badge": "🇪🇸",
+          "extra": {},
+          "slug": "country-spain",
+          "sort_order": 60
+        },
+        {
+          "title": "Mexico",
+          "body": "",
+          "href": "",
+          "badge": "🇲🇽",
+          "extra": {},
+          "slug": "country-mexico",
+          "sort_order": 70
+        },
+        {
+          "title": "Saudi Arabia",
+          "body": "",
+          "href": "",
+          "badge": "🇸🇦",
+          "extra": {},
+          "slug": "country-saudi-arabia",
+          "sort_order": 80
+        },
+        {
+          "title": "United Arab Emirates",
+          "body": "",
+          "href": "",
+          "badge": "🇦🇪",
+          "extra": {},
+          "slug": "country-united-arab-emirates",
+          "sort_order": 90
+        },
+        {
+          "title": "India",
+          "body": "",
+          "href": "",
+          "badge": "🇮🇳",
+          "extra": {},
+          "slug": "country-india",
+          "sort_order": 100
+        },
+        {
+          "title": "Cyprus",
+          "body": "",
+          "href": "",
+          "badge": "🇨🇾",
+          "extra": {},
+          "slug": "country-cyprus",
+          "sort_order": 110
+        },
+        {
+          "title": "And beyond",
+          "body": "",
+          "href": "",
+          "badge": "🌍",
+          "extra": {},
+          "slug": "country-and-beyond",
+          "sort_order": 120
+        }
+      ],
+      "sort_order": 30
+    },
+    {
+      "key": "global-presence-and-strategic-connections",
+      "heading": "Global Presence and Strategic Connections",
+      "subheading": "Strategic connections",
+      "body": "What sets 1BoxOffice apart is the breadth of our global operations. With customer service coverage across time zones, users receive prompt, efficient assistance wherever they are. Our strength lies in strategic connections: partnerships with event organizers, verified ticket suppliers, and travel and tourism companies. These relationships allow us to source diverse inventory and present fans with options that suit their preferences, budgets, and locations.",
+      "extra": {
+        "source": "cms",
+        "layout": "text"
+      },
+      "items": [],
+      "sort_order": 40
+    },
+    {
+      "key": "seamless-services-across-borders",
+      "heading": "Seamless Services Across Borders",
+      "subheading": "Services",
+      "body": "Whether you’re in North America, Europe, Asia, or beyond, 1BoxOffice makes it simple to access and purchase tickets for events worldwide. Our platform is built for inclusivity and ease, helping both seasoned event goers and first-time buyers find the right tickets with confidence. But we are most relevant to people who are looking for last-minute ticket purchases.",
+      "extra": {
+        "source": "cms",
+        "layout": "services"
+      },
+      "items": [
+        {
+          "title": "User-friendly experience",
+          "body": "Clear categories, delivery methods, seating details (where available)",
+          "slug": "user-friendly-experience",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "Multiple delivery options",
+          "body": "E-tickets, mobile transfers, and venue collection (as supported)",
+          "slug": "multiple-delivery-options",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Secure checkout",
+          "body": "Transparent pricing, reputable payment gateways, anti-fraud checks",
+          "slug": "secure-checkout",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "Proactive updates",
+          "body": "Order status and delivery timelines communicated clearly",
+          "slug": "proactive-updates",
+          "sort_order": 40,
+          "extra": {}
+        }
+      ],
+      "sort_order": 50
+    },
+    {
+      "key": "customer-centric-approach",
+      "heading": "Customer-Centric Approach",
+      "subheading": "Customer care",
+      "body": "At the core of our success is an unwavering focus on customer satisfaction. We aim to make ticket-buying more than a transaction, an enjoyable, worry-free experience. From intuitive UX and transparent pricing to responsive support, our teams prioritize clarity and care at every step. We also employ robust data-security measures to safeguard customer information.",
+      "extra": {
+        "source": "cms",
+        "layout": "text"
+      },
+      "items": [],
+      "sort_order": 60
+    },
+    {
+      "key": "our-values",
+      "heading": "Our Values",
+      "subheading": "Values",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "values"
+      },
+      "items": [
+        {
+          "title": "Access",
+          "body": "Open the door to the world’s biggest events.",
+          "slug": "value-access",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "Transparency",
+          "body": "Clear pricing, clear delivery, no surprises.",
+          "slug": "value-transparency",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Reliability",
+          "body": "Deliver on promises; communicate early if plans change.",
+          "slug": "value-reliability",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "Innovation",
+          "body": "Keep improving search, content, checkout, and support.",
+          "slug": "value-innovation",
+          "sort_order": 40,
+          "extra": {}
+        }
+      ],
+      "sort_order": 70
+    },
+    {
+      "key": "partnerships",
+      "heading": "Partnerships",
+      "subheading": "Working together",
+      "body": "We collaborate with event organizers, hospitality providers, travel platforms, and verified ticket suppliers. Partners choose 1BoxOffice for our global reach, reliable fulfillment, and dedicated support, all built to enhance availability and customer satisfaction.\n\nIn a competitive ticketing market, 1BoxOffice has carved a niche by combining a global outlook with a customer-first approach. We continue to evolve with the industry, leveraging technology and strategic connections to offer seamless, secure services to a diverse international audience. 1BoxOffice remains a trusted destination for fans seeking tickets around the world, delivering not just access but an experience that reflects our commitment to excellence.",
+      "extra": {
+        "source": "cms",
+        "layout": "text"
+      },
+      "items": [],
+      "sort_order": 80
+    },
+    {
+      "key": "trust-safety",
+      "heading": "Why Fans Trust 1BoxOffice",
+      "subheading": "Trust & safety",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "trust_bullets"
+      },
+      "items": [
+        {
+          "title": "150% Money Back Guarantee!",
+          "body": "",
+          "slug": "trust-guarantee",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "Trusted by Football Fans Since 2006",
+          "body": "",
+          "slug": "trust-since-2006",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Verified Tickets From Trusted Sellers",
+          "body": "",
+          "slug": "trust-verified",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "24/7 Customer service all the way to your seat",
+          "body": "",
+          "slug": "trust-support",
+          "sort_order": 40,
+          "extra": {}
+        }
+      ],
+      "sort_order": 90
+    },
+    {
+      "key": "premier-league",
+      "heading": "English Premier League Tickets",
+      "subheading": "Premier League",
+      "body": "",
+      "cta_label": "View all English Premier League tickets",
+      "cta_href": "/football-tickets/premier-league-tickets",
+      "extra": {
+        "source": "cms",
+        "layout": "team_grid"
+      },
+      "items": [
+        {
+          "title": "Arsenal",
+          "href": "/arsenal-tickets",
+          "slug": "team-arsenal",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "Aston Villa",
+          "href": "/teams/aston-villa",
+          "slug": "team-aston-villa",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Bournemouth",
+          "href": "/teams/afc-bournemouth",
+          "slug": "team-bournemouth",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "Brentford",
+          "href": "/teams/brentford",
+          "slug": "team-brentford",
+          "sort_order": 40,
+          "extra": {}
+        },
+        {
+          "title": "Brighton & Hove Albion",
+          "href": "/teams/brighton-hove-albion",
+          "slug": "team-brighton",
+          "sort_order": 50,
+          "extra": {}
+        },
+        {
+          "title": "Chelsea",
+          "href": "/teams/chelsea",
+          "slug": "team-chelsea",
+          "sort_order": 60,
+          "extra": {}
+        }
+      ],
+      "sort_order": 100
+    },
+    {
+      "key": "la-liga",
+      "heading": "La Liga Tickets",
+      "subheading": "La Liga",
+      "body": "",
+      "cta_label": "View all La Liga tickets",
+      "cta_href": "/football-tickets/la-liga-tickets",
+      "extra": {
+        "source": "cms",
+        "layout": "team_grid"
+      },
+      "items": [
+        {
+          "title": "Alaves",
+          "href": "/teams/deportivo-alaves",
+          "slug": "team-alaves",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "Athletic Bilbao",
+          "href": "/teams/athletic-bilbao",
+          "slug": "team-athletic-bilbao",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Atletico Madrid",
+          "href": "/teams/atletico-madrid",
+          "slug": "team-atletico-madrid",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "Barcelona",
+          "href": "/teams/fc-barcelona",
+          "slug": "team-barcelona",
+          "sort_order": 40,
+          "extra": {}
+        },
+        {
+          "title": "Celta Vigo",
+          "href": "/teams/rc-celta-de-vigo",
+          "slug": "team-celta-vigo",
+          "sort_order": 50,
+          "extra": {}
+        },
+        {
+          "title": "Deportivo La Coruna",
+          "href": "/teams/rc-deportivo-de-la-coruna",
+          "slug": "team-deportivo-la-coruna",
+          "sort_order": 60,
+          "extra": {}
+        }
+      ],
+      "sort_order": 110
+    },
+    {
+      "key": "contact",
+      "heading": "Get In Touch",
+      "subheading": "Contact",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "contact_links"
+      },
+      "items": [
+        {
+          "title": "Email",
+          "body": "help@1boxoffice.com",
+          "href": "mailto:help@1boxoffice.com",
+          "slug": "contact-email",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "FAQ",
+          "body": "Go to FAQ",
+          "href": "/faqs",
+          "slug": "contact-faq",
+          "sort_order": 20,
+          "extra": {}
+        }
+      ],
+      "sort_order": 120
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "subheading": "Our benefits",
+      "body": "We provide our customers with top-tier resources, infrastructure and support.",
+      "background_image_url": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "cta_label": "Join Now",
+      "cta_href": "/register",
+      "extra": {
+        "layout": "benefits_grid",
+        "source": "cms",
+        "bg_image": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400"
+      },
+      "items": [
+        {
+          "title": "20+ Years Online",
+          "body": "We have been online helping fans for more than 20+ years.",
+          "slug": "benefit-1",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "SSL Secure Checkout",
+          "body": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "slug": "benefit-2",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Fast Secure Delivery",
+          "body": "All tickets are guaranteed to be delivered on time so you don't miss the events!",
+          "slug": "benefit-3",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "150% Ticket Guarantee",
+          "body": "Your tickets are guaranteed no matter what.",
+          "slug": "benefit-4",
+          "sort_order": 40,
+          "extra": {}
+        },
+        {
+          "title": "Trusted and Verified Tickets",
+          "body": "Providing your audience with a secure and reliable experience.",
+          "slug": "benefit-5",
+          "sort_order": 50,
+          "extra": {}
+        },
+        {
+          "title": "Top-rated Support and Transparency",
+          "body": "Ensuring clear communication and collaboration.",
+          "slug": "benefit-6",
+          "sort_order": 60,
+          "extra": {}
+        }
+      ],
+      "sort_order": 130
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "subheading": "Thousands trust 1BoxOffice",
+      "body": "",
+      "cta_label": "Read on Trustpilot",
+      "cta_href": "https://www.trustpilot.com/review/www.1boxoffice.com",
+      "extra": {
+        "rating": "4.0",
+        "source": "Trustpilot",
+        "rating_label": "Rated 4.0 / 5",
+        "review_count": 330,
+        "content_source": "cms"
+      },
+      "items": [
+        {
+          "title": "Amazing experience",
+          "body": "Everything went well with the reservation and the delivery. The company truly delivers what is promised.",
+          "slug": "review-1",
+          "sort_order": 10,
+          "extra": {
+            "author": "Lucas Pinto",
+            "country": "PT",
+            "date": "18 May 2026",
+            "review_stars": "5"
+          }
+        },
+        {
+          "title": "A great experience, very professional",
+          "body": "Very professional and trusted — I received my ticket almost 36 hours before the game. Highly recommended.",
+          "slug": "review-2",
+          "sort_order": 20,
+          "extra": {
+            "author": "Houssam",
+            "country": "DE",
+            "date": "7 May 2026",
+            "review_stars": "5"
+          }
+        },
+        {
+          "title": "Kept in the loop the whole way",
+          "body": "The staff and admin answered all my queries and kept me updated on my tickets throughout the process.",
+          "slug": "review-3",
+          "sort_order": 30,
+          "extra": {
+            "author": "David Norton",
+            "country": "IE",
+            "date": "5 May 2026",
+            "review_stars": "5"
+          }
+        },
+        {
+          "title": "Great and fast customer support",
+          "body": "Tickets and service were exactly as described. Happy to buy again.",
+          "slug": "review-4",
+          "sort_order": 40,
+          "extra": {
+            "author": "Mac",
+            "country": "HR",
+            "date": "5 May 2026",
+            "review_stars": "4"
+          }
+        },
+        {
+          "title": "Trustworthy",
+          "body": "Perfect service, quick responses.",
+          "slug": "review-5",
+          "sort_order": 50,
+          "extra": {
+            "author": "Elvin Tahirli",
+            "country": "GB",
+            "date": "5 May 2026",
+            "review_stars": "5"
+          }
+        },
+        {
+          "title": "Everything was good!",
+          "body": "I received my tickets fast, and everything worked well on match day.",
+          "slug": "review-6",
+          "sort_order": 60,
+          "extra": {
+            "author": "Juan David Delgado",
+            "country": "CO",
+            "date": "21 Apr 2026",
+            "review_stars": "4"
+          }
+        }
+      ],
+      "sort_order": 140
+    },
+    {
+      "key": "stats",
+      "heading": "",
+      "body": "",
+      "extra": {
+        "layout": "stat_row",
+        "source": "cms"
+      },
+      "items": [
+        {
+          "title": "Tournaments",
+          "slug": "stat-tournaments",
+          "extra": {
+            "value": "74",
+            "entity_type": "stat"
+          },
+          "sort_order": 10
+        },
+        {
+          "title": "Teams",
+          "slug": "stat-teams",
+          "extra": {
+            "value": "751+",
+            "entity_type": "stat"
+          },
+          "sort_order": 20
+        },
+        {
+          "title": "Events",
+          "slug": "stat-events",
+          "extra": {
+            "value": "965+",
+            "entity_type": "stat"
+          },
+          "sort_order": 30
+        },
+        {
+          "title": "Years Experience",
+          "slug": "stat-years-experience",
+          "extra": {
+            "value": "20+",
+            "entity_type": "stat"
+          },
+          "sort_order": 40
+        }
+      ],
+      "sort_order": 150
+    },
+    {
+      "key": "newsletter",
+      "heading": "Subscribe & Score Exclusive Football Ticket Deals!",
+      "subheading": "Stay in the loop",
+      "body": "Join now for VIP access to unbeatable offers, match updates and insider deals.",
+      "cta_label": "Subscribe Now",
+      "cta_href": "",
+      "sort_order": 160,
+      "extra": {
+        "source": "cms",
+        "placeholder": "Enter your email...",
+        "subscribe_endpoint": "/api/subscribe/"
+      },
+      "items": []
+    }
+  ]
+}

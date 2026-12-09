@@ -1,0 +1,7 @@
+Good news: {{ sale.quantity }} ticket(s) from your listing {{ listing.public_ref }} for {{ event }} have sold.
+
+{% if upload_by %}Please upload your ticket files in My Account → My Listings by {{ upload_by|date:"d M Y" }}.{% else %}Our team will contact you about delivering the tickets.{% endif %}
+
+As agreed when you listed, we have placed a hold of {{ sale.amount|money:sale.currency }} on your card ending {{ listing.card_last4 }}. It is released once the buyer has their tickets.
+
+1BoxOffice

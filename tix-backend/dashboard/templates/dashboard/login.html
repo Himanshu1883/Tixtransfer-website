@@ -1,0 +1,38 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}Sign in · Tixtransfer{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/login.css' %}">{% endblock %}
+{% block login %}
+<main class="signin">
+  <section class="signin-story" aria-label="Tixtransfer workspace">
+    <a class="signin-logo" href="{% url 'dashboard:login' %}">{% include 'dashboard/includes/logo.svg' %}</a>
+    <img class="signin-photo" src="{% static 'dashboard/images/login-stadium.webp' %}" alt="" fetchpriority="high">
+    <div class="signin-story-copy"><h1>Global Tickets.<br>Unforgettable<br>Experiences.</h1><p>Access, manage and deliver the world’s best<br class="wide-break"> events — all in one powerful platform.</p></div>
+    <div class="signin-features">
+      <div><span class="signin-feature-icon">{% include 'dashboard/includes/login_icon.html' with icon='users' %}</span><p><strong>Multi-Role Access</strong><span>Admin, Partner, Reseller &amp; More</span></p></div>
+      <div><span class="signin-feature-icon">{% include 'dashboard/includes/login_icon.html' with icon='shield' %}</span><p><strong>Secure &amp; Reliable</strong><span>Your data is always protected</span></p></div>
+      <div><span class="signin-feature-icon">{% include 'dashboard/includes/login_icon.html' with icon='chart' %}</span><p><strong>Manage with Ease</strong><span>Orders, inventory, users and more</span></p></div>
+    </div>
+    <footer><div>SPORTS <i>|</i> MUSIC <i>|</i> LIVE EVENTS <i>|</i> AND MORE</div><p>{% include 'dashboard/includes/login_icon.html' with icon='globe' %} Powering experiences worldwide</p></footer>
+  </section>
+  <section class="signin-main" aria-labelledby="signin-title">
+    <span class="signin-access">{% include 'dashboard/includes/login_icon.html' with icon='lock' %} Secure Admin Access</span>
+    <div class="signin-panel">
+      <a class="signin-logo" href="{% url 'dashboard:login' %}">{% include 'dashboard/includes/logo.svg' %}</a>
+      <header><h2 id="signin-title">Admin Login</h2><p>Sign in to access the admin dashboard.</p></header>
+      {% if messages %}<div role="status" class="signin-errors">{% for message in messages %}<p>{{ message }}</p>{% endfor %}</div>{% endif %}
+      <form method="post">
+        {% csrf_token %}
+        {% if form.non_field_errors %}<div class="signin-errors" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+        {% for field in form %}
+        <div class="signin-field"><label for="{{ field.id_for_label }}">{{ field.label }}</label><div class="signin-input"><span class="signin-field-icon">{% if field.name == 'password' %}{% include 'dashboard/includes/login_icon.html' with icon='lock' %}{% else %}{% include 'dashboard/includes/login_icon.html' with icon='mail' %}{% endif %}</span>{{ field }}{% if field.name == 'password' %}<button type="button" class="signin-toggle" aria-controls="{{ field.id_for_label }}" aria-label="Show password" aria-pressed="false">{% include 'dashboard/includes/login_icon.html' with icon='eye' %}</button>{% endif %}</div>{% if field.errors %}<div class="signin-errors" role="alert">{{ field.errors }}</div>{% endif %}</div>
+        {% endfor %}
+        <button class="signin-submit" type="submit">{% include 'dashboard/includes/login_icon.html' with icon='login' %} <span>Login to Dashboard</span></button>
+      </form>
+      <p class="signin-footnote">AUTHORIZED PERSONNEL ONLY</p>
+    </div>
+
+  </section>
+</main>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/login.js' %}" defer></script>{% endblock %}

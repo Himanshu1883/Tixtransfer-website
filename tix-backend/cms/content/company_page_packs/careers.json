@@ -1,0 +1,47 @@
+{
+  "slug": "careers",
+  "title": "Careers",
+  "seo_title": "Careers",
+  "seo_description": "",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/careers",
+    "scraped_at": "2026-10-05",
+    "source_sha256": "45d3ff3108223e36b45bfbfe3a11d569547a1496a1aeed32721c35788c9d5979",
+    "content_status": "awaiting_content",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Careers",
+        "href": "/careers"
+      }
+    ],
+    "source_http_status": 404
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "Careers",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 10
+    },
+    {
+      "key": "open-positions",
+      "heading": "Open positions",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "job_list"
+      },
+      "items": [],
+      "sort_order": 20
+    }
+  ]
+}

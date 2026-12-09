@@ -1,0 +1,57 @@
+{% with panel=category.music_performer_panel %}
+{% if panel %}
+<section class="catalog-order-panel catalog-order-panel--music-performers">
+  <div class="catalog-order-panel__head">
+    <div>
+      <div class="catalog-order-panel__title">Performers &amp; events</div>
+      <p class="muted catalog-order-panel__copy">Drag to reorder. Search above to add performers or events.</p>
+    </div>
+    <div class="cms-actions">
+      <a class="btn secondary" href="{{ panel.add_performer_url }}">+ Add custom performer</a>
+      <form method="post" action="{% url 'dashboard:cms-nav-sync-music-performers' panel.category_id %}">
+        {% csrf_token %}
+        <button class="btn secondary" type="submit">Import from catalog</button>
+      </form>
+    </div>
+  </div>
+  {% if panel.missing_performers %}
+    <p class="muted catalog-order-panel__copy">In catalog (not imported): {{ panel.missing_performers|join:", " }}</p>
+  {% endif %}
+  <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ panel.category_id }}">
+    {% for row in panel.rows %}
+      <li class="nav-sortable-list__wrap" draggable="true" data-nav-id="{{ row.id }}">
+        <span class="nav-sortable-row__handle">⋮⋮</span>
+        <div class="nav-sortable-row__main">
+          <span class="nav-sortable-row__title">{{ row.label }}</span>
+          <span class="muted nav-sortable-row__meta">{{ row.role }} · {{ row.href }}</span>
+        </div>
+        <div class="nav-sortable-row__actions">
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ panel.menu_id }}&amp;parent={{ row.id }}">+ Add event link</a>
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-edit' row.id %}">Edit</a>
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-delete' row.id %}">Delete</a>
+        </div>
+        {% if row.event_rows %}
+          <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ row.id }}">
+            {% for event in row.event_rows %}
+              <li class="nav-sortable-row" draggable="true" data-nav-id="{{ event.id }}">
+                <span class="nav-sortable-row__handle">⋮⋮</span>
+                <div class="nav-sortable-row__main">
+                  <span class="nav-sortable-row__title">{{ event.label }}</span>
+                  <span class="muted nav-sortable-row__meta">{{ event.href }}</span>
+                </div>
+                <div class="nav-sortable-row__actions">
+                  <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-edit' event.id %}">Edit</a>
+                  <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-delete' event.id %}">Delete</a>
+                </div>
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </li>
+    {% empty %}
+      <li class="muted">No rows — search the catalog or import.</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endwith %}

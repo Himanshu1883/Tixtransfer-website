@@ -1,0 +1,24 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Countries{% endblock %}
+{% block subtitle %}Destination cards for the countries page. Uploaded images are stored in S3.{% endblock %}
+{% block content %}
+<p><a class="btn" href="{% url 'dashboard:country-add' %}">Add country</a></p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th></th><th>Name</th><th>Published</th><th></th></tr></thead>
+    <tbody>
+      {% for row in rows %}
+        <tr>
+          <td>{% if row.image %}<img class="thumb" src="{{ row.image }}" alt="" width="36" height="28">{% endif %}</td>
+          <td>{{ row.name }}</td>
+          <td>{% if row.is_published %}Yes{% else %}No{% endif %}</td>
+          <td><a href="{% url 'dashboard:country-edit' row.pk %}">Edit</a>{% if row.cms_page_slug %} · <a href="{% url 'dashboard:entity-page-editor' row.cms_page_slug %}">Edit page</a>{% endif %}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="4" class="muted">No countries yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "dashboard/includes/pager.html" %}
+{% endblock %}

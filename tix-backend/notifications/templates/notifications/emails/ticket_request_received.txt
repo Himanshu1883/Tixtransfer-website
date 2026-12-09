@@ -1,0 +1,8 @@
+Hi {{ ticket_request.full_name }},
+
+Thank you — we've received your request for {{ ticket_request.quantity }} ticket(s) for {{ ticket_request.event_name }} ({{ ticket_request.event_date }}).
+
+Our team will look for tickets that match your request and get back to you by email.
+
+Team 1BoxOffice
+{{ site_url }}

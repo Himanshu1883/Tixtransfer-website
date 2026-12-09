@@ -1,0 +1,4 @@
+<div class="ce-preview" data-section-preview>
+  <img data-preview-image src="{{ form.background_image_url.value|default:'' }}" alt="" {% if not form.background_image_url.value %}hidden{% endif %}>
+  <div class="ce-preview-copy"><span data-preview-subheading>{{ form.subheading.value|default:'' }}</span><h3 data-preview-heading>{{ form.heading.value|default:'Your section title' }}</h3><p data-preview-body>{{ form.body.value|default:''|truncatechars:300 }}</p><span class="ce-preview-cta" data-preview-cta {% if not form.cta_label.value %}hidden{% endif %}>{{ form.cta_label.value|default:'' }}</span></div>
+</div>

@@ -1,0 +1,99 @@
+/* Shared premium layer: one type family, calmer surfaces and consistent controls across the admin.
+   Scoped to admin chrome; storefront previews keep their own styles. */
+:root {
+  --admin-font: Poppins, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bg: #f5f6fa;
+  --ap-ink: #10203b;
+  --ap-muted: #6b7a93;
+  --ap-line: #e7ebf2;
+  --ap-red: #d01426;
+  --ap-red-dark: #ae0f1e;
+  --ap-shadow-sm: 0 1px 2px rgba(16, 24, 40, .05);
+  --ap-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 10px 28px -20px rgba(16, 24, 40, .22);
+}
+
+body,
+.main,
+.main.main--workspace,
+.main.main--team-pages,
+.main.main--orders-modern,
+.main.main--order-detail,
+.main--homepage,
+.main--orders { font-family: var(--admin-font); }
+
+body { background: var(--bg); }
+.main:not([class*="main--"]) { padding: 22px 28px 34px; }
+
+/* Page header */
+.top { align-items: center; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--ap-line); }
+.page-title { font-size: 21px; font-weight: 600; letter-spacing: -.35px; line-height: 1.25; color: var(--ap-ink); }
+.page-subtitle { margin-top: 4px; font-size: 12.5px; color: var(--ap-muted); line-height: 1.5; }
+.breadcrumb { margin-bottom: 8px; }
+.breadcrumb-item { font-size: 11.5px; }
+.top-actions { gap: 10px; }
+.user-email { font-size: 12px; color: var(--ap-muted); }
+
+/* Buttons */
+.btn {
+  padding: 8px 16px; gap: 7px;
+  border-radius: 10px; font-size: 12.5px; font-weight: 500; letter-spacing: .1px;
+  background: linear-gradient(140deg, #df1d30, var(--ap-red-dark));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 6px 14px -8px rgba(208, 20, 38, .6);
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.btn:hover { background: linear-gradient(140deg, #cf1527, #9c0c19); transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 10px 18px -10px rgba(208, 20, 38, .7); }
+.btn:active { transform: translateY(0); }
+.btn.secondary { background: #fff; color: #23324d; border: 1px solid #dfe4ec; box-shadow: var(--ap-shadow-sm); }
+.btn.secondary:hover { background: #f7f9fc; color: #101c33; border-color: #ccd4e0; box-shadow: 0 4px 10px -6px rgba(16,24,40,.2); }
+.btn.danger { background: linear-gradient(140deg, #e02a3b, #a90d1b); }
+.btn:focus-visible { outline: 3px solid rgba(208, 20, 38, .28); outline-offset: 2px; }
+
+/* Surfaces */
+.card, .table-wrap, .cms-panel {
+  border: 1px solid var(--ap-line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--ap-shadow);
+}
+.card { padding: 14px 16px; }
+.cms-panel-head { gap: 12px; }
+.cms-kicker { font-weight: 600; letter-spacing: .5px; }
+.stat-label { font-size: 11.5px; color: var(--ap-muted); }
+.stat-value { font-size: 20px; font-weight: 600; }
+.section-title { font-size: 12px; font-weight: 600; color: var(--ap-muted); letter-spacing: .3px; }
+
+/* Admin tables (previews do not use .table-wrap) */
+.table-wrap table { font-size: 12.5px; }
+.table-wrap th {
+  padding: 11px 14px; background: #f8fafc; color: #66758f;
+  font-size: 10.5px; font-weight: 600; letter-spacing: .5px; text-transform: uppercase;
+  border-bottom: 1px solid var(--ap-line);
+}
+.table-wrap td { padding: 11px 14px; border-bottom: 1px solid #f0f2f7; color: #22314c; }
+.table-wrap tbody tr { transition: background .12s; }
+.table-wrap tbody tr:hover td { background: #fafbfe; }
+
+/* Generic admin forms (dashboard/form.html and similar). */
+form.table-wrap { padding: 20px 22px !important; }
+form.table-wrap label { font-size: 12px; font-weight: 500; color: #34445f; margin-bottom: 6px; }
+form.table-wrap p { margin: 0 0 14px; }
+.helptext { display: block; margin-top: 5px; font-size: 11px; color: var(--ap-muted); line-height: 1.5; }
+input[type="checkbox"], input[type="radio"] { accent-color: var(--ap-red); }
+
+/* Flash messages */
+.messages li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 11px 14px; border-radius: 12px; font-size: 12.5px; font-weight: 500;
+  border: 1px solid #cdebd9; background: linear-gradient(90deg, #effaf3, #f7fcf9);
+  box-shadow: var(--ap-shadow-sm);
+}
+.messages li::before { content: ''; width: 8px; height: 8px; flex: 0 0 8px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 4px rgba(27,125,71,.12); }
+.messages li.error { border-color: #f6d2d6; background: linear-gradient(90deg, #fff1f2, #fff8f8); }
+.messages li.error::before { box-shadow: 0 0 0 4px rgba(208,20,38,.1); }
+.messages li.warning { color: #a15c07; border-color: #f6e2bf; background: linear-gradient(90deg, #fff8ec, #fffcf5); }
+
+/* Live preview panels keep their content, gain a consistent frame. */
+.hp-mgr-preview { border-radius: 14px; box-shadow: var(--ap-shadow); }
+.topbar-sticky-preview { border-radius: 16px; }
+
+@media (max-width: 900px) { .main:not([class*="main--"]) { padding: 18px 16px 26px; } .page-title { font-size: 19px; } }

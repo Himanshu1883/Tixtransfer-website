@@ -1,0 +1,13 @@
+{% comment %}
+  Storefront AboutMarketplaceSection: seo article + dark marketplace CTA side by side.
+{% endcomment %}
+<section class="hp-preview__section hp-preview__about-row">
+  <div class="hp-preview__about-grid">
+    {% if seo_section %}
+      {% include "dashboard/cms/includes/homepage_preview_seo_column.html" with section=seo_section %}
+    {% endif %}
+    {% if marketplace_section %}
+      {% include "dashboard/cms/includes/homepage_preview_marketplace_cta_column.html" with section=marketplace_section %}
+    {% endif %}
+  </div>
+</section>

@@ -1,0 +1,7 @@
+Hi {{ application.first_name }},
+
+Thank you for applying to sell tickets with 1BoxOffice. After reviewing your application, we're unable to approve it at this time.
+
+If your circumstances change, you're welcome to apply again. If you have any questions, reply to this email.
+
+The 1BoxOffice team

@@ -1,0 +1,112 @@
+{% load cms_preview static %}
+<link rel="stylesheet" href="{% static 'dashboard/venues-directory-preview.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/company-pages-preview.css' %}">
+{% with page=preview %}
+<div class="hp-preview st-preview" data-hp-preview>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% if page.breadcrumbs %}
+    <nav class="hp-preview__breadcrumbs vp-preview__crumbs" aria-label="Breadcrumb">
+      {% for crumb in page.breadcrumbs %}
+        {% if not forloop.last %}
+          <a href="{{ crumb.href }}">{{ crumb.label }}</a>
+          <span class="hp-preview__crumb-sep">/</span>
+        {% else %}
+          <span>{{ crumb.label }}</span>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% for section in page.sections %}
+    {% if section.is_visible and section.key == 'hero' %}
+      {% with hero_bg=section|hero_bg_url %}
+      <section class="fp-hero{% if hero_bg %} fp-hero--bg{% endif %}" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}"{% if hero_bg %} style="--fp-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+        {% if section.subheading %}<p class="fp-hero__eyebrow">{{ section.subheading }}</p>{% elif section.heading %}<p class="fp-hero__eyebrow">{{ section.heading }}</p>{% endif %}
+        {% if section.heading %}<h1 class="fp-hero__title">{{ section.heading }}</h1>{% endif %}
+      </section>
+      {% endwith %}
+    {% endif %}
+  {% endfor %}
+
+  <section class="st-band">
+    {% for section in page.sections %}
+      {% if section.is_visible and section.key == 'seller-application' %}
+        <div class="st-form-wrap" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          <div class="st-tabs" role="tablist" aria-label="Seller type">
+            <span class="st-tab st-tab--active">Individual Seller</span>
+            <span class="st-tab">Business Seller</span>
+          </div>
+          <div class="ct-form-card">
+            {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+            {% if section.heading %}<h2>{{ section.heading }}</h2>{% endif %}
+            {% if section.body %}<p>{{ section.body }}</p>{% endif %}
+            <div class="ct-field-row">
+            {% for field in section.extra.fields|slice:":6" %}
+              <div class="ct-field">
+                <label>{{ field.label }}{% if field.required %} *{% endif %}</label>
+                <input type="text" placeholder="{{ field.placeholder }}" disabled>
+              </div>
+            {% empty %}
+              <p class="vp-muted">Form fields are configured in section extra.</p>
+            {% endfor %}
+            </div>
+            {% if section.extra.fields|length > 6 %}
+              <p class="vp-muted">+ {{ section.extra.fields|length|add:"-6" }} more fields on live form</p>
+            {% endif %}
+            <button type="button" class="ct-submit" disabled>{{ section.extra.submit_label|default:'Submit application' }}</button>
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </section>
+
+  {% for section in page.sections %}
+    {% if section.is_visible and section.key == 'why-us' %}
+      <section class="st-benefits" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        <div class="st-benefit-grid">
+          {% for item in section.items|slice:":4" %}
+            <article class="st-benefit-card">
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.body|truncatechars:140 }}</p>
+            </article>
+          {% empty %}
+            <p class="vp-muted">Add benefit cards.</p>
+          {% endfor %}
+        </div>
+      </section>
+    {% elif section.is_visible and section.key == 'selling-faq' %}
+      <section class="st-faq" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+        {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title vp-title--light">{{ section.heading }}</h2>{% endif %}
+        <div class="vp-faqs">
+          {% for item in section.items|slice:":4" %}
+            <details class="fp-faq-card"{% if forloop.first %} open{% endif %}>
+              <summary>{{ item.title }}</summary>
+              <p>{{ item.body|truncatechars:280 }}</p>
+            </details>
+          {% empty %}
+            <p class="vp-muted">Add FAQ items.</p>
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endwith %}
+

@@ -1,0 +1,21 @@
+<div class="utility-item{% if child %} utility-item--child{% endif %}">
+  <div class="utility-item__copy">
+    <div class="utility-item__title"><strong>{{ item.label }}</strong><span class="utility-status{% if not item.is_visible %} utility-status--hidden{% endif %}">{% if item.is_visible %}Visible{% else %}Hidden{% endif %}</span></div>
+    <div class="muted utility-item__meta">
+      {% if item.extra.role == 'language_option' %}Language option · {{ item.extra.code }}
+      {% elif item.extra.role == 'currency_option' %}Currency option · {{ item.extra.code }} {{ item.extra.symbol }}
+      {% elif item.extra.rating != None %}Reviews · {{ item.extra.rating }}/5 · {{ item.extra.count|default:0 }} reviews
+      {% elif item.slug == 'locale' %}Language dropdown
+      {% elif item.slug == 'currency' %}Currency dropdown
+      {% else %}Link{% endif %}
+      {% if item.href and item.href != '#' %}<span> · {{ item.href }}</span>{% endif %}
+    </div>
+  </div>
+  <div class="cms-actions">
+    <form method="post" action="{% url 'dashboard:cms-nav-item-move' item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit" aria-label="Move {{ item.label }} up">↑</button></form>
+    <form method="post" action="{% url 'dashboard:cms-nav-item-move' item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit" aria-label="Move {{ item.label }} down">↓</button></form>
+    <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-edit' item.pk %}">Edit</a>
+    {% if item.slug == 'locale' or item.slug == 'currency' %}<a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ item.menu_id }}&amp;parent={{ item.pk }}">+ Option</a>{% endif %}
+    <a class="utility-delete" href="{% url 'dashboard:cms-nav-item-delete' item.pk %}">Delete</a>
+  </div>
+</div>

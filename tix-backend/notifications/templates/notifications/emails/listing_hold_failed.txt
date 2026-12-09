@@ -1,0 +1,8 @@
+Your tickets for {{ event }} (listing {{ listing.public_ref }}) have sold, but we couldn't place the guarantee hold of {{ sale.amount|money:sale.currency }} on your card ending {{ listing.card_last4 }}.
+
+Reason: {{ reason }}
+
+The hold guarantees that the buyer gets their tickets. Please make sure the card can be used (enough funds, not blocked or expired) or reply to this email so our team can help.
+
+1BoxOffice
+{{ site_url }}

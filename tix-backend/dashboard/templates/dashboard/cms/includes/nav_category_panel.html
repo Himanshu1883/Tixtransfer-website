@@ -1,0 +1,53 @@
+<section class="sports-editor" data-sports-editor data-search-url="{% url 'dashboard:cms-nav-catalog-picker-search' sport.id %}" data-mega="{{ sport.extra.mega }}" data-title="{{ sport.label }}" data-slug="{{ sport.slug }}" data-tree-id="{{ sport.editor_tree_id }}" data-save-url="{% url 'dashboard:cms-sports-navigation-edit' sport.id %}" aria-label="{{ sport.label }} navigation editor">
+  {{ sport.children|json_script:sport.editor_tree_id }}
+  <header class="sports-editor__intro">
+    <div><h3>Manage {{ sport.label }}</h3><p>Choose a row, then arrange the lists under it. Add catalogue entries or reorder them. Type a position number, or drag, to put any link first or anywhere else. The saved order is what the site shows.</p></div>
+    <span class="sports-editor__save" role="status" aria-live="polite" data-save-status>All changes saved</span>
+  </header>
+  <div class="sports-editor__tools">
+    <span>Type a position and press Enter, or drag the six-dot handle.</span>
+    <button class="btn secondary" type="button" data-reset-order>Use default order</button>
+    <label><input type="checkbox" data-show-removed> Show hidden links</label>
+  </div>
+  <nav class="sports-editor__steps" aria-label="Menu levels">
+    <button type="button" data-level="0" aria-current="step">1 Categories</button>
+    <button type="button" data-level="1">2 Tournaments</button>
+    <button type="button" data-level="2">3 Events &amp; links</button>
+  </nav>
+  <div class="sports-editor__columns">
+    <section class="sports-column" data-column="0" aria-label="Categories">
+      <header><div><span class="sports-step">1</span><h4>Categories</h4><span data-count></span></div><button class="btn secondary" type="button" data-add>+ Add category</button></header>
+      <p class="sports-column__context" data-context>Sports Tickets</p>
+      <input class="input" type="search" data-search placeholder="Find a category" aria-label="Find a category">
+      <ul data-rows aria-label="Category links"></ul><p class="sports-column__empty" data-empty hidden></p>
+    </section>
+    <section class="sports-column" data-column="1" aria-label="Tournaments">
+      <header><div><span class="sports-step">2</span><h4>Tournaments</h4><span data-count></span></div><button class="btn secondary" type="button" data-add>+ Add tournament</button></header>
+      <p class="sports-column__context" data-context>Choose a category</p>
+      <input class="input" type="search" data-search placeholder="Find a tournament" aria-label="Find a tournament">
+      <ul data-rows aria-label="Tournament links"></ul><p class="sports-column__empty" data-empty hidden></p>
+    </section>
+    <section class="sports-column" data-column="2" aria-label="Events and custom links">
+      <header><div><span class="sports-step">3</span><h4>Events &amp; links</h4><span data-count></span></div><button class="btn secondary" type="button" data-add>+ Add link</button></header>
+      <p class="sports-column__context" data-context>Choose a tournament</p>
+      <input class="input" type="search" data-search placeholder="Find an event or team" aria-label="Find an event or team">
+      <ul data-rows aria-label="Event and team links"></ul><p class="sports-column__empty" data-empty hidden></p>
+    </section>
+  </div>
+  <p class="sports-editor__note">Edits apply to this menu only. Hiding a link does not delete its performer or event. Use Show hidden links to enable it again. </p>
+  <dialog data-edit-dialog class="sports-dialog">
+    <form data-edit-form>
+      <header><h3 data-dialog-title>Edit link</h3><button type="button" data-cancel aria-label="Close editor">×</button></header>
+      <p class="muted" data-dialog-context></p>
+      <label>Display name<input class="input" name="label" maxlength="255" required autocomplete="off"></label>
+      <small data-field-error="label"></small>
+      <label>Destination<input class="input" name="href" maxlength="1024" required placeholder="/sports-tickets/…" autocomplete="off"></label>
+      <small data-field-error="href"></small>
+      <label data-type-label>Link type<select class="input" name="entity_type"><option value="event">Event</option><option value="team">Team</option><option value="performer">Performer</option><option value="link">Custom link</option></select></label>
+      <p class="sports-dialog__error" data-dialog-error role="alert"></p>
+      <footer><button class="btn secondary" type="button" data-cancel>Cancel</button><button class="btn" type="submit" data-submit>Save changes</button></footer>
+    </form>
+  </dialog>
+  <div class="sports-editor__notice" data-notice hidden role="status"><span data-notice-text></span><button type="button" class="btn secondary" data-undo>Undo</button></div>
+  <dialog data-catalog-dialog class="sports-dialog"><h3>Add from catalogue</h3><input class="input" type="search" data-catalog-query placeholder="Search the catalogue"><div data-catalog-results></div><p data-catalog-status role="status"></p><button class="btn" type="button" data-catalog-save>Add selected</button><button class="btn secondary" type="button" data-catalog-close>Cancel</button></dialog><noscript><p>Enable JavaScript to edit and reorder this navigation.</p></noscript>
+</section>

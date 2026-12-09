@@ -1,0 +1,7 @@
+{% load cms_preview %}
+{% if section.subheading %}
+  {% cms_level_heading section.subheading section.extra.subheading_tag|default:"h3" kicker_class "subheading" %}
+{% endif %}
+{% if section.heading %}
+  {% cms_level_heading section.heading section.extra.heading_tag|default:"h2" title_class "heading" %}
+{% endif %}

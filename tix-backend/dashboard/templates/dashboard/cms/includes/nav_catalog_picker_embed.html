@@ -1,0 +1,37 @@
+{% comment %}
+  Catalog search for topbar / mega menus. Requires nav_item_id, nav_catalog_picker_kinds (list).
+{% endcomment %}
+{% if nav_catalog_picker_kinds %}
+  <div
+    class="catalog-picker catalog-picker--embed catalog-picker--nav"
+    data-nav-catalog-picker
+    data-default-kind="{{ nav_catalog_picker_kinds.0 }}"
+    data-nav-item-id="{{ nav_item_id }}"
+    data-search-url="{% url 'dashboard:cms-nav-catalog-picker-search' nav_item_id %}"
+  >
+    <div class="catalog-picker__head">
+      <strong>Add from catalog</strong>
+      <span class="muted">Search and add — no separate forms.</span>
+    </div>
+    {% if nav_catalog_picker_kinds|length > 1 %}
+      <div class="catalog-picker__kinds" role="tablist">
+        {% for kind in nav_catalog_picker_kinds %}
+          <button type="button" class="btn secondary btn--compact catalog-picker__kind{% if forloop.first %} is-active{% endif %}" data-kind="{{ kind }}">
+            {{ kind|title }}
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+    <label class="catalog-picker__search-wrap">
+      <span class="muted">Search</span>
+      <input type="search" class="input catalog-picker__input" placeholder="Type at least 2 characters…" autocomplete="off" data-picker-input>
+    </label>
+    <ul class="catalog-picker__results" data-picker-results hidden></ul>
+    <p class="muted catalog-picker__empty" data-picker-empty hidden>No matches.</p>
+    <form method="post" action="{% url 'dashboard:cms-nav-catalog-picker-add' nav_item_id %}" data-picker-add-form>
+      {% csrf_token %}
+      <input type="hidden" name="entities" value="[]" data-picker-entities-input>
+      <button type="submit" class="btn" data-picker-add-btn disabled>Add selected</button>
+    </form>
+  </div>
+{% endif %}

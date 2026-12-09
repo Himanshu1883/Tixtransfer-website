@@ -1,0 +1,39 @@
+Dear {{ first_name }},
+
+Congratulations, your order is now Pending Confirmation.
+
+Please wait a moment while we run a few routine checks.
+This process typically takes less than 24 hours from the time of sale.
+We make every effort to process orders as quickly as possible and give immediate priority to any transaction that occurs within 72 hours of the event date.
+
+ORDER INFORMATION
+Order ID: {{ booking.booking_no }} (Pending)
+{{ event_name }}{% if event_date %}
+{{ event_date }}{% endif %}{% if stadium %}
+{{ stadium }}{% endif %}{% if tournament %}
+{{ tournament }}{% endif %}
+
+Ticket category: {{ ticket_category }}
+Qty: {{ booking.quantity }}
+Ticket Type: {{ ticket_type }}
+Listing Note(s): {{ listing_notes }}
+Fan Zone: {{ section }}
+Block: {{ block|default:"N/A" }}
+Row: {{ row|default:"N/A" }}
+
+CUSTOMER INFORMATION
+{{ customer_name|default:first_name }}{% if phone %}
+Phone: {{ phone }}{% endif %}
+Email: {{ booking.email }}
+
+Purchase Date: {{ purchase_date }}
+Payment Status: {{ payment_status }}
+Payment Method: {{ payment_method }}
+Ticket Total: {{ ticket_total|money:booking.currency }}
+Service Fee: {{ service_fee|money:booking.currency }}
+Total Paid: {{ booking.total|money:booking.currency }}
+
+All services are being provided from outside of the GCC region and are not subject to local VAT as per the law.
+
+Thank you for using 1Boxoffice!
+{{ site_url }}

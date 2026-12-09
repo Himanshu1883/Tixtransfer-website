@@ -1,0 +1,48 @@
+{% with l="padding:6px 0;color:#333333;width:45%;vertical-align:top;" v="padding:6px 0;color:#333333;vertical-align:top;" card="border:1px solid #e3e3e3;border-radius:10px;border-collapse:separate;margin:0 0 28px;" head="background:#e8e8e8;border-radius:10px 10px 0 0;padding:11px 16px;font-size:15px;font-weight:bold;color:#111111;" rule="border-top:1px solid #e3e3e3;" %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="{{ card }}">
+<tr><td style="{{ head }}">Order information</td></tr>
+<tr><td style="padding:12px 16px 14px;font-size:14px;line-height:1.5;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td style="font-weight:bold;color:#111111;">Order ID: {{ booking.booking_no }}</td>
+<td align="right"><span style="display:inline-block;background:#0b9be3;color:#ffffff;font-size:12px;font-weight:bold;padding:3px 12px;border-radius:10px;">Pending</span></td>
+</tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:12px 0 0;border-bottom:1px solid #e3e3e3;"><tr>
+<td width="68" align="center" valign="top" style="background:#f2f2f2;padding:8px 0;color:#555555;">{% if event_month %}<span style="font-size:12px;">{{ event_month }}</span><br><span style="font-size:24px;line-height:1.2;color:#111111;">{{ event_day }}</span><br><span style="font-size:10px;">{{ event_year }}</span>{% else %}&nbsp;{% endif %}</td>
+<td valign="top" style="padding:2px 0 14px 18px;"><span style="font-size:15px;color:#111111;">{{ event_name }}</span><br><span style="color:#333333;">{% if event_time %}{{ event_time }}{% if stadium %} - {% endif %}{% endif %}{{ stadium }}</span>{% if tournament %}<br><span style="color:#777777;">{{ tournament }}</span>{% endif %}</td>
+</tr></table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:10px 0 0;font-size:14px;">
+<tr><td style="{{ l }}">Ticket category:</td><td style="{{ v }}">{{ ticket_category }}</td></tr>
+<tr><td style="{{ l }}">Qty:</td><td style="{{ v }}">{{ booking.quantity }}</td></tr>
+<tr><td style="{{ l }}">Ticket Type:</td><td style="{{ v }}">{{ ticket_type }}</td></tr>
+<tr><td style="{{ l }}">Listing Note(s):</td><td style="{{ v }}">{{ listing_notes }}</td></tr>
+<tr><td style="{{ l }}">Section:</td><td style="{{ v }}">{{ section|default:"-" }}</td></tr>
+<tr><td style="{{ l }}">Block:</td><td style="{{ v }}">{{ block|default:"N/A" }}</td></tr>
+<tr><td style="{{ l }}">Row:</td><td style="{{ v }}">{{ row|default:"N/A" }}</td></tr>
+<tr><td colspan="2" style="padding:8px 0 0;"><div style="{{ rule }}font-size:0;line-height:0;">&nbsp;</div></td></tr>
+<tr><td style="{{ l }}">Seller:</td><td style="{{ v }}">{{ seller }}</td></tr>
+<tr><td style="{{ l }}">Cost Per Ticket:</td><td style="{{ v }}">{{ cost_per_ticket|money:booking.currency }}</td></tr>
+<tr><td colspan="2" style="padding:8px 0 0;"><div style="{{ rule }}font-size:0;line-height:0;">&nbsp;</div></td></tr>
+<tr><td style="{{ l }}">Courier:</td><td style="{{ v }}">{{ courier|default:"-" }}</td></tr>
+<tr><td style="{{ l }}">Tracking #:</td><td style="{{ v }}">{{ tracking_number|default:"-" }}</td></tr>
+</table>
+</td></tr></table>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="{{ card }}">
+<tr><td style="{{ head }}">Customer information</td></tr>
+<tr><td style="padding:12px 16px 14px;font-size:14px;line-height:1.5;">
+<strong style="color:#111111;">{{ customer_name|default:"—" }}</strong><br>
+<span style="font-size:12px;color:#333333;">{% if phone %}Phone: <a href="tel:{{ phone|cut:' ' }}" style="color:#0b6fd6;">{{ phone }}</a><br>{% endif %}Email: <a href="mailto:{{ booking.email }}" style="color:#0b6fd6;">{{ booking.email }}</a></span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:12px 0 0;{{ rule }}font-size:14px;">
+<tr><td style="{{ l }}padding-top:12px;">Purchase Date:</td><td style="{{ v }}padding-top:12px;">{{ purchase_datetime }}</td></tr>
+<tr><td style="{{ l }}">Payment Status:</td><td style="{{ v }}">{{ payment_status }}</td></tr>
+<tr><td style="{{ l }}">Payment Method:</td><td style="{{ v }}">{{ payment_method }}</td></tr>
+<tr><td style="{{ l }}">Ticket Total:</td><td style="{{ v }}">{{ ticket_total|money:booking.currency }}</td></tr>
+<tr><td style="{{ l }}">Service Fee:</td><td style="{{ v }}">{{ service_fee|money:booking.currency }}</td></tr>
+<tr><td style="{{ l }}font-weight:bold;color:#111111;">Total Paid:</td><td style="{{ v }}font-weight:bold;color:#111111;">{{ booking.total|money:booking.currency }}</td></tr>
+{% if partner %}<tr><td colspan="2" style="padding:8px 0 0;">&nbsp;</td></tr>
+<tr><td style="{{ l }}">Partner:</td><td style="{{ v }}">{{ partner }}</td></tr>
+<tr><td style="{{ l }}">Partner Fee:</td><td style="{{ v }}">{{ partner_fee|money:booking.currency }}</td></tr>{% endif %}
+</table>
+</td></tr></table>
+{% endwith %}
+{% if admin_url %}<p style="margin:0;"><a href="{{ admin_url }}" style="display:inline-block;background:#b00505;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;padding:10px 18px;border-radius:6px;">Open order in admin</a></p>{% endif %}

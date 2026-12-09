@@ -1,0 +1,7 @@
+We have charged {{ amount|money:currency }} to your card ending {{ listing.card_last4 }} for your listing {{ listing.public_ref }} ({{ event }}).
+
+{% if reason %}Reason: {{ reason }}
+
+{% endif %}As agreed when you listed, the card guarantees delivery of the tickets you sold. If you think this is a mistake, reply to this email or contact 1BoxOffice support.
+
+1BoxOffice

@@ -1,0 +1,47 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}{{ title }}{% endblock %}
+{% block content %}
+<div class="be hp-se pui-form">
+  <header class="be-topbar">
+    <nav class="be-crumbs" aria-label="Breadcrumb">
+      <a href="{{ cancel_url }}">Back</a>
+      <span>/</span>
+      <span>{{ title }}</span>
+    </nav>
+    <div class="be-topbar__actions">
+      {% if cms_page %}<a class="hp-se-pill-link" href="{% url 'dashboard:page-seo-settings' cms_page.pk %}">Search &amp; AI SEO</a>{% endif %}
+      <a class="btn secondary" href="{{ cancel_url }}">Cancel</a>
+      <button class="btn" type="submit" form="pui-page-form">Save</button>
+    </div>
+  </header>
+  {% if form.errors %}
+    <div class="be-alert" role="alert">
+      {% for field in form %}{% for error in field.errors %}{{ field.label }}: {{ error }}<br>{% endfor %}{% endfor %}
+      {{ form.non_field_errors }}
+    </div>
+  {% endif %}
+  <form method="post" enctype="multipart/form-data" class="hp-se-form" id="pui-page-form">
+    {% csrf_token %}
+    {% for field in form.hidden_fields %}{{ field }}{% endfor %}
+    <section class="be-card">
+      <div class="be-card__head">
+        <div>
+          <h3>{{ title }}</h3>
+          <p class="be-muted">Same field layout as Homepage page settings.</p>
+        </div>
+      </div>
+      {% for field in form.visible_fields %}
+        <div class="hp-edit-field hp-se-field">
+          <label class="be-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.help_text %}<span class="be-muted">{{ field.help_text }}</span>{% endif %}
+          {% for error in field.errors %}<span class="be-error">{{ error }}</span>{% endfor %}
+        </div>
+      {% endfor %}
+    </section>
+  </form>
+  {% include "dashboard/includes/cms_image_upload_extras.html" %}
+</div>
+{% endblock %}

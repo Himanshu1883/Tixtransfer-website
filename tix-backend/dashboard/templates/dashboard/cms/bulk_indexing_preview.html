@@ -1,0 +1,25 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}Review SEO changes · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/seo-directory.css' %}">{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb"><a href="{% url 'dashboard:seo-manager' %}">Search &amp; AI SEO</a><span>/</span><span>Review SEO changes</span></nav>
+<header class="ws-heading"><div><h1>{{ preview.label }}</h1><p>Review the selection before applying this change.</p></div><a class="ws-button" href="{{ cancel_url }}">← Back to pages</a></header>
+<section class="ws-stats seo-bulk-stats" aria-label="Affected pages">
+<article class="ws-stat"><div><span>Selected pages</span><strong>{{ preview.total }}</strong><small>Across all result pages</small></div></article>
+<article class="ws-stat"><div><span>Will change</span><strong>{{ preview.changing }}</strong><small>{{ preview.published }} currently published</small></div></article>
+<article class="ws-stat"><div><span>Already set</span><strong>{{ preview.unchanged }}</strong><small>No changes needed</small></div></article>
+</section>
+<section class="ws-panel seo-bulk-review"><header><div><h2>What will change</h2><p>{{ preview.label }} will be applied to {{ preview.changing }} pages.</p></div></header>
+<div class="seo-bulk-notice"><p>{{ preview.description }}</p><p>The storefront must render the corresponding CMS metadata and sitemap output. This applies wherever this CMS data is used, including production if it shares this database. Search results update after search engines recrawl the pages.</p></div>
+{% if search or kind or status_filter %}<p class="ws-muted">Filters: {% if search %}Search “{{ search }}” · {% endif %}{% if kind %}Type: {{ kind }} · {% endif %}{% if status_filter %}Status: {{ status_filter }}{% endif %}</p>{% endif %}
+{% if preview.sample %}<div class="ws-table-scroll" tabindex="0" role="region" aria-label="Affected pages preview"><table class="ws-table"><thead><tr><th>Page</th><th>Website path</th><th>Change</th></tr></thead><tbody>{% for page in preview.sample %}<tr><td>{{ page.title }}</td><td>{{ page.public_path|default:page.slug }}</td><td>{% for change in page.bulk_changes %}<div class="seo-bulk-diff"><span>{{ change.label }}</span><span class="ws-badge ws-badge--amber">{{ change.before }} → {{ change.after }}</span></div>{% endfor %}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+{% if preview.has_more %}<p class="ws-muted">Showing the first 25 affected pages. Confirmation applies to all {{ preview.changing }} pages counted above.</p>{% endif %}
+{% if preview.changing %}<form method="post" class="seo-bulk-confirm">{% csrf_token %}
+<input type="hidden" name="action" value="bulk_index_apply"><input type="hidden" name="preview_token" value="{{ preview.token }}">
+<label for="bulk-reason">Reason for this change<textarea id="bulk-reason" name="reason" rows="2" maxlength="500" required placeholder="Explain the reason for this SEO change"></textarea></label>
+<label class="seo-bulk-accept"><input type="checkbox" name="confirm" required> I reviewed the {{ preview.changing }} affected pages and want to apply “{{ preview.label }}”.</label>
+<p class="ws-muted">This preview expires in 15 minutes. If a selected page changes, you will need to preview again. Changes are recorded with your user in audit history.</p>
+<div class="ws-heading-actions"><button class="ws-button ws-button--primary" type="submit">Confirm and queue changes</button><a class="ws-button" href="{{ cancel_url }}">Cancel</a></div>
+</form>{% else %}<p>All selected pages already have the requested settings. No changes will be made.</p>{% endif %}
+</section>
+{% endblock %}

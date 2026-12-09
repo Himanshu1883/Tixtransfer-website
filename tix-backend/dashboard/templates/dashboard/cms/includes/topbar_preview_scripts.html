@@ -1,0 +1,419 @@
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('[data-topbar-preview]');
+  if (!root) return;
+
+  var nav = root.querySelector('[data-topbar-nav]');
+  var header = root.querySelector('[data-topbar-header]');
+  var megaHost = root.querySelector('[data-topbar-mega-host]');
+  var navLinks = root.querySelectorAll('[data-nav-item]');
+  var panels = root.querySelectorAll('[data-mega-panel]');
+  var dismissTimer = null;
+
+  function parseTreeScript(id) {
+    var el = document.getElementById(id);
+    if (!el) return [];
+    try {
+      return JSON.parse(el.textContent);
+    } catch (e) {
+      return [];
+    }
+  }
+  var footballTree = parseTreeScript('football-nav-tree');
+  var sportsTree = parseTreeScript('sports-nav-tree');
+  var musicTree = parseTreeScript('music-nav-tree');
+  var tournamentCascadeTrees = {
+    'football-tickets': footballTree,
+    'sports-tickets': sportsTree,
+  };
+  var cascadeNavTrees = parseTreeScript('cascade-nav-trees');
+  if (cascadeNavTrees && typeof cascadeNavTrees === 'object' && !Array.isArray(cascadeNavTrees)) {
+    Object.keys(cascadeNavTrees).forEach(function (slug) {
+      if (!tournamentCascadeTrees[slug]) tournamentCascadeTrees[slug] = cascadeNavTrees[slug] || [];
+    });
+  }
+
+  function renderTournamentMegaColumns(slug, tournamentIndex, teamIndex) {
+    var tree = tournamentCascadeTrees[slug];
+    var panel = root.querySelector('[data-mega-panel="' + slug + '"]');
+    if (!panel || !tree || !tree.length) return;
+    var teamsList = panel.querySelector('[data-cascade-teams]');
+    var eventsList = panel.querySelector('[data-cascade-events]');
+    var viewTeams = panel.querySelector('[data-cascade-view-teams]');
+    var viewEvents = panel.querySelector('[data-cascade-view-events]');
+    if (!teamsList || !eventsList) return;
+
+    var tournament = tree[tournamentIndex] || tree[0];
+    if (!tournament) return;
+    var teams = tournament.children || [];
+    var team = teams[teamIndex >= 0 ? teamIndex : 0] || teams[0];
+
+    teamsList.innerHTML = '';
+    teams.slice(0, 10).forEach(function (node, index) {
+      var li = document.createElement('li');
+      if (index === (teamIndex >= 0 ? teamIndex : 0)) li.className = 'is-active';
+      var a = document.createElement('a');
+      a.href = node.href || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = node.label;
+      a.dataset.cascadeTeamIndex = String(index);
+      a.addEventListener('mouseenter', function () {
+        renderTournamentMegaColumns(slug, tournamentIndex, index);
+      });
+      li.appendChild(a);
+      teamsList.appendChild(li);
+    });
+
+    eventsList.innerHTML = '';
+    (team && team.children ? team.children : []).slice(0, 10).forEach(function (node) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = node.href || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = node.label;
+      li.appendChild(a);
+      eventsList.appendChild(li);
+    });
+
+    var prefix = slug === 'sports-tickets' ? '/sports-tickets' : '/football-tickets';
+    if (viewTeams) viewTeams.href = tournament.href || prefix;
+    if (viewEvents && team) viewEvents.href = team.href || tournament.href || prefix;
+  }
+
+  function wireCascadeLinksFor(slug) {
+    root.querySelectorAll('[data-mega-panel="' + slug + '"] [data-cascade-tournament-index]').forEach(function (link) {
+      link.addEventListener('mouseenter', function () {
+        var index = parseInt(link.dataset.cascadeTournamentIndex, 10) || 0;
+        var panel = root.querySelector('[data-mega-panel="' + slug + '"]');
+        if (!panel) return;
+        panel.querySelectorAll('[data-cascade-tournament-index]').forEach(function (el) {
+          el.closest('li')?.classList.toggle('is-active', el === link);
+        });
+        renderTournamentMegaColumns(slug, index, 0);
+      });
+    });
+  }
+  Object.keys(tournamentCascadeTrees).forEach(wireCascadeLinksFor);
+
+  function renderPerformerMega(slug, index) {
+    var tree = tournamentCascadeTrees[slug] || [];
+    var panel = root.querySelector('[data-mega-panel="' + slug + '"]');
+    if (!panel) return;
+    var eventsList = panel.querySelector('[data-cascade-events]');
+    var viewEvents = panel.querySelector('[data-cascade-view-events]');
+    var performer = tree[index] || tree[0];
+    if (!eventsList) return;
+    eventsList.replaceChildren();
+    ((performer && performer.children) || []).slice(0, 12).forEach(function (node) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = node.href || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = node.label;
+      li.appendChild(a);
+      eventsList.appendChild(li);
+    });
+    if (viewEvents && performer) viewEvents.href = performer.href || viewEvents.href;
+    panel.querySelectorAll('[data-cascade-performer-index]').forEach(function (el) {
+      el.closest('li')?.classList.toggle('is-active', (parseInt(el.dataset.cascadePerformerIndex, 10) || 0) === index);
+    });
+  }
+  function wirePerformerLinks(slug) {
+    root.querySelectorAll('[data-mega-panel="' + slug + '"] [data-cascade-performer-index]').forEach(function (link) {
+      link.addEventListener('mouseenter', function () {
+        renderPerformerMega(slug, parseInt(link.dataset.cascadePerformerIndex, 10) || 0);
+      });
+    });
+  }
+  Object.keys(tournamentCascadeTrees).forEach(wirePerformerLinks);
+
+  function renderMusicMegaColumns(categoryIndex, performerIndex) {
+    var panel = root.querySelector('[data-mega-panel="music-show-tickets"]');
+    if (!panel || !musicTree.length) return;
+    var performersList = panel.querySelector('[data-music-performers]');
+    var eventsList = panel.querySelector('[data-music-events]');
+    var viewPerformers = panel.querySelector('[data-music-view-performers]');
+    var viewEvents = panel.querySelector('[data-music-view-events]');
+    if (!performersList || !eventsList) return;
+
+    var category = musicTree[categoryIndex] || musicTree[0];
+    if (!category) return;
+    var performers = category.children || [];
+    var performer = performers[performerIndex >= 0 ? performerIndex : 0] || performers[0];
+
+    performersList.innerHTML = '';
+    performers.slice(0, 12).forEach(function (node, index) {
+      var li = document.createElement('li');
+      if (index === (performerIndex >= 0 ? performerIndex : 0)) li.className = 'is-active';
+      var a = document.createElement('a');
+      a.href = node.href || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = node.label;
+      a.dataset.musicPerformerIndex = String(index);
+      a.addEventListener('mouseenter', function () {
+        renderMusicMegaColumns(categoryIndex, index);
+      });
+      li.appendChild(a);
+      performersList.appendChild(li);
+    });
+
+    eventsList.innerHTML = '';
+    (performer && performer.children ? performer.children : []).slice(0, 10).forEach(function (node) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = node.href || '#';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = node.label;
+      li.appendChild(a);
+      eventsList.appendChild(li);
+    });
+
+    if (viewPerformers) viewPerformers.href = category.href || '/music-tickets';
+    if (viewEvents && performer) viewEvents.href = performer.href || category.href || '/music-tickets';
+  }
+
+  root.querySelectorAll('[data-music-category-index]').forEach(function (link) {
+    link.addEventListener('mouseenter', function () {
+      var index = parseInt(link.dataset.musicCategoryIndex, 10) || 0;
+      root.querySelectorAll('[data-music-category-index]').forEach(function (el) {
+        el.closest('li')?.classList.toggle('is-active', el === link);
+      });
+      renderMusicMegaColumns(index, 0);
+    });
+  });
+
+  // The menu that was saved decides which preview tree and panel are rebuilt.
+  var MUSIC_SLUGS = ['music-show-tickets', 'music-tickets', 'music-and-show-tickets'];
+  function previewSlugFor(event) {
+    var editor = event.target && event.target.closest ? event.target.closest('[data-sports-editor]') : null;
+    var slug = editor && editor.dataset.slug;
+    if (slug && root.querySelector('[data-mega-panel="' + slug + '"]')) return slug;
+    return 'sports-tickets';
+  }
+  function wireCascadeLinks(slug) {
+    root.querySelectorAll('[data-mega-panel="' + slug + '"] [data-cascade-tournament-index]').forEach(function (link) {
+      link.addEventListener('mouseenter', function () {
+        var index = parseInt(link.dataset.cascadeTournamentIndex, 10) || 0;
+        var panel = root.querySelector('[data-mega-panel="' + slug + '"]');
+        if (!panel) return;
+        panel.querySelectorAll('[data-cascade-tournament-index]').forEach(function (el) {
+          el.closest('li')?.classList.toggle('is-active', el === link);
+        });
+        renderTournamentMegaColumns(slug, index, 0);
+      });
+    });
+  }
+  function wireMusicLinks() {
+    root.querySelectorAll('[data-music-category-index]').forEach(function (link) {
+      link.addEventListener('mouseenter', function () {
+        var index = parseInt(link.dataset.musicCategoryIndex, 10) || 0;
+        root.querySelectorAll('[data-music-category-index]').forEach(function (el) {
+          el.closest('li')?.classList.toggle('is-active', el === link);
+        });
+        renderMusicMegaColumns(index, 0);
+      });
+    });
+  }
+  document.addEventListener('sports-navigation-saved', function(event) {
+    function published(rows) { return rows.filter(row => row.is_visible).map(row => Object.assign({}, row, {children:published(row.children || [])})); }
+    var slug = previewSlugFor(event);
+    var tree = published(event.detail.tree);
+    var music = MUSIC_SLUGS.indexOf(slug) !== -1;
+    if (music) musicTree = tree;
+    else {
+      tournamentCascadeTrees[slug] = tree;
+      if (slug === 'sports-tickets') sportsTree = tree;
+      if (slug === 'football-tickets') footballTree = tree;
+    }
+    var panel = root.querySelector('[data-mega-panel="' + slug + '"]');
+    if (!panel) return;
+    var list = panel.querySelector('[data-mega-col] ul');
+    if (!list) {
+      document.dispatchEvent(new CustomEvent('menu-preview-updated', {detail: {slug: slug}}));
+      return;
+    }
+    list.replaceChildren();
+    tree.forEach(function(node, index) {
+      var li = document.createElement('li'), link = document.createElement('a');
+      link.href = node.href; link.textContent = node.label;
+      if (music) link.dataset.musicCategoryIndex = String(index);
+      else {
+        link.dataset.cascadeTournamentIndex = String(index);
+        function select() { renderTournamentMegaColumns(slug, index, 0); }
+        link.addEventListener('mouseenter', select); link.addEventListener('focus', select);
+      }
+      li.appendChild(link); list.appendChild(li);
+    });
+    if (music) {
+      wireMusicLinks();
+      panel.querySelectorAll('[data-music-performers], [data-music-events]').forEach(list => list.replaceChildren());
+      if (tree.length) renderMusicMegaColumns(0, 0);
+    } else {
+      wireCascadeLinks(slug);
+      wirePerformerLinks(slug);
+      panel.querySelectorAll('[data-cascade-teams], [data-cascade-events]').forEach(list => list.replaceChildren());
+      if (panel.querySelector('[data-cascade-performer-index]')) renderPerformerMega(slug, 0);
+      else if (tree.length) renderTournamentMegaColumns(slug, 0, 0);
+    }
+    document.dispatchEvent(new CustomEvent('menu-preview-updated', {detail: {slug: slug}}));
+  });
+
+  function clearDismiss() {
+    if (dismissTimer) {
+      clearTimeout(dismissTimer);
+      dismissTimer = null;
+    }
+  }
+
+  function setActiveNav(slug) {
+    navLinks.forEach(function (link) {
+      var on = link.dataset.navItem === slug;
+      link.classList.toggle('is-active', on);
+      link.setAttribute('aria-expanded', on && link.classList.contains('has-mega') ? 'true' : 'false');
+    });
+    panels.forEach(function (panel) {
+      panel.hidden = panel.dataset.megaPanel !== slug;
+    });
+    if (slug === 'football-tickets' && footballTree.length) {
+      renderTournamentMegaColumns('football-tickets', 0, 0);
+    }
+    if (slug === 'sports-tickets' && sportsTree.length) {
+      renderTournamentMegaColumns('sports-tickets', 0, 0);
+    }
+    if (slug === 'music-show-tickets' && musicTree.length) {
+      renderMusicMegaColumns(0, 0);
+    }
+  }
+
+  function closeMega() {
+    navLinks.forEach(function (link) {
+      link.classList.remove('is-active');
+      link.setAttribute('aria-expanded', 'false');
+    });
+    panels.forEach(function (panel) {
+      panel.hidden = true;
+    });
+  }
+
+  function scheduleClose() {
+    if (root.dataset.menuPreviewPinned === '1') return;
+    clearDismiss();
+    dismissTimer = window.setTimeout(closeMega, 220);
+  }
+
+  navLinks.forEach(function (link) {
+    var slug = link.dataset.navItem;
+    var hasMega = link.classList.contains('has-mega');
+    function open() {
+      clearDismiss();
+      if (hasMega) {
+        setActiveNav(slug);
+      } else {
+        closeMega();
+      }
+    }
+    link.addEventListener('mouseenter', open);
+    link.addEventListener('focus', open);
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      open();
+    });
+  });
+
+  [header, megaHost].forEach(function (zone) {
+    if (!zone) return;
+    zone.addEventListener('mouseenter', clearDismiss);
+    zone.addEventListener('mouseleave', scheduleClose);
+    zone.addEventListener('mouseenter', function () {
+      var active = root.querySelector('.topbar-preview__nav-link.is-active.has-mega');
+      if (!active) return;
+      var slug = active.dataset.navItem;
+      if (tournamentCascadeTrees[slug] && tournamentCascadeTrees[slug].length) {
+        renderTournamentMegaColumns(slug, 0, 0);
+      }
+    });
+  });
+
+  function closePrefPanels() {
+    root.querySelectorAll('[data-pref-panel]').forEach(function (panel) {
+      panel.hidden = true;
+    });
+    root.querySelectorAll('[data-pref-toggle]').forEach(function (btn) {
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  root.querySelectorAll('[data-pref-toggle]').forEach(function (btn) {
+    btn.addEventListener('click', function (event) {
+      event.stopPropagation();
+      var id = btn.dataset.prefToggle;
+      var panel = root.querySelector('[data-pref-panel="' + id + '"]');
+      if (!panel) return;
+      var willOpen = panel.hidden;
+      closePrefPanels();
+      if (willOpen) {
+        panel.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  root.querySelectorAll('[data-pref-set]').forEach(function (option) {
+    option.addEventListener('click', function () {
+      if (option.disabled) return;
+      var kind = option.dataset.prefSet;
+      var value = option.dataset.prefValue;
+      var label = root.querySelector('[data-pref-label="' + kind + '"]');
+      if (label) label.textContent = value;
+      root.querySelectorAll('[data-pref-set="' + kind + '"]').forEach(function (item) {
+        item.classList.toggle('is-selected', item === option);
+      });
+      closePrefPanels();
+    });
+  });
+
+  document.addEventListener('click', function (event) {
+    if (!root.contains(event.target)) {
+      closePrefPanels();
+      return;
+    }
+    if (!event.target.closest('[data-pref-toggle]') && !event.target.closest('[data-pref-panel]')) {
+      closePrefPanels();
+    }
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      closeMega();
+      closePrefPanels();
+    }
+  });
+
+  root.querySelectorAll('[data-logo-fallback]').forEach(function (img) {
+    img.addEventListener('error', function () {
+      img.hidden = true;
+      var fallback = img.nextElementSibling;
+      if (fallback) fallback.hidden = false;
+    });
+  });
+
+  var highlightSlug = root.dataset.highlightNavSlug;
+  if (highlightSlug) {
+    var editLink = root.querySelector('[data-nav-item="' + highlightSlug + '"]');
+    if (editLink) {
+      editLink.classList.add('is-edit-focus');
+      if (editLink.classList.contains('has-mega')) {
+        setActiveNav(highlightSlug);
+      }
+      window.requestAnimationFrame(function () {
+        editLink.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+      });
+    }
+  }
+});
+</script>

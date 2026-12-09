@@ -1,0 +1,59 @@
+{% comment %}
+  Tournament order for catalog mega menus (Football, Sports). Drag to reorder; delete hides from menu.
+{% endcomment %}
+{% with panel=sport.catalog_order_panel %}
+{% if panel %}
+<section class="catalog-order-panel catalog-order-panel--dnd" id="catalog-order-{{ panel.nav_item_id }}" data-tournament-order-panel data-nav-item-id="{{ panel.nav_item_id }}" data-reorder-url="{% url 'dashboard:cms-nav-catalog-tournaments' panel.nav_item_id %}">
+  <div class="catalog-order-panel__head">
+    <div>
+      <div class="catalog-order-panel__title">Menu contents</div>
+      <p class="muted catalog-order-panel__copy">
+        Drag to reorder. All visible tournaments with upcoming events appear in the public menu.
+      </p>
+    </div>
+    <form method="post" action="{% url 'dashboard:cms-nav-catalog-tournaments' panel.nav_item_id %}" class="catalog-order-panel__sort-form">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="set_sort">
+      <label class="catalog-order-panel__sort-label muted" for="sort-{{ panel.nav_item_id }}">Sort by</label>
+      <select id="sort-{{ panel.nav_item_id }}" name="catalog_tournament_sort" class="catalog-order-panel__select" onchange="this.form.submit()">
+        {% for value, label in panel.sort_choices %}
+          <option value="{{ value }}"{% if panel.sort_mode == value %} selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </form>
+  </div>
+
+  {% include "dashboard/cms/includes/nav_catalog_picker_embed.html" with nav_item_id=panel.nav_item_id nav_catalog_picker_kinds=sport.nav_picker_kinds %}
+
+  <ul class="nav-sortable-list" data-tournament-sortable>
+    {% for row in panel.rows %}
+      <li
+        class="nav-sortable-row{% if row.is_hidden %} nav-sortable-row--hidden{% endif %}{% if row.in_api_tree and not row.is_hidden %} nav-sortable-row--in-api{% endif %}"
+        draggable="true"
+        data-tournament-id="{{ row.tournament_id }}"
+      >
+        <span class="nav-sortable-row__handle" title="Drag to reorder" aria-hidden="true">⋮⋮</span>
+        <div class="nav-sortable-row__main">
+          <span class="nav-sortable-row__title">{{ row.name }}</span>
+          <span class="muted nav-sortable-row__meta">{{ row.total_match }} matches{% if row.in_api_tree and not row.is_hidden %} · in API menu{% endif %}{% if row.is_hidden %} · hidden{% endif %}</span>
+        </div>
+        <div class="nav-sortable-row__actions">
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:tournament-edit' row.tournament_id %}">Edit</a>
+          <button type="button" class="btn secondary btn--compact" data-tournament-remove data-tournament-id="{{ row.tournament_id }}">
+            {% if row.is_hidden %}Show{% else %}Remove{% endif %}
+          </button>
+        </div>
+      </li>
+    {% empty %}
+      <li class="muted">No tournaments with upcoming events. Sync the catalog or search above to pin one.</li>
+    {% endfor %}
+  </ul>
+
+  <form method="post" action="{% url 'dashboard:cms-nav-catalog-tournaments' panel.nav_item_id %}" class="catalog-order-panel__footer">
+    {% csrf_token %}
+    <input type="hidden" name="action" value="reset">
+    <button class="btn secondary" type="submit">Reset to popularity</button>
+  </form>
+</section>
+{% endif %}
+{% endwith %}

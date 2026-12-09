@@ -1,0 +1,6 @@
+The buyer has received your tickets for {{ event }} (listing {{ listing.public_ref }}, {{ sale.quantity }} ticket(s)).
+
+{% if hold_released %}We've released the hold of {{ sale.amount|money:sale.currency }} on your card ending {{ listing.card_last4 }}.{% else %}Our team will release the hold on your card ending {{ listing.card_last4 }} shortly.{% endif %}
+
+Thank you for selling with 1BoxOffice.
+{{ site_url }}

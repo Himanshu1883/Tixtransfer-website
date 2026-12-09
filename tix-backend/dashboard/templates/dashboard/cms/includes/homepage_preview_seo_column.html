@@ -1,0 +1,18 @@
+{% load cms_preview %}
+<div class="hp-preview__about-seo" data-hp-about-seo>
+  {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title hp-preview__title--sm" %}
+  {% if section.body %}
+    <div class="hp-preview__about-body" data-preview-body>{{ section.body|linebreaksbr }}</div>
+  {% endif %}
+  {% if section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+  <div class="hp-preview__seo-pills">
+    {% for item in section.items %}
+      <div class="hp-preview__seo-pill">
+        <strong>{{ item.title }}</strong>
+        <span>{{ item.body }}</span>
+      </div>
+    {% empty %}
+      <span class="hp-preview__muted">No stat pills yet.</span>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,59 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}URL redirects · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/url-redirects.css' %}">{% endblock %}
+{% block workspace_topbar %}{% include 'dashboard/includes/workspace_topbar.html' with search_placeholder='Search the admin…' %}{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb" aria-label="Breadcrumb">{% for crumb in breadcrumbs %}{% if not forloop.first %}<span>/</span>{% endif %}{% if crumb.url %}<a href="{{ crumb.url }}">{{ crumb.label }}</a>{% else %}<span>{{ crumb.label }}</span>{% endif %}{% endfor %}</nav>
+<header class="ws-heading">
+  <div><div class="ws-eyebrow">Technical SEO</div><h1>URL redirects</h1><p>Send old storefront URLs to their new pages.</p></div>
+  <div class="ws-heading-actions"><a class="ws-button" href="{% url 'dashboard:not-found-urls' %}">404 monitor</a><a class="ws-button ws-button--primary" href="{% url 'dashboard:url-redirect-add' %}">Add redirect</a></div>
+</header>
+
+<section class="ws-stats ur-stats" aria-label="Redirect overview">
+  <article class="ws-stat"><div><span>All redirects</span><strong>{{ stats.total }}</strong><small>Every saved URL redirect</small></div></article>
+  <article class="ws-stat"><div><span>Active</span><strong>{{ stats.active }}</strong><small>Status switched on</small></div></article>
+  <article class="ws-stat"><div><span>Inactive</span><strong>{{ stats.inactive }}</strong><small>Status switched off</small></div></article>
+  <article class="ws-stat"><div><span>Show sitemap</span><strong>{{ stats.in_sitemap }}</strong><small>Marked for the sitemap</small></div></article>
+</section>
+
+<section class="ws-panel ur-panel">
+  <header><div><h2>URL redirect list</h2><p>Newest first. Search matches any part of the source or target URL.</p></div></header>
+  <form class="ws-filters" method="get">
+    <label class="ws-filter-search">Search<input type="search" name="q" value="{{ search }}" placeholder="Source URL or target URL…"></label>
+    <label>Status code<select name="status_code"><option value="">All</option>{% for value, label in status_choices %}<option value="{{ value }}"{% if status_filter == value|stringformat:'s' %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    <label>Status<select name="state"><option value="">All</option><option value="active"{% if state_filter == 'active' %} selected{% endif %}>Active</option><option value="inactive"{% if state_filter == 'inactive' %} selected{% endif %}>Inactive</option></select></label>
+    <label>Show sitemap<select name="sitemap"><option value="">All</option><option value="yes"{% if sitemap_filter == 'yes' %} selected{% endif %}>Yes</option><option value="no"{% if sitemap_filter == 'no' %} selected{% endif %}>No</option></select></label>
+    <button class="ws-button ws-button--primary" type="submit">Search</button>
+    <a class="ws-button" href="{% url 'dashboard:url-redirects' %}">Clear all</a>
+  </form>
+  <p class="ws-muted ur-count">{{ result_count }} redirect{{ result_count|pluralize }}</p>
+  <div class="ur-table-wrap"><table class="ur-table">
+    <thead><tr><th>Source URL</th><th>Target URL</th><th>Status code</th><th>Status</th><th>Show sitemap</th><th>Updated</th><th><span class="ur-sr">Actions</span></th></tr></thead>
+    <tbody>
+    {% for rule in rules %}
+      <tr{% if not rule.status %} class="ur-row--inactive"{% endif %}>
+        <td data-label="Source URL"><code class="ur-path">{{ rule.source_url }}</code></td>
+        <td data-label="Target URL">{% if rule.target_url %}<code class="ur-path">{{ rule.target_url }}</code>{% else %}<span class="ur-sub">No target</span>{% endif %}</td>
+        <td data-label="Status code"><span class="ws-badge{% if rule.status_code == 301 or rule.status_code == 308 %} ws-badge--blue{% elif rule.status_code == 404 or rule.status_code == 410 %} ws-badge--red{% else %} ws-badge--purple{% endif %}">{{ rule.status_code }}</span></td>
+        <td data-label="Status"><span class="ws-badge{% if rule.status %} ws-badge--green{% endif %}">{% if rule.status %}Active{% else %}Inactive{% endif %}</span></td>
+        <td data-label="Show sitemap"><span class="ws-badge{% if rule.sitemap_status %} ws-badge--green{% endif %}">{% if rule.sitemap_status %}Yes{% else %}No{% endif %}</span></td>
+        <td class="ur-date" data-label="Updated">{% with when=rule.updated_at|default:rule.created_at %}{{ when|date:'d M Y' }}<br><span class="ur-sub">{{ when|date:'H:i' }}</span>{% endwith %}</td>
+        <td data-label="Actions"><div class="ur-actions">
+          <a class="ws-button ws-button--small" href="{% url 'dashboard:url-redirect-edit' rule.pk %}">Edit</a>
+          <details class="ur-remove"><summary class="ws-button ws-button--small">Remove</summary>
+            <form method="post">{% csrf_token %}<input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="{{ rule.pk }}">
+              <p>Remove the redirect for <code>{{ rule.source_url }}</code>?</p>
+              <button class="ws-button ws-button--small ur-danger" type="submit">Yes, remove</button>
+            </form>
+          </details>
+        </div></td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="7"><div class="ws-empty"><strong>{% if stats.total %}No redirects match these filters{% else %}No redirects yet{% endif %}</strong><p>{% if stats.total %}Try another search or clear the filters.{% else %}Add a redirect to send an old URL to its new page.{% endif %}</p></div></td></tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% include 'dashboard/includes/pager.html' %}
+</section>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/workspace.js' %}" defer></script>{% endblock %}

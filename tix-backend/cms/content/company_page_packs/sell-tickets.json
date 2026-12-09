@@ -1,0 +1,276 @@
+{
+  "slug": "sell-tickets",
+  "title": "Sell Tickets",
+  "seo_title": "Sell Your Tickets | Sports, Concerts and Shows | 1BoxOffice",
+  "seo_description": "Sell your event tickets worldwide for sports, music and shows and more on 1BoxOffice. ✔︎ Trusted Sellers ✔︎ Confirmed Seats ✔︎ 150% Guarantee",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/sell-your-tickets",
+    "scraped_at": "2026-10-07",
+    "source_sha256": "314e7334caeb3ad79df6c886cf8cbabfdf5906a4da658b19dbb64def9ddb44a3",
+    "content_status": "scraped",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Sell Tickets",
+        "href": "/sell-tickets"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "Sell Your Tickets",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 10,
+      "background_image_url": "/images/more-tickets/company-heroes/sell-tickets.jpg"
+    },
+    {
+      "key": "welcome",
+      "heading": "Welcome",
+      "body": "You are 30 seconds away from earning your own money!",
+      "cta_label": "Sign In",
+      "cta_href": "/login",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 15
+    },
+    {
+      "key": "seller-application",
+      "heading": "Apply as a Seller",
+      "subheading": "Get verified",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "form",
+        "intro": "Complete the form below and our compliance team will review your application.",
+        "seller_tabs": [
+          {
+            "value": "individual",
+            "label": "Individual Seller"
+          },
+          {
+            "value": "business",
+            "label": "Business Seller"
+          }
+        ],
+        "individual_heading": "Apply as a Individual Seller",
+        "business_heading": "Apply as a Business Seller",
+        "fields": [
+          {
+            "name": "seller_type",
+            "label": "Seller Type",
+            "type": "hidden",
+            "required": true
+          },
+          {
+            "name": "first_name",
+            "label": "First Name",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "last_name",
+            "label": "Last Name",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "email",
+            "label": "Email",
+            "type": "email",
+            "required": true
+          },
+          {
+            "name": "phone",
+            "label": "Phone",
+            "type": "tel",
+            "required": true
+          },
+          {
+            "name": "address",
+            "label": "Address",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "country",
+            "label": "Country",
+            "type": "select",
+            "required": true,
+            "placeholder": "Select country",
+            "options": [
+              { "value": "GB", "label": "United Kingdom" },
+              { "value": "IE", "label": "Ireland" },
+              { "value": "US", "label": "United States" },
+              { "value": "CA", "label": "Canada" },
+              { "value": "DE", "label": "Germany" },
+              { "value": "FR", "label": "France" },
+              { "value": "ES", "label": "Spain" },
+              { "value": "IT", "label": "Italy" },
+              { "value": "NL", "label": "Netherlands" },
+              { "value": "BE", "label": "Belgium" },
+              { "value": "PT", "label": "Portugal" },
+              { "value": "CH", "label": "Switzerland" },
+              { "value": "AT", "label": "Austria" },
+              { "value": "SE", "label": "Sweden" },
+              { "value": "NO", "label": "Norway" },
+              { "value": "DK", "label": "Denmark" },
+              { "value": "AE", "label": "United Arab Emirates" },
+              { "value": "SA", "label": "Saudi Arabia" },
+              { "value": "AU", "label": "Australia" },
+              { "value": "NZ", "label": "New Zealand" }
+            ]
+          },
+          {
+            "name": "postal_code",
+            "label": "ZIP Code",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "city",
+            "label": "City",
+            "type": "select",
+            "required": true,
+            "placeholder": "Select city"
+          },
+          {
+            "name": "selling_history",
+            "label": "Selling experience and track record",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Please write about your selling history (your experience and track record) to help us verify your account quickly."
+          },
+          {
+            "name": "terms",
+            "label": "I accept the Terms & Conditions",
+            "type": "checkbox",
+            "required": true
+          }
+        ],
+        "submit_label": "Apply Now",
+        "submission_enabled": true,
+        "submit_endpoint": "/api/sell-tickets/",
+        "submit_method": "POST",
+        "terms_href": "/terms-and-conditions"
+      },
+      "items": [],
+      "sort_order": 20
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Sell With Us",
+      "subheading": "",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "benefits_grid"
+      },
+      "items": [
+        {
+          "title": "Verified Sellers Only",
+          "body": "Get the advantage of selling tickets at real market prices. Sell safely in high volume.",
+          "href": "",
+          "extra": {},
+          "slug": "verified-sellers-only-1",
+          "sort_order": 10
+        },
+        {
+          "title": "Class Leading Technology",
+          "body": "Sell your tickets quick through any device easily",
+          "href": "",
+          "extra": {},
+          "slug": "class-leading-technology-2",
+          "sort_order": 20
+        },
+        {
+          "title": "Best Selling Platforms",
+          "body": "Make maximum profit with 1BoxOffice international ticket resell platform",
+          "href": "",
+          "extra": {},
+          "slug": "best-selling-platforms-3",
+          "sort_order": 30
+        },
+        {
+          "title": "Worldwide Secured Payments",
+          "body": "Get payments safe & secure directly from 1BoxOffice.com",
+          "href": "",
+          "extra": {},
+          "slug": "worldwide-secured-payments-4",
+          "sort_order": 40
+        }
+      ],
+      "sort_order": 25
+    },
+    {
+      "key": "selling-faq",
+      "heading": "Selling FAQ",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "accordion"
+      },
+      "items": [
+        {
+          "title": "How do I sell tickets on 1BoxOffice?",
+          "body": "1BoxOffice only allows trusted ticket brokers to list genuine tickets. You will first need to submit a request to become a trusted seller. Our compliance team will contact you shortly after submitting your request. If successful we will grant you access to list your tickets on our platform.",
+          "href": "",
+          "extra": {},
+          "slug": "how-do-i-sell-tickets-on-1boxoffice-1",
+          "sort_order": 10
+        },
+        {
+          "title": "How do I list my tickets?",
+          "body": "Simply search for the event you would like to list the tickets for and fill in all the necessary ticket information such as Ticket Category, Quantity, Ticket Restrictions and most importantly your Selling Price.",
+          "href": "",
+          "extra": {},
+          "slug": "how-do-i-list-my-tickets-2",
+          "sort_order": 20
+        },
+        {
+          "title": "Do you charge a seller's fee to sell my tickets?",
+          "body": "Unlike many other ticket platforms, the great thing about us is we do not charge Sellers to list their tickets with us.",
+          "href": "",
+          "extra": {},
+          "slug": "do-you-charge-a-seller-s-fee-to-sell-my-tickets-3",
+          "sort_order": 30
+        },
+        {
+          "title": "I have a sale, what do I do?",
+          "body": "To fulfil your sale and ensure a smooth transaction process, follow these steps: 1. Pending Confirmation Email: Upon receiving the \"Pending Confirmation\" email, note that it initiates security checks with the buyer. 2. Confirmation of Sale: Once checks complete, you'll receive a confirmation email. The sale becomes binding and cannot be cancelled. 3. Shipping/Transfer/Upload: Immediately deliver the tickets. Use Royal Mail Special Delivery (UK) or FedEx/DHL/UPS (international). 4. Proof of Delivery: Always use recorded delivery to ensure payment. No proof = risk of non-payment. 5. Updating the System: After dispatch, update the system with tracking info. Following these ensures a smooth and secure transaction for everyone involved.",
+          "href": "",
+          "extra": {},
+          "slug": "i-have-a-sale-what-do-i-do-4",
+          "sort_order": 40
+        },
+        {
+          "title": "When do I receive payment for my delivered tickets?",
+          "body": "You will receive payment for your delivered tickets according to the following schedule: Payout Dates: 2nd and 16th of each month. Eligibility: Orders must be at least 10 working days old before payout. Bank Transfer: Free in Europe; international transfers may incur charges. Ensure timely fulfilment and provide proof of delivery to avoid delays.",
+          "href": "",
+          "extra": {},
+          "slug": "when-do-i-receive-payment-for-my-delivered-tickets-5",
+          "sort_order": 50
+        },
+        {
+          "title": "I no longer have the tickets for a Confirmed sale",
+          "body": "If you have a confirmed order but no longer possess the tickets: Contact support immediately. Failure to supply tickets will result in a £25 fine plus replacement costs. Your account may be suspended and payments held. Communicate early to minimize impact and maintain seller integrity.",
+          "href": "",
+          "extra": {},
+          "slug": "i-no-longer-have-the-tickets-for-a-confirmed-sale-6",
+          "sort_order": 60
+        }
+      ],
+      "sort_order": 30
+    }
+  ]
+}

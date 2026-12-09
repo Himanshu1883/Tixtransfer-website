@@ -1,0 +1,1389 @@
+{
+  "slug": "ligue-1-tickets",
+  "format": "storefront_sections_v1",
+  "seo_title": "Ligue 1 Tickets 2026/27 Season | 1BoxOffice",
+  "seo_description": "Buy Ligue 1 tickets for the 2026/27 season, including Le Classique at the Parc des Princes on 1BoxOffice. Verified sellers, 150% guarantee.",
+  "hero_heading": "Ligue 1 Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "Ligue 1 Tickets",
+      "body": "Buy Ligue 1 tickets for the 2026/27 season and you follow French football's top flight through a campaign that opens on 23 August 2026 and runs to the final round on 29 May 2027. Marseille chase down the champions, Monaco and Lille push for Europe, and Le Classique at a sold-out Orange Vélodrome sits among the most in-demand fixtures on the continent. All 306 matches across the 18-club season are listed here, with seats available even after club channels sell out.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buy Ligue 1 tickets for the 2026/27 season and you follow French football's top flight through a campaign that opens on 23 August 2026 and runs to the final round on 29 May 2027. Marseille chase down the champions, Monaco and Lille push for Europe, and Le Classique at a sold-out Orange Vélodrome sits among the most in-demand fixtures on the continent. All 306 matches across the 18-club season are listed here, with seats available even after club channels sell out.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/tournaments/ligue-1.webp"
+    },
+    {
+      "key": "intro-marketplace",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for the French clubs, the rivalry fixtures that clear inventory first, how French clubs release tickets and how to complete a purchase in minutes. To compare Ligue 1 against other leagues and cups first, the full football tickets hub lists every competition we stock.",
+          "level": null,
+          "links": [
+            {
+              "label": "football tickets",
+              "href": "https://www.1boxoffice.com/en/football-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for the French clubs, the rivalry fixtures that clear inventory first, how French clubs release tickets and how to complete a purchase in minutes. To compare Ligue 1 against other leagues and cups first, the full football tickets hub lists every competition we stock."
+    },
+    {
+      "key": "ticket-prices-by-club",
+      "heading": "Ligue 1 Ticket Prices by Club for 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ligue 1 ticket prices are among the most accessible of Europe's major leagues, with only a handful of marquee fixtures reaching the levels routine in England or Spain. The Paris and Marseille fixtures sit at the top of the range, a broad middle band follows and the promoted and provincial clubs offer genuine value. The table below sets out typical resale ranges for standard seating at each of the 18 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Stadium",
+              "Seating Plan",
+              "Demand Level",
+              "Typical Resale Range"
+            ],
+            [
+              "Angers",
+              "Stade Raymond Kopa",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Auxerre",
+              "Stade Abbé-Deschamps",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Brest",
+              "Stade Francis-Le Blé",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £130+"
+            ],
+            [
+              "Le Havre",
+              "Stade Océane",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Le Mans",
+              "MMArena",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Lens",
+              "Stade Bollaert-Delelis",
+              "Bollaert-Delelis seating plan",
+              "High",
+              "£35 – £170+"
+            ],
+            [
+              "Lille",
+              "Stade Pierre-Mauroy",
+              "Pierre-Mauroy seating plan",
+              "High",
+              "£35 – £180+"
+            ],
+            [
+              "Lorient",
+              "Stade du Moustoir",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Lyon",
+              "Groupama Stadium",
+              "Groupama Stadium seating plan",
+              "Very high",
+              "£40 – £200+"
+            ],
+            [
+              "Marseille",
+              "Orange Vélodrome",
+              "Orange Vélodrome seating plan",
+              "Very high",
+              "£45 – £260+"
+            ],
+            [
+              "Monaco",
+              "Stade Louis II",
+              "Guide in club page",
+              "High",
+              "£35 – £170+"
+            ],
+            [
+              "Nice",
+              "Allianz Riviera",
+              "Allianz Riviera seating plan",
+              "High",
+              "£35 – £160+"
+            ],
+            [
+              "Paris FC",
+              "Stade Jean-Bouin",
+              "Guide in club page",
+              "High",
+              "£35 – £160+"
+            ],
+            [
+              "Paris Saint-Germain",
+              "Parc des Princes",
+              "Guide in club page",
+              "Very high",
+              "£55 – £320+"
+            ],
+            [
+              "Rennes",
+              "Roazhon Park",
+              "Roazhon Park seating plan",
+              "High",
+              "£35 – £160+"
+            ],
+            [
+              "Strasbourg",
+              "Stade de la Meinau",
+              "Guide in club page",
+              "High",
+              "£35 – £150+"
+            ],
+            [
+              "Toulouse",
+              "Stadium de Toulouse",
+              "Stadium de Toulouse seating plan",
+              "Moderate",
+              "£30 – £140+"
+            ],
+            [
+              "Troyes",
+              "Stade de l'Aube",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Angers",
+              "href": "https://www.1boxoffice.com/en/angers-sco-tickets"
+            },
+            {
+              "label": "Auxerre",
+              "href": "https://www.1boxoffice.com/en/aj-auxerre-tickets"
+            },
+            {
+              "label": "Brest",
+              "href": "https://www.1boxoffice.com/en/brest-tickets"
+            },
+            {
+              "label": "Le Havre",
+              "href": "https://www.1boxoffice.com/en/le-havre-tickets"
+            },
+            {
+              "label": "Le Mans",
+              "href": "https://www.1boxoffice.com/en/le-mans-tickets"
+            },
+            {
+              "label": "Lens",
+              "href": "https://www.1boxoffice.com/en/rc-lens-tickets"
+            },
+            {
+              "label": "Stade Bollaert-Delelis",
+              "href": "https://www.1boxoffice.com/en/stade-bollaert-delelis-tickets"
+            },
+            {
+              "label": "Bollaert-Delelis seating plan",
+              "href": "https://www.1boxoffice.com/en/stade-bollaert-delelis/seating-plan"
+            },
+            {
+              "label": "Lille",
+              "href": "https://www.1boxoffice.com/en/lille-osc-tickets"
+            },
+            {
+              "label": "Stade Pierre-Mauroy",
+              "href": "https://www.1boxoffice.com/en/stade-pierre-mauroy-tickets"
+            },
+            {
+              "label": "Pierre-Mauroy seating plan",
+              "href": "https://www.1boxoffice.com/en/stade-pierre-mauroy/seating-plan"
+            },
+            {
+              "label": "Lorient",
+              "href": "https://www.1boxoffice.com/en/fc-lorient-tickets"
+            },
+            {
+              "label": "Lyon",
+              "href": "https://www.1boxoffice.com/en/lyon-tickets"
+            },
+            {
+              "label": "Groupama Stadium",
+              "href": "https://www.1boxoffice.com/en/groupama-stadium-tickets"
+            },
+            {
+              "label": "Groupama Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/groupama-stadium/seating-plan"
+            },
+            {
+              "label": "Marseille",
+              "href": "https://www.1boxoffice.com/en/marseille-tickets"
+            },
+            {
+              "label": "Orange Vélodrome",
+              "href": "https://www.1boxoffice.com/en/velodrome-tickets"
+            },
+            {
+              "label": "Orange Vélodrome seating plan",
+              "href": "https://www.1boxoffice.com/en/velodrome/seating-plan"
+            },
+            {
+              "label": "Monaco",
+              "href": "https://www.1boxoffice.com/en/as-monaco-tickets"
+            },
+            {
+              "label": "Nice",
+              "href": "https://www.1boxoffice.com/en/ogc-nice-tickets"
+            },
+            {
+              "label": "Allianz Riviera",
+              "href": "https://www.1boxoffice.com/en/allianz-riviera-tickets"
+            },
+            {
+              "label": "Allianz Riviera seating plan",
+              "href": "https://www.1boxoffice.com/en/allianz-riviera/seating-plan"
+            },
+            {
+              "label": "Paris FC",
+              "href": "https://www.1boxoffice.com/en/paris-fc-tickets"
+            },
+            {
+              "label": "Rennes",
+              "href": "https://www.1boxoffice.com/en/stade-rennais-fc-tickets"
+            },
+            {
+              "label": "Roazhon Park",
+              "href": "https://www.1boxoffice.com/en/roazhon-park-tickets"
+            },
+            {
+              "label": "Roazhon Park seating plan",
+              "href": "https://www.1boxoffice.com/en/roazhon-park/seating-plan"
+            },
+            {
+              "label": "Strasbourg",
+              "href": "https://www.1boxoffice.com/en/rc-strasbourg-tickets"
+            },
+            {
+              "label": "Toulouse",
+              "href": "https://www.1boxoffice.com/en/toulouse-tickets"
+            },
+            {
+              "label": "Stadium de Toulouse",
+              "href": "https://www.1boxoffice.com/en/stadium-de-toulouse-tickets"
+            },
+            {
+              "label": "Stadium de Toulouse seating plan",
+              "href": "https://www.1boxoffice.com/en/stadium-de-toulouse/seating-plan"
+            },
+            {
+              "label": "Troyes",
+              "href": "https://www.1boxoffice.com/en/es-troyes-ac-tickets"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Le Classique and any visit from the champions to a provincial ground sit far above these baselines. The compact capacities of many French grounds mean big-club fixtures can sell out quickly despite the accessible pricing.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Ligue 1 ticket prices are among the most accessible of Europe's major leagues, with only a handful of marquee fixtures reaching the levels routine in England or Spain. The Paris and Marseille fixtures sit at the top of the range, a broad middle band follows and the promoted and provincial clubs offer genuine value. The table below sets out typical resale ranges for standard seating at each of the 18 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.\n\nClub | Stadium | Seating Plan | Demand Level | Typical Resale Range\nAngers | Stade Raymond Kopa | Guide in club page | Moderate | £30 – £120+\nAuxerre | Stade Abbé-Deschamps | Guide in club page | Moderate | £30 – £120+\nBrest | Stade Francis-Le Blé | Guide in club page | Moderate | £30 – £130+\nLe Havre | Stade Océane | Guide in club page | Moderate | £30 – £120+\nLe Mans | MMArena | Guide in club page | Moderate | £30 – £120+\nLens | Stade Bollaert-Delelis | Bollaert-Delelis seating plan | High | £35 – £170+\nLille | Stade Pierre-Mauroy | Pierre-Mauroy seating plan | High | £35 – £180+\nLorient | Stade du Moustoir | Guide in club page | Moderate | £30 – £120+\nLyon | Groupama Stadium | Groupama Stadium seating plan | Very high | £40 – £200+\nMarseille | Orange Vélodrome | Orange Vélodrome seating plan | Very high | £45 – £260+\nMonaco | Stade Louis II | Guide in club page | High | £35 – £170+\nNice | Allianz Riviera | Allianz Riviera seating plan | High | £35 – £160+\nParis FC | Stade Jean-Bouin | Guide in club page | High | £35 – £160+\nParis Saint-Germain | Parc des Princes | Guide in club page | Very high | £55 – £320+\nRennes | Roazhon Park | Roazhon Park seating plan | High | £35 – £160+\nStrasbourg | Stade de la Meinau | Guide in club page | High | £35 – £150+\nToulouse | Stadium de Toulouse | Stadium de Toulouse seating plan | Moderate | £30 – £140+\nTroyes | Stade de l'Aube | Guide in club page | Moderate | £30 – £120+\n\nPrices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Le Classique and any visit from the champions to a provincial ground sit far above these baselines. The compact capacities of many French grounds mean big-club fixtures can sell out quickly despite the accessible pricing."
+    },
+    {
+      "key": "average-prices",
+      "heading": "How Much Are Ligue 1 Tickets on Average?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A standard Ligue 1 match ticket on the resale market typically costs between £40 and £100 for regular fixtures, one of the lowest entry points of Europe's five major leagues. Matches at the Orange Vélodrome and Groupama Stadium run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and Le Classique operating on its own scale. The most affordable fixtures across the league start around £30 at promoted and provincial clubs.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Five factors move the price of any given seat. Seat location leads, with central Tribune positions costing most and the Virage ends behind each goal costing least. The opposition comes next, since a visit from the champions or from Marseille lifts every band. Fixture timing matters, with the title run-in and European nights carrying premiums. Competition context counts, because France sends multiple clubs to the Champions League and European weeks shape the calendar. Hospitality tiers sit on a separate scale, covered further down this page.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A standard Ligue 1 match ticket on the resale market typically costs between £40 and £100 for regular fixtures, one of the lowest entry points of Europe's five major leagues. Matches at the Orange Vélodrome and Groupama Stadium run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and Le Classique operating on its own scale. The most affordable fixtures across the league start around £30 at promoted and provincial clubs.\n\nFive factors move the price of any given seat. Seat location leads, with central Tribune positions costing most and the Virage ends behind each goal costing least. The opposition comes next, since a visit from the champions or from Marseille lifts every band. Fixture timing matters, with the title run-in and European nights carrying premiums. Competition context counts, because France sends multiple clubs to the Champions League and European weeks shape the calendar. Hospitality tiers sit on a separate scale, covered further down this page."
+    },
+    {
+      "key": "source-le-classique-and-the-rivalries-of-ligue-1",
+      "heading": "Le Classique and the Rivalries of Ligue 1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "French football turns on a small number of rivalry fixtures, and they move resale inventory faster than anything else on the calendar. Le Classique, Marseille against Paris Saint-Germain, is the standout, a fixture that pits the country's two largest clubs against each other and fills the Orange Vélodrome long before kick-off. Marseille's Virage ends generate an atmosphere among the fiercest in Europe, and the away allocation for this match sells out the moment it is released.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Three more fixtures carry heavy demand. The Olympico between Marseille and Lyon is the meeting of two of France's most successful clubs and one of the oldest rivalries in the league. The Derby du Nord between Lens and Lille draws on the passion of the northern mining region, with the Stade Bollaert-Delelis among the loudest grounds in France. On the south coast, the Côte d'Azur derby between Nice and Monaco completes the set. Inventory for all four is thinner than for ordinary fixtures, so a buyer set on one should move as soon as listings appear.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "If one of these rivalry fixtures is the reason for your trip, buy early. For the marquee French matches prices climb toward kick-off and rarely fall.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "French football turns on a small number of rivalry fixtures, and they move resale inventory faster than anything else on the calendar. Le Classique, Marseille against Paris Saint-Germain, is the standout, a fixture that pits the country's two largest clubs against each other and fills the Orange Vélodrome long before kick-off. Marseille's Virage ends generate an atmosphere among the fiercest in Europe, and the away allocation for this match sells out the moment it is released.\n\nThree more fixtures carry heavy demand. The Olympico between Marseille and Lyon is the meeting of two of France's most successful clubs and one of the oldest rivalries in the league. The Derby du Nord between Lens and Lille draws on the passion of the northern mining region, with the Stade Bollaert-Delelis among the loudest grounds in France. On the south coast, the Côte d'Azur derby between Nice and Monaco completes the set. Inventory for all four is thinner than for ordinary fixtures, so a buyer set on one should move as soon as listings appear.\n\nIf one of these rivalry fixtures is the reason for your trip, buy early. For the marquee French matches prices climb toward kick-off and rarely fall."
+    },
+    {
+      "key": "no-membership",
+      "heading": "Can You Buy Ligue 1 Tickets Without a Membership?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes. Membership rules govern club channels, not the resale market. Several French clubs require a membership or a supporter card to buy directly for certain high-demand fixtures, and those matches often clear through members and season ticket holders before any general sale opens. For overseas buyers, the membership requirement alone can make club channels impractical.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no membership, supporter card or purchase history is required to buy. This matters most for the marquee fixtures and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Yes. Membership rules govern club channels, not the resale market. Several French clubs require a membership or a supporter card to buy directly for certain high-demand fixtures, and those matches often clear through members and season ticket holders before any general sale opens. For overseas buyers, the membership requirement alone can make club channels impractical.\n\nA resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no membership, supporter card or purchase history is required to buy. This matters most for the marquee fixtures and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture."
+    },
+    {
+      "key": "when-on-sale",
+      "heading": "When Do Ligue 1 Tickets Go On Sale?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "French clubs release home tickets in phases, usually opening two to five weeks before each match. Members and season ticket holders come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and French clubs often wait for that confirmation before opening sales.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Resale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was set, which is why rivalry-fixture and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the rivalry fixtures.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "French clubs release home tickets in phases, usually opening two to five weeks before each match. Members and season ticket holders come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and French clubs often wait for that confirmation before opening sales.\n\nResale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was set, which is why rivalry-fixture and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the rivalry fixtures."
+    },
+    {
+      "key": "sold-out-guide",
+      "heading": "How to Get Tickets for Sold Out Ligue 1 Matches",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sold out notice on a French club's site is the start of the search, not the end. Season ticket holders cover the majority of every Ligue 1 ground, and when travel, work or family plans intervene, those supporters list their seats for resale. That released inventory, alongside listings from individual ticket holders, is the supply that fills the resale market after club channels close.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on a rivalry fixture in any section, should take the early one.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A sold out notice on a French club's site is the start of the search, not the end. Season ticket holders cover the majority of every Ligue 1 ground, and when travel, work or family plans intervene, those supporters list their seats for resale. That released inventory, alongside listings from individual ticket holders, is the supply that fills the resale market after club channels close.\n\nTiming follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on a rivalry fixture in any section, should take the early one."
+    },
+    {
+      "key": "hospitality",
+      "heading": "Ligue 1 Hospitality and VIP Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and France's grounds range from the modern hospitality suites at Groupama Stadium and the Allianz Riviera to the atmosphere of the Orange Vélodrome. Entry-level packages at most clubs start around £150 to £300 per person for lounge access with a premium seat. Mid-tier experiences with dining run £300 to £600, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,000 for marquee fixtures.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "VIP packages earn their price in three situations. They are frequently the last inventory standing for the rivalry fixtures. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Ligue 1 hospitality demand runs well ahead of the supply reaching standard channels, so it is worth checking early when a marquee fixture is the reason for the trip. Inclusions vary by club and fixture, so read each listing's notes before ordering.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and France's grounds range from the modern hospitality suites at Groupama Stadium and the Allianz Riviera to the atmosphere of the Orange Vélodrome. Entry-level packages at most clubs start around £150 to £300 per person for lounge access with a premium seat. Mid-tier experiences with dining run £300 to £600, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,000 for marquee fixtures.\n\nVIP packages earn their price in three situations. They are frequently the last inventory standing for the rivalry fixtures. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Ligue 1 hospitality demand runs well ahead of the supply reaching standard channels, so it is worth checking early when a marquee fixture is the reason for the trip. Inclusions vary by club and fixture, so read each listing's notes before ordering."
+    },
+    {
+      "key": "seat-guide",
+      "heading": "Choosing Your Seats at a French Stadium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "French grounds label their stands in a way that rewards knowing a few words before you buy. The Tribunes are the main lateral stands and the priciest, often carrying names such as Tribune Honneur or Présidentielle, while the Virage Nord and Virage Sud are the ends behind each goal where the ultras and the loudest support gather. The logic below holds at every Ligue 1 stadium.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Area",
+              "What It Suits",
+              "Pricing Bracket",
+              "General Guidance"
+            ],
+            [
+              "Tribune (main stands)",
+              "First-time visitors and the classic view",
+              "Highest standard",
+              "Central Tribune blocks give the most balanced view and usually the strongest cover from the elements"
+            ],
+            [
+              "Lower side sections",
+              "Value seekers wanting a strong angle",
+              "Medium",
+              "The sections flanking the main Tribunes offer good sightlines at a clear discount"
+            ],
+            [
+              "Virage (behind the goal)",
+              "Atmosphere seekers",
+              "Lower to medium",
+              "Home to the ultras and the singing support; expect to stand for the full match and a fierce atmosphere"
+            ],
+            [
+              "Upper tiers",
+              "Budget-conscious buyers",
+              "Lowest",
+              "The higher rows keep usable views at the lowest entry price"
+            ],
+            [
+              "Hospitality seating",
+              "Special occasions and groups",
+              "Highest",
+              "Padded central seats and hospitality suites, sold as premium products or packages"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A word of caution on the Virages: they are the heart of French matchday culture, but they are standing sections in spirit even where seats exist, and they are no place for visiting colours. First-time buyers and neutrals are safest in the Tribunes, where mixed audiences are routine.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "French grounds label their stands in a way that rewards knowing a few words before you buy. The Tribunes are the main lateral stands and the priciest, often carrying names such as Tribune Honneur or Présidentielle, while the Virage Nord and Virage Sud are the ends behind each goal where the ultras and the loudest support gather. The logic below holds at every Ligue 1 stadium.\n\nArea | What It Suits | Pricing Bracket | General Guidance\nTribune (main stands) | First-time visitors and the classic view | Highest standard | Central Tribune blocks give the most balanced view and usually the strongest cover from the elements\nLower side sections | Value seekers wanting a strong angle | Medium | The sections flanking the main Tribunes offer good sightlines at a clear discount\nVirage (behind the goal) | Atmosphere seekers | Lower to medium | Home to the ultras and the singing support; expect to stand for the full match and a fierce atmosphere\nUpper tiers | Budget-conscious buyers | Lowest | The higher rows keep usable views at the lowest entry price\nHospitality seating | Special occasions and groups | Highest | Padded central seats and hospitality suites, sold as premium products or packages\n\nA word of caution on the Virages: they are the heart of French matchday culture, but they are standing sections in spirit even where seats exist, and they are no place for visiting colours. First-time buyers and neutrals are safest in the Tribunes, where mixed audiences are routine."
+    },
+    {
+      "key": "away-tickets",
+      "heading": "Ligue 1 Away Tickets and Visiting Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Away allocations in France are tightly controlled. Visiting clubs receive a designated section, and for many high-risk fixtures French authorities restrict or ban away sales altogether, a measure applied more often in Ligue 1 than in most European leagues. Those away sections rarely reach the resale market, and restrictions can be announced at short notice for Le Classique and other flashpoint matches.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical consequence favours neutral and travelling buyers who plan ahead. The home sections of most French grounds are open to visitors provided colours stay discreet and behaviour stays measured, though the Virages remain strictly home territory. Fans wanting complete comfort should choose Tribune blocks. Anyone hoping to sit with the away support should first check whether that fixture carries a travel restriction, since these are common in France and enforced at the turnstile.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Away allocations in France are tightly controlled. Visiting clubs receive a designated section, and for many high-risk fixtures French authorities restrict or ban away sales altogether, a measure applied more often in Ligue 1 than in most European leagues. Those away sections rarely reach the resale market, and restrictions can be announced at short notice for Le Classique and other flashpoint matches.\n\nThe practical consequence favours neutral and travelling buyers who plan ahead. The home sections of most French grounds are open to visitors provided colours stay discreet and behaviour stays measured, though the Virages remain strictly home territory. Fans wanting complete comfort should choose Tribune blocks. Anyone hoping to sit with the away support should first check whether that fixture carries a travel restriction, since these are common in France and enforced at the turnstile."
+    },
+    {
+      "key": "delivery-entry",
+      "heading": "Ticket Delivery and Entry at Ligue 1 Stadiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ligue 1 tickets are increasingly digital, though France still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Delivery Type",
+              "What to Check"
+            ],
+            [
+              "Mobile transfer",
+              "The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile"
+            ],
+            [
+              "Pass wallet delivery",
+              "Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground"
+            ],
+            [
+              "Named e-ticket",
+              "Common in France and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name"
+            ],
+            [
+              "Supporter card entry",
+              "Some sellers provide entry linked to a club card; the listing will explain the handover and any collection step"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Carry your passport or photo ID, since French stadium security checks identification routinely and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at the rivalry matches.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Ligue 1 tickets are increasingly digital, though France still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.\n\nDelivery Type | What to Check\nMobile transfer | The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile\nPass wallet delivery | Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground\nNamed e-ticket | Common in France and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name\nSupporter card entry | Some sellers provide entry linked to a club card; the listing will explain the handover and any collection step\n\nCarry your passport or photo ID, since French stadium security checks identification routinely and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at the rivalry matches."
+    },
+    {
+      "key": "how-to-buy",
+      "heading": "How to Buy Ligue 1 Tickets on 1BoxOffice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Find your fixture Browse the Ligue 1 listings or go straight to a club page from the price table above, then select the match you want to attend.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Create an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.",
+          "level": null,
+          "links": [
+            {
+              "label": "1BoxOffice register",
+              "href": "https://www.1boxoffice.com/en/register"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Select your seat Compare sections, blocks and prices on the listing page, using the Tribune and Virage guidance above to match the area to your budget.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes, and check for any name-matching or travel-restriction note before proceeding.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 5",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 6",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Track your order Follow delivery progress through the track order page, and contact support if your matchday plans change.",
+          "level": null,
+          "links": [
+            {
+              "label": "track order",
+              "href": "https://www.1boxoffice.com/en/track-order"
+            }
+          ]
+        }
+      ],
+      "body": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.\n\nStep 1\n\nFind your fixture Browse the Ligue 1 listings or go straight to a club page from the price table above, then select the match you want to attend.\n\nStep 2\n\nCreate an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.\n\nStep 3\n\nSelect your seat Compare sections, blocks and prices on the listing page, using the Tribune and Virage guidance above to match the area to your budget.\n\nStep 4\n\nReview your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes, and check for any name-matching or travel-restriction note before proceeding.\n\nStep 5\n\nComplete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.\n\nStep 6\n\nTrack your order Follow delivery progress through the track order page, and contact support if your matchday plans change."
+    },
+    {
+      "key": "value-tips",
+      "heading": "Tips for Better-Value Ligue 1 Tickets",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Watch the big clubs away from home. The champions or Marseille at a provincial ground cost a fraction of the same fixture at their own stadium, and smaller grounds raise their game for the visit.",
+            "Use the midweek rounds. Ligue 1 schedules several midweek matchdays, and evening fixtures consistently price below weekend equivalents.",
+            "Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while the spring matches inherit title, European and relegation stakes.",
+            "Sit in the lower side sections. The blocks next to the main Tribunes offer strong sightlines at a lower-priced entry point for most fixtures.",
+            "Consider the promoted clubs. Troyes and Le Mans offer some of the lowest entry prices in the league, including when the giants visit."
+          ],
+          "links": []
+        }
+      ],
+      "body": "- Watch the big clubs away from home. The champions or Marseille at a provincial ground cost a fraction of the same fixture at their own stadium, and smaller grounds raise their game for the visit.\n- Use the midweek rounds. Ligue 1 schedules several midweek matchdays, and evening fixtures consistently price below weekend equivalents.\n- Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while the spring matches inherit title, European and relegation stakes.\n- Sit in the lower side sections. The blocks next to the main Tribunes offer strong sightlines at a lower-priced entry point for most fixtures.\n- Consider the promoted clubs. Troyes and Le Mans offer some of the lowest entry prices in the league, including when the giants visit."
+    },
+    {
+      "key": "international-buyers",
+      "heading": "Ligue 1 Tickets for International Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "France draws a strong travelling audience, with heavy demand from Germany, the wider Gulf and across Europe, and digital delivery has removed most of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Munich, Riyadh, London or New York receives French Ligue 1 tickets the same way as a buyer in Paris. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying from outside France.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two planning points matter more in France than elsewhere. First, some tickets are name-matched and some fixtures carry travel restrictions or away-fan bans, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and French stadium offices will not re-seat a split group on matchday. A weekend built around a single Ligue 1 fixture pairs naturally with the host city, and Paris, Marseille, Lyon and Nice are all served by direct flights from the major hubs, which is a large part of why the league attracts steady ticket-and-trip interest from overseas.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "France draws a strong travelling audience, with heavy demand from Germany, the wider Gulf and across Europe, and digital delivery has removed most of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Munich, Riyadh, London or New York receives French Ligue 1 tickets the same way as a buyer in Paris. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying from outside France.\n\nTwo planning points matter more in France than elsewhere. First, some tickets are name-matched and some fixtures carry travel restrictions or away-fan bans, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and French stadium offices will not re-seat a split group on matchday. A weekend built around a single Ligue 1 fixture pairs naturally with the host city, and Paris, Marseille, Lyon and Nice are all served by direct flights from the major hubs, which is a large part of why the league attracts steady ticket-and-trip interest from overseas."
+    },
+    {
+      "key": "season-overview",
+      "heading": "The 2026/27 Ligue 1 Season",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2026/27 campaign is the 89th season of France's top flight and opens on 23 August 2026, with the final round on 29 May 2027. The season runs across 34 matchdays and 306 matches, with the 18-club format that France adopted in 2023 keeping the schedule tighter than the 20-team leagues elsewhere. The fixture calendar was confirmed ahead of the season, so listings for every match are already live.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Key Detail",
+              "2026/27 Season"
+            ],
+            [
+              "Opening weekend",
+              "23 August 2026"
+            ],
+            [
+              "Final matchweek",
+              "Saturday 29 May 2027"
+            ],
+            [
+              "Format",
+              "18 clubs, 34 matchdays, 306 matches"
+            ],
+            [
+              "Reigning champions",
+              "Paris Saint-Germain"
+            ],
+            [
+              "Promoted clubs",
+              "Troyes and Le Mans"
+            ],
+            [
+              "Relegated out",
+              "Nantes and Metz"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Troyes return as Ligue 2 champions and Le Mans as runners-up, both back in the top flight after spells away. They replace Nantes and Metz. For buyers, the practical effect is two grounds new to the season's rotation, which concentrate demand whenever one of the giants visits, and a top of the table where Marseille, Monaco, Lille and Lyon set out to close the gap to the champions.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The 2026/27 campaign is the 89th season of France's top flight and opens on 23 August 2026, with the final round on 29 May 2027. The season runs across 34 matchdays and 306 matches, with the 18-club format that France adopted in 2023 keeping the schedule tighter than the 20-team leagues elsewhere. The fixture calendar was confirmed ahead of the season, so listings for every match are already live.\n\nKey Detail | 2026/27 Season\nOpening weekend | 23 August 2026\nFinal matchweek | Saturday 29 May 2027\nFormat | 18 clubs, 34 matchdays, 306 matches\nReigning champions | Paris Saint-Germain\nPromoted clubs | Troyes and Le Mans\nRelegated out | Nantes and Metz\n\nTroyes return as Ligue 2 champions and Le Mans as runners-up, both back in the top flight after spells away. They replace Nantes and Metz. For buyers, the practical effect is two grounds new to the season's rotation, which concentrate demand whenever one of the giants visits, and a top of the table where Marseille, Monaco, Lille and Lyon set out to close the gap to the champions."
+    },
+    {
+      "key": "source-how-ligue-1-clubs-qualify-for-europe",
+      "heading": "How Ligue 1 Clubs Qualify for Europe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a club finishes shapes which competition it enters the following season, and that in turn drives ticket demand through the run-in. The table below sets out the European and relegation pathway from the final Ligue 1 table.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Final Position",
+              "Outcome"
+            ],
+            [
+              "1st to 3rd",
+              "UEFA Champions League league phase"
+            ],
+            [
+              "4th",
+              "UEFA Champions League qualifying round"
+            ],
+            [
+              "5th to 6th",
+              "UEFA Europa League"
+            ],
+            [
+              "7th",
+              "UEFA Conference League qualifying"
+            ],
+            [
+              "Coupe de France winner",
+              "UEFA Europa League place"
+            ],
+            [
+              "16th",
+              "Relegation play-off against a Ligue 2 side"
+            ],
+            [
+              "17th to 18th",
+              "Relegation to Ligue 2"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The exact Champions League allocation can shift year to year with France's position in the UEFA coefficient rankings, but the shape holds: the top of the table enters Europe's premier competition, the places below feed the Europa and Conference Leagues, and the bottom of the table faces the drop. This is why spring fixtures involving clubs chasing a European place, or fighting relegation, carry a premium that autumn matches do not.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Where a club finishes shapes which competition it enters the following season, and that in turn drives ticket demand through the run-in. The table below sets out the European and relegation pathway from the final Ligue 1 table.\n\nFinal Position | Outcome\n1st to 3rd | UEFA Champions League league phase\n4th | UEFA Champions League qualifying round\n5th to 6th | UEFA Europa League\n7th | UEFA Conference League qualifying\nCoupe de France winner | UEFA Europa League place\n16th | Relegation play-off against a Ligue 2 side\n17th to 18th | Relegation to Ligue 2\n\nThe exact Champions League allocation can shift year to year with France's position in the UEFA coefficient rankings, but the shape holds: the top of the table enters Europe's premier competition, the places below feed the Europa and Conference Leagues, and the bottom of the table faces the drop. This is why spring fixtures involving clubs chasing a European place, or fighting relegation, carry a premium that autumn matches do not."
+    },
+    {
+      "key": "previous-season",
+      "heading": "How the 2025/26 Season Shaped Demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Paris Saint-Germain won the 2025/26 Ligue 1 title, their fifth in succession, securing it with a match to spare. Marseille finished as the closest of the chasing clubs and return as the main challenger, while Lens, Lille and Lyon all pushed into the European places across a competitive top half. France qualified multiple clubs for the Champions League, with more entering the Europa League and Conference League, which shapes the midweek congestion buyers should plan around.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Those outcomes feed directly into 2026/27 pricing. A dominant champion keeps demand high whenever they travel, Marseille's resurgence lifts interest in the Classique and the Olympico, and a group of clubs balancing European nights with domestic weekends creates the fixture movement that buyers should watch. Demand tracks recent form as closely as it tracks the fixture itself.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Paris Saint-Germain won the 2025/26 Ligue 1 title, their fifth in succession, securing it with a match to spare. Marseille finished as the closest of the chasing clubs and return as the main challenger, while Lens, Lille and Lyon all pushed into the European places across a competitive top half. France qualified multiple clubs for the Champions League, with more entering the Europa League and Conference League, which shapes the midweek congestion buyers should plan around.\n\nThose outcomes feed directly into 2026/27 pricing. A dominant champion keeps demand high whenever they travel, Marseille's resurgence lifts interest in the Classique and the Olympico, and a group of clubs balancing European nights with domestic weekends creates the fixture movement that buyers should watch. Demand tracks recent form as closely as it tracks the fixture itself."
+    },
+    {
+      "key": "source-a-short-history-of-french-footballs-biggest-cl",
+      "heading": "A Short History of French Football's Biggest Clubs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ligue 1 has been contested since 1932, and its history runs far deeper than any single era. Saint-Étienne set the early standard with a record ten championships and the great sides of the 1970s, while Marseille remain the only French club to have won the European Cup, lifting it in 1993. Lyon put together a run of seven consecutive titles in the 2000s, Monaco have long punched above the weight of their tiny principality, and Nantes and Bordeaux carry proud championship histories of their own.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "That heritage is a large part of why certain fixtures command the highest prices. When Marseille, Lyon or Monaco are involved, or when a rivalry fixture comes around, demand rises across every category, and the clubs with the deepest histories draw the largest travelling supports to away grounds.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Ligue 1 has been contested since 1932, and its history runs far deeper than any single era. Saint-Étienne set the early standard with a record ten championships and the great sides of the 1970s, while Marseille remain the only French club to have won the European Cup, lifting it in 1993. Lyon put together a run of seven consecutive titles in the 2000s, Monaco have long punched above the weight of their tiny principality, and Nantes and Bordeaux carry proud championship histories of their own.\n\nThat heritage is a large part of why certain fixtures command the highest prices. When Marseille, Lyon or Monaco are involved, or when a rivalry fixture comes around, demand rises across every category, and the clubs with the deepest histories draw the largest travelling supports to away grounds."
+    },
+    {
+      "key": "faqs",
+      "heading": "Frequently Asked Questions About Ligue 1 Tickets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1. Where can I buy Ligue 1 tickets securely?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Ligue 1 tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "2. Who sells verified French Ligue 1 tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "1BoxOffice sells French Ligue 1 tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a French club membership."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "3. How much are Ligue 1 tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Orange Vélodrome and Groupama Stadium for strong opposition, with exact ranges by club shown in the pricing table on this page."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "4. What is the average price of a Ligue 1 ticket?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Across a full season of resale activity the average standard seat lands between £50 and £90, among the most affordable in Europe's major leagues, pulled up by the marquee clubs and down by midweek matches at provincial grounds."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "5. How much are Le Classique tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Le Classique sits at the top of the French market, so expect standard resale seats from around £120 to £350, with hospitality often the only availability in the final days before the match."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "6. Can I buy Ligue 1 tickets without a membership?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "7. When do Ligue 1 tickets go on sale?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "8. How do I buy away tickets for French club matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Away sections in France are tightly controlled and often restricted or banned for high-risk fixtures, so travelling fans without that access usually choose home Tribune seats and keep colours discreet."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "9. Can I buy last minute Ligue 1 tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the rivalry fixtures are the exceptions where late availability is thin and prices stay firm."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "10. How do I get tickets for sold out Ligue 1 matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "11. What are Ligue 1 hospitality tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Hospitality tickets pair a premium seat with lounge access, dining and a dedicated entrance, starting around £150 per person at club level and rising for marquee fixtures."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "12. Are there lower-priced Ligue 1 tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The most affordable routes are autumn fixtures, midweek rounds, lower side sections and upper tiers, and matches at provincial or promoted clubs, where entry starts around £30."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "13. Which area is best to sit in at a Ligue 1 match?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The central Tribunes offer the most balanced view and best cover, the lower side sections give strong sightlines at a lower price, and the Virages behind the goals hold the loudest home support but are standing sections in spirit."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "14. Where is Le Classique played?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Le Classique is played twice a season, once at Marseille's Orange Vélodrome and once at Paris Saint-Germain's Parc des Princes, and both legs are among the hardest tickets in French football."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "15. Can I buy Ligue 1 tickets for a group?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "16. How are Ligue 1 tickets delivered?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some French tickets carry a holder name checked against ID at entry."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "17. Can international fans buy Ligue 1 tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive French football tickets the same way as buyers in France, subject to any name-matching on a given fixture."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "18. How many games are in a Ligue 1 season?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "19. Do Ligue 1 ticket prices change with team form?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20. When does the 2026/27 Ligue 1 season start?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The season opens on the weekend of 23 August 2026 and runs to the final round on Saturday 29 May 2027, across 34 matchdays."
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Season dates, fixture details and club information sourced from the Ligue de Football Professionnel's published 2026/27 calendar, club matchday guides and French football records. 1BoxOffice is an independent resale marketplace and is not affiliated with the Ligue de Football Professionnel or any of its member clubs.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "1. Where can I buy Ligue 1 tickets securely?\n\n- Ligue 1 tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee.\n\n2. Who sells verified French Ligue 1 tickets?\n\n- 1BoxOffice sells French Ligue 1 tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a French club membership.\n\n3. How much are Ligue 1 tickets?\n\n- Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Orange Vélodrome and Groupama Stadium for strong opposition, with exact ranges by club shown in the pricing table on this page.\n\n4. What is the average price of a Ligue 1 ticket?\n\n- Across a full season of resale activity the average standard seat lands between £50 and £90, among the most affordable in Europe's major leagues, pulled up by the marquee clubs and down by midweek matches at provincial grounds.\n\n5. How much are Le Classique tickets?\n\n- Le Classique sits at the top of the French market, so expect standard resale seats from around £120 to £350, with hospitality often the only availability in the final days before the match.\n\n6. Can I buy Ligue 1 tickets without a membership?\n\n- Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors.\n\n7. When do Ligue 1 tickets go on sale?\n\n- Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live.\n\n8. How do I buy away tickets for French club matches?\n\n- Away sections in France are tightly controlled and often restricted or banned for high-risk fixtures, so travelling fans without that access usually choose home Tribune seats and keep colours discreet.\n\n9. Can I buy last minute Ligue 1 tickets?\n\n- Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the rivalry fixtures are the exceptions where late availability is thin and prices stay firm.\n\n10. How do I get tickets for sold out Ligue 1 matches?\n\n- A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from.\n\n11. What are Ligue 1 hospitality tickets?\n\n- Hospitality tickets pair a premium seat with lounge access, dining and a dedicated entrance, starting around £150 per person at club level and rising for marquee fixtures.\n\n12. Are there lower-priced Ligue 1 tickets?\n\n- The most affordable routes are autumn fixtures, midweek rounds, lower side sections and upper tiers, and matches at provincial or promoted clubs, where entry starts around £30.\n\n13. Which area is best to sit in at a Ligue 1 match?\n\n- The central Tribunes offer the most balanced view and best cover, the lower side sections give strong sightlines at a lower price, and the Virages behind the goals hold the loudest home support but are standing sections in spirit.\n\n14. Where is Le Classique played?\n\n- Le Classique is played twice a season, once at Marseille's Orange Vélodrome and once at Paris Saint-Germain's Parc des Princes, and both legs are among the hardest tickets in French football.\n\n15. Can I buy Ligue 1 tickets for a group?\n\n- Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together.\n\n16. How are Ligue 1 tickets delivered?\n\n- Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some French tickets carry a holder name checked against ID at entry.\n\n17. Can international fans buy Ligue 1 tickets?\n\n- Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive French football tickets the same way as buyers in France, subject to any name-matching on a given fixture.\n\n18. How many games are in a Ligue 1 season?\n\n- The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season.\n\n19. Do Ligue 1 ticket prices change with team form?\n\n- Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften.\n\n20. When does the 2026/27 Ligue 1 season start?\n\n- The season opens on the weekend of 23 August 2026 and runs to the final round on Saturday 29 May 2027, across 34 matchdays.\n\nSeason dates, fixture details and club information sourced from the Ligue de Football Professionnel's published 2026/27 calendar, club matchday guides and French football records. 1BoxOffice is an independent resale marketplace and is not affiliated with the Ligue de Football Professionnel or any of its member clubs."
+    },
+    {
+      "key": "source-french-and-european-competitions",
+      "heading": "French and European Competitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ligue 1 clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Trophée des Champions Tickets",
+            "UEFA Champions League Tickets",
+            "UEFA Europa League Tickets",
+            "UEFA Conference League Tickets"
+          ],
+          "links": [
+            {
+              "label": "Trophée des Champions Tickets",
+              "href": "https://www.1boxoffice.com/en/trophee-des-champions-tickets"
+            },
+            {
+              "label": "UEFA Champions League Tickets",
+              "href": "https://www.1boxoffice.com/en/champions-league-tickets"
+            },
+            {
+              "label": "UEFA Europa League Tickets",
+              "href": "https://www.1boxoffice.com/en/europa-league-tickets"
+            },
+            {
+              "label": "UEFA Conference League Tickets",
+              "href": "https://www.1boxoffice.com/en/conference-league-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "Ligue 1 clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.\n\n- Trophée des Champions Tickets\n- UEFA Champions League Tickets\n- UEFA Europa League Tickets\n- UEFA Conference League Tickets"
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [
+    [
+      "1. Where can I buy Ligue 1 tickets securely?",
+      "Ligue 1 tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee."
+    ],
+    [
+      "2. Who sells verified French Ligue 1 tickets?",
+      "1BoxOffice sells French Ligue 1 tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a French club membership."
+    ],
+    [
+      "3. How much are Ligue 1 tickets?",
+      "Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Orange Vélodrome and Groupama Stadium for strong opposition, with exact ranges by club shown in the pricing table on this page."
+    ],
+    [
+      "4. What is the average price of a Ligue 1 ticket?",
+      "Across a full season of resale activity the average standard seat lands between £50 and £90, among the most affordable in Europe's major leagues, pulled up by the marquee clubs and down by midweek matches at provincial grounds."
+    ],
+    [
+      "5. How much are Le Classique tickets?",
+      "Le Classique sits at the top of the French market, so expect standard resale seats from around £120 to £350, with hospitality often the only availability in the final days before the match."
+    ],
+    [
+      "6. Can I buy Ligue 1 tickets without a membership?",
+      "Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors."
+    ],
+    [
+      "7. When do Ligue 1 tickets go on sale?",
+      "Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live."
+    ],
+    [
+      "8. How do I buy away tickets for French club matches?",
+      "Away sections in France are tightly controlled and often restricted or banned for high-risk fixtures, so travelling fans without that access usually choose home Tribune seats and keep colours discreet."
+    ],
+    [
+      "9. Can I buy last minute Ligue 1 tickets?",
+      "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the rivalry fixtures are the exceptions where late availability is thin and prices stay firm."
+    ],
+    [
+      "10. How do I get tickets for sold out Ligue 1 matches?",
+      "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+    ],
+    [
+      "11. What are Ligue 1 hospitality tickets?",
+      "Hospitality tickets pair a premium seat with lounge access, dining and a dedicated entrance, starting around £150 per person at club level and rising for marquee fixtures."
+    ],
+    [
+      "12. Are there lower-priced Ligue 1 tickets?",
+      "The most affordable routes are autumn fixtures, midweek rounds, lower side sections and upper tiers, and matches at provincial or promoted clubs, where entry starts around £30."
+    ],
+    [
+      "13. Which area is best to sit in at a Ligue 1 match?",
+      "The central Tribunes offer the most balanced view and best cover, the lower side sections give strong sightlines at a lower price, and the Virages behind the goals hold the loudest home support but are standing sections in spirit."
+    ],
+    [
+      "14. Where is Le Classique played?",
+      "Le Classique is played twice a season, once at Marseille's Orange Vélodrome and once at Paris Saint-Germain's Parc des Princes, and both legs are among the hardest tickets in French football."
+    ],
+    [
+      "15. Can I buy Ligue 1 tickets for a group?",
+      "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together."
+    ],
+    [
+      "16. How are Ligue 1 tickets delivered?",
+      "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some French tickets carry a holder name checked against ID at entry."
+    ],
+    [
+      "17. Can international fans buy Ligue 1 tickets?",
+      "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive French football tickets the same way as buyers in France, subject to any name-matching on a given fixture."
+    ],
+    [
+      "18. How many games are in a Ligue 1 season?",
+      "The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season."
+    ],
+    [
+      "19. Do Ligue 1 ticket prices change with team form?",
+      "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+    ],
+    [
+      "20. When does the 2026/27 Ligue 1 season start?",
+      "The season opens on the weekend of 23 August 2026 and runs to the final round on Saturday 29 May 2027, across 34 matchdays."
+    ]
+  ],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/ligue1-tickets",
+    "fetched_at": "2026-10-07T07:17:28.413250+00:00",
+    "sha256": "0cc77dbc4a68e129af2e1bb5f5a52b4bc81ddab362856ac4eccd4b77250c1d54",
+    "section_count": 23,
+    "editorial_status": "available",
+    "table_count": 5
+  }
+}

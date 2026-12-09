@@ -1,0 +1,311 @@
+{
+  "slug": "contact-us",
+  "title": "Contact Us",
+  "seo_title": "Contact Us | 1BoxOffice",
+  "seo_description": "Need assistance? Contact 1BoxOffice for inquiries about sports, music and shows tickets, orders, or events. Our team is ready to help you with quick and reliable support.",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/contact-us",
+    "scraped_at": "2026-10-07",
+    "content_status": "verified",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "Contact Us",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "image_alt": "Contact Hero"
+      },
+      "items": [],
+      "sort_order": 10,
+      "background_image_url": "https://www.1boxoffice.com/images/1251.png"
+    },
+    {
+      "key": "contact-form",
+      "heading": "Let's Talk!",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "form",
+        "intro": "Get in touch with us using the enquiry form or contact details below.",
+        "fields": [
+          {
+            "name": "first_name",
+            "label": "First Name",
+            "type": "text",
+            "required": true,
+            "placeholder": ""
+          },
+          {
+            "name": "last_name",
+            "label": "Last Name",
+            "type": "text",
+            "required": true,
+            "placeholder": ""
+          },
+          {
+            "name": "email",
+            "label": "Email",
+            "type": "email",
+            "required": true,
+            "placeholder": "you@example.com"
+          },
+          {
+            "name": "phone",
+            "label": "Phone",
+            "type": "tel",
+            "required": true,
+            "placeholder": "+44 7123 456789"
+          },
+          {
+            "name": "country",
+            "label": "Country",
+            "type": "country",
+            "required": true,
+            "placeholder": "Select your country",
+            "options": [
+              { "value": "CY", "label": "Cyprus" },
+              { "value": "US", "label": "United States" },
+              { "value": "GB", "label": "United Kingdom" },
+              { "value": "FR", "label": "France" },
+              { "value": "DE", "label": "Germany" },
+              { "value": "IT", "label": "Italy" },
+              { "value": "MX", "label": "Mexico" },
+              { "value": "ES", "label": "Spain" },
+              { "value": "SA", "label": "Saudi Arabia" },
+              { "value": "AE", "label": "United Arab Emirates" },
+              { "value": "IN", "label": "India" },
+              { "value": "CA", "label": "Canada" }
+            ]
+          },
+          {
+            "name": "message",
+            "label": "Message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Type your message..."
+          },
+          {
+            "name": "terms",
+            "label": "I have read and accept the Terms & Conditions and Privacy Policy",
+            "type": "checkbox",
+            "required": true
+          }
+        ],
+        "submit_label": "Send Message",
+        "submission_enabled": false,
+        "terms_href": "/terms-and-conditions",
+        "privacy_href": "/privacy-policy",
+        "privacy_notice": "1BoxOffice is committed to protecting and respecting your privacy. View our Privacy Policy."
+      },
+      "items": [],
+      "sort_order": 20
+    },
+    {
+      "key": "quick-contact",
+      "heading": "Quick Contact",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [
+        {
+          "title": "Email",
+          "body": "help@1boxoffice.com",
+          "href": "mailto:help@1boxoffice.com",
+          "extra": {},
+          "slug": "email-1",
+          "sort_order": 10
+        }
+      ],
+      "sort_order": 30
+    },
+    {
+      "key": "locations",
+      "heading": "Locations",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "locations_list"
+      },
+      "items": [
+        {
+          "title": "Cyprus",
+          "body": "",
+          "href": "",
+          "badge": "🇨🇾",
+          "extra": {},
+          "slug": "location-cyprus",
+          "sort_order": 10
+        },
+        {
+          "title": "United States",
+          "body": "",
+          "href": "",
+          "badge": "🇺🇸",
+          "extra": {},
+          "slug": "location-united-states",
+          "sort_order": 20
+        },
+        {
+          "title": "United Kingdom",
+          "body": "",
+          "href": "",
+          "badge": "🇬🇧",
+          "extra": {},
+          "slug": "location-united-kingdom",
+          "sort_order": 30
+        },
+        {
+          "title": "France",
+          "body": "",
+          "href": "",
+          "badge": "🇫🇷",
+          "extra": {},
+          "slug": "location-france",
+          "sort_order": 40
+        },
+        {
+          "title": "Germany",
+          "body": "",
+          "href": "",
+          "badge": "🇩🇪",
+          "extra": {},
+          "slug": "location-germany",
+          "sort_order": 50
+        },
+        {
+          "title": "Italy",
+          "body": "",
+          "href": "",
+          "badge": "🇮🇹",
+          "extra": {},
+          "slug": "location-italy",
+          "sort_order": 60
+        },
+        {
+          "title": "Mexico",
+          "body": "",
+          "href": "",
+          "badge": "🇲🇽",
+          "extra": {},
+          "slug": "location-mexico",
+          "sort_order": 70
+        },
+        {
+          "title": "Spain",
+          "body": "",
+          "href": "",
+          "badge": "🇪🇸",
+          "extra": {},
+          "slug": "location-spain",
+          "sort_order": 80
+        },
+        {
+          "title": "Saudi Arabia",
+          "body": "",
+          "href": "",
+          "badge": "🇸🇦",
+          "extra": {},
+          "slug": "location-saudi-arabia",
+          "sort_order": 90
+        },
+        {
+          "title": "United Arab Emirates",
+          "body": "",
+          "href": "",
+          "badge": "🇦🇪",
+          "extra": {},
+          "slug": "location-united-arab-emirates",
+          "sort_order": 100
+        },
+        {
+          "title": "India",
+          "body": "",
+          "href": "",
+          "badge": "🇮🇳",
+          "extra": {},
+          "slug": "location-india",
+          "sort_order": 110
+        },
+        {
+          "title": "Canada",
+          "body": "",
+          "href": "",
+          "badge": "🇨🇦",
+          "extra": {},
+          "slug": "location-canada",
+          "sort_order": 120
+        }
+      ],
+      "sort_order": 35
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1boxoffice For Live Event Tickets",
+      "subheading": "Our Benefits",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "benefits_grid"
+      },
+      "items": [
+        {
+          "title": "20+ Years Online",
+          "body": "We have been online helping fans for more than 20+ years.",
+          "slug": "benefit-1",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "SSL Secure Checkout",
+          "body": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "slug": "benefit-2",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Fast Secure Delivery",
+          "body": "All tickets are guaranteed to be delivered on time so you don't miss the events!",
+          "slug": "benefit-3",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "150% Ticket Guarantee",
+          "body": "Your tickets are guaranteed no matter what.",
+          "slug": "benefit-4",
+          "sort_order": 40,
+          "extra": {}
+        },
+        {
+          "title": "Trusted and Verified Tickets",
+          "body": "Providing your audience with a secure and reliable experience.",
+          "slug": "benefit-5",
+          "sort_order": 50,
+          "extra": {}
+        },
+        {
+          "title": "Top-rated Support and Transparency",
+          "body": "Ensuring clear communication and collaboration.",
+          "slug": "benefit-6",
+          "sort_order": 60,
+          "extra": {}
+        }
+      ],
+      "sort_order": 40
+    }
+  ]
+}

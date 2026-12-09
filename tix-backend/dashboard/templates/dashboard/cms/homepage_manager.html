@@ -1,0 +1,102 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}{{ manager_title|default:"Page Manager" }} · 1BoxOffice{% endblock %}
+{% block heading %}{{ manager_title|default:"Page Manager" }}{% endblock %}
+{% block subtitle %}{{ manager_subtitle|default:"Manage page sections — drag to reorder, toggle visibility, and edit each block." }}{% endblock %}
+{% block extra_head %}
+  {% include "dashboard/cms/includes/homepage_manager_styles.html" %}
+  <link rel="stylesheet" href="{% static 'dashboard/homepage-manager.css' %}">
+  <link rel="stylesheet" href="{% static 'dashboard/homepage-workspace.css' %}">
+{% endblock %}
+{% block workspace_topbar %}
+<div class="hpm-topbar">
+  <label class="hpm-search">{% include "dashboard/cms/includes/manager_icon.html" with name="search" %}<span class="hpm-sr-only">Search page sections</span><input type="search" id="hpm-search" placeholder="Search page sections and content…" autocomplete="off"></label>
+  <div class="hpm-account"><span class="hpm-account__avatar" aria-hidden="true">{{ dashboard_user.email|first|upper }}</span><span>{{ dashboard_user.email }}</span><a class="hpm-button" href="{% url 'dashboard:logout' %}">Logout</a></div>
+</div>
+{% endblock %}
+{% block top_actions %}
+  {% if frontend_url %}<a class="hpm-button hpm-button--live" href="{{ live_page_url|default:frontend_url }}" target="_blank" rel="noopener">{% include "dashboard/cms/includes/manager_icon.html" with name="eye" %}View Live Site</a>{% endif %}
+  <button type="button" class="hpm-button hpm-button--primary" id="hp-mgr-save-order" disabled>{% include "dashboard/cms/includes/manager_icon.html" with name="save" %}<span>Save Changes</span></button>
+{% endblock %}
+{% block content %}
+<div class="hpm-workspace">
+  {% if football_manager or primary_nav or entity_reload_copy_url or entity_reset_sections_url or show_music_category_panel %}
+  <div class="hpm-quickbar">
+    <div>
+      <span class="hpm-page-status{% if not cms_page.is_published %} is-draft{% endif %}">● {{ cms_page.is_published|yesno:'Published,Draft' }}</span>
+      <span>{{ manager_title|default:"Page content" }} <span aria-hidden="true">/</span> Sections</span>
+    </div>
+    <div>
+      {% if page_settings_href %}<a class="hpm-button" href="{{ page_settings_href }}">Page settings &amp; SEO</a>{% endif %}
+      {% if primary_nav %}<a class="hpm-button" href="{% url 'dashboard:cms-nav-item-edit' primary_nav.pk %}">Navigation settings</a>{% if show_tournament_order %}<a class="hpm-button" href="{% url 'dashboard:cms-nav-catalog-tournaments' primary_nav.pk %}">Tournament order</a>{% endif %}{% endif %}
+      {% if show_music_category_panel %}
+        <a class="hpm-button" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ music_category_panel.menu_id }}&amp;parent={{ music_category_panel.nav_item_id }}">Add music category</a>
+        <form method="post" action="{% url 'dashboard:cms-nav-sync-music-categories' primary_nav.pk %}">{% csrf_token %}<button class="hpm-button" type="submit">Import categories</button></form>
+      {% endif %}
+      {% if entity_reload_copy_url %}
+        <form method="post" action="{{ entity_reload_copy_url }}" onsubmit="return confirm('Reload all section copy from the template? This overwrites CMS text and tables.');">{% csrf_token %}<button class="hpm-button" type="submit">Reload template copy</button></form>
+      {% endif %}
+      {% if entity_reset_sections_url %}
+        <form method="post" action="{{ entity_reset_sections_url }}" onsubmit="return confirm(this.dataset.confirm);" data-confirm="{{ entity_reset_sections_confirm|default:'Reset section structure from the default template?' }}">{% csrf_token %}<button class="hpm-button" type="submit">Reset structure</button></form>
+      {% endif %}
+      <a class="hpm-button hpm-button--primary" href="{% url 'dashboard:cms-section-add' %}{% if section_add_hub %}?hub={{ section_add_hub }}{% endif %}">{% include 'dashboard/cms/includes/manager_icon.html' with name='plus' %}Add section</a>
+    </div>
+  </div>
+  {% endif %}
+  <section class="hpm-stats" aria-label="Page overview">
+    <article class="hpm-stat"><span class="hpm-stat__icon">{% include "dashboard/cms/includes/manager_icon.html" with name="sections" %}</span><div><strong id="hpm-total-count">{{ manager_stats.total }}</strong><span>Total Sections</span></div>{% include "dashboard/cms/includes/manager_spark.html" %}</article>
+    <article class="hpm-stat hpm-stat--published"><span class="hpm-stat__icon">{% include "dashboard/cms/includes/manager_icon.html" with name="eye" %}</span><div><strong id="hpm-published-count">{{ manager_stats.published }}</strong><span>{% if entity_visual_manager %}Visible sections{% else %}Published{% endif %}</span></div>{% include "dashboard/cms/includes/manager_spark.html" %}</article>
+    <article class="hpm-stat hpm-stat--hidden"><span class="hpm-stat__icon">{% include "dashboard/cms/includes/manager_icon.html" with name="eye-off" %}</span><div><strong id="hpm-hidden-count">{{ manager_stats.hidden }}</strong><span>Hidden</span></div>{% include "dashboard/cms/includes/manager_spark.html" %}</article>
+    <article class="hpm-stat hpm-stat--items"><span class="hpm-stat__icon">{% include "dashboard/cms/includes/manager_icon.html" with name="pointer" %}</span><div><strong>{{ manager_stats.items }}</strong><span>Content Items</span></div>{% include "dashboard/cms/includes/manager_spark.html" %}</article>
+  </section>
+  <div class="hp-mgr-shell hpm-layout">
+    <div class="hp-mgr-main hpm-left-stack">
+      <div class="hpm-list-toolbar">
+        <div class="hpm-tabs" role="group" aria-label="Filter page sections"><button class="is-active" type="button" data-section-filter="all" aria-pressed="true">All Sections (<span data-filter-count="all">{{ manager_stats.total }}</span>)</button><button type="button" data-section-filter="published" aria-pressed="false">{% if entity_visual_manager %}Visible{% else %}Published{% endif %} (<span data-filter-count="published">{{ manager_stats.published }}</span>)</button><button type="button" data-section-filter="hidden" aria-pressed="false">Hidden (<span data-filter-count="hidden">{{ manager_stats.hidden }}</span>)</button></div>
+        <button class="hpm-button hpm-button--reset" type="button" id="hpm-reset-order" disabled>{% include "dashboard/cms/includes/manager_icon.html" with name="reset" %}Reset Order</button>
+      </div>
+      <div class="hpm-section-list" id="hp-mgr-sections" data-reorder-url="{{ sections_reorder_url }}"{% if entity_visual_manager %} data-visible-label="Visible"{% endif %}>
+        {% csrf_token %}
+        {% for row in section_rows %}
+          <article class="hp-mgr-card hpm-section{% if not row.section.is_visible %} hp-mgr-card--hidden{% endif %}" data-section-id="{{ row.section.pk }}" data-section-key="{{ row.section.key }}" data-initial-visible="{% if row.section.is_visible %}true{% else %}false{% endif %}" data-search="{{ row.label }} {{ row.title }} {{ row.description|striptags }}" draggable="true">
+            <button class="hpm-drag-handle" type="button" aria-label="Reorder {{ row.label }}. Use Alt and arrow keys to move." title="Drag to reorder · Alt + ↑ or ↓">{% include "dashboard/cms/includes/manager_icon.html" with name="grip" %}</button>
+            <span class="hpm-section-number">{{ forloop.counter }}</span>
+            <div class="hp-mgr-card__snap" data-section-key="{{ row.section.key }}" aria-hidden="true"><span class="hpm-snap-placeholder">{% include "dashboard/cms/includes/manager_icon.html" with name="sections" %}</span></div>
+            <div class="hp-mgr-card__body">
+              <div class="hpm-section-title">
+                <h3>{{ row.label }}</h3>
+                {% if row.section.key == 'hero' %}<span class="hpm-tag">Featured</span>{% elif row.is_catalog %}<span class="hpm-tag hpm-tag--catalog">{% if entity_visual_manager %}Live catalog{% else %}Catalog{% endif %}</span>{% endif %}
+              </div>
+              {% if not entity_visual_manager or row.section.heading %}
+                <p class="hpm-section-heading">{{ row.section.heading|default:row.title|striptags }}</p>
+              {% endif %}
+              {% if row.description %}<p class="hpm-section-desc">{{ row.description|striptags }}</p>{% endif %}
+            </div>
+            <div class="hpm-visibility"><button type="button" role="switch" class="hp-mgr-toggle{% if row.section.is_visible %} is-on{% endif %}" aria-label="{% if entity_visual_manager %}Show{% else %}Publish{% endif %} {{ row.label }}" aria-checked="{% if row.section.is_visible %}true{% else %}false{% endif %}"></button><span class="hpm-visibility-label">{% if row.section.is_visible %}{% if entity_visual_manager %}Visible{% else %}Published{% endif %}{% else %}Hidden{% endif %}</span></div>
+            <div class="hp-mgr-card__actions"><a class="hpm-button hpm-button--edit" href="{% url 'dashboard:cms-section-edit' row.section.pk %}" aria-label="Edit {{ row.label }}">{% include "dashboard/cms/includes/manager_icon.html" with name="edit" %}<span>Edit</span></a><details class="hpm-section-menu"><summary class="hpm-button hpm-button--icon" aria-label="More options for {{ row.label }}" title="More options">{% include "dashboard/cms/includes/manager_icon.html" with name="more" %}</summary><div class="hpm-menu"><button type="button" data-move="up">Move up</button><button type="button" data-move="down">Move down</button><button type="button" data-focus-preview>Show in preview</button><a href="{% if football_manager %}{{ page_settings_href }}{% else %}{{ page_settings_href }}#section-{{ row.section.pk }}{% endif %}">{% if football_manager %}Page SEO{% else %}Section SEO{% endif %}</a><a href="{% url 'dashboard:cms-section-delete' row.section.pk %}" aria-label="Delete {{ row.label }}">Delete section…</a></div></details></div>
+          </article>
+        {% empty %}<div class="hpm-empty"><h3>Your page starts here</h3><p>Add your first section to build your page.</p></div>{% endfor %}
+      </div>
+      <div class="hpm-empty" id="hpm-no-results" hidden><h3>No matching sections</h3><p>Try another search or choose a different filter.</p><button class="hpm-button" id="hpm-clear-search" type="button">Clear filters</button></div>
+      <div class="hpm-bottom-actions"><a class="hpm-add-section" href="{% url 'dashboard:cms-section-add' %}{% if section_add_hub %}?hub={{ section_add_hub }}{% endif %}">{% include "dashboard/cms/includes/manager_icon.html" with name="plus" %}Add Section</a>{% if cms_page %}<a class="hpm-button" href="{% url 'dashboard:section-library-picker' cms_page.pk %}">Import sections</a>{% endif %}{% if page_settings_href %}<a class="hpm-button" href="{{ page_settings_href }}">Page &amp; SEO settings</a>{% endif %}</div>
+      <div class="hpm-save-state"><span class="hpm-save-dot"></span><span id="hpm-save-status" role="status">{% if manager_last_saved %}Last saved {{ manager_last_saved|date:"d M Y, H:i" }}{% else %}All changes saved{% endif %}</span>{% if not cms_page.is_published %}<span class="hpm-page-draft">Page is a draft</span>{% endif %}{% if entity_visual_manager %}<button type="button" class="hpm-button hpm-button--primary" data-hpm-save disabled>Save changes</button>{% endif %}</div>
+      {% if manager_api_note %}<p class="hp-ws-muted hpm-api-note">{{ manager_api_note }}</p>{% endif %}
+      {% if order_panel_sport %}
+        {% include "dashboard/cms/includes/catalog_tournament_order_panel.html" with sport=order_panel_sport %}
+      {% endif %}
+      {% if show_music_category_panel %}
+        {% include "dashboard/cms/includes/music_category_panel.html" with panel=music_category_panel %}
+      {% endif %}
+      {% if blog_posts_panel %}
+        {% include "dashboard/cms/includes/blog_posts_panel.html" %}
+      {% endif %}
+    </div>
+    {% include "dashboard/cms/includes/homepage_live_preview.html" with preview_sticky=True preview_kicker=preview_kicker|default:"Live page preview" homepage_composite_preview=homepage_composite_preview %}
+  </div>
+</div>
+<div class="hp-mgr-toast" id="hp-mgr-toast" role="status"></div>
+{% endblock %}
+{% block extra_scripts %}
+  {% include "dashboard/cms/includes/homepage_preview_scripts.html" %}
+  <script src="{% static 'dashboard/homepage-manager.js' %}" defer></script>
+{% endblock %}

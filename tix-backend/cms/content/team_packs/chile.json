@@ -1,0 +1,142 @@
+{
+  "slug": "chile",
+  "format": "team_storefront_sections_v1",
+  "seo_title": "Chile Football Tickets 2026/27 | 1BoxOffice",
+  "seo_description": "Buy Chile tickets for the 2026/27 international friendly programme on 1BoxOffice. Verified sellers, 150% guarantee, secure checkout.",
+  "hero_heading": "Chile Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "Chile Tickets",
+      "body": "",
+      "blocks": [],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/teams/4a7af92c8817872bdbfb29a22a60773f.png"
+    },
+    {
+      "key": "source-reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "source-why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/chile-tickets",
+    "fetched_at": "2026-11-24T07:24:34.128349+00:00",
+    "sha256": "f689adaedcdbe6ee950c6f4a2b98c1c7a990a4805b2161659fb44e9206e6d492",
+    "section_count": 3,
+    "editorial_status": "not_provided",
+    "table_count": 0,
+    "verified_empty_team_page": true
+  },
+  "entity_kind": "team"
+}

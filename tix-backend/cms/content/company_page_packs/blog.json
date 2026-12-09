@@ -1,0 +1,102 @@
+{
+  "slug": "blog",
+  "title": "Blog",
+  "seo_title": "Blog | Latest Ticketing Updates & Event Insights | 1BoxOffice",
+  "seo_description": "Read the 1BoxOffice Blog for football stories, stadium guides, transfer updates, ticketing tips and event insights and deals from our marketplace.",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/blog",
+    "scraped_at": "2026-10-07",
+    "content_status": "scraped",
+    "ui_only": true,
+    "breadcrumbs": [
+      { "label": "Home", "href": "/" },
+      { "label": "Blog", "href": "/blog" }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "Football tickets, stadiums and matchdays, explained properly",
+      "body": "Read the 1BoxOffice Blog for football stories, stadium guides, transfer updates, ticketing tips and event insights and deals from our marketplace.",
+      "extra": { "source": "cms", "show_search": true },
+      "items": [],
+      "sort_order": 10
+    },
+    {
+      "key": "articles",
+      "heading": "",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "article_grid",
+        "search_placeholder": "Search articles",
+        "per_page": 9,
+        "categories": [
+          { "label": "All articles", "slug": "", "href": "/blog" },
+          {
+            "label": "Ticket Buying Guides",
+            "slug": "ticket-buying-guides",
+            "href": "/blog/topic/ticket-buying-guides"
+          },
+          {
+            "label": "Football World Cup",
+            "slug": "football-world-cup",
+            "href": "/blog/topic/football-world-cup"
+          },
+          {
+            "label": "English Premier League",
+            "slug": "premier-league",
+            "href": "/blog/topic/premier-league"
+          },
+          {
+            "label": "Stadiums & Venues",
+            "slug": "stadium-guides",
+            "href": "/blog/topic/stadium-guides"
+          },
+          { "label": "Fan Guides", "slug": "fan-guides", "href": "/blog/topic/fan-guides" }
+        ]
+      },
+      "items": [],
+      "sort_order": 20
+    },
+    {
+      "key": "updates",
+      "heading": "Never miss an update",
+      "body": "Ticket drops, match news and transfer talk on WhatsApp and Google.",
+      "extra": { "source": "cms", "layout": "update_strip" },
+      "items": [
+        {
+          "title": "WhatsApp Channel",
+          "body": "",
+          "href": "https://whatsapp.com/channel/0029Vb7noYqDTkKCV43xQ92D",
+          "extra": { "variant": "whatsapp" },
+          "slug": "whatsapp-channel-1",
+          "sort_order": 10
+        },
+        {
+          "title": "Add as a Google source",
+          "body": "",
+          "href": "https://www.google.com/preferences/source?q=1boxoffice.com",
+          "extra": { "variant": "google" },
+          "slug": "google-source-2",
+          "sort_order": 20
+        }
+      ],
+      "sort_order": 30
+    },
+    {
+      "key": "newsletter",
+      "heading": "Subscribe & Score Exclusive Football Ticket Deals!",
+      "body": "Join now for VIP access to unbeatable offers, match updates and insider deals.",
+      "cta_label": "Subscribe Now",
+      "cta_href": "",
+      "sort_order": 40,
+      "extra": {
+        "source": "cms",
+        "placeholder": "Enter your email...",
+        "subscribe_endpoint": "/api/subscribe/"
+      },
+      "items": []
+    }
+  ]
+}

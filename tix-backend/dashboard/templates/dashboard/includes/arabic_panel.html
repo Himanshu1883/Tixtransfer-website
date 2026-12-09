@@ -1,0 +1,58 @@
+<section class="arp" id="arabic-panel" data-arp aria-labelledby="arp-title">
+  <header class="arp__head">
+    <div>
+      <h2 class="arp__title" id="arp-title">{{ arabic_panel.title }} <span lang="ar" dir="rtl">النسخة العربية</span></h2>
+      <p class="arp__intro">{{ arabic_panel.intro }}</p>
+    </div>
+    <div class="arp__meta">
+      {% if arabic_panel.missing %}
+        <span class="arp__pill arp__pill--warn" data-arp-missing>{{ arabic_panel.missing }} missing</span>
+      {% elif arabic_panel.entries %}
+        <span class="arp__pill arp__pill--ok" data-arp-missing>Complete</span>
+      {% endif %}
+      {% if arabic_panel.workspace_url %}<a class="arp__link" href="{{ arabic_panel.workspace_url }}">English &amp; Arabic workspace</a>{% endif %}
+      {% if arabic_panel.release_url %}<a class="arp__link" href="{{ arabic_panel.release_url }}">Arabic release</a>{% endif %}
+    </div>
+  </header>
+
+  <form class="arp__form" method="post" action="{% url 'dashboard:arabic-save' %}" data-arp-form novalidate>
+    {% csrf_token %}
+    <input type="hidden" name="scope" value="{{ arabic_panel.scope }}">
+    <input type="hidden" name="kind" value="{{ arabic_panel.kind }}">
+    <input type="hidden" name="pk" value="{{ arabic_panel.pk }}">
+    <input type="hidden" name="revision" value="{{ arabic_panel.revision }}" data-arp-revision>
+    <input type="hidden" name="next" value="{{ arabic_panel.next }}">
+
+    {% for entry in arabic_panel.entries %}
+      <div class="arp__row" data-arp-row="{{ entry.index }}">
+        <div class="arp__label">
+          <label for="arp-ar-{{ entry.index }}">{{ entry.label }}</label>
+          <span class="arp__status{% if entry.missing_arabic %} arp__status--missing{% endif %}" data-arp-status>{{ entry.origin }}</span>
+        </div>
+        <div class="arp__en" lang="en" dir="ltr"><span class="arp__tag">EN</span>{{ entry.english|default:"(empty)" }}</div>
+        <div class="arp__ar">
+          <span class="arp__tag arp__tag--ar">AR</span>
+          <textarea id="arp-ar-{{ entry.index }}" name="ar_{{ entry.index }}" rows="{{ entry.rows }}" lang="ar" dir="rtl" data-arp-field>{{ entry.arabic }}</textarea>
+        </div>
+        <input type="hidden" name="k_{{ entry.index }}" value="{{ entry.key }}">
+        <input type="hidden" name="d_{{ entry.index }}" value="{{ entry.arabic }}" data-arp-original>
+        <input type="hidden" name="o_{{ entry.index }}" value="{% if arabic_panel.scope == 'catalog' %}{{ entry.stored }}{% else %}{{ entry.arabic }}{% endif %}" data-arp-stored>
+        <p class="arp__error" data-arp-error hidden></p>
+      </div>
+    {% empty %}
+      <p class="arp__empty">There is no text on this screen that needs Arabic.</p>
+    {% endfor %}
+
+    {% if arabic_panel.entries %}
+      <footer class="arp__foot">
+        {% if arabic_panel.scope == 'cms' %}
+          <label class="arp__reason"><span>Note (optional)</span>
+            <input type="text" name="reason" maxlength="500" placeholder="Why this Arabic changed">
+          </label>
+        {% endif %}
+        <span class="arp__state" role="status" aria-live="polite" data-arp-state></span>
+        <button class="btn" type="submit" data-arp-submit>Save Arabic</button>
+      </footer>
+    {% endif %}
+  </form>
+</section>

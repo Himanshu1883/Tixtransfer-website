@@ -1,0 +1,46 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/editorial-workspace.css' %}">
+<style>
+.ep-workspace .option-form{max-width:720px}
+.ep-workspace .option-form>form{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;padding:24px}
+.ep-workspace .option-form .of-full{grid-column:1/-1}
+.ep-workspace .option-form .of-field{display:flex;flex-direction:column;gap:8px;margin:0}
+.ep-workspace .option-form .of-field>span{font-size:11px;font-weight:500;color:#445673}
+.ep-workspace .option-form textarea{min-height:110px;font-family:Poppins,system-ui,sans-serif;resize:vertical}
+.ep-workspace .option-form small{display:block;color:#8092aa;font-size:11px;font-weight:400;line-height:1.6}
+.ep-workspace .option-form .of-checks{display:grid;gap:14px;padding:16px;border:1px solid #e8edf4;border-radius:10px;background:#fafbfd}
+.ep-workspace .option-form .of-check{display:grid;grid-template-columns:16px 1fr;gap:2px 10px;align-items:center;margin:0;cursor:pointer}
+.ep-workspace .option-form .of-check[hidden]{display:none}
+.ep-workspace .option-form .of-check strong{font-size:12px;font-weight:500;color:#223650}
+.ep-workspace .option-form .of-check small{grid-column:2}
+.ep-workspace .option-form .of-actions{display:flex;align-items:center;gap:16px;padding-top:20px;border-top:1px solid #edf0f5}
+.ep-workspace .option-form .of-actions a{font-size:12px;color:#526581}
+.ep-workspace .option-form .errorlist{margin:0;padding:0;list-style:none;color:#b21b27;font-size:11px}
+@media(max-width:700px){.ep-workspace .option-form>form{grid-template-columns:1fr;padding:16px}}
+</style>{% endblock %}
+{% block title %}{{ title }} · Listing form options · 1BoxOffice{% endblock %}
+{% block content %}<div class="ep-workspace"><header class="ws-heading"><div><a href="{% url 'dashboard:listing-options' %}">← Listing form options</a><h1>{% if option %}{{ option.name }}{% else %}Add option{% endif %}</h1><p>{% if option %}{{ option.get_kind_display }}{% else %}A new choice for the "List tickets" form.{% endif %}</p></div></header>
+<section class="seo-card option-form"><form method="post">{% csrf_token %}
+{% if form.non_field_errors %}<div class="of-full">{{ form.non_field_errors }}</div>{% endif %}
+<label class="of-field"><span>{{ form.kind.label }}</span>{{ form.kind }}{{ form.kind.errors }}</label>
+<label class="of-field"><span>{{ form.code.label }}</span>{{ form.code }}<small>{{ form.code.help_text }}</small>{{ form.code.errors }}</label>
+<label class="of-field of-full"><span>{{ form.name.label }}</span>{{ form.name }}{{ form.name.errors }}</label>
+<label class="of-field of-full"><span>{{ form.description.label }}</span>{{ form.description }}<small>{{ form.description.help_text }}</small>{{ form.description.errors }}</label>
+<label class="of-field"><span>{{ form.sort_order.label }}</span>{{ form.sort_order }}<small>Lower numbers are shown first.</small>{{ form.sort_order.errors }}</label>
+<div class="of-checks of-full">
+<label class="of-check" id="allows-upload-field">{{ form.allows_upload }}<strong>{{ form.allows_upload.label }}</strong><small>{{ form.allows_upload.help_text }}</small></label>{{ form.allows_upload.errors }}
+<label class="of-check">{{ form.is_active }}<strong>{{ form.is_active.label }}</strong><small>{{ form.is_active.help_text }}</small></label>{{ form.is_active.errors }}
+</div>
+<div class="of-actions of-full"><button class="seo-button" type="submit">Save option</button><a href="{% url 'dashboard:listing-options' %}">Cancel</a></div>
+</form></section></div>
+<script>
+// "Allows upload" only applies to ticket types.
+(() => {
+  const kind = document.getElementById('{{ form.kind.id_for_label }}');
+  const upload = document.getElementById('allows-upload-field');
+  if (!kind || !upload) return;
+  const sync = () => { upload.hidden = kind.value !== 'ticket_type'; };
+  kind.addEventListener('change', sync);
+  sync();
+})();
+</script>{% endblock %}

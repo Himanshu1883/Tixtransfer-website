@@ -1,0 +1,12 @@
+{% autoescape off %}Booking FAILED — {% if refunded %}customer refunded automatically{% else %}REFUND NEEDED{% endif %}
+
+Reason: {{ reason }}
+
+Order: {{ booking.booking_no }}
+Customer: {{ customer_name }} — {{ booking.email }} — {{ booking.dialing_code }} {{ booking.mobile }}
+Event: {{ event_name }}{% if event_date %} — {{ event_date }}{% endif %}
+Tickets: {{ booking.quantity }} x {{ seat }}
+Paid: {{ booking.total|money:booking.currency }}{% if admin_url %}
+
+Admin: {{ admin_url }}{% endif %}
+{% endautoescape %}

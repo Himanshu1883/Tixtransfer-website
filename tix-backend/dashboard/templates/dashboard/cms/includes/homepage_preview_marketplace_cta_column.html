@@ -1,0 +1,20 @@
+{% load cms_preview %}
+<div class="hp-preview__about-marketplace" data-hp-about-marketplace>
+  <div class="hp-preview__marketplace-card hp-preview__marketplace-card--inline">
+    <span class="hp-preview__marketplace-pill" data-preview-subheading>{{ section.subheading|default:"Global resale marketplace" }}</span>
+    {% if section.heading %}
+      {% cms_level_heading section.heading section.extra.heading_tag|default:"h2" "hp-preview__marketplace-title" "heading" %}
+    {% endif %}
+    {% if section.body %}
+      <p class="hp-preview__marketplace-body" data-preview-body>{{ section.body }}</p>
+    {% endif %}
+    <ul class="hp-preview__marketplace-features">
+      <li>Verified listings from trusted sellers</li>
+      <li>Secure checkout and protected payments</li>
+      <li>Support from checkout to kick-off</li>
+    </ul>
+    {% if section.cta_label %}
+      <span class="hp-preview__marketplace-cta" data-preview-cta>{{ section.cta_label }} →</span>
+    {% endif %}
+  </div>
+</div>

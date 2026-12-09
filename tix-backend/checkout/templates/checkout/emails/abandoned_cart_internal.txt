@@ -1,0 +1,18 @@
+{% autoescape off %}Abandoned Cart Notification
+
+A customer started a checkout and didn't pay. They'll get a reminder email in about 10 minutes unless they buy first.
+
+Customer: {{ customer_name|default:"—" }}
+Email: {{ cart.email|default:"—" }}
+Phone: {{ phone|default:"—" }}
+Event: {{ event_name }}{% if event_date %} — {{ event_date }}{% endif %}
+Venue: {{ venue|default:"—" }}
+Tickets: {{ quantity }} x {{ seat }}{% if ticket_type %} · {{ ticket_type }}{% endif %}
+Total: {% if total %}{{ total|money:currency }}{% else %}—{% endif %}
+Where they stopped: {{ stage_label }}
+Cart opened: {{ created_at }}
+Cart ID: {{ cart.pk }}{% if cart.partner_token or cart.click_ref %}
+Partner / click ref: {{ cart.partner_token|default:"—" }} / {{ cart.click_ref|default:"—" }}{% endif %}{% if admin_url %}
+
+Admin: {{ admin_url }}{% endif %}
+{% endautoescape %}

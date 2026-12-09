@@ -1,0 +1,31 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}{{ event.match_name }}{% endblock %}
+{% block subtitle %}{{ event.parent_category_name }} / {{ event.category_name }} / {{ event.tournament_name }}{% endblock %}
+{% block top_actions %}
+  <a class="btn primary" href="{% url 'dashboard:event-edit' event.pk %}">Edit catalog</a>
+  <a class="btn secondary" href="{% url 'dashboard:event-cms-page' event.pk %}">Edit CMS page</a>
+  <a class="btn secondary" href="{% url 'dashboard:event-delete' event.pk %}">Delete event</a>
+{% endblock %}
+{% block content %}
+<div class="cards">
+  <div class="card"><span class="stat-label">Date</span><span class="stat-value stat-value--text">{{ event.match_date }}</span></div>
+  <div class="card"><span class="stat-label">Price</span><span class="stat-value stat-value--text">{{ event.price_with_symbol }}</span></div>
+  <div class="card"><span class="stat-label">Type</span><span class="stat-value stat-value--text">{{ event.event_type }}</span></div>
+</div>
+<p class="detail-line">
+  Venue:
+  {% if event.venue %}<a href="{% url 'dashboard:venue-edit' event.venue.pk %}">{{ event.stadium_name }}</a>{% else %}{{ event.stadium_name }}{% endif %}
+  · {{ event.city_name }} · {{ event.country_name }}
+</p>
+{% if event.catalog_locked %}
+<p class="detail-line" style="color:#0f766e;font-size:0.9rem">Catalog locked — SeatsBrokers sync will not overwrite this event.</p>
+{% endif %}
+<p class="detail-line">
+  Performers:
+  {% if event.performer_a %}<a href="{% url 'dashboard:performer-edit' event.performer_a.pk %}">{{ event.team_name_a }}</a>{% else %}{{ event.team_name_a }}{% endif %}
+  {% if event.team_name_b %}
+    vs
+    {% if event.performer_b %}<a href="{% url 'dashboard:performer-edit' event.performer_b.pk %}">{{ event.team_name_b }}</a>{% else %}{{ event.team_name_b }}{% endif %}
+  {% endif %}
+</p>
+{% endblock %}

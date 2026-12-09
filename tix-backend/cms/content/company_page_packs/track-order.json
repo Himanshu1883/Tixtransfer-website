@@ -1,0 +1,177 @@
+{
+  "slug": "track-order",
+  "title": "Track Order",
+  "seo_title": "Track Your Order | 1BoxOffice",
+  "seo_description": "Track your 1BoxOffice order status easily. Stay updated on your ticket delivery and receive real-time information on your purchase progress.",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en/track-order",
+    "scraped_at": "2026-10-05",
+    "source_sha256": "fe112ef1986eb3102de9148cd61879a75fe83960bb9305e9ad2490e0f1463e96",
+    "content_status": "scraped",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Track Order",
+        "href": "/track-order"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "Track Your Order",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 10,
+      "background_image_url": "/images/more-tickets/company-heroes/track-order.jpg"
+    },
+    {
+      "key": "tracking-form",
+      "heading": "Track Your Order",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "form",
+        "fields": [
+          {
+            "name": "order_reference",
+            "label": "Order ID",
+            "type": "text",
+            "required": true,
+            "placeholder": "Enter Your Order Reference"
+          },
+          {
+            "name": "email",
+            "label": "Email",
+            "type": "email",
+            "required": true,
+            "placeholder": "Enter your Email Address"
+          },
+          {
+            "name": "surname",
+            "label": "Surname",
+            "type": "text",
+            "required": true,
+            "placeholder": "Enter your Surname"
+          }
+        ],
+        "submit_label": "Check Status",
+        "submission_enabled": false
+      },
+      "items": [],
+      "sort_order": 20
+    },
+    {
+      "key": "delivery",
+      "heading": "When Do My Ticket(s) Arrive?",
+      "body": "Tickets for football events are generally released by the clubs only in the week leading up to the match.\n\nDeliveries also depend on the format of the ticket: PDF, mobile, or paper.\n\nPDF Tickets Usually sent 24–48 hrs before the event to print at home. Mobile Tickets Transferred 24–48 hrs prior; may require an app. Paper Tickets Dispatched 3–5 days before the event by post.",
+      "extra": {
+        "source": "cms",
+        "support_note": "Event within 48 hours and no delivery yet?",
+        "support_links": [
+          {
+            "label": "Contact support",
+            "href": "/contact"
+          },
+          {
+            "label": "message us on WhatsApp",
+            "href": "https://wa.me/+447498070285"
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "PDF Tickets",
+          "body": "Usually sent 24–48 hrs before the event to print at home.",
+          "href": "",
+          "extra": {},
+          "slug": "pdf-tickets-1",
+          "sort_order": 10
+        },
+        {
+          "title": "Mobile Tickets",
+          "body": "Transferred 24–48 hrs prior; may require an app.",
+          "href": "",
+          "extra": {},
+          "slug": "mobile-tickets-2",
+          "sort_order": 20
+        },
+        {
+          "title": "Paper Tickets",
+          "body": "Dispatched 3–5 days before the event by post.",
+          "href": "",
+          "extra": {},
+          "slug": "paper-tickets-3",
+          "sort_order": 30
+        }
+      ],
+      "sort_order": 30
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1boxoffice For Live Event Tickets",
+      "subheading": "Our Benefits",
+      "body": "",
+      "cta_label": "Join Now",
+      "cta_href": "/register",
+      "background_image_url": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "extra": {
+        "source": "cms",
+        "layout": "benefits_grid",
+        "bg_image": "https://images.pexels.com/photos/362110/pexels-photo-362110.jpeg?auto=compress&cs=tinysrgb&w=2400"
+      },
+      "items": [
+        {
+          "title": "20+ Years Online",
+          "body": "We have been online helping fans for more than 20+ years.",
+          "slug": "benefit-1",
+          "sort_order": 10,
+          "extra": {}
+        },
+        {
+          "title": "SSL Secure Checkout",
+          "body": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "slug": "benefit-2",
+          "sort_order": 20,
+          "extra": {}
+        },
+        {
+          "title": "Fast Secure Delivery",
+          "body": "All tickets are guaranteed to be delivered on time so you don't miss the events!",
+          "slug": "benefit-3",
+          "sort_order": 30,
+          "extra": {}
+        },
+        {
+          "title": "150% Ticket Guarantee",
+          "body": "Your tickets are guaranteed no matter what.",
+          "slug": "benefit-4",
+          "sort_order": 40,
+          "extra": {}
+        },
+        {
+          "title": "Trusted and Verified Tickets",
+          "body": "Providing your audience with a secure and reliable experience.",
+          "slug": "benefit-5",
+          "sort_order": 50,
+          "extra": {}
+        },
+        {
+          "title": "Top-rated Support and Transparency",
+          "body": "Ensuring clear communication and collaboration.",
+          "slug": "benefit-6",
+          "sort_order": 60,
+          "extra": {}
+        }
+      ],
+      "sort_order": 40
+    }
+  ]
+}

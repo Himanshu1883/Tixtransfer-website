@@ -1,0 +1,23 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}404 URLs · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/not-found.css' %}">{% endblock %}
+{% block workspace_topbar %}{% include 'dashboard/includes/workspace_topbar.html' with search_placeholder='Search 404 URLs…' %}{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb" aria-label="Breadcrumb">{% for crumb in breadcrumbs %}{% if not forloop.first %}<span>/</span>{% endif %}{% if crumb.url %}<a href="{{ crumb.url }}">{{ crumb.label }}</a>{% else %}<span>{{ crumb.label }}</span>{% endif %}{% endfor %}</nav>
+<header class="ws-heading"><div><div class="ws-eyebrow">Site health</div><h1>404 URLs</h1><p>Find broken storefront URLs, understand the cause, and track the fix.</p></div><div class="ws-heading-actions"><a class="ws-button" href="{% url 'dashboard:internal-links' %}">Internal links</a><a class="ws-button" href="{% url 'dashboard:editorial-workspace' %}#url-routing">Route rules</a><a class="ws-button ws-button--primary" href="{{ request.get_full_path }}">Refresh</a></div></header>
+<section class="ws-stats nf-stats" aria-label="404 overview">
+<article class="ws-stat"><div><span>Unique URLs</span><strong>{{ stats.total }}</strong><small>Storefront URLs only</small></div></article>
+<article class="ws-stat"><div><span>Total hits</span><strong>{{ stats.hits|default:0 }}</strong><small>Repeated requests included</small></div></article>
+<article class="ws-stat"><div><span>Open</span><strong>{{ stats.open }}</strong><small>Awaiting review</small></div></article>
+<article class="ws-stat"><div><span>Seen in 24 hours</span><strong>{{ stats.recent }}</strong><small>Unique active URLs</small></div></article>
+</section>
+<section class="ws-panel nf-panel">
+<header><div><h2>Storefront not-found pages</h2><p>Only URLs where the storefront rendered a not-found page appear here. Backend and API requests are excluded.</p></div></header>
+{% include 'dashboard/includes/filters.html' %}
+<div class="nf-table-wrap"><table class="nf-table"><thead><tr><th>URL / source</th><th>Cause</th><th>Hits</th><th>Last seen</th><th>Status / action</th></tr></thead><tbody>
+{% for row in rows %}<tr><td data-label="URL / source"><code class="nf-path">{{ row.path }}</code><div class="nf-sub">{{ row.get_source_display }} · {{ row.method }}</div></td><td data-label="Cause"><span class="ws-badge{% if row.cause == 'intentional' %} ws-badge--green{% else %} ws-badge--amber{% endif %}">{{ row.get_cause_display }}</span><details class="nf-detail"><summary>Cause & suggested fix</summary><p>{{ row.detail }}</p><p>{{ row.suggestion }}</p><dl><dt>First seen</dt><dd>{{ row.first_seen|date:'d M Y, H:i' }}</dd>{% if row.referrer %}<dt>Last referring path</dt><dd><code>{{ row.referrer }}</code></dd>{% endif %}{% if row.view_name %}<dt>Matched view</dt><dd><code>{{ row.view_name }}</code></dd>{% endif %}{% if row.resolved_at %}<dt>Resolved</dt><dd>{{ row.resolved_at|date:'d M Y, H:i' }}</dd>{% endif %}</dl></details></td><td data-label="Hits">{{ row.hits }}</td><td class="nf-date" data-label="Last seen">{{ row.last_seen|date:'d M Y' }}<br><span class="nf-sub">{{ row.last_seen|date:'H:i:s' }}</span></td><td data-label="Status / action"><span class="ws-badge{% if row.state == 'resolved' %} ws-badge--green{% elif row.state == 'open' %} ws-badge--amber{% endif %}">{{ row.get_state_display }}</span><form method="post" class="nf-actions">{% csrf_token %}<input type="hidden" name="id" value="{{ row.pk }}">{% if row.state != 'resolved' %}<button class="ws-button ws-button--small" name="state" value="resolved">Resolve</button>{% endif %}{% if row.state != 'ignored' %}<button class="ws-button ws-button--small" name="state" value="ignored">Ignore</button>{% endif %}{% if row.state != 'open' %}<button class="ws-button ws-button--small" name="state" value="open">Reopen</button>{% endif %}</form></td></tr>
+{% empty %}<tr><td colspan="5"><div class="ws-empty"><strong>{% if stats.total %}No URLs match these filters{% else %}No 404s recorded yet{% endif %}</strong><p>{% if stats.total %}Try another search or reset the filters.{% else %}New storefront not-found pages will appear here automatically. Historical requests are not backfilled.{% endif %}</p></div></td></tr>{% endfor %}
+</tbody></table></div>{% include 'dashboard/includes/pager.html' %}
+<p class="nf-note">A new hit reopens a resolved URL. Ignored URLs keep counting without reopening. Query credentials and private route identifiers are omitted.</p>
+</section>{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/workspace.js' %}" defer></script>{% endblock %}

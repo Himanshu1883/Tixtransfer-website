@@ -1,0 +1,2116 @@
+{
+  "sections": [
+    {
+      "id": "overview",
+      "h": "",
+      "ey": "",
+      "kind": "prose",
+      "keep": 1,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "The calendar is the fullest Arsenal have carried in years. Nineteen Premier League matches in N5, four Champions League league phase nights against Lille, Borussia Dortmund, Real Madrid and Sabah, plus FA Cup and Carabao Cup ties from the third round. Every one of those fixtures is sold through a membership system that has no public general sale at all, which is the single fact most first-time buyers find out too late.",
+              null
+            ]
+          ],
+          "x": "The calendar is the fullest Arsenal have carried in years. Nineteen Premier League matches in N5, four Champions League league phase nights against Lille, Borussia Dortmund, Real Madrid and Sabah, plus FA Cup and Carabao Cup ties from the third round. Every one of those fixtures is sold through a membership system that has no public general sale at all, which is the single fact most first-time buyers find out too late.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "What follows covers what a seat at the Emirates actually costs across each competition, how the ballot and membership tiers really work, where to sit in a four-tier ground that has just converted the Clock End lower tier to rail seating, and what a matchday in Islington involves from the tube station to the turnstile. Everything is scoped to Arsenal and to the 2026/27 season.",
+              null
+            ]
+          ],
+          "x": "What follows covers what a seat at the Emirates actually costs across each competition, how the ballot and membership tiers really work, where to sit in a four-tier ground that has just converted the Clock End lower tier to rail seating, and what a matchday in Islington involves from the tube station to the turnstile. Everything is scoped to Arsenal and to the 2026/27 season.",
+          "ed": false
+        }
+      ],
+      "post": []
+    },
+    {
+      "id": "prices",
+      "h": "What You'll Pay and Why",
+      "ey": "Prices",
+      "toc": "What you’ll pay",
+      "kind": "range",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arsenal price by category, and for 2026/27 the club expanded the system from three bands to five.",
+          "seg": [
+            [
+              "Category A sits at the top for the derby and the visits of Liverpool, Manchester City and Manchester United, with a new B+ band applied to two Premier League fixtures and a new A+ band reserved for Champions League quarter-finals and semi-finals at fifteen per cent above Category A. Member prices in the A, B and C bands were held flat.",
+              null
+            ]
+          ],
+          "x": "Arsenal price by category, and for 2026/27 the club expanded the system from three bands to five. Category A sits at the top for the derby and the visits of Liverpool, Manchester City and Manchester United, with a new B+ band applied to two Premier League fixtures and a new A+ band reserved for Champions League quarter-finals and semi-finals at fifteen per cent above Category A. Member prices in the A, B and C bands were held flat.",
+          "ed": false
+        },
+        {
+          "b": "Face values give you the floor for Arsenal tickets in every band.",
+          "seg": [
+            [
+              "A Category C seat on the lower wing has historically sat around thirty pounds, a Category A seat in the upper centre well north of a hundred and forty, and away supporters are protected by the Premier League's thirty-pound cap on general admission. Resale sits above that floor by a margin that tracks demand rather than seat quality, which is why a poor seat for Tottenham costs more than a good one for a midweek cup tie.",
+              null
+            ]
+          ],
+          "x": "Face values give you the floor for Arsenal tickets in every band. A Category C seat on the lower wing has historically sat around thirty pounds, a Category A seat in the upper centre well north of a hundred and forty, and away supporters are protected by the Premier League's thirty-pound cap on general admission. Resale sits above that floor by a margin that tracks demand rather than seat quality, which is why a poor seat for Tottenham costs more than a good one for a midweek cup tie.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Champions League pricing moved slightly in supporters' favour this season, with the four home league phase matches shifting from an A-B-B-B structure to A-B-B-C. That still leaves Real Madrid at the top of the range. The table below shows typical resale bands for 2026/27.",
+              null
+            ]
+          ],
+          "x": "Champions League pricing moved slightly in supporters' favour this season, with the four home league phase matches shifting from an A-B-B-B structure to A-B-B-C. That still leaves Real Madrid at the top of the range. The table below shows typical resale bands for 2026/27.",
+          "ed": false
+        }
+      ],
+      "post": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Prices reflect typical resale ranges and may change as demand and availability shift.",
+              null
+            ]
+          ],
+          "x": "Prices reflect typical resale ranges and may change as demand and availability shift.",
+          "ed": false
+        }
+      ],
+      "table": [
+        [
+          "Type of Ticket",
+          "Typical Price Range (GBP)"
+        ],
+        [
+          "Premier League (standard fixtures)",
+          "N/A"
+        ],
+        [
+          "Premier League (Liverpool, Manchester City, Manchester United)",
+          "N/A"
+        ],
+        [
+          "North London derby",
+          "N/A"
+        ],
+        [
+          "FA Cup and Carabao Cup",
+          "N/A"
+        ],
+        [
+          "Champions League league phase",
+          "N/A"
+        ],
+        [
+          "Hospitality / VIP",
+          "N/A"
+        ]
+      ],
+      "ranges": [
+        {
+          "l": "Premier League (standard fixtures)",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": false
+        },
+        {
+          "l": "Premier League (Liverpool, Manchester City, Manchester United)",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": true
+        },
+        {
+          "l": "North London derby",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": true
+        },
+        {
+          "l": "FA Cup and Carabao Cup",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": false
+        },
+        {
+          "l": "Champions League league phase",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": true
+        },
+        {
+          "l": "Hospitality / VIP",
+          "txt": "N/A",
+          "lo": 0,
+          "hi": 0,
+          "open": true
+        }
+      ],
+      "max": 2000,
+      "scale": []
+    },
+    {
+      "id": "season-tickets",
+      "h": "The Season Ticket Maths at the Emirates",
+      "ey": "Season tickets",
+      "toc": "Season ticket maths",
+      "kind": "table",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arsenal sell two season ticket products.",
+          "seg": [
+            [
+              "The 23-game Gold ticket covers nineteen Premier League matches plus the four Champions League league phase games and is composed of six Category A fixtures, two B+, eleven B and four C. The 19-game version is league only, with five A, two B+, nine B and three C, and gives holders a guaranteed purchase window for European nights rather than including them.",
+              null
+            ]
+          ],
+          "x": "Arsenal sell two season ticket products. The 23-game Gold ticket covers nineteen Premier League matches plus the four Champions League league phase games and is composed of six Category A fixtures, two B+, eleven B and four C. The 19-game version is league only, with five A, two B+, nine B and three C, and gives holders a guaranteed purchase window for European nights rather than including them.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Prices rose an average of 3.9% for 2026/27, the fifth consecutive increase since the price freezes ended, working out at roughly two pounds more per match on general admission. That leaves Arsenal with the highest season ticket entry point in the division. Holders also carry a utilisation obligation: a 23-game ticket must be used for at least twenty matches, though listing a seat on Ticket Exchange or transferring it to a friend counts as use, so the rule targets empty seats rather than absent supporters.",
+              null
+            ]
+          ],
+          "x": "Prices rose an average of 3.9% for 2026/27, the fifth consecutive increase since the price freezes ended, working out at roughly two pounds more per match on general admission. That leaves Arsenal with the highest season ticket entry point in the division. Holders also carry a utilisation obligation: a 23-game ticket must be used for at least twenty matches, though listing a seat on Ticket Exchange or transferring it to a friend counts as use, so the rule targets empty seats rather than absent supporters.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "table": [
+        [
+          "Product",
+          "What It Covers",
+          "Typical Adult Price Range (GBP)"
+        ],
+        [
+          "Gold 19-game, general admission",
+          "Nineteen Premier League home matches",
+          "N/A"
+        ],
+        [
+          "Gold 23-game, general admission",
+          "Nineteen league matches plus four Champions League league phase nights",
+          "N/A"
+        ],
+        [
+          "Gold membership fee, on top of the seat",
+          "Adult and junior season ticket administration",
+          "N/A"
+        ],
+        [
+          "Platinum, Club Level",
+          "Padded Club Level seat, every competitive home fixture, 25% deposit at renewal",
+          "N/A"
+        ],
+        [
+          "Waiting list joining fee",
+          "Redeemable against a first season ticket",
+          "N/A"
+        ]
+      ],
+      "right": [
+        2
+      ],
+      "widths": [
+        "28%",
+        "44%",
+        "28%"
+      ],
+      "minW": "640px"
+    },
+    {
+      "id": "fastest",
+      "h": "The Fixtures That Disappear First",
+      "ey": "Hardest tickets",
+      "toc": "Fixtures that sell first",
+      "kind": "num",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Not every Arsenal match is equally hard to reach. The pattern holds well enough to plan around, and knowing which band a fixture falls into tells you how early to buy and roughly what to budget.",
+              null
+            ]
+          ],
+          "x": "Not every Arsenal match is equally hard to reach. The pattern holds well enough to plan around, and knowing which band a fixture falls into tells you how early to buy and roughly what to budget.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [],
+      "items": [
+        {
+          "b": "The north London derby",
+          "t": "Tottenham at the Emirates is the highest-demand fixture Arsenal stage, with resale asking prices that routinely open several times above a standard league match and rarely soften. Category A pricing, no general sale and a rivalry that runs back to a disputed 1919 vote leave almost nothing on the market.",
+          "ed": false
+        },
+        {
+          "b": "Real Madrid in the Champions League",
+          "t": "A Category A European night against the most decorated club in the competition, in a season where Arsenal reached the final. UEFA's segregated away allocation removes a further slice of capacity before members even ballot.",
+          "ed": false
+        },
+        {
+          "b": "Liverpool, Manchester City and Manchester United",
+          "t": "The three fixtures that behave most like the derby. All sit in Category A, all clear in the first ballot phase and all carry resale markets that open weeks out and hold their level.",
+          "ed": false
+        },
+        {
+          "b": "Title run-in fixtures in April and May",
+          "t": "A champion side defending a title concentrates demand into the closing weeks in a way that a mid-table season never does. Those dates look ordinary in August and become the hardest tickets on the calendar by spring.",
+          "ed": false
+        },
+        {
+          "b": "Cup ties against major opposition",
+          "t": "Arsenal enter the FA Cup and Carabao Cup at the third round, so a home draw against a Premier League rival can land with only a few weeks' notice. Nobody has planned for those dates, which compresses the whole demand curve into a short window.",
+          "ed": false
+        }
+      ]
+    },
+    {
+      "id": "seats",
+      "h": "Where to Sit at the Emirates Stadium",
+      "ey": "Where to sit",
+      "toc": "Where to sit",
+      "kind": "table",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "The Emirates is the only four-tier ground in Britain, and the numbering follows that structure rather than the stand names.",
+          "seg": [
+            [
+              "Lower tier blocks run from 1 to 32 clockwise, Club Level occupies blocks in the forties through to the eighties, the box level sits above that and the upper tier runs from block 101 upward. The four stands took their names from Highbury in 2010: North Bank, Clock End, East Stand and West Stand.",
+              null
+            ]
+          ],
+          "x": "The Emirates is the only four-tier ground in Britain, and the numbering follows that structure rather than the stand names. Lower tier blocks run from 1 to 32 clockwise, Club Level occupies blocks in the forties through to the eighties, the box level sits above that and the upper tier runs from block 101 upward. The four stands took their names from Highbury in 2010: North Bank, Clock End, East Stand and West Stand.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "table": [
+        [
+          "Stand / Area",
+          "Best For",
+          "Price Bracket",
+          "Notes"
+        ],
+        [
+          "Clock End lower tier",
+          "Atmosphere and standing",
+          "Lower to mid",
+          "Converted to rail seating for 2026/27, around 6,600 to 6,900 berths. Stand or sit as you choose, managed by stewarding rather than barriers."
+        ],
+        [
+          "North Bank lower tier",
+          "Traditional singing end",
+          "Lower to mid",
+          "The more partisan of the two ends by reputation. Scheduled for its own rail-seating conversion in 2027/28."
+        ],
+        [
+          "West Stand lower, blocks 7 to 10",
+          "Sightlines close to the halfway line",
+          "High",
+          "The pick of the lower tier for watching the game rather than joining the noise. Category A pricing on the highest-demand fixtures."
+        ],
+        [
+          "Upper tier centre, blocks from 101 upward",
+          "Reading the shape of the match",
+          "Mid to high",
+          "Elevated and covered, with the whole pitch in frame. Upper centre carries the highest general admission face value of any area."
+        ],
+        [
+          "Club Level, blocks in the forties to eighties",
+          "Comfort and hospitality",
+          "Highest",
+          "Padded seating, dedicated lounges and bars, wider concourses. Sold to Platinum members and through hospitality packages."
+        ],
+        [
+          "South-east corner, lower tier",
+          "Visiting supporters only",
+          "N/A",
+          "Between the East Stand and the Clock End, entered through gates K, L and M on the Drayton Park side."
+        ]
+      ],
+      "widths": [
+        "20%",
+        "18%",
+        "14%",
+        "48%"
+      ],
+      "dots": [
+        "#3B7DD8",
+        "#3B7DD8",
+        "#AF1F24",
+        "#E0803A",
+        "#07111F",
+        "#7FBF95"
+      ],
+      "minW": "760px"
+    },
+    {
+      "id": "priorities",
+      "h": "Matching the Seat to the Matchday You Want",
+      "ey": "Your priority",
+      "toc": "Seat by priority",
+      "kind": "table",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "What you should buy depends on what you are there for. A supporter who has stood in the North Bank for thirty years and a visitor building a weekend around one European night want opposite things from the same fixture. The table maps the five most common priorities onto the areas that actually deliver them.",
+              null
+            ]
+          ],
+          "x": "What you should buy depends on what you are there for. A supporter who has stood in the North Bank for thirty years and a visitor building a weekend around one European night want opposite things from the same fixture. The table maps the five most common priorities onto the areas that actually deliver them.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [],
+      "table": [
+        [
+          "Priority",
+          "Best Option",
+          "Why"
+        ],
+        [
+          "Atmosphere above everything",
+          "Clock End or North Bank lower tier",
+          "The two ends carry the singing, and the Clock End now has rail seating so you can stand for the full ninety minutes without a steward asking you to sit. Expect noise, flags and very little sitting down on a European night."
+        ],
+        [
+          "Best view of the match",
+          "Upper tier centre",
+          "The elevation gives you both teams' shape and the roof covers you. It carries the highest general admission face value for a reason, but on resale it is frequently better value than an equivalent lower-tier seat."
+        ],
+        [
+          "Family-friendly",
+          "Family Enclosure and the quieter upper-tier corners",
+          "Arsenal run a dedicated Family Enclosure with its own ballot priority, and the upper corners are calmer than the ends. Junior concessions run roughly 25 to 30 per cent below adult pricing."
+        ],
+        [
+          "Premium experience",
+          "Club Level or a matchday hospitality package",
+          "Padded seats, private lounges and bars, and a range that runs from The Academy at the entry point through to Executive Boxes. Sold separately from the ballot, which makes it the most reliable route for a non-member."
+        ],
+        [
+          "Lower-priced option",
+          "A domestic cup tie or a Category C league fixture",
+          "The lowest-priced route in is choosing the right match rather than the right seat. A third-round cup tie or a Category C midweek league game costs a fraction of the derby in the same block."
+        ]
+      ],
+      "widths": [
+        "20%",
+        "26%",
+        "54%"
+      ],
+      "minW": "700px"
+    },
+    {
+      "id": "hospitality",
+      "h": "Matchday With the Extras",
+      "ey": "Hospitality and VIP",
+      "toc": "Hospitality",
+      "kind": "hosp",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arsenal sell one of the deeper hospitality ranges in English football, partly a legacy of the Emirates being designed around premium revenue from the outset.",
+          "seg": [
+            [
+              "Club Level occupies an entire tier of padded seating with its own lounges and bars, and above it the box level carries executive boxes and the invitation-only Diamond Club, where the dining has been overseen by Raymond Blanc.",
+              null
+            ]
+          ],
+          "x": "Arsenal sell one of the deeper hospitality ranges in English football, partly a legacy of the Emirates being designed around premium revenue from the outset. Club Level occupies an entire tier of padded seating with its own lounges and bars, and above it the box level carries executive boxes and the invitation-only Diamond Club, where the dining has been overseen by Raymond Blanc.",
+          "ed": false
+        },
+        {
+          "b": "Packages divide into seasonal memberships and match-by-match products.",
+          "seg": [
+            [
+              "Platinum Membership is the Club Level season ticket, The Avenell Club and The WM sit above it, and single-match packages run from an entry-level lounge through to boxes. Published pricing moves between fixture categories, so the ranges below are indicative rather than fixed rates, and availability for Category A matches and European nights is materially tighter than for a midweek league game.",
+              null
+            ]
+          ],
+          "x": "Packages divide into seasonal memberships and match-by-match products. Platinum Membership is the Club Level season ticket, The Avenell Club and The WM sit above it, and single-match packages run from an entry-level lounge through to boxes. Published pricing moves between fixture categories, so the ranges below are indicative rather than fixed rates, and availability for Category A matches and European nights is materially tighter than for a midweek league game.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "cards": [
+        {
+          "k": "The Academy",
+          "v": "N/A",
+          "n": "Entry-level matchday lounge with a padded seat, food and bar service before the match and at half time."
+        },
+        {
+          "k": "Club 1886 and Royal Arsenal",
+          "v": "N/A",
+          "n": "Club Level seating, lounge access, dining and a matchday programme."
+        },
+        {
+          "k": "Woolwich Arsenal and Foundry Legends",
+          "v": "N/A",
+          "n": "Upgraded dining, former player appearances in the Legends product, prime Club Level positions."
+        },
+        {
+          "k": "The Avenell Club and The Heritage",
+          "v": "N/A",
+          "n": "Box Level private members' bar, luxury padded seats and panoramic views across the pitch."
+        },
+        {
+          "k": "Executive Box",
+          "v": "N/A",
+          "n": "Private box for a group, unrestricted views, dedicated catering and a name plaque."
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "h": "Following Arsenal on the Road",
+      "ey": "Away matches",
+      "toc": "Away tickets",
+      "kind": "facts",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Away tickets at Arsenal run on a points system rather than a ballot.",
+          "seg": [
+            [
+              "One point is earned for every competitive men's first team away fixture bought and attended, and only the current season plus the two before it count, so the window rolls rather than accumulating for life. Gold season ticket holders, Platinum members, Travel Club members and now Silver and Red members can all earn them.",
+              null
+            ]
+          ],
+          "x": "Away tickets at Arsenal run on a points system rather than a ballot. One point is earned for every competitive men's first team away fixture bought and attended, and only the current season plus the two before it count, so the window rolls rather than accumulating for life. Gold season ticket holders, Platinum members, Travel Club members and now Silver and Red members can all earn them.",
+          "ed": false
+        },
+        {
+          "b": "Sales then run in descending order of points, and most Premier League away fixtures clear in the first phase without ever reaching supporters on zero.",
+          "seg": [
+            [
+              "Silver and Red members historically get their chance at European and cup away matches rather than league trips. The table sets out what applies.",
+              null
+            ]
+          ],
+          "x": "Sales then run in descending order of points, and most Premier League away fixtures clear in the first phase without ever reaching supporters on zero. Silver and Red members historically get their chance at European and cup away matches rather than league trips. The table sets out what applies.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "facts": [
+        {
+          "k": "Premier League away allocation",
+          "v": "3,000 tickets where the home ground holds 30,000 or more, or 10% of capacity where it holds fewer. A minimum share of the home club's disabled provision is included."
+        },
+        {
+          "k": "Away price cap",
+          "v": "General admission away tickets in the Premier League are capped at £30, a cap in place since 2016/17."
+        },
+        {
+          "k": "Champions League away allocation",
+          "v": "5% of stadium capacity in a segregated sector under UEFA regulations. Arsenal receive an allocation on this basis at the Allianz Arena, the Stadio Diego Armando Maradona, the Fortuna Arena and the Estadio de La Cartuja."
+        },
+        {
+          "k": "How members qualify",
+          "v": "Away points earned across a rolling three-season window, with sale phases running from highest points downward and remaining tickets released to Gold, then Silver, then Red members on zero."
+        },
+        {
+          "k": "Non-members",
+          "v": "There is no public away sale. A supporter without a membership needs the regulated secondary market, and should check the listing notes on how the ticket will be delivered."
+        }
+      ]
+    },
+    {
+      "id": "how-to-buy",
+      "h": "From Search to Seat in Eight Steps",
+      "ey": "How to buy",
+      "toc": "How to buy",
+      "kind": "steps",
+      "keep": 2,
+      "steps": [
+        {
+          "h": "Pick the fixture, not just the club",
+          "seg": [
+            [
+              "Decide which match you want before you look at prices, because the spread across Arsenal's calendar is enormous. A Category C league game and the north London derby are separated by a factor that no amount of shopping around within one fixture will close.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Set up your account",
+          "seg": [
+            [
+              "Browsing is open to everyone, but you will need an account to complete a purchase and to keep your order in one place afterwards. Take a minute to ",
+              null
+            ],
+            [
+              "create an account",
+              "https://www.1boxoffice.com/en/register"
+            ],
+            [
+              " first, rather than building one at checkout while the listing you want is still live.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Choose your tier",
+          "seg": [
+            [
+              "Work out whether you want the noise of the Clock End, the sightlines of the West Stand lower tier or the elevation of the upper tier, then filter accordingly. The block number tells you the level: single and double figures are lower tier, the forties to eighties are Club Level, 101 and above is upper.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Compare listings side by side",
+          "seg": [
+            [
+              "Look past the headline figure. Check how many seats a listing holds, whether they are guaranteed together, which block and row they sit in and what the total comes to once fees are applied at checkout.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Read the listing notes on delivery",
+          "seg": [
+            [
+              "This is the step that matters most at Arsenal. The notes tell you how the ticket reaches you, which for a club that uses app-based digital ticketing is the detail worth understanding before you pay rather than the day before the match.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Complete a secure checkout",
+          "seg": [
+            [
+              "Enter your details carefully and use an address and phone number you can be reached on in the week of the match. Payment is encrypted and confirmation arrives immediately.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Plan the route and the gate",
+          "seg": [
+            [
+              "Note your block and the gate it feeds, then pick your station. Holloway Road is exit-only around kick-off, so arriving there is not an option, and Arsenal station is heavily congested afterwards. Turnstiles open two hours before kick-off and there is no re-entry once you leave.",
+              null
+            ]
+          ],
+          "ed": false
+        },
+        {
+          "h": "Follow your order through to delivery",
+          "seg": [
+            [
+              "Once the purchase is confirmed you can watch its progress from the seller to you with the ",
+              null
+            ],
+            [
+              "track order",
+              "https://www.1boxoffice.com/en/track-order"
+            ],
+            [
+              " tool. Check it in the week before the match so you know exactly when and how the tickets will arrive.",
+              null
+            ]
+          ],
+          "ed": false
+        }
+      ],
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Buying for Arsenal has one wrinkle that catches people out, which is that the club issues digital tickets through its own app rather than as printable files. Working through the sequence below before you commit will save you the awkward conversation at the turnstile.",
+              null
+            ]
+          ],
+          "x": "Buying for Arsenal has one wrinkle that catches people out, which is that the club issues digital tickets through its own app rather than as printable files. Working through the sequence below before you commit will save you the awkward conversation at the turnstile.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Work through those eight steps and the only remaining decision is where you are eating beforehand. The Holloway Road and Blackstock Road pubs fill from about two hours out on a European night, so book if you are travelling as a group.",
+              null
+            ]
+          ],
+          "x": "Work through those eight steps and the only remaining decision is where you are eating beforehand. The Holloway Road and Blackstock Road pubs fill from about two hours out on a European night, so book if you are travelling as a group.",
+          "ed": false
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "h": "How Your Tickets Arrive",
+      "ey": "Delivery",
+      "toc": "Delivery",
+      "kind": "icons",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Delivery depends on the seller and on what has been issued for that fixture. Arsenal themselves use app-based digital ticketing rather than printable files, so mobile delivery dominates, but the listing states the method before you buy and it is worth reading rather than assuming.",
+              null
+            ]
+          ],
+          "x": "Delivery depends on the seller and on what has been issued for that fixture. Arsenal themselves use app-based digital ticketing rather than printable files, so mobile delivery dominates, but the listing states the method before you buy and it is worth reading rather than assuming.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [
+        {
+          "b": "Whichever method applies, read the listing notes before you complete the purchase and again a few days before you travel.",
+          "seg": [
+            [
+              "Bring a charged phone in any case, because even a collected ticket at the Emirates may resolve to a digital pass rather than a piece of card.",
+              null
+            ]
+          ],
+          "x": "Whichever method applies, read the listing notes before you complete the purchase and again a few days before you travel. Bring a charged phone in any case, because even a collected ticket at the Emirates may resolve to a digital pass rather than a piece of card.",
+          "ed": false
+        }
+      ],
+      "items": [
+        {
+          "b": "Mobile or e-ticket",
+          "t": "Delivered electronically and presented on your phone at the turnstile. This is the dominant method for Arsenal fixtures and the one most listings will use.",
+          "icon": "phone"
+        },
+        {
+          "b": "Print-at-home",
+          "t": "Issued as a file for you to print in advance where the seller has that option. Bring a clean flat copy so the barcode scans first time in a queue.",
+          "icon": "print"
+        },
+        {
+          "b": "Postal delivery by tracked courier to the address you give at checkout",
+          "t": "Order early if you are having tickets sent overseas, and make sure someone can sign for them.",
+          "icon": "post"
+        },
+        {
+          "b": "Collection in London close to the match",
+          "t": "The listing specifies the location and the window, and you will need identification matching the booking.",
+          "icon": "pin"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "h": "Getting Through the Gates",
+      "ey": "Matchday entry",
+      "toc": "Entry, ID and bags",
+      "kind": "cards",
+      "keep": 2,
+      "min": 240,
+      "pre": [],
+      "post": [],
+      "groups": [
+        {
+          "h": "",
+          "cards": [
+            {
+              "h": "Arrive Early",
+              "paras": [
+                "Turnstiles at the Emirates open two hours before kick-off and discounted food and drink is available inside until forty-five minutes before the start. There is no re-entry once you leave the ground, so treat going out for a pre-match pint after you have scanned in as a decision rather than an option. For Category A fixtures and European nights the concourses fill early and the approach from the tube slows considerably in the last half hour."
+              ],
+              "mono": "",
+              "col": ""
+            },
+            {
+              "h": "ID and Entry Requirements",
+              "paras": [
+                "Arsenal issue digital tickets through their own app and do not provide PDF versions, so a charged phone with the ticket already loaded is the practical requirement. Physical copies are available only from the box office beside the Armoury Store on the south side of the ground, and collecting one requires identification. Carry photo identification in any case, particularly if you are using a concession or collecting on the day."
+              ],
+              "mono": "",
+              "col": ""
+            },
+            {
+              "h": "Bag Policy",
+              "paras": [
+                "Bags are limited to a maximum of 21cm by 29.7cm, which is A4 size, and every bag is searched and tagged on entry. There is no storage at the stadium, so anything larger needs to be left elsewhere in London before you travel out. Prohibited items include suitcases and wheeled luggage, flares, smoke devices and pyrotechnics, weapons, large backpacks and any flag, banner or clothing carrying offensive or discriminatory content. Flags are permitted up to two metres by one metre, and medical or accessibility bags are allowed with prior notification."
+              ],
+              "mono": "",
+              "col": ""
+            }
+          ],
+          "min": 240
+        }
+      ]
+    },
+    {
+      "id": "why-1box",
+      "h": "Why Fans Buy Through 1BoxOffice",
+      "ey": "Why 1BoxOffice",
+      "toc": "Why fans buy here",
+      "kind": "checks",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "1BoxOffice has run as a verified secondary marketplace since 2006, which covers the whole of the Emirates era at Arsenal and most of the Highbury run before it. Every listing comes from a seller whose inventory has been checked before it goes live, and every order carries a guarantee that returns 150% of what you paid if the tickets do not work.",
+              null
+            ]
+          ],
+          "x": "1BoxOffice has run as a verified secondary marketplace since 2006, which covers the whole of the Emirates era at Arsenal and most of the Highbury run before it. Every listing comes from a seller whose inventory has been checked before it goes live, and every order carries a guarantee that returns 150% of what you paid if the tickets do not work.",
+          "ed": false
+        },
+        {
+          "b": "For a club with no public sale that protection matters more than it does elsewhere.",
+          "seg": [
+            [
+              "Buying through a marketplace with tracked delivery and support available around the clock takes the guesswork out of the part of the process where supporters without a membership usually come unstuck.",
+              null
+            ]
+          ],
+          "x": "For a club with no public sale that protection matters more than it does elsewhere. Buying through a marketplace with tracked delivery and support available around the clock takes the guesswork out of the part of the process where supporters without a membership usually come unstuck.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "items": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "A 150% money-back guarantee on every order, covering non-delivery and invalid tickets",
+              null
+            ]
+          ],
+          "x": "A 150% money-back guarantee on every order, covering non-delivery and invalid tickets",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Verified sellers only, with listings checked before they reach the marketplace",
+              null
+            ]
+          ],
+          "x": "Verified sellers only, with listings checked before they reach the marketplace",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Established in 2006, with two decades of football ticket fulfilment behind the platform",
+              null
+            ]
+          ],
+          "x": "Established in 2006, with two decades of football ticket fulfilment behind the platform",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Secure encrypted payment with a choice of methods at checkout",
+              null
+            ]
+          ],
+          "x": "Secure encrypted payment with a choice of methods at checkout",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Delivery tracking from confirmation through to the tickets reaching you",
+              null
+            ]
+          ],
+          "x": "Delivery tracking from confirmation through to the tickets reaching you",
+          "ed": false
+        }
+      ]
+    },
+    {
+      "id": "trust",
+      "kind": "trust"
+    },
+    {
+      "id": "routes",
+      "h": "More Routes In When the Ballot Closes",
+      "ey": "No public sale",
+      "toc": "Routes in when the ballot closes",
+      "kind": "prose",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arsenal do not hold a public sale for home matches.",
+          "seg": [
+            [
+              "That is not a scarcity tactic, it is simply what happens when a 60,704-seat ground carries a season ticket base that absorbs the vast majority of it and a membership scheme that mops up what is left. Everything that reaches supporters goes through Gold season tickets, Platinum Club Level, then Silver and Red ballots, in that order. If you are outside that structure, the club's own route offers you nothing.",
+              null
+            ]
+          ],
+          "x": "Arsenal do not hold a public sale for home matches. That is not a scarcity tactic, it is simply what happens when a 60,704-seat ground carries a season ticket base that absorbs the vast majority of it and a membership scheme that mops up what is left. Everything that reaches supporters goes through Gold season tickets, Platinum Club Level, then Silver and Red ballots, in that order. If you are outside that structure, the club's own route offers you nothing.",
+          "ed": false
+        },
+        {
+          "b": "The waiting list makes the point sharply.",
+          "seg": [
+            [
+              "Joining costs fifty pounds for an adult, the club declines to publish any estimate of how long progression takes and its own guidance notes that summer 2025 was the first occasion since 2022 that anyone from the list was offered a season ticket at all. Estimates of the list's length circulate at north of a hundred thousand names, though Arsenal have never confirmed a figure and the widely repeated twenty-year wait is extrapolation rather than club data.",
+              null
+            ]
+          ],
+          "x": "The waiting list makes the point sharply. Joining costs fifty pounds for an adult, the club declines to publish any estimate of how long progression takes and its own guidance notes that summer 2025 was the first occasion since 2022 that anyone from the list was offered a season ticket at all. Estimates of the list's length circulate at north of a hundred thousand names, though Arsenal have never confirmed a figure and the widely repeated twenty-year wait is extrapolation rather than club data.",
+          "ed": false
+        },
+        {
+          "b": "A resale marketplace works on entirely different mechanics.",
+          "seg": [
+            [
+              "Listings come from season ticket holders and members who cannot make a particular date, so inventory keeps appearing through the week of a fixture rather than disappearing at one ballot deadline. You can buy for a specific match without a membership, compare what the upper tier costs against the lower tier before committing and secure a Real Madrid night in December while you are still working out the rest of the trip.",
+              null
+            ]
+          ],
+          "x": "A resale marketplace works on entirely different mechanics. Listings come from season ticket holders and members who cannot make a particular date, so inventory keeps appearing through the week of a fixture rather than disappearing at one ballot deadline. You can buy for a specific match without a membership, compare what the upper tier costs against the lower tier before committing and secure a Real Madrid night in December while you are still working out the rest of the trip.",
+          "ed": false
+        }
+      ],
+      "post": []
+    },
+    {
+      "id": "demand",
+      "h": "What Keeps the Emirates Full",
+      "ey": "Demand",
+      "toc": "What keeps it full",
+      "kind": "num",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal sold out every home league match last season on the way to the title, drew 60,345 for the north London derby in November 2025 and opened this campaign with 60,098 against Coventry City. Winning the league after twenty-two years does not create demand at a club this size so much as concentrate it, and the Champions League final in Budapest three weeks later added a layer of interest from supporters who had never seen Arsenal go that far.",
+              null
+            ]
+          ],
+          "x": "Arsenal sold out every home league match last season on the way to the title, drew 60,345 for the north London derby in November 2025 and opened this campaign with 60,098 against Coventry City. Winning the league after twenty-two years does not create demand at a club this size so much as concentrate it, and the Champions League final in Budapest three weeks later added a layer of interest from supporters who had never seen Arsenal go that far.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Several pressures act at once and they do not weigh equally across the fixture list. Working out which apply to the match you want is the difference between paying a hundred pounds and paying several times that.",
+              null
+            ]
+          ],
+          "x": "Several pressures act at once and they do not weigh equally across the fixture list. Working out which apply to the match you want is the difference between paying a hundred pounds and paying several times that.",
+          "ed": false
+        }
+      ],
+      "post": [
+        {
+          "b": "The upshot is that Arsenal's season splits into distinct tiers rather than sitting on one price line.",
+          "seg": [
+            [
+              "A midweek cup tie and a Saturday derby are different products sold under the same badge, and choosing between them saves considerably more than hunting for a better seat within a single fixture.",
+              null
+            ]
+          ],
+          "x": "The upshot is that Arsenal's season splits into distinct tiers rather than sitting on one price line. A midweek cup tie and a Saturday derby are different products sold under the same badge, and choosing between them saves considerably more than hunting for a better seat within a single fixture.",
+          "ed": false
+        }
+      ],
+      "items": [
+        {
+          "b": "No general sale, ever.",
+          "t": "Home matches clear inside the membership pool before the public would even see an on-sale time. Red and Silver members enter random ballots rather than a first-come queue, so even paying members are not guaranteed a seat for the fixtures they most want.",
+          "ed": false
+        },
+        {
+          "b": "Reigning champions at home.",
+          "t": "Every visiting side this season arrives at a ground where the Premier League trophy was lifted in May. That lifts the profile of ordinary league dates that would otherwise sit quietly in the middle of the calendar.",
+          "ed": false
+        },
+        {
+          "b": "The north London derby.",
+          "t": "Tottenham at the Emirates is the highest-demand domestic fixture Arsenal stage, and resale asking prices routinely start several times above a standard league match. Nothing else on the domestic calendar behaves like it.",
+          "ed": false
+        },
+        {
+          "b": "Champions League nights against elite opposition.",
+          "t": "Real Madrid and Borussia Dortmund at home in the league phase are the sort of fixtures that pull neutral and international demand as well as Arsenal support. UEFA rules also hand a segregated allocation to the visiting club, tightening what is left.",
+          "ed": false
+        },
+        {
+          "b": "Liverpool, Manchester City and Manchester United.",
+          "t": "The three fixtures that behave most like the derby without being it. All carry Category A pricing and all clear early, with resale markets that open weeks before kick-off and rarely soften.",
+          "ed": false
+        },
+        {
+          "b": "A ground that is full but not expanding.",
+          "t": "Arsenal have been in discussions with Populous about raising capacity toward 70,000, but nothing has been approved, no application has been submitted and no construction is under way. The only work happening is the rail-seating retrofit, which replaces seats one for one and changes nothing about supply.",
+          "ed": false
+        },
+        {
+          "b": "An enormous international following.",
+          "t": "Arsenal draw travelling support from across Europe, the Gulf, Asia and North America, much of it planning around one or two specific fixtures rather than a season. Those buyers compete for the same limited pool as local members.",
+          "ed": false
+        },
+        {
+          "b": "Cup runs that arrive without warning.",
+          "t": "Arsenal enter the FA Cup and Carabao Cup at the third round, and a home draw against a major opponent can appear in the calendar with a few weeks' notice. Demand for those dates spikes fast because nobody has planned for them.",
+          "ed": false
+        }
+      ]
+    },
+    {
+      "id": "membership",
+      "h": "Can You Buy Arsenal Tickets Without Membership?",
+      "ey": "Membership",
+      "toc": "Without membership",
+      "kind": "answer",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Not through the club, no.",
+          "seg": [
+            [
+              "Arsenal run no public sale for home fixtures and every seat that is not a season ticket goes to members through ballots, with Silver and Platinum drawn ahead of Red and the Ticket Exchange opening only once a match has sold out. A Red Membership costs thirty-eight pounds a year, a Silver fifty-nine and capped, and neither guarantees you a ticket for anything.",
+              null
+            ]
+          ],
+          "x": "Not through the club, no. Arsenal run no public sale for home fixtures and every seat that is not a season ticket goes to members through ballots, with Silver and Platinum drawn ahead of Red and the Ticket Exchange opening only once a match has sold out. A Red Membership costs thirty-eight pounds a year, a Silver fifty-nine and capped, and neither guarantees you a ticket for anything.",
+          "ed": false
+        },
+        {
+          "b": "The practical routes for a non-member are three.",
+          "seg": [
+            [
+              "Hospitality and authorised agents sell matchday packages at a premium. The season ticket waiting list costs fifty pounds to join and has no published timeline. Or you use the regulated secondary market, which is where most supporters without a membership actually end up, and where the seat exists because a Gold member could not attend.",
+              null
+            ]
+          ],
+          "x": "The practical routes for a non-member are three. Hospitality and authorised agents sell matchday packages at a premium. The season ticket waiting list costs fifty pounds to join and has no published timeline. Or you use the regulated secondary market, which is where most supporters without a membership actually end up, and where the seat exists because a Gold member could not attend.",
+          "ed": false
+        },
+        {
+          "b": "One caution worth stating plainly.",
+          "seg": [
+            [
+              "Arsenal police touting hard and have cancelled tens of thousands of accounts for it, so buy from a marketplace that verifies its sellers and read the listing notes on how the ticket transfers to you before you commit. Arsenal issue digital tickets through their own app rather than PDFs, which makes the transfer method the thing to check rather than the format.",
+              null
+            ]
+          ],
+          "x": "One caution worth stating plainly. Arsenal police touting hard and have cancelled tens of thousands of accounts for it, so buy from a marketplace that verifies its sellers and read the listing notes on how the ticket transfers to you before you commit. Arsenal issue digital tickets through their own app rather than PDFs, which makes the transfer method the thing to check rather than the format.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "ansBig": "Not through the club, no.",
+      "ansSub": "Arsenal run no public sale for home fixtures and every seat that is not a season ticket goes to members through ballots, with Silver and Platinum drawn ahead of Red and the Ticket Exchange opening only once a match has sold out. A Red Membership costs thirty-eight pounds a year, a Silver fifty-nine and capped, and neither guarantees you a ticket for anything.",
+      "ansBg": "#FBE9EA",
+      "ansC": "#9A1B20"
+    },
+    {
+      "id": "stadium",
+      "h": "The Emirates Stadium Experience",
+      "ey": "The stadium",
+      "toc": "Emirates Stadium guide",
+      "kind": "prose",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal left Highbury on 7 May 2006, beating Wigan 4-2 with a Thierry Henry hat-trick in front of 38,419 people, after ninety-three years in a ground hemmed in by terraced streets and a listed Art Deco facade that could not be expanded. The Emirates opened that July a few hundred metres away on the site of a former waste disposal depot, seating 60,704 at a build cost of around £390m, of which £260m was borrowed at a fixed rate over fourteen years. The debt shaped a decade of transfer policy and is a large part of why the Wenger era after 2006 looked different from the one before it.",
+              null
+            ]
+          ],
+          "x": "Arsenal left Highbury on 7 May 2006, beating Wigan 4-2 with a Thierry Henry hat-trick in front of 38,419 people, after ninety-three years in a ground hemmed in by terraced streets and a listed Art Deco facade that could not be expanded. The Emirates opened that July a few hundred metres away on the site of a former waste disposal depot, seating 60,704 at a build cost of around £390m, of which £260m was borrowed at a fixed rate over fourteen years. The debt shaped a decade of transfer policy and is a large part of why the Wenger era after 2006 looked different from the one before it.",
+          "ed": false
+        },
+        {
+          "b": "Architecturally it is a clean four-tier bowl rather than a collection of stands, and for a while that was held against it.",
+          "seg": [
+            [
+              "The stands were given their Highbury names in 2010 to bind the new ground to the old one: North Bank and Clock End at the ends, East and West down the sides, with the Arsenalisation programme adding murals, the Highbury clock above the Clock End and a ring of legends' faces around the exterior. It worked. The Emirates in 2026 does not feel like a stadium waiting to acquire a personality.",
+              null
+            ]
+          ],
+          "x": "Architecturally it is a clean four-tier bowl rather than a collection of stands, and for a while that was held against it. The stands were given their Highbury names in 2010 to bind the new ground to the old one: North Bank and Clock End at the ends, East and West down the sides, with the Arsenalisation programme adding murals, the Highbury clock above the Clock End and a ring of legends' faces around the exterior. It worked. The Emirates in 2026 does not feel like a stadium waiting to acquire a personality.",
+          "ed": false
+        },
+        {
+          "b": "The most significant physical change in twenty years arrived this summer.",
+          "seg": [
+            [
+              "Arsenal confirmed licensed safe standing in February 2026 after trials at Arsenal Women's European fixtures and a supporter consultation, and installation began in July. Phase one covers the Clock End lower tier, home section and away end together, converting somewhere around 6,600 to 6,900 existing seats into rail-seat berths. The North Bank lower tier follows in 2027/28, which will take the total to roughly 13,500. Capacity is unchanged, because rail seats replace seats one for one.",
+              null
+            ]
+          ],
+          "x": "The most significant physical change in twenty years arrived this summer. Arsenal confirmed licensed safe standing in February 2026 after trials at Arsenal Women's European fixtures and a supporter consultation, and installation began in July. Phase one covers the Clock End lower tier, home section and away end together, converting somewhere around 6,600 to 6,900 existing seats into rail-seat berths. The North Bank lower tier follows in 2027/28, which will take the total to roughly 13,500. Capacity is unchanged, because rail seats replace seats one for one.",
+          "ed": false
+        },
+        {
+          "b": "Expansion talk is louder than expansion progress.",
+          "seg": [
+            [
+              "Arsenal began looking at raising capacity toward 70,000 in October 2025 and confirmed discussions with Populous, the stadium's original architect, in May 2026, with options ranging from reprofiled stand gradients to additional tiers and a cost estimate above £500m. A temporary move to Wembley has been floated as one scenario. Nothing has been submitted for planning and nothing has been approved, and the constraint is the same one that has always applied in Islington: a tightly built site and a transport network already at capacity on matchdays.",
+              null
+            ]
+          ],
+          "x": "Expansion talk is louder than expansion progress. Arsenal began looking at raising capacity toward 70,000 in October 2025 and confirmed discussions with Populous, the stadium's original architect, in May 2026, with options ranging from reprofiled stand gradients to additional tiers and a cost estimate above £500m. A temporary move to Wembley has been floated as one scenario. Nothing has been submitted for planning and nothing has been approved, and the constraint is the same one that has always applied in Islington: a tightly built site and a transport network already at capacity on matchdays.",
+          "ed": false
+        },
+        {
+          "b": "Getting there rewards a little planning.",
+          "seg": [
+            [
+              "Arsenal station on the Piccadilly line is the closest at about five minutes on foot and by some distance the most congested afterwards. Holloway Road, also Piccadilly, is around ten minutes away but operates as exit-only around matches, with eastbound trains not stopping before kick-off. Finsbury Park gives you the Piccadilly, Victoria and National Rail lines at ten to fifteen minutes, and Highbury and Islington on the Victoria line and Overground is roughly fifteen minutes through the better pre-match pubs. Driving is not realistic, with residents' permit schemes covering the surrounding streets.",
+              null
+            ]
+          ],
+          "x": "Getting there rewards a little planning. Arsenal station on the Piccadilly line is the closest at about five minutes on foot and by some distance the most congested afterwards. Holloway Road, also Piccadilly, is around ten minutes away but operates as exit-only around matches, with eastbound trains not stopping before kick-off. Finsbury Park gives you the Piccadilly, Victoria and National Rail lines at ten to fifteen minutes, and Highbury and Islington on the Victoria line and Overground is roughly fifteen minutes through the better pre-match pubs. Driving is not realistic, with residents' permit schemes covering the surrounding streets.",
+          "ed": false
+        },
+        {
+          "b": "The area repays arriving early.",
+          "seg": [
+            [
+              "Holloway Road and Blackstock Road carry the pub trade, the Armoury Store and the Arsenal Museum sit on the south side of the ground, and the walk in from Highbury and Islington takes you past the old Highbury site, now a residential development that kept the East Stand facade and laid out a garden square where the pitch used to be. For a first visit that detour is worth the fifteen minutes it costs.",
+              null
+            ]
+          ],
+          "x": "The area repays arriving early. Holloway Road and Blackstock Road carry the pub trade, the Armoury Store and the Arsenal Museum sit on the south side of the ground, and the walk in from Highbury and Islington takes you past the old Highbury site, now a residential development that kept the East Stand facade and laid out a garden square where the pitch used to be. For a first visit that detour is worth the fifteen minutes it costs.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Two references are worth having open before you travel. The ",
+              null
+            ],
+            [
+              "Emirates Stadium tickets",
+              "https://www.1boxoffice.com/en/emirates-stadium-tickets"
+            ],
+            [
+              " page collects everything playing at the ground across all competitions, which is useful when you are choosing between a league date and a European night.",
+              null
+            ]
+          ],
+          "x": "Two references are worth having open before you travel. The Emirates Stadium tickets page collects everything playing at the ground across all competitions, which is useful when you are choosing between a league date and a European night.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "The ",
+              null
+            ],
+            [
+              "Emirates Stadium seating plan",
+              "https://www.1boxoffice.com/en/emirates-stadium/seating-plan"
+            ],
+            [
+              " maps the block numbering across all four tiers. Check a listing against it before you buy, because a block number at this ground tells you the level as well as the position.",
+              null
+            ]
+          ],
+          "x": "The Emirates Stadium seating plan maps the block numbering across all four tiers. Check a listing against it before you buy, because a block number at this ground tells you the level as well as the position.",
+          "ed": false
+        }
+      ],
+      "post": []
+    },
+    {
+      "id": "glance",
+      "h": "Arsenal at a Glance",
+      "ey": "Club facts",
+      "toc": "Arsenal at a glance",
+      "kind": "facts",
+      "keep": 2,
+      "pre": [],
+      "post": [],
+      "facts": [
+        {
+          "k": "Full name",
+          "v": "Arsenal Football Club"
+        },
+        {
+          "k": "Founded",
+          "v": "October 1886, as Dial Square, by munitions workers at the Royal Arsenal in Woolwich"
+        },
+        {
+          "k": "Nickname",
+          "v": "The Gunners"
+        },
+        {
+          "k": "Stadium",
+          "v": "Emirates Stadium, Islington, capacity 60,704"
+        },
+        {
+          "k": "Manager",
+          "v": "Mikel Arteta, appointed 20 December 2019"
+        },
+        {
+          "k": "Captain",
+          "v": "Martin Odegaard, with Bukayo Saka as vice-captain"
+        },
+        {
+          "k": "Sporting director",
+          "v": "Andrea Berta, in post since March 2025"
+        },
+        {
+          "k": "Ownership",
+          "v": "Kroenke Sports and Entertainment, with Stan and Josh Kroenke as co-chairmen"
+        },
+        {
+          "k": "League",
+          "v": "Premier League, twenty clubs, reigning champions"
+        },
+        {
+          "k": "Colours",
+          "v": "Red with white sleeves, and white shorts"
+        },
+        {
+          "k": "Top-flight record",
+          "v": "107 consecutive seasons in the English top flight, the longest unbroken run of any club"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "h": "From a Woolwich Munitions Yard to N5",
+      "ey": "History",
+      "toc": "History",
+      "kind": "eras",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal are the only club in England to have gone more than a century without leaving the top division, and they got there from an armaments factory on the wrong side of the Thames by way of a vote that Tottenham still dispute. The history is unusually well documented and unusually contested, and the parts supporters argue about are the parts that shaped the club.",
+              null
+            ]
+          ],
+          "x": "Arsenal are the only club in England to have gone more than a century without leaving the top division, and they got there from an armaments factory on the wrong side of the Thames by way of a vote that Tottenham still dispute. The history is unusually well documented and unusually contested, and the parts supporters argue about are the parts that shaped the club.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "eras": [
+        {
+          "h": "Woolwich, Highbury and the Chapman Revolution",
+          "range": "1886 to 1934",
+          "items": [
+            {
+              "d": "October 1886",
+              "t": "David Danskin and fifteen fellow workers at the Royal Arsenal in Woolwich form Dial Square, named after a workshop at the centre of the complex, each contributing sixpence"
+            },
+            {
+              "d": "11 December 1886",
+              "t": "The first match, a 6-0 win over Eastern Wanderers. The club is renamed Royal Arsenal the following January"
+            },
+            {
+              "d": "1891",
+              "t": "The first London club to turn professional. In 1893 it incorporates as Woolwich Arsenal and joins the Football League as its first southern member"
+            },
+            {
+              "d": "1910",
+              "t": "Near bankruptcy brings Henry Norris and William Hall into control of the club"
+            },
+            {
+              "d": "6 September 1913",
+              "t": "The first match at the new Arsenal Stadium in Highbury, four miles from White Hart Lane, after relegation the previous season"
+            },
+            {
+              "d": "10 March 1919",
+              "t": "The Football League votes to expand the First Division. Arsenal are elected with 18 votes, ahead of relegated Tottenham on 8, having finished mid-table in the Second Division"
+            },
+            {
+              "d": "1925",
+              "t": "Arsenal lure Herbert Chapman from Huddersfield with a record salary. He signs Charlie Buchan and rebuilds the side around the WM formation, pulling the centre-half into defence after the offside law change"
+            },
+            {
+              "d": "25 August 1928",
+              "t": "Arsenal and Chelsea wear the first numbered shirts in English football"
+            },
+            {
+              "d": "26 April 1930",
+              "t": "A first national trophy, the FA Cup, beating Huddersfield 2-0"
+            },
+            {
+              "d": "31 October 1932",
+              "t": "Gillespie Road tube station is renamed Arsenal at Chapman's lobbying, still the only station in London named after a football club"
+            },
+            {
+              "d": "1930-31 and 1932-33",
+              "t": "The first two League Championships, with a hat-trick following in 1934, 1935 and 1938"
+            },
+            {
+              "d": "6 January 1934",
+              "t": "Chapman dies of pneumonia mid-season, aged 55. Joe Shaw and George Allison complete the run of titles"
+            }
+          ],
+          "paras": [
+            "The 1919 election is the founding grievance of the north London derby and the reason it carries a bitterness that geography alone would not explain. Norris was a Conservative MP and former Mayor of Fulham who worked the vote through political connections while Tottenham simply wrote letters to clubs. Arsenal have never been relegated since, a run now standing at 107 consecutive top-flight seasons, and the move north put two clubs four miles apart who had previously shared nothing.",
+            "Chapman changed more about English football than any manager before him and most since. Beyond the WM formation, which is the tactical ancestor of nearly everything that followed, he pushed for floodlights, numbered shirts and European competition decades before the game was ready for any of them. He installed lights on the West Stand at Highbury and staged demonstration matches under them, only for the association to ban their use competitively. Arsenal lost more players in the Second World War than any other top-flight club, and the momentum took a generation to recover."
+          ]
+        },
+        {
+          "h": "Mee, Graham and the First Two Doubles",
+          "range": "1966 to 1996",
+          "items": [
+            {
+              "d": "1947-48 and 1952-53",
+              "t": "Titles under Tom Whittaker, the second making Arsenal the most successful English club of the era, followed by eighteen years without a major domestic honour"
+            },
+            {
+              "d": "28 April 1970",
+              "t": "The Inter-Cities Fairs Cup, beating Anderlecht 4-3 on aggregate, the club's first European trophy"
+            },
+            {
+              "d": "3 and 8 May 1971",
+              "t": "The first Double. The title clinched at White Hart Lane with a Ray Kennedy header, the FA Cup won 2-1 after extra time against Liverpool five days later"
+            },
+            {
+              "d": "26 May 1989",
+              "t": "Michael Thomas scores in the second minute of injury time at Anfield. Arsenal finish level with Liverpool on points and goal difference and take the title on goals scored, 73 to 65"
+            },
+            {
+              "d": "1990-91",
+              "t": "A second George Graham title, losing one league match all season despite a two-point deduction for the Old Trafford brawl"
+            },
+            {
+              "d": "1993 and 1994",
+              "t": "The cup double over Sheffield Wednesday, then the European Cup Winners' Cup, beating Parma 1-0 in Copenhagen through Alan Smith"
+            }
+          ],
+          "paras": [
+            "Anfield 1989 is the match every Arsenal supporter of a certain age can recite. Arsenal needed to win by two clear goals at the ground of the reigning champions, in a game rescheduled to the end of the season after Hillsborough, and were still level at 1-0 as the clock ran out. Thomas ran through, took a touch and lifted it past Grobbelaar. Graham's sides were built on Tony Adams and a back four of Dixon, Bould, Adams and Winterburn that supporters still name in order, and they won two titles and four cups in eight years before he was dismissed in 1995 over payments from an agent."
+          ]
+        },
+        {
+          "h": "Wenger, the Invincibles and the Move",
+          "range": "1996 to 2018",
+          "items": [
+            {
+              "d": "October 1996",
+              "t": "Arsene Wenger arrives from Japan and rebuilds diet, fitness and recruitment, adding Vieira, Henry, Pires and Ljungberg over the following seasons"
+            },
+            {
+              "d": "1997-98 and 2001-02",
+              "t": "The second and third Doubles, the latter sealed at Old Trafford four days after an FA Cup final win over Chelsea"
+            },
+            {
+              "d": "2003-04",
+              "t": "The Invincibles. Played 38, won 26, drew 12, lost none, 90 points, champions by eleven from Chelsea"
+            },
+            {
+              "d": "24 October 2004",
+              "t": "The 49-match unbeaten league run ends at Old Trafford, seven months after the season it defined"
+            },
+            {
+              "d": "17 May 2006",
+              "t": "A first European Cup final, lost 2-1 to Barcelona in Paris after Jens Lehmann is sent off on eighteen minutes"
+            },
+            {
+              "d": "7 May 2006 and 22 July 2006",
+              "t": "The last match at Highbury, then the Emirates opens. Champions League qualification follows in nineteen consecutive seasons to 2017"
+            },
+            {
+              "d": "2014, 2015 and 2017",
+              "t": "Three FA Cups in four years, the last giving Wenger a record seventh as a manager"
+            }
+          ],
+          "paras": [
+            "The Invincibles remain the only side to complete a 38-match English top-flight season unbeaten, and the only unbeaten league season of any length since Preston North End managed 22 games in 1888-89. A gold trophy was commissioned to mark it. The unbeaten run itself reached 49 matches between May 2003 and October 2004, ending at Old Trafford in a match remembered for what happened in the tunnel afterwards as much as the two goals. The move to the Emirates two years later bought the club a stadium and cost it a decade of spending power, and the arguments about that trade-off ran until Arteta's side finally won the league."
+          ]
+        },
+        {
+          "h": "Arteta and the Long Climb Back",
+          "range": "2019 to 2026",
+          "items": [
+            {
+              "d": "20 December 2019",
+              "t": "Mikel Arteta appointed, with Arsenal in the bottom half. He wins the FA Cup at Wembley the following August, beating Chelsea 2-1"
+            },
+            {
+              "d": "2020-21",
+              "t": "An eighth-place finish leaves Arsenal without European football in 2021-22 for the first time in twenty-six years"
+            },
+            {
+              "d": "2022-23, 2023-24 and 2024-25",
+              "t": "Three consecutive runners-up finishes, including 89 points and a goal difference of plus 62 in the middle season"
+            },
+            {
+              "d": "April 2025",
+              "t": "Real Madrid beaten 5-1 on aggregate in the Champions League quarter-finals before a semi-final exit to Paris Saint-Germain"
+            },
+            {
+              "d": "19 May 2026",
+              "t": "The title is secured with a game to spare when Manchester City drop points at Bournemouth. Arsenal finish on 85 points, their first championship since 2004"
+            },
+            {
+              "d": "30 May 2026",
+              "t": "The Champions League final in Budapest ends 1-1 after extra time, Paris Saint-Germain winning 4-3 on penalties"
+            },
+            {
+              "d": "16 August 2026",
+              "t": "The Community Shield won 3-0 against Manchester City in Cardiff, Riccardo Calafiori scoring inside half a minute"
+            }
+          ],
+          "paras": [
+            "The three runners-up seasons are what makes 2025-26 land the way it does. Arsenal spent more days top of the table without winning the league than any side in Premier League history in 2022-23, then took 89 points in 2023-24 and still finished second, then 74 in 2024-25. The fourth attempt worked, and it came with a Champions League campaign that produced eight wins from eight in the league phase, a bye to the last sixteen and a run past Bayer Leverkusen, Sporting and Atletico Madrid before Budapest. Arteta enters this season in the final year of his contract, having said publicly in August that he intends to extend."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legends",
+      "h": "The Names on the Walls",
+      "ey": "Legends",
+      "toc": "Legends",
+      "kind": "people",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arsenal do not retire shirt numbers.",
+          "seg": [
+            [
+              "Thierry Henry's fourteen has been worn continuously since he left, currently by Viktor Gyokeres, and the club honours its history instead through statues at the Emirates, the museum and the 100 Club for retired players with a hundred or more league appearances. The six below are the names supporters measure every new arrival against.",
+              null
+            ]
+          ],
+          "x": "Arsenal do not retire shirt numbers. Thierry Henry's fourteen has been worn continuously since he left, currently by Viktor Gyokeres, and the club honours its history instead through statues at the Emirates, the museum and the 100 Club for retired players with a hundred or more league appearances. The six below are the names supporters measure every new arrival against.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "people": [
+        {
+          "name": "Thierry Henry",
+          "role": "Forward, 1999 to 2007 and on loan in 2012",
+          "text": "The club's record scorer and the defining player of the Wenger peak. He passed Ian Wright's mark in October 2005 and became the first Arsenal player to reach 200 four months later. Captain from 2005, and the focal point of the Invincibles side. A statue stands outside the Emirates.",
+          "ms": "377 appearances, 228 goals, 175 of them in the league. Two titles, two FA Cups.",
+          "ini": "TH"
+        },
+        {
+          "name": "David O'Leary",
+          "role": "Centre-back, 1975 to 1993",
+          "text": "The club's record appearance holder by a margin that is unlikely to be challenged. He played under Terry Neill, Don Howe and George Graham across eighteen seasons, bridging the 1979 FA Cup side and the title winners of 1989 and 1991.",
+          "ms": "722 appearances, 14 goals. Two titles, one FA Cup, two League Cups.",
+          "ini": "DO"
+        },
+        {
+          "name": "Tony Adams",
+          "role": "Centre-back and captain, 1983 to 2002",
+          "text": "Known simply as Mr Arsenal. Captain from 1988 to 2002 and the only man to lead an English title-winning side in three different decades. He anchored the back four under Graham and then adapted to Wenger's football in his thirties.",
+          "ms": "669 appearances, 48 goals. Four titles, three FA Cups, two League Cups, one Cup Winners' Cup.",
+          "ini": "TA"
+        },
+        {
+          "name": "Cliff Bastin",
+          "role": "Winger and inside-forward, 1929 to 1947",
+          "text": "Signed by Chapman as a teenager and the club's record scorer for fifty-eight years until Ian Wright passed him in 1997. He was central to five league titles in the 1930s, playing wide but scoring at a rate no winger of the era matched.",
+          "ms": "396 appearances, 178 goals. Five titles, two FA Cups.",
+          "ini": "CB"
+        },
+        {
+          "name": "Dennis Bergkamp",
+          "role": "Second striker, 1995 to 2006",
+          "text": "The signing that changed what Arsenal could attract, arriving under Bruce Rioch and flourishing under Wenger. He holds the appearance record for an overseas player at the club and supplied the technical intelligence behind both of Wenger's Doubles and the Invincibles.",
+          "ms": "423 appearances, 120 goals. Three titles, four FA Cups.",
+          "ini": "DB"
+        },
+        {
+          "name": "Patrick Vieira",
+          "role": "Central midfielder and captain, 1996 to 2005",
+          "text": "The engine of the Wenger era and captain from 2002. He lifted the Invincibles title and the 2005 FA Cup, scoring the winning penalty in the shootout against Manchester United in his final match for the club.",
+          "ms": "406 appearances, 33 goals. Three titles, four FA Cups.",
+          "ini": "PV"
+        }
+      ]
+    },
+    {
+      "id": "honours",
+      "h": "What's in the Cabinet",
+      "ey": "Honours",
+      "toc": "Trophy cabinet",
+      "kind": "bars",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal hold the outright FA Cup record and sit third on the all-time list of English league champions. The counts below have been cross-referenced against multiple independent records, and where a total is reported differently elsewhere the reason is a methodology difference rather than a factual dispute.",
+              null
+            ]
+          ],
+          "x": "Arsenal hold the outright FA Cup record and sit third on the all-time list of English league champions. The counts below have been cross-referenced against multiple independent records, and where a total is reported differently elsewhere the reason is a methodology difference rather than a factual dispute.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [
+        {
+          "b": "The European record carries four runners-up finishes worth naming.",
+          "seg": [
+            [
+              "Arsenal lost the Champions League final in 2006 to Barcelona and again in 2026 to Paris Saint-Germain on penalties, the UEFA Cup final in 2000 to Galatasaray on penalties and the Europa League final in 2019 to Chelsea. They also lost the Cup Winners' Cup finals of 1980 and 1995, having won the trophy in between, which makes them the only club to lose that final in consecutive campaigns after lifting it. The 1970 Fairs Cup is sometimes folded into Europa League totals by data providers, but UEFA does not recognise it as one of its own competitions and Arsenal have never won the UEFA Cup or its successor.",
+              null
+            ]
+          ],
+          "x": "The European record carries four runners-up finishes worth naming. Arsenal lost the Champions League final in 2006 to Barcelona and again in 2026 to Paris Saint-Germain on penalties, the UEFA Cup final in 2000 to Galatasaray on penalties and the Europa League final in 2019 to Chelsea. They also lost the Cup Winners' Cup finals of 1980 and 1995, having won the trophy in between, which makes them the only club to lose that final in consecutive campaigns after lifting it. The 1970 Fairs Cup is sometimes folded into Europa League totals by data providers, but UEFA does not recognise it as one of its own competitions and Arsenal have never won the UEFA Cup or its successor.",
+          "ed": false
+        }
+      ],
+      "bars": [
+        {
+          "k": "First Division and Premier League",
+          "n": 14,
+          "d": "1931, 1933, 1934, 1935, 1938, 1948, 1953, 1971, 1989, 1991, 1998, 2002, 2004, 2026",
+          "pct": "78%",
+          "c": "#AF1F24"
+        },
+        {
+          "k": "FA Cup",
+          "n": 14,
+          "d": "an outright record (1930, 1936, 1950, 1971, 1979, 1993, 1998, 2002, 2003, 2005, 2014, 2015, 2017, 2020)",
+          "pct": "78%",
+          "c": "#AF1F24"
+        },
+        {
+          "k": "League Cup",
+          "n": 2,
+          "d": "1987, 1993",
+          "pct": "11%",
+          "c": "#1E7B3E"
+        },
+        {
+          "k": "FA Community Shield",
+          "n": 18,
+          "d": "of which 17 outright and one shared with Tottenham in 1991",
+          "pct": "100%",
+          "c": "#AF1F24"
+        },
+        {
+          "k": "European Cup Winners' Cup",
+          "n": 1,
+          "d": "1994",
+          "pct": "6%",
+          "c": "#1E7B3E"
+        },
+        {
+          "k": "Inter-Cities Fairs Cup",
+          "n": 1,
+          "d": "1970",
+          "pct": "6%",
+          "c": "#1E7B3E"
+        },
+        {
+          "k": "Football League Centenary Trophy",
+          "n": 1,
+          "d": "1988",
+          "pct": "6%",
+          "c": "#1E7B3E"
+        },
+        {
+          "k": "Doubles",
+          "n": 3,
+          "d": "1971, 1998, 2002",
+          "pct": "17%",
+          "c": "#1E7B3E"
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "h": "The Matches That Matter Most",
+      "ey": "Rivals",
+      "toc": "Rivalries",
+      "kind": "cards",
+      "keep": 2,
+      "min": 300,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal's rivalries divide neatly into one that is territorial, one that was built on a decade of title races and one that is simply a matter of London geography. Only the first of the three has a grievance attached to it, and it is the one that fills the ground fastest.",
+              null
+            ]
+          ],
+          "x": "Arsenal's rivalries divide neatly into one that is territorial, one that was built on a decade of title races and one that is simply a matter of London geography. Only the first of the three has a grievance attached to it, and it is the one that fills the ground fastest.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [],
+      "groups": [
+        {
+          "h": "Domestic Rivals",
+          "cards": [
+            {
+              "h": "Tottenham Hotspur",
+              "paras": [
+                "The north London derby has two origins and both are Arsenal moving in on Tottenham. The first was the 1913 relocation from Woolwich to Highbury, four miles from White Hart Lane, into territory Spurs regarded as theirs. The second was the vote of 10 March 1919, when Arsenal were elected into an expanded First Division ahead of a Tottenham side that had been relegated, on the strength of Henry Norris working his political connections. Across 199 competitive meetings since 1909 Arsenal lead with 86 wins to 61, with 52 drawn and a goal record of 311 to 263. Landmark dates include the title clinched at White Hart Lane in 1971 on the way to the first Double, the same feat repeated by the Invincibles in 2004 and Eberechi Eze's hat-trick in November 2025, only the third by an Arsenal player in the fixture."
+              ],
+              "mono": "TOT",
+              "col": "#132257"
+            },
+            {
+              "h": "Manchester United",
+              "paras": [
+                "This one was forged in the late 1990s and 2000s, when the two clubs won all but one Premier League title between 1993 and 2004 and the Wenger and Ferguson touchlines became a spectacle of their own. It produced the 1990 Old Trafford brawl involving twenty-one of the twenty-two players, which remains the only occasion in English league history that points have been deducted for player misconduct, Arsenal losing two and United one. Arsenal won the title that season anyway. The 2003 goalless draw at Old Trafford, remembered as the Battle of Old Trafford, and the end of the 49-match run there in October 2004 are the other flashpoints. Across 246 meetings United lead 100 wins to 91, with 55 drawn."
+              ],
+              "mono": "MUN",
+              "col": "#DA291C"
+            },
+            {
+              "h": "Chelsea",
+              "paras": [
+                "A London rivalry rather than an ideological one, first contested at Stamford Bridge on 9 November 1907 in the first top-flight meeting between two London clubs, watched by 65,000 people. It sharpened considerably from 2003 onward as Chelsea's spending changed the balance in the capital. Arsenal lead across 215 meetings with 87 wins to 66 and 62 draws, and the fixture has decided three finals: the 2002 FA Cup final and the 2017 and 2020 FA Cup finals all went Arsenal's way, while the 2019 Europa League final in Baku ended 4-1 to Chelsea."
+              ],
+              "mono": "CHE",
+              "col": "#034694"
+            }
+          ],
+          "min": 300
+        },
+        {
+          "h": "International Rivals",
+          "cards": [
+            {
+              "h": "Bayern Munich",
+              "paras": [
+                "Arsenal's most-played European opponent by a distance, with fifteen meetings between December 2000 and November 2025, all in the Champions League. Bayern lead the record with eight wins to four, and the low point for Arsenal was a pair of 5-1 defeats across the 2016-17 tie. The relationship has shifted since: Arsenal beat Bayern at the Emirates in November 2025 during a league phase they won eight matches from eight, and the two are drawn together again this season, with Arsenal travelling to the Allianz Arena on 21 October 2026."
+              ],
+              "mono": "FCB",
+              "col": "#DC052D"
+            },
+            {
+              "h": "Barcelona",
+              "paras": [
+                "Nine meetings, all in the Champions League, and Arsenal have won one of them. The rivalry is emotional rather than statistical. Barcelona beat Arsenal 2-1 in the 2006 final in Paris after Jens Lehmann was sent off inside twenty minutes, then signed Thierry Henry the following year and Cesc Fabregas in 2011, taking two players Arsenal had built teams around. The single Arsenal win came at the Emirates in February 2011, and it did not survive the second leg."
+              ],
+              "mono": "BAR",
+              "col": "#A50044"
+            }
+          ],
+          "min": 300
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "h": "The Last Five Campaigns",
+      "ey": "Recent seasons",
+      "toc": "Last five campaigns",
+      "kind": "seasons",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "",
+          "seg": [
+            [
+              "Arsenal's five-year arc is one of the cleaner upward curves in recent Premier League history: fifth, then second three times, then champions. What the table does not show is how narrow two of those second places were.",
+              null
+            ]
+          ],
+          "x": "Arsenal's five-year arc is one of the cleaner upward curves in recent Premier League history: fifth, then second three times, then champions. What the table does not show is how narrow two of those second places were.",
+          "ed": false,
+          "lead": true
+        }
+      ],
+      "post": [],
+      "seasons": [
+        {
+          "y": "2021-22",
+          "badge": "5th · 69 pts",
+          "bg": "#F1F3F5",
+          "fg": "#3A4550",
+          "t": "Fifth on 69 points, missing the top four on the final day, with the youngest squad in the division. It was Arsenal's first season without European football in twenty-six years, following consecutive eighth-place finishes. The FA Cup ended in the third round and the Carabao Cup at the semi-final stage against Liverpool. Bukayo Saka finished as top scorer with twelve."
+        },
+        {
+          "y": "2022-23",
+          "badge": "2nd · 84 pts",
+          "bg": "#E8F4EC",
+          "fg": "#1E6B38",
+          "t": "The first near-miss under Arteta, second on 84 points behind Manchester City after leading the table for more days than any side that has failed to win the Premier League. Martinelli, Odegaard and Saka shared top-scorer honours on fifteen each. The Europa League run ended in the round of sixteen against Sporting on penalties, and both domestic cups ended early."
+        },
+        {
+          "y": "2023-24",
+          "badge": "2nd · 89 pts",
+          "bg": "#E8F4EC",
+          "fg": "#1E6B38",
+          "t": "The strongest runners-up season of the three: 89 points, 91 goals scored and a goal difference of plus 62, beaten by two points. Arsenal won the Community Shield in August and returned to the Champions League round of sixteen for the first time since 2017, going out to Bayern Munich in the quarter-finals. Saka top scored with twenty."
+        },
+        {
+          "y": "2024-25",
+          "badge": "2nd · 74 pts",
+          "bg": "#E8F4EC",
+          "fg": "#1E6B38",
+          "t": "Second again on 74 points, this time behind Liverpool, with fourteen draws proving decisive. The Champions League run went further than any since 2009, beating holders Real Madrid 5-1 on aggregate in the quarter-finals before losing 3-1 on aggregate to Paris Saint-Germain in the semis. Both domestic cups ended in defeat, the FA Cup on penalties to Manchester United. Kai Havertz top scored with fifteen."
+        },
+        {
+          "y": "2025-26",
+          "badge": "Champions · 85 pts",
+          "bg": "#FBE9EA",
+          "fg": "#9A1B20",
+          "t": "Champions of England on 85 points, sealed on 19 May with a game to spare, ending a twenty-two-year wait. Arsenal also reached the Carabao Cup final, losing 2-0 to Manchester City at Wembley in March, went out of the FA Cup in the quarter-finals at Southampton and reached the Champions League final, winning all eight league phase matches before losing to Paris Saint-Germain 4-3 on penalties in Budapest. Viktor Gyokeres top scored with twenty-one."
+        }
+      ]
+    },
+    {
+      "id": "squad",
+      "h": "The 2026/27 Squad",
+      "ey": "Squad",
+      "toc": "2026/27 squad",
+      "kind": "squad",
+      "keep": 2,
+      "pre": [
+        {
+          "b": "Arteta spent heavily to reinforce a title-winning side rather than rebuild one.",
+          "seg": [
+            [
+              "Bruno Guimaraes arrived from Newcastle for £75m, Ezri Konsa from Aston Villa for a package worth £55m, Christos Tzolis from Club Brugge for £34m and Piero Hincapie was made permanent from Bayer Leverkusen, against departures including Leandro Trossard to Besiktas and Jakub Kiwior to Porto. The window was still open at the end of August with further exits reported.",
+              null
+            ]
+          ],
+          "x": "Arteta spent heavily to reinforce a title-winning side rather than rebuild one. Bruno Guimaraes arrived from Newcastle for £75m, Ezri Konsa from Aston Villa for a package worth £55m, Christos Tzolis from Club Brugge for £34m and Piero Hincapie was made permanent from Bayer Leverkusen, against departures including Leandro Trossard to Besiktas and Jakub Kiwior to Porto. The window was still open at the end of August with further exits reported.",
+          "ed": false
+        },
+        {
+          "b": "",
+          "seg": [
+            [
+              "Market values below come from Transfermarkt and are converted to sterling, so treat them as approximate rather than precise. Valuations for this squad move faster than most, and the transfer window had not closed when this page was reviewed.",
+              null
+            ]
+          ],
+          "x": "Market values below come from Transfermarkt and are converted to sterling, so treat them as approximate rather than precise. Valuations for this squad move faster than most, and the transfer window had not closed when this page was reviewed.",
+          "ed": false
+        }
+      ],
+      "post": [],
+      "players": [
+        {
+          "no": "1",
+          "name": "David Raya",
+          "pos": "Goalkeeper",
+          "val": "26m"
+        },
+        {
+          "no": "2",
+          "name": "William Saliba",
+          "pos": "Centre-back",
+          "val": "86m"
+        },
+        {
+          "no": "5",
+          "name": "Piero Hincapie",
+          "pos": "Centre-back",
+          "val": "43m"
+        },
+        {
+          "no": "6",
+          "name": "Gabriel Magalhaes",
+          "pos": "Centre-back",
+          "val": "64m"
+        },
+        {
+          "no": "7",
+          "name": "Bukayo Saka (vice-captain)",
+          "pos": "Right wing",
+          "val": "95m"
+        },
+        {
+          "no": "8",
+          "name": "Martin Odegaard (captain)",
+          "pos": "Attacking midfield",
+          "val": "60m"
+        },
+        {
+          "no": "10",
+          "name": "Eberechi Eze",
+          "pos": "Attacking midfield",
+          "val": "56m"
+        },
+        {
+          "no": "12",
+          "name": "Jurrien Timber",
+          "pos": "Right-back",
+          "val": "60m"
+        },
+        {
+          "no": "14",
+          "name": "Viktor Gyokeres",
+          "pos": "Striker",
+          "val": "56m"
+        },
+        {
+          "no": "15",
+          "name": "Ezri Konsa",
+          "pos": "Centre-back",
+          "val": "39m"
+        },
+        {
+          "no": "17",
+          "name": "Christos Tzolis",
+          "pos": "Left wing",
+          "val": "34m"
+        },
+        {
+          "no": "20",
+          "name": "Noni Madueke",
+          "pos": "Right wing",
+          "val": "43m"
+        },
+        {
+          "no": "29",
+          "name": "Kai Havertz",
+          "pos": "Striker",
+          "val": "47m"
+        },
+        {
+          "no": "33",
+          "name": "Riccardo Calafiori",
+          "pos": "Left-back",
+          "val": "47m"
+        },
+        {
+          "no": "36",
+          "name": "Martin Zubimendi",
+          "pos": "Defensive midfield",
+          "val": "64m"
+        },
+        {
+          "no": "39",
+          "name": "Bruno Guimaraes",
+          "pos": "Central midfield",
+          "val": "60m"
+        },
+        {
+          "no": "41",
+          "name": "Declan Rice",
+          "pos": "Central midfield",
+          "val": "103m"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to be a member to get into the Emirates Stadium?",
+      "a": "To buy from the club, yes. Arsenal hold no public sale for home fixtures, so every seat goes to season ticket holders or to members through random ballots. A supporter without a membership needs hospitality, an authorised agent or the regulated secondary market.",
+      "ed": false
+    },
+    {
+      "q": "Where is the best atmosphere at the Emirates?",
+      "a": "The two ends carry the singing, and the Clock End lower tier has been converted to rail seating for 2026/27, so you can stand for the whole match there. The North Bank lower tier is the traditional home of the loudest support and gets its own conversion in 2027/28.",
+      "ed": false
+    },
+    {
+      "q": "How much more does the north London derby cost than a normal league match?",
+      "a": "A standard Premier League fixture at the Emirates typically resells from around a hundred and ten pounds, while the Tottenham fixture regularly opens several times higher and can run into four figures for a good seat. Choosing a Category C league game or a domestic cup tie instead is the single biggest saving available.",
+      "ed": false
+    },
+    {
+      "q": "How will my tickets be delivered for an Arsenal match?",
+      "a": "Arsenal issue digital tickets through their own app rather than as printable files, so mobile delivery is the most common route, with print-at-home, tracked post and collection in London also used depending on the seller. The listing states the method before you buy, so read those notes and bring a charged phone to the ground.",
+      "ed": false
+    },
+    {
+      "q": "Which tube station should I use for the Emirates Stadium?",
+      "a": "Arsenal on the Piccadilly line is closest at about five minutes on foot but is heavily congested afterwards, and Holloway Road operates as exit-only around matches so you cannot arrive there. Finsbury Park is ten to fifteen minutes away with three lines, and Highbury and Islington is around fifteen minutes through the better pre-match pubs.",
+      "ed": false
+    }
+  ],
+  "faqAfter": [
+    {
+      "b": "",
+      "seg": [
+        [
+          "Whichever fixture you are chasing, 1BoxOffice has been connecting supporters with verified sellers since 2006 and every order carries a 150% money-back guarantee. Compare the listings across Arsenal's home and away calendar, check the block and the delivery notes, then book knowing the seat is covered. It is a good season to be going to the Emirates.",
+          null
+        ]
+      ],
+      "x": "Whichever fixture you are chasing, 1BoxOffice has been connecting supporters with verified sellers since 2006 and every order carries a 150% money-back guarantee. Compare the listings across Arsenal's home and away calendar, check the block and the delivery notes, then book knowing the seat is covered. It is a good season to be going to the Emirates.",
+      "ed": false
+    },
+    {
+      "b": "",
+      "seg": [
+        [
+          "Sources: Arsenal FC official club website and help centre, Arsenal Hospitality, the Premier League, The Football Association, UEFA, Transfermarkt, RSSSF, Level Playing Field and Wikipedia as a cross-reference.",
+          null
+        ]
+      ],
+      "x": "Sources: Arsenal FC official club website and help centre, Arsenal Hospitality, the Premier League, The Football Association, UEFA, Transfermarkt, RSSSF, Level Playing Field and Wikipedia as a cross-reference.",
+      "ed": false
+    }
+  ],
+  "tail": [
+    {
+      "h": "Where Arsenal Compete This Season",
+      "kind": "links",
+      "items": [
+        {
+          "lt": "Premier League tickets",
+          "rest": "For the 2026/27 season, which Arsenal enter as reigning champions after finishing on 85 points"
+        },
+        {
+          "lt": "UEFA Champions League tickets",
+          "rest": "For the league phase, with Lille, Borussia Dortmund, Real Madrid and Sabah visiting the Emirates"
+        },
+        {
+          "lt": "FA Cup tickets",
+          "rest": "For a competition Arsenal have won a record fourteen times, entering at the third round in January"
+        },
+        {
+          "lt": "EFL Cup tickets",
+          "rest": "For the Carabao Cup, in which Arsenal were beaten finalists last season"
+        }
+      ]
+    },
+    {
+      "h": "Arsenal Home Fixtures",
+      "kind": "chips",
+      "items": [
+        {
+          "lt": "Arsenal vs Tottenham Hotspur Tickets",
+          "rest": "",
+          "crest": "/_blob/11b74a439a128f71cca670c1fb7550f3"
+        },
+        {
+          "lt": "Arsenal vs Liverpool Tickets",
+          "rest": "",
+          "crest": "/_blob/f13d0b60f1a89025c542116ee4fd0f0d"
+        },
+        {
+          "lt": "Arsenal vs Manchester City Tickets",
+          "rest": "",
+          "crest": "/_blob/6decfd41165b0970e8a4e844351ae00b"
+        },
+        {
+          "lt": "Arsenal vs Manchester United Tickets",
+          "rest": "",
+          "crest": "/_blob/9a23387a4b0289283ab9d4f6df2e91c4"
+        },
+        {
+          "lt": "Arsenal vs Chelsea Tickets",
+          "rest": "",
+          "crest": "/_blob/3381e87b43331a111386484d82a7eeca"
+        },
+        {
+          "lt": "Arsenal vs Newcastle United Tickets",
+          "rest": "",
+          "crest": "/_blob/8f45e84517a39ac02073aba8815fc745"
+        },
+        {
+          "lt": "Arsenal vs Aston Villa Tickets",
+          "rest": "",
+          "crest": "/_blob/e0f9a61eabdc8de599e10a1d23781817"
+        },
+        {
+          "lt": "Arsenal vs Crystal Palace Tickets",
+          "rest": "",
+          "crest": "/_blob/dfe6e7ef4970a75902893f5724bc5a2e"
+        },
+        {
+          "lt": "Arsenal vs Nottingham Forest Tickets",
+          "rest": "",
+          "crest": "/_blob/fa084d77ff5df1bcd47d11693cb9f5b3"
+        },
+        {
+          "lt": "Arsenal vs Brighton and Hove Albion Tickets",
+          "rest": "",
+          "crest": "/_blob/c323ec16f309a51e429d878d75c53a46"
+        },
+        {
+          "lt": "Arsenal vs Everton Tickets",
+          "rest": "",
+          "crest": "/_blob/7b559d110c256c7808c95d074ae09a3c"
+        },
+        {
+          "lt": "Arsenal vs Fulham Tickets",
+          "rest": "",
+          "crest": "/_blob/b7c7ad1320ce06c690c46481a38177e4"
+        },
+        {
+          "lt": "Arsenal vs Brentford Tickets",
+          "rest": "",
+          "crest": "/_blob/f65e78ea21180411165be40eb2f71844"
+        },
+        {
+          "lt": "Arsenal vs Bournemouth Tickets",
+          "rest": "",
+          "crest": "/_blob/566862c8c0536bd86b2f4d72147a9581"
+        },
+        {
+          "lt": "Arsenal vs Leeds United Tickets",
+          "rest": "",
+          "crest": "/_blob/21324d9f7c81dd7f1655fb674752cba8"
+        },
+        {
+          "lt": "Arsenal vs Sunderland Tickets",
+          "rest": "",
+          "crest": "/_blob/df90f937243e3081bf53c5e3967c1789"
+        },
+        {
+          "lt": "Arsenal vs Ipswich Town Tickets",
+          "rest": "",
+          "crest": "/_blob/c4810daa6ec809545750e35bb087202f"
+        },
+        {
+          "lt": "Arsenal vs Hull City Tickets",
+          "rest": "",
+          "crest": "/_blob/0bdf68d79f51d2c6c8d8bbf94e00f33f"
+        }
+      ]
+    },
+    {
+      "h": "Arsenal Away Fixtures",
+      "kind": "chips",
+      "items": [
+        {
+          "lt": "Tottenham Hotspur vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/11b74a439a128f71cca670c1fb7550f3"
+        },
+        {
+          "lt": "Liverpool vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/f13d0b60f1a89025c542116ee4fd0f0d"
+        },
+        {
+          "lt": "Manchester City vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/6decfd41165b0970e8a4e844351ae00b"
+        },
+        {
+          "lt": "Manchester United vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/9a23387a4b0289283ab9d4f6df2e91c4"
+        },
+        {
+          "lt": "Chelsea vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/3381e87b43331a111386484d82a7eeca"
+        },
+        {
+          "lt": "Newcastle United vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/8f45e84517a39ac02073aba8815fc745"
+        },
+        {
+          "lt": "Aston Villa vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/e0f9a61eabdc8de599e10a1d23781817"
+        },
+        {
+          "lt": "Nottingham Forest vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/fa084d77ff5df1bcd47d11693cb9f5b3"
+        },
+        {
+          "lt": "Brighton and Hove Albion vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/c323ec16f309a51e429d878d75c53a46"
+        },
+        {
+          "lt": "Everton vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/7b559d110c256c7808c95d074ae09a3c"
+        },
+        {
+          "lt": "Fulham vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/b7c7ad1320ce06c690c46481a38177e4"
+        },
+        {
+          "lt": "Brentford vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/f65e78ea21180411165be40eb2f71844"
+        },
+        {
+          "lt": "Bournemouth vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/566862c8c0536bd86b2f4d72147a9581"
+        },
+        {
+          "lt": "Leeds United vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/21324d9f7c81dd7f1655fb674752cba8"
+        },
+        {
+          "lt": "Sunderland vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/df90f937243e3081bf53c5e3967c1789"
+        },
+        {
+          "lt": "Ipswich Town vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/c4810daa6ec809545750e35bb087202f"
+        },
+        {
+          "lt": "Hull City vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/0bdf68d79f51d2c6c8d8bbf94e00f33f"
+        },
+        {
+          "lt": "Coventry City vs Arsenal Tickets",
+          "rest": "",
+          "crest": "/_blob/25e2e502e4752260bced76932790232a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{% load cms_preview static %}
+<link rel="stylesheet" href="{% static 'dashboard/venues-directory-preview.css' %}">
+{% with page=preview %}
+<div class="hp-preview vp-preview cp-preview" data-hp-preview>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% if page.breadcrumbs %}
+    <nav class="hp-preview__breadcrumbs vp-preview__crumbs" aria-label="Breadcrumb">
+      {% for crumb in page.breadcrumbs %}
+        {% if not forloop.last %}
+          <a href="{{ crumb.href }}">{{ crumb.label }}</a>
+          <span class="hp-preview__crumb-sep">/</span>
+        {% else %}
+          <span>{{ crumb.label }}</span>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% for section in page.sections %}
+    {% if section.is_visible %}
+    <div id="hp-preview-block-{{ section.key }}" class="hp-preview__block" data-hp-section-key="{{ section.key }}">
+
+    {% if section.key == 'hero' %}
+      {% with hero_bg=section|hero_bg_url %}
+      <section class="vp-hero{% if hero_bg %} vp-hero--bg{% endif %}"{% if hero_bg %} style="--vp-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+        {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h1 class="vp-hero__title">{{ section.heading }}</h1>{% endif %}
+        <div class="vp-hero__search">{{ section.extra.search_placeholder|default:"Search by country name…" }}</div>
+      </section>
+      {% endwith %}
+
+    {% elif section.key == 'stats' %}
+      <section class="vp-band cp-stats">
+        <div class="cp-stat-row">
+          {% for item in section.items %}
+            <article class="cp-stat">
+              <strong>{{ item.extra.value|default:"—" }}</strong>
+              <span>{{ item.title }}</span>
+            </article>
+          {% empty %}
+            <p class="vp-muted">Stat tiles are configured in this section.</p>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'content-intro' %}
+      {# Intro renders with entity-grid on /countries — see entity-grid branch. #}
+
+    {% elif section.key == 'entity-grid' %}
+      <section class="vp-band">
+        {% for intro in page.sections %}
+          {% if intro.key == 'content-intro' and intro.is_visible %}
+            <div class="vp-intro">
+              <div>
+                {% if intro.heading %}<h2 class="vp-title">{{ intro.heading }}</h2>{% elif intro.subheading %}<p class="vp-kicker">{{ intro.subheading }}</p>{% endif %}
+                {% if intro.body %}<div class="vp-copy">{{ intro.body|linebreaks }}</div>{% endif %}
+              </div>
+              <div class="vp-photo{% if intro.background_image_url or intro.extra.image_url %} vp-photo--img{% endif %}">
+                {% if intro.background_image_url %}<img src="{{ intro.background_image_url }}" alt="">{% elif intro.extra.image_url %}<img src="{{ intro.extra.image_url }}" alt="">{% endif %}
+                {% if intro.heading and intro.subheading %}<span class="vp-badge">{{ intro.subheading }}</span>{% endif %}
+              </div>
+            </div>
+          {% endif %}
+        {% endfor %}
+        <div class="vp-toolbar">
+          <div class="vp-search">{{ section.extra.search_placeholder|default:"Search by country name…" }}</div>
+          <span class="vp-sort">{{ section.extra.sort_label|default:"A to Z" }}</span>
+        </div>
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        <div class="vp-grid">
+          {% for item in section.items|slice:":8" %}
+            <article class="vp-card">
+              <div class="vp-card__media">
+                {% if item.bg_image %}<img src="{{ item.bg_image }}" alt="">{% elif item.image_url %}<img src="{{ item.image_url }}" alt="">{% endif %}
+                {% if item.badge %}<span class="vp-badge">{{ item.badge }}</span>{% endif %}
+              </div>
+              <div class="vp-card__body">
+                <strong>{{ item.title }}</strong>
+                {% if item.subtitle %}<span>{{ item.subtitle }}</span>{% endif %}
+                {% if item.body %}<em>{{ item.body }}</em>{% endif %}
+              </div>
+            </article>
+          {% empty %}
+            <p class="vp-muted">Country cards load from the country catalog on the live page.</p>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key in countries_feature_keys %}
+      {% if section.key in countries_feature_dark_keys %}
+      <section class="vp-band vp-band--dark vp-feature">
+        <div class="vp-feature__copy">
+          {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title vp-title--light">{{ section.heading }}</h2>{% endif %}
+          {% if section.body %}<div class="vp-copy vp-copy--light">{{ section.body|linebreaks }}</div>{% endif %}
+      {% else %}
+      <section class="vp-band vp-feature">
+        <div class="vp-feature__copy">
+          {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+          {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+      {% endif %}
+          {% if section.items %}
+            <ul class="vp-links">
+              {% for item in section.items|slice:":8" %}
+                <li><strong>{{ item.title }}</strong>{% if item.body %} <span>{{ item.body }}</span>{% endif %}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        </div>
+        <div class="vp-photo vp-photo--feature{% if section.background_image_url or section.extra.image_url or section.extra.bg_image %} vp-photo--img{% endif %}">
+          {% if section.background_image_url %}<img src="{{ section.background_image_url }}" alt="">{% elif section.extra.image_url %}<img src="{{ section.extra.image_url }}" alt="">{% elif section.extra.bg_image %}<img src="{{ section.extra.bg_image }}" alt="">{% endif %}
+        </div>
+      </section>
+
+    {% elif section.extra.table or section.extra.layout == 'two_column_table' %}
+      <section class="vp-band">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+        <table class="vp-table">
+          {% if section.extra.table.columns %}
+            <thead><tr>{% for col in section.extra.table.columns %}<th>{{ col }}</th>{% endfor %}</tr></thead>
+            <tbody>
+              {% for row in section.extra.table.rows %}
+                <tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>
+              {% endfor %}
+            </tbody>
+          {% else %}
+            <tbody>
+              {% for item in section.items %}
+                <tr><td>{{ item.title }}</td><td>{{ item.body }}</td></tr>
+              {% endfor %}
+            </tbody>
+          {% endif %}
+        </table>
+        {% if section.extra.footer %}<p class="vp-muted">{{ section.extra.footer }}</p>{% endif %}
+      </section>
+
+    {% elif section.extra.layout == 'steps' or section.key == 'how-to-buy' %}
+      <section class="vp-band">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+        <ol class="vp-steps">
+          {% for item in section.items %}
+            <li>
+              <span>{{ forloop.counter }}</span>
+              <div>
+                <strong>{{ item.title }}</strong>
+                {% if item.body %}<p>{{ item.body }}</p>{% endif %}
+              </div>
+            </li>
+          {% endfor %}
+        </ol>
+        {% if section.extra.footer %}<p class="vp-muted">{{ section.extra.footer }}</p>{% endif %}
+      </section>
+
+    {% elif section.key == 'buying-tips' %}
+      <section class="vp-band vp-band--dark">
+        {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title vp-title--light">{{ section.heading }}</h2>{% endif %}
+        <ul class="vp-tips">
+          {% if section.items %}
+            {% for item in section.items %}
+              <li>{{ item.body|default:item.title }}</li>
+            {% endfor %}
+          {% else %}
+            {% for tip in section.extra.bullets %}
+              <li>{{ tip }}</li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+      </section>
+
+    {% elif section.key == 'reviews' %}
+      <section class="vp-band vp-band--alt">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        <p class="vp-muted">★★★★★ {{ section.extra.rating }} · {{ section.extra.review_count }} reviews</p>
+        <div class="vp-reviews">
+          {% for item in section.items|slice:":3" %}
+            <article>
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.body }}</p>
+              <small>{{ item.extra.author }} · {{ item.extra.country }}</small>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'faqs' %}
+      <section class="vp-band">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        <div class="vp-faqs">
+          {% for item in section.items %}
+            <details>
+              <summary>{{ item.title }}</summary>
+              <p>{{ item.body }}</p>
+            </details>
+          {% endfor %}
+        </div>
+        {% if section.extra.footer %}<p class="vp-muted">{{ section.extra.footer }}</p>{% endif %}
+      </section>
+
+    {% elif section.key == 'why-us' %}
+      <section class="vp-why"{% if section.background_image_url or section.extra.bg_image %} style="--vp-why-bg: url('{{ section.background_image_url|default:section.extra.bg_image }}')"{% endif %}>
+        {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title vp-title--light">{{ section.heading }}</h2>{% endif %}
+        <div class="vp-benefits">
+          {% for item in section.items %}
+            <article>
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.body }}</p>
+            </article>
+          {% endfor %}
+        </div>
+        {% if section.cta_label %}<span class="vp-cta">{{ section.cta_label }}</span>{% endif %}
+      </section>
+
+    {% elif section.key == 'related-pages' or section.key == 'browse-routes' %}
+      <section class="vp-band vp-band--alt">
+        {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+        {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+        <div class="vp-related">
+          {% for item in section.items %}
+            <a href="{{ item.href }}" target="_blank" rel="noopener">
+              <strong>{{ item.title }}</strong>
+              {% if item.body %}<p>{{ item.body }}</p>{% endif %}
+              <span>View →</span>
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% else %}
+      <section class="vp-band">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="vp-kicker" title_class="vp-title" %}
+        {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+        {% for item in section.items %}<p><strong>{{ item.title }}</strong> {{ item.body }}</p>{% endfor %}
+      </section>
+    {% endif %}
+
+    </div>
+    {% endif %}
+  {% empty %}
+    <p class="muted">Nothing to preview yet.</p>
+  {% endfor %}
+</div>
+{% endwith %}

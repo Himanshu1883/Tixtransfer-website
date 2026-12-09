@@ -1,0 +1,27 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}Venue pages (CMS) · 1BoxOffice Admin{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/team-pages.css' %}">{% include 'dashboard/cms/includes/pages_ui_styles.html' %}{% endblock %}
+{% block content %}
+<nav class="tm-breadcrumb" aria-label="Breadcrumb"><a href="{% url 'dashboard:home' %}">Dashboard</a><span>/</span><span>Venue pages</span></nav>
+<header class="tm-heading"><div class="tm-heading-copy"><span class="tm-icon tm-icon--red">{% include 'dashboard/cms/includes/team_icon.html' with name='cards' %}</span><div><h1>Venue pages (CMS)</h1><p>Manage venue guides, seating plans, images, sections and SEO.</p></div></div></header>
+<section class="tm-stats" aria-label="Venue page overview">
+<div class="tm-stat"><span class="tm-icon tm-icon--purple">{% include 'dashboard/cms/includes/team_icon.html' with name='cards' %}</span><div><span>Total Pages</span><strong>{{ stats.total }}</strong><small>Venue guides and seating plans</small></div></div>
+<a class="tm-stat" href="?status=published"><span class="tm-icon tm-icon--green">{% include 'dashboard/cms/includes/team_icon.html' with name='published' %}</span><div><span>Published Pages</span><strong>{{ stats.published }}</strong><small>Available on the storefront</small></div></a>
+<a class="tm-stat" href="?view=detail"><span class="tm-icon tm-icon--blue">{% include 'dashboard/cms/includes/team_icon.html' with name='football' %}</span><div><span>Venue Guides</span><strong>{{ stats.detail }}</strong><small>Tickets and venue information</small></div></a>
+<a class="tm-stat" href="?view=seating-plan"><span class="tm-icon tm-icon--orange">{% include 'dashboard/cms/includes/team_icon.html' with name='grid' %}</span><div><span>Seating Plans</span><strong>{{ stats.seating }}</strong><small>Maps and seating information</small></div></a>
+</section>
+<section class="tm-directory">
+<form class="tm-filters" method="get" role="search">
+<label class="tm-search">{% include 'dashboard/cms/includes/team_icon.html' with name='search' %}<span class="tm-sr-only">Search venues</span><input type="search" name="q" value="{{ search }}" placeholder="Search venue name or CMS slug…"></label>
+<label class="tm-select"><span>Page type</span><select name="view"><option value="">All types</option><option value="detail" {% if view == 'detail' %}selected{% endif %}>Venue guide</option><option value="seating-plan" {% if view == 'seating-plan' %}selected{% endif %}>Seating plan</option></select></label>
+<label class="tm-select"><span>Status</span><select name="status"><option value="">All pages</option><option value="published" {% if status == 'published' %}selected{% endif %}>Published</option><option value="draft" {% if status == 'draft' %}selected{% endif %}>Draft</option></select></label>
+<label class="tm-select"><span>Sort by</span><select name="ordering"><option value="title">Venue name A–Z</option><option value="updated" {% if ordering == 'updated' %}selected{% endif %}>Recently updated</option></select></label>
+<button class="tm-button" type="submit">Apply filters</button>{% if search or status or view %}<a class="tm-clear" href="{% url 'dashboard:venue-pages' %}">Clear</a>{% endif %}
+</form>
+<div class="tm-table-scroll"><table class="tm-table"><thead><tr><th>#</th><th>Venue page</th><th>Page type</th><th>CMS slug</th><th>Status</th><th>Last updated</th><th>Actions</th></tr></thead><tbody>
+{% for page in pages %}<tr><td class="tm-number">{{ pages.start_index|add:forloop.counter0 }}</td><td class="tm-team-name"><a href="{% url 'dashboard:entity-page-editor' page.slug %}">{{ page.title }}</a></td><td>{% if page.extra.venue_view == 'detail' %}Venue guide{% else %}Seating plan{% endif %}</td><td class="tm-slug">{{ page.slug }}</td><td><span class="tm-status tm-status--{% if page.is_published %}published{% else %}draft{% endif %}"><span></span>{{ page.is_published|yesno:"Published,Draft" }}</span></td><td class="tm-updated">{{ page.updated_at|date:'d M Y' }}<small>{{ page.updated_at|date:'H:i' }}</small></td><td><div class="tm-row-actions"><a class="tm-button" href="{% url 'dashboard:entity-page-editor' page.slug %}">{% include 'dashboard/cms/includes/team_icon.html' with name='edit' %}Edit page</a><a class="tm-button" href="{% url 'dashboard:entity-detail-page-settings' page.slug %}">{% include 'dashboard/cms/includes/team_icon.html' with name='settings' %}SEO &amp; settings</a></div></td></tr>{% empty %}<tr><td colspan="7" class="tm-empty"><h2>No venue pages match your filters</h2><p>Try another venue name or clear the filters.</p></td></tr>{% endfor %}
+</tbody></table></div>
+<footer class="tm-pagination"><span>Showing <strong>{{ pages.start_index }}–{{ pages.end_index }}</strong> of <strong>{{ pages.paginator.count }}</strong> pages</span><div class="tm-page-controls"><nav aria-label="Venue page pagination">{% if pages.has_previous %}<a href="?{{ querystring }}&page={{ pages.previous_page_number }}" aria-label="Previous page">‹</a>{% endif %}{% for number in page_numbers %}{% if number == pages.paginator.ELLIPSIS %}<span>…</span>{% else %}<a href="?{{ querystring }}&page={{ number }}" {% if number == pages.number %}class="is-active" aria-current="page"{% endif %}>{{ number }}</a>{% endif %}{% endfor %}{% if pages.has_next %}<a href="?{{ querystring }}&page={{ pages.next_page_number }}" aria-label="Next page">›</a>{% endif %}</nav></div></footer>
+</section>
+{% endblock %}

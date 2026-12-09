@@ -1,0 +1,39 @@
+{% load static %}
+{% comment %}
+  Live homepage preview panel. Optional: highlight_section_key (string) scrolls/highlights one block.
+{% endcomment %}
+<aside class="hp-mgr-preview-col{% if preview_sticky %} hp-mgr-preview-col--sticky{% endif %}">
+  <div class="hp-mgr-preview">
+    <div class="hp-mgr-preview__head">
+      <span class="cms-kicker">{{ preview_kicker|default:"Live page preview" }}</span>
+      <div class="hp-mgr-preview__modes" role="tablist">
+        <button type="button" class="is-active" data-preview-mode="desktop" role="tab" aria-selected="true">Desktop</button>
+        <button type="button" data-preview-mode="mobile" role="tab" aria-selected="false">Mobile</button>
+      </div>
+    </div>
+    {% if published_storefront_preview_url %}
+    <details class="cms-storefront-preview" data-storefront-preview{% if cms_page.page_type == "homepage" %} open{% endif %}>
+      <summary style="padding:12px;cursor:pointer">View actual storefront</summary>
+      <div style="padding:0 12px 12px;display:flex;gap:12px;align-items:center">
+        <a href="{{ published_storefront_preview_url }}" target="_blank" rel="noopener">Open full page</a>
+        <button type="button" data-storefront-refresh>Refresh saved changes</button>
+      </div>
+      <p style="padding:0 12px;font-size:12px">Published content from the storefront. Save or publish your edits, then refresh.</p>
+      <iframe data-storefront-src="{{ published_storefront_preview_url }}" title="Actual published storefront" loading="lazy" style="width:100%;height:680px;border:0;background:white"></iframe>
+    </details>
+    <script src="{% static 'dashboard/storefront-preview.js' %}" defer></script>
+    {% endif %}
+    <div
+      class="hp-mgr-preview__frame{% if highlight_section_key %} hp-mgr-preview__frame--focus-section{% endif %}"
+      id="hp-mgr-preview-frame"
+      {% if cms_page.page_type == "homepage" and published_storefront_preview_url %}hidden{% endif %}
+      {% if highlight_section_key %}data-highlight-section="{{ highlight_section_key }}"{% endif %}
+    >
+      <div class="hp-mgr-preview__scaler">
+        <div class="cms-preview cms-preview--homepage">
+          {% include "dashboard/cms/includes/homepage_preview.html" %}
+        </div>
+      </div>
+    </div>
+  </div>
+</aside>

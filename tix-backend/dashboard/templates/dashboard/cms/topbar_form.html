@@ -1,0 +1,78 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block heading %}{{ title }}{% endblock %}
+{% block subtitle %}Changes update the live preview above as you type (save to publish).{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'dashboard/sports-navigation.css' %}?v=2">
+{% include "dashboard/cms/includes/pages_ui_styles.html" %}
+{% endblock %}
+{% block content %}
+<div class="be pui-layout topbar-workspace topbar-workspace--edit">
+  <header class="be-topbar">
+    <nav class="be-crumbs" aria-label="Breadcrumb">
+      <a href="{{ cancel_url }}">Topbar</a>
+      <span>/</span>
+      <span>{{ title }}</span>
+    </nav>
+    <div class="be-topbar__actions">
+      <a class="hp-se-pill-link" href="{{ cancel_url }}">Back to Topbar</a>
+      {% if cms_page %}<a class="hp-se-pill-link" href="{% url 'dashboard:cms-page-settings' 'topbar' %}">Page settings</a>{% endif %}
+      <button class="btn" type="submit" form="topbar-edit-form">Save</button>
+    </div>
+  </header>
+  {% include "dashboard/cms/includes/topbar_sticky_preview.html" %}
+  <section class="cms-panel topbar-edit-panel be-card">
+    <div class="cms-panel-head">
+      <div>
+        <div class="cms-kicker">Editor</div>
+        <div>{{ title }}</div>
+      </div>
+    </div>
+    {% if form.errors %}
+      <div class="topbar-edit-errors" role="alert">
+        {% for field in form %}{% for error in field.errors %}
+          <div>{{ field.label }}: {{ error }}</div>
+        {% endfor %}{% endfor %}
+        {{ form.non_field_errors }}
+      </div>
+    {% endif %}
+    <form method="post" enctype="multipart/form-data" class="topbar-edit-form" id="topbar-edit-form">
+      {% csrf_token %}
+      {% if form.content_fields %}
+      {% for field in form.content_fields %}<p>{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</p>{% endfor %}
+      <details><summary>Images &amp; additional content</summary>{% for field in form.detail_fields %}<p>{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</p>{% endfor %}</details>
+      <details><summary>Advanced settings</summary>{% for field in form.advanced_fields %}<p>{{ field.label_tag }}{{ field }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</p>{% endfor %}</details>
+      {% else %}{{ form.as_p }}{% endif %}
+      <div class="toolbar topbar-edit-form__actions">
+        <button class="btn" type="submit">Save</button>
+        <a class="btn secondary" href="{{ cancel_url }}">Cancel</a>
+      </div>
+    </form>
+  </section>
+</div>
+{% if football_nav_json is not None %}
+{{ football_nav_json|json_script:"football-nav-tree" }}
+{{ sports_nav_json|json_script:"sports-nav-tree" }}
+{{ music_nav_json|json_script:"music-nav-tree" }}
+{% endif %}
+{% endblock %}
+{% block extra_scripts %}
+{% include "dashboard/cms/includes/topbar_preview_scripts.html" %}
+{% include "dashboard/includes/cms_image_upload_extras.html" %}
+{% if highlight_nav_slug %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var labelInput = document.getElementById('id_label');
+  var slug = '{{ highlight_nav_slug|escapejs }}';
+  var root = document.querySelector('[data-topbar-preview]');
+  if (!labelInput || !root || !slug) return;
+  function syncLabel() {
+    var link = root.querySelector('[data-nav-item="' + slug + '"] [data-preview-nav-label]');
+    if (link) link.textContent = labelInput.value;
+  }
+  labelInput.addEventListener('input', syncLabel);
+  labelInput.addEventListener('change', syncLabel);
+});
+</script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,8 @@
+We reviewed your listing {{ listing.public_ref }} for {{ event }} and couldn't approve it.
+{% if listing.rejection_reason %}
+Reason: {{ listing.rejection_reason }}
+{% endif %}
+You can list the tickets again with the details corrected from My Account → My Listings. If you have any questions, reply to this email.
+
+1BoxOffice
+{{ site_url }}

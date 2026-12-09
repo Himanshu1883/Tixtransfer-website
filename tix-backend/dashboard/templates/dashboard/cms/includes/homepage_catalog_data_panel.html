@@ -1,0 +1,144 @@
+{% comment %}
+  Catalog-backed section rows grouped by tab — assign tab, hide, edit, delete.
+  Requires: page_section, section (same), cms_page, homepage_tab_labels (optional list).
+{% endcomment %}
+{% with panel=section.catalog_admin_panel %}
+{% if panel %}
+  <form id="bulk-section-{{ section.pk }}" class="hp-se-bulk-bar" method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+    {% csrf_token %}<input type="hidden" name="action" value="delete">
+    <label class="hp-se-bulk-bar__check"><input type="checkbox" onchange="document.querySelectorAll('[form=bulk-section-{{ section.pk }}]').forEach(c => c.checked=this.checked)"> Select all</label>
+    <button class="hp-se-table-btn is-danger" type="submit">Delete selected</button>
+  </form>
+
+  <p class="be-muted hp-data-panel__intro">
+    Choose which items appear in each tab. <strong>Hide</strong> keeps the row here but removes it from the live site (you can <strong>Show</strong> again).
+    <strong>Delete</strong> removes the row from this section permanently. <strong>Tab</strong> moves it (e.g. into Trending).
+  </p>
+
+  {% for group in panel.tab_groups %}
+    <div class="hp-data-panel__group">
+      <h4 class="hp-data-panel__tab-title">{{ group.grouper|default:"(no tab)" }}</h4>
+      <div class="table-wrap hp-se-table">
+        <table class="hp-data-panel__table">
+          <thead>
+            <tr>
+              <th class="cms-selection-cell"><span class="sr-only">Select</span></th><th>Item</th>
+              <th>Show in tab</th>
+              <th>Status</th>
+              <th>Featured</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in group.list %}
+              <tr class="{% if row.is_hidden %}hp-item-row--hidden{% endif %}">
+                <td class="cms-selection-cell"><input type="checkbox" form="bulk-section-{{ section.pk }}" name="entries" value="{% if row.entity_type %}{{ row.entity_type }}:{{ row.entity_id }}{% else %}cms:{{ row.cms_item_id }}{% endif %}" aria-label="Select {{ row.title }}"></td><td>
+              {% if row.bg_image %}<img src="{{ row.bg_image }}" alt="" loading="lazy" width="56" height="34" style="object-fit:cover;border-radius:5px;vertical-align:middle;margin-right:8px" title="Card background">{% endif %}
+                  <strong>{{ row.title }}</strong>
+                  {% if row.subtitle %}<span class="muted"> — {{ row.subtitle|truncatechars:48 }}</span>{% endif %}
+                  {% if row.entity_type %}<br><span class="muted">{{ row.entity_type }}:{{ row.entity_id }}</span>{% endif %}
+                </td>
+                <td>
+                  {% if row.entity_type and homepage_tab_labels %}
+                    <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}" class="hp-data-panel__tab-form">
+                      {% csrf_token %}
+                      <input type="hidden" name="action" value="set_tab">
+                      <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                      <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                      <input type="hidden" name="from_tab" value="{{ row.tab }}">
+                      <select name="tab" aria-label="Tab for {{ row.title }}">
+                        {% for tab in homepage_tab_labels %}
+                          <option value="{{ tab }}"{% if tab == row.tab %} selected{% endif %}>{{ tab }}</option>
+                        {% endfor %}
+                      </select>
+                      <button class="hp-se-table-btn" type="submit">Apply</button>
+                    </form>
+                  {% else %}
+                    <span class="muted">{{ row.tab|default:"—" }}</span>
+                  {% endif %}
+                </td>
+                <td>
+                  {% if row.is_hidden %}<span class="hp-mgr-badge hp-mgr-badge--muted">Hidden</span>{% else %}<span class="hp-mgr-badge">Visible</span>{% endif %}
+                </td>
+                <td>{% include "dashboard/cms/includes/card_featured_control.html" %}</td>
+                <td>
+                  <div class="cms-actions hp-item-actions">
+                    {% if row.entity_type %}
+                      <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                        {% csrf_token %}
+                        <input type="hidden" name="action" value="toggle_hidden">
+                        <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                        <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                        {% if row.tab %}<input type="hidden" name="tab" value="{{ row.tab }}">{% endif %}
+                        <button class="hp-se-table-btn" type="submit">
+                          {% if row.is_hidden %}Show{% else %}Hide{% endif %}
+                        </button>
+                      </form>
+                      {% if row.cms_item_id %}
+                        <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-edit' row.cms_item_id %}">Edit</a>
+                        <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-delete' row.cms_item_id %}">Delete</a>
+                      {% else %}
+                        <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                          {% csrf_token %}
+                          <input type="hidden" name="action" value="create_override">
+                          <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                          <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                          <button class="hp-se-table-btn" type="submit">Edit copy</button>
+                        </form>
+                        <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                          {% csrf_token %}
+                          <input type="hidden" name="action" value="delete">
+                          <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                          <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                          {% if row.tab %}<input type="hidden" name="tab" value="{{ row.tab }}">{% endif %}
+                          <button class="hp-se-table-btn" type="submit">Delete</button>
+                        </form>
+                      {% endif %}
+                    {% elif row.cms_item_id %}
+                      <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-delete' row.cms_item_id %}">Delete</a>
+                    {% endif %}
+                  </div>
+                </td>
+              </tr>
+            {% empty %}
+              <tr><td colspan="5" class="muted">No rows in this tab.</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  {% empty %}
+    <p class="muted">No catalog rows yet. Run catalog sync or adjust section limits.</p>
+  {% endfor %}
+
+  {% if panel.manual_rows %}
+    <h4 class="hp-data-panel__tab-title">Manual cards</h4>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th class="cms-selection-cell"><span class="sr-only">Select</span></th><th>Title</th><th>Tab</th><th>Featured</th><th></th></tr></thead>
+        <tbody>
+          {% for row in panel.manual_rows %}
+            <tr>
+              <td class="cms-selection-cell"><input type="checkbox" form="bulk-section-{{ section.pk }}" name="entries" value="{% if row.entity_type %}{{ row.entity_type }}:{{ row.entity_id }}{% else %}cms:{{ row.cms_item_id }}{% endif %}" aria-label="Select {{ row.title }}"></td><td> {{ row.title }}</td>
+              <td class="muted">{{ row.tab }}</td>
+              <td>{% include "dashboard/cms/includes/card_featured_control.html" %}</td>
+              <td>
+                <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-edit' row.cms_item_id %}">Edit</a>
+                <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-delete' row.cms_item_id %}">Delete</a>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+
+  {% include "dashboard/cms/includes/catalog_picker_embed.html" with section=section catalog_picker_kinds=section.catalog_picker_kinds %}
+  <p class="muted hp-data-panel__footer">
+    <a href="{% url 'dashboard:cms-section-item-add' %}?section={{ section.pk }}">+ Add from catalog</a>
+    ·
+    <a href="{% url 'dashboard:cms-section-item-add' %}?section={{ section.pk }}&amp;manual=1">Custom card</a>
+    · <a href="{% url 'dashboard:events' %}">Browse events</a> for catalog IDs
+  </p>
+{% endif %}
+{% endwith %}

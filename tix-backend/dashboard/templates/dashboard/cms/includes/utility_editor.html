@@ -1,0 +1,33 @@
+<section class="cms-panel utility-editor" id="utility-bar">
+  <div class="cms-panel-head">
+    <div><div class="cms-kicker">Topbar</div><h2>Utility bar</h2><p class="muted">Manage the message, reviews, links, languages and currencies above the main navigation.</p></div>
+    {% for node in utility_tree %}<a class="btn" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ node.menu.pk }}">+ Add item</a>{% endfor %}
+  </div>
+  <form method="post" class="utility-message">
+    {% csrf_token %}
+    {{ utility_form.non_field_errors }}
+    <label for="{{ utility_form.utility_tagline.id_for_label }}">{{ utility_form.utility_tagline.label }}</label>
+    {{ utility_form.utility_tagline }}
+    {{ utility_form.utility_tagline.errors }}
+    <label for="{{ utility_form.trustpilot_header.id_for_label }}">{{ utility_form.trustpilot_header.label }}</label>
+    {{ utility_form.trustpilot_header }}
+    {{ utility_form.trustpilot_header.errors }}
+    <label for="{{ utility_form.trustpilot_widgets.id_for_label }}">{{ utility_form.trustpilot_widgets.label }}</label>
+    {{ utility_form.trustpilot_widgets }}
+    {{ utility_form.trustpilot_widgets.errors }}
+    <span class="muted">{{ utility_form.trustpilot_widgets.help_text }}</span>
+    <div class="utility-message__footer"><span class="muted">{{ utility_form.utility_tagline.help_text }}</span><button class="btn" type="submit">Save message</button></div>
+  </form>
+  {% for node in utility_tree %}
+  <div class="utility-menu-heading">
+    <div><strong>{{ node.menu.label }}</strong> <span class="utility-status{% if not node.menu.is_visible %} utility-status--hidden{% endif %}">{% if node.menu.is_visible %}Visible{% else %}Hidden{% endif %}</span></div>
+    <a class="btn secondary" href="{% url 'dashboard:cms-menu-edit' node.menu.pk %}">Menu name &amp; visibility</a>
+  </div>
+  <div class="utility-item-list">
+  {% for row in node.rows %}
+    {% include "dashboard/cms/includes/utility_item_row.html" with item=row.item child=False %}
+    {% for child in row.children %}{% include "dashboard/cms/includes/utility_item_row.html" with item=child child=True %}{% endfor %}
+  {% empty %}<p class="muted utility-empty">No utility items yet. Add your first link, review rating or dropdown.</p>{% endfor %}
+  </div>
+  {% empty %}<div class="utility-empty"><p>No utility menu yet.</p><a class="btn secondary" href="{% url 'dashboard:cms-menu-add' %}">Create a menu with key “utility”</a></div>{% endfor %}
+</section>

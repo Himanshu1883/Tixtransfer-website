@@ -1,0 +1,107 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'dashboard/blog-editor.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/homepage-section-editor.css' %}">
+{% endblock %}
+{% block heading %}{% endblock %}
+{% block subtitle %}{% endblock %}
+{% block content %}
+{% include "dashboard/cms/includes/homepage_manager_styles.html" %}
+<div class="be hp-se" id="hp-section-item-editor">
+  <header class="be-topbar">
+    <nav class="be-crumbs" aria-label="Breadcrumb">
+      <a href="{{ cancel_url }}?edit_tab=data">{{ cms_page.title }}</a>
+      <span>/</span>
+      <span>{{ page_section.heading|default:page_section.key }}</span>
+      <span>/</span>
+      <span>{{ title }}</span>
+    </nav>
+    <div class="be-topbar__status">
+      <span class="be-pill be-pill--live">{{ page_section.key }}</span>
+      <span class="be-muted">Updates the live preview as you type</span>
+    </div>
+    <div class="be-topbar__actions">
+      <a class="btn secondary" href="{{ cancel_url }}?edit_tab=data">Back to section</a>
+      <button class="btn" type="submit" form="hp-section-item-form">Save card</button>
+    </div>
+  </header>
+
+  <div class="be-shell hp-section-editor-shell">
+    <div class="be-main">
+      {% if catalog_picker_kinds and not section_item.pk %}
+        <section class="be-card">
+          {% include "dashboard/cms/includes/catalog_picker_embed.html" with section=page_section catalog_picker_kinds=catalog_picker_kinds %}
+        </section>
+      {% endif %}
+
+      <form method="post" enctype="multipart/form-data" class="hp-se-form" id="hp-section-item-form">
+        {% csrf_token %}
+        <section class="be-card">
+          <div class="be-card__head">
+            <div>
+              <h3>{{ title }}</h3>
+              <p class="be-muted">Card in the <strong>{{ page_section.heading|default:page_section.key }}</strong> section.</p>
+            </div>
+          </div>
+          {% include "dashboard/cms/includes/homepage_section_form_fields.html" with fields=form.visible_fields %}
+        </section>
+      </form>
+      {% include "dashboard/includes/cms_image_upload_extras.html" %}
+    </div>
+
+    {% if preview %}
+      {% include "dashboard/cms/includes/homepage_live_preview.html" with preview_sticky=True preview_kicker="Live card preview" highlight_section_key=page_section.key %}
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+{% if preview %}
+  {% include "dashboard/cms/includes/homepage_preview_scripts.html" %}
+{% endif %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var previewBlock = document.querySelector('[data-hp-section-key="{{ page_section.key|escapejs }}"]');
+  var itemId = {{ section_item.pk|default:"null" }};
+  var sectionKey = '{{ page_section.key|escapejs }}';
+
+  function bind(id, selector, root) {
+    var input = document.getElementById(id);
+    if (!input || !root) return;
+    var target = root.querySelector(selector);
+    if (!target) return;
+    function apply() { target.textContent = input.value || ''; }
+    input.addEventListener('input', apply);
+    input.addEventListener('change', apply);
+    apply();
+  }
+
+  if (previewBlock && itemId) {
+    if (sectionKey === 'stats') {
+      var stat = previewBlock.querySelector('[data-preview-stat-id="' + itemId + '"]');
+      if (stat) {
+        stat.classList.add('is-focus-target');
+        bind('id_title', '[data-preview-stat-title]', stat);
+        bind('id_body', '[data-preview-stat-detail]', stat);
+        bind('id_stat_value', '[data-preview-stat-value]', stat);
+        stat.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+    } else if (sectionKey === 'why-us') {
+      var benefit = previewBlock.querySelector('[data-preview-benefit-id="' + itemId + '"]');
+      if (benefit) {
+        benefit.classList.add('is-focus-target');
+        bind('id_title', '[data-preview-benefit-title]', benefit);
+        bind('id_body', '[data-preview-benefit-body]', benefit);
+        benefit.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+    }
+  }
+
+  var frame = document.getElementById('hp-mgr-preview-frame');
+  if (frame && sectionKey && typeof window.focusHomepagePreviewSection === 'function') {
+    window.focusHomepagePreviewSection(frame, sectionKey, { center: true, inset: 8 });
+  }
+});
+</script>
+{% endblock %}

@@ -1,0 +1,345 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block main_class %} main--blog{% endblock %}
+{% block title %}{% if post %}Edit · {{ post.title }}{% else %}New blog post{% endif %} · 1BoxOffice{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">
+<link rel="stylesheet" href="{% static 'dashboard/blog-editor.css' %}?v=20261116-blog-workspace">
+{% endblock %}
+{% block heading %}{% if post %}Edit post{% else %}Write a new post{% endif %}{% endblock %}
+{% block subtitle %}Write, preview, and publish articles to the storefront blog.{% endblock %}
+{% block content %}
+<form method="post" enctype="multipart/form-data" id="be-form" class="be be-basic-editor" novalidate
+      data-media-upload-url="{{ media_upload_url }}"
+      data-storefront-base="{{ storefront_base }}"
+      data-is-new="{% if post %}0{% else %}1{% endif %}"
+      data-was-published="{% if post and post.is_published %}1{% else %}0{% endif %}"
+      data-today="{{ today|date:'Y-m-d' }}">
+  {% csrf_token %}
+  {{ form.is_published.as_hidden }}
+
+  <header class="be-topbar">
+    <a class="be-crumbs" href="{% url 'dashboard:blog-posts' %}">← All posts</a>
+    <div class="be-topbar__status">
+      {% if post and post.is_published %}
+        <span class="be-pill be-pill--live">● Published</span>
+      {% elif post %}
+        <span class="be-pill">Draft</span>
+      {% else %}
+        <span class="be-pill">New draft</span>
+      {% endif %}
+      <span class="be-muted" id="be-save-state">{% if modified_at %}Saved {{ modified_at|date:"d M Y, H:i" }}{% elif post %}Saved{% else %}Not saved yet{% endif %}</span>
+    </div>
+    <div class="be-topbar__actions">
+      {% if live_url %}<a class="btn secondary" href="{{ live_url }}" target="_blank" rel="noopener">View live ↗</a>{% endif %}
+      {% if post and post.is_published %}
+        <button class="btn secondary" type="submit" name="action" value="draft">Switch to draft</button>
+        <button class="btn" type="submit" name="action" value="update" data-be-save>Update</button>
+      {% else %}
+        <button class="btn secondary" type="submit" name="action" value="draft" data-be-save>Save draft</button>
+        <button class="btn" type="submit" name="action" value="publish">Publish</button>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if form.errors %}
+    <div class="be-alert" role="alert">
+      <p>Please correct the following before saving:</p>
+      {{ form.non_field_errors }}
+      <ul>{% for field in form %}{% for error in field.errors %}<li><a href="#{{ field.id_for_label }}">{{ field.label }}: {{ error }}</a></li>{% endfor %}{% endfor %}</ul>
+    </div>
+  {% endif %}
+
+  <div class="be-shell">
+    <div class="be-main">
+      <section class="be-card be-writer">
+        <label class="be-sr" for="id_title">Title</label>
+        <textarea name="title" id="id_title" class="be-title" rows="1" maxlength="255" placeholder="Add title" required>{{ form.title.value|default:'' }}</textarea>
+        {% if form.title.errors %}<p class="be-error">{{ form.title.errors|join:" " }}</p>{% endif %}
+
+        <div class="be-permalink">
+          <span class="be-muted">Permalink:</span>
+          <span class="be-permalink__base">{{ storefront_base }}</span>
+          <input type="text" name="slug" id="id_slug" value="{{ form.slug.value|default:'' }}" maxlength="120" placeholder="auto-from-title" aria-label="URL slug">
+        </div>
+        {% if form.slug.errors %}<p class="be-error">{{ form.slug.errors|join:" " }}</p>{% endif %}
+
+        <div id="be-body-fallback">
+          <label class="be-label" for="id_content_html">Article body (HTML)</label>
+          <p class="be-hint" id="be-body-help">If the visual editor is unavailable, you can edit and save your article here. HTML formatting is supported.</p>
+          {{ form.content_html }}
+        </div>
+        <div id="be-toolbar">
+          <span class="ql-formats">
+            <select class="ql-header">
+              <option value="2">Heading</option>
+              <option value="3">Subheading</option>
+              <option value="4">Small heading</option>
+              <option selected>Paragraph</option>
+            </select>
+          </span>
+          <span class="ql-formats">
+            <button class="ql-bold" type="button"></button>
+            <button class="ql-italic" type="button"></button>
+            <button class="ql-underline" type="button"></button>
+            <button class="ql-strike" type="button"></button>
+          </span>
+          <span class="ql-formats">
+            <button class="ql-list" value="bullet" type="button"></button>
+            <button class="ql-list" value="ordered" type="button"></button>
+            <button class="ql-blockquote" type="button"></button>
+            <button class="ql-code-block" type="button"></button>
+          </span>
+          <span class="ql-formats">
+            <button class="ql-link" type="button"></button>
+            <button class="ql-image" type="button" title="Upload image"></button>
+          </span>
+          <span class="ql-formats"><button class="ql-clean" type="button"></button></span>
+        </div>
+        <div class="be-blocks" role="toolbar" aria-label="Insert article block">
+          <span class="be-blocks__label">Insert block</span>
+          <button type="button" data-be-insert="summary" title="Highlighted Article Summary box with key facts">☰ Summary box</button>
+          <button type="button" data-be-insert="table" title="Comparison table, price list or schedule">▦ Table</button>
+          <button type="button" data-be-insert="cta" title="Green buy-tickets button">➜ Buy button</button>
+          <button type="button" data-be-insert="steps" title="Numbered how-to steps">① Steps</button>
+          <button type="button" data-be-insert="faq" title="Expandable questions and answers">? FAQs</button>
+          <button type="button" data-be-insert="sources" title="Small print citing sources">❝ Sources</button>
+        </div>
+        <div id="be-editor" class="be-editor" data-placeholder="Start writing your story… Use the toolbar for headings, lists, quotes, links and images (drag &amp; drop or paste images too)."></div>
+        {% if form.content_html.errors %}<p class="be-error">{{ form.content_html.errors|join:" " }}</p>{% endif %}
+        <footer class="be-writer__foot">
+          <span id="be-words">0 words</span>
+          <span>·</span>
+          <span id="be-read">0 min read</span>
+          <span class="be-muted be-writer__hint">Click a block to edit it · Ctrl/⌘ + S saves · images upload to S3</span>
+        </footer>
+      </section>
+
+      <section class="be-card" data-pv-focus="card">
+        <div class="be-card__head">
+          <div>
+            <h3>Excerpt</h3>
+            <p class="be-muted">Teaser on the /blog card and the intro line under the article title. Leave blank to auto-generate.</p>
+          </div>
+          <button type="button" class="btn secondary btn--compact" id="be-gen-excerpt">Generate from article</button>
+        </div>
+        <textarea name="excerpt" id="id_excerpt" class="input" rows="3" maxlength="600">{{ form.excerpt.value|default:'' }}</textarea>
+        <p class="be-counter"><span id="be-excerpt-count">0</span> characters · ~180 reads best on the card</p>
+      </section>
+
+      <section class="be-card" data-pv-focus="article">
+        <div class="be-card__head">
+          <div>
+            <h3>Article page</h3>
+            <p class="be-muted">Byline and “Written by” box on /blog/your-slug. The “In this guide” contents list is built automatically from your Headings.</p>
+          </div>
+        </div>
+        <div class="be-inline2">
+          <div>
+            <label class="be-label" for="id_author_name">Author</label>
+            <input type="text" name="author_name" id="id_author_name" class="input" value="{{ form.author_name.value|default:'' }}" maxlength="128" placeholder="1BoxOffice Team">
+          </div>
+          <div>
+            <label class="be-label" for="id_published_at">Display date</label>
+            {{ form.published_at }}
+            <p class="be-hint">Shown on the article. Publish makes the post live immediately.</p>
+          </div>
+        </div>
+        {% if form.published_at.errors %}<p class="be-error">{{ form.published_at.errors|join:" " }}</p>{% endif %}
+        <label class="be-label" for="id_author_bio">Author bio</label>
+        <textarea name="author_bio" id="id_author_bio" class="input" rows="3" placeholder="One or two lines about the writer.">{{ form.author_bio.value|default:'' }}</textarea>
+      </section>
+
+      <div class="be-grid2" data-pv-focus="card">
+        <section class="be-card">
+          <h3>Featured image</h3>
+          <p class="be-muted">Card photo on /blog and the hero on the article page.</p>
+          <div class="be-drop" id="be-drop" tabindex="0" role="button" aria-label="Upload featured image">
+            <img id="be-image-thumb" alt="" {% if not form.image_url.value %}hidden{% endif %} src="{{ form.image_url.value|default:'' }}">
+            <div class="be-drop__empty" id="be-drop-empty" {% if form.image_url.value %}hidden{% endif %}>
+              <strong>Drop an image or click to upload</strong>
+              <span>JPG, PNG or WebP · 1600×1000 works best</span>
+            </div>
+          </div>
+          <div class="be-hidden-file">{{ form.image_url_upload }}</div>
+          <label class="be-label" for="id_image_url">…or paste an image URL</label>
+          <input type="url" name="image_url" id="id_image_url" class="input" value="{{ form.image_url.value|default:'' }}" maxlength="1024" placeholder="https://…">
+          {% if form.image_url.errors %}<p class="be-error">{{ form.image_url.errors|join:" " }}</p>{% endif %}
+          {% if form.image_url_upload.errors %}<p class="be-error">{{ form.image_url_upload.errors|join:" " }}</p>{% endif %}
+          <button type="button" class="be-link-btn" id="be-image-remove">Remove image</button>
+        </section>
+
+        <section class="be-card">
+          <h3>Card details</h3>
+          <label class="be-label" for="be-category">Category</label>
+          <select id="be-category" class="input">
+            <option value="" data-label="" data-slug="">— No category —</option>
+            {% for cat in blog_categories %}
+              <option value="{{ cat.slug }}" data-label="{{ cat.label }}" data-slug="{{ cat.slug }}">{{ cat.label }}</option>
+            {% endfor %}
+            <option value="__custom">Custom…</option>
+          </select>
+          <div id="be-category-custom" class="be-inline2">
+            <div>
+              <label class="be-label" for="id_category_label">Badge text</label>
+              <input type="text" name="category_label" id="id_category_label" class="input" value="{{ form.category_label.value|default:'' }}" maxlength="128">
+            </div>
+            <div>
+              <label class="be-label" for="id_category_slug">Filter slug</label>
+              <input type="text" name="category_slug" id="id_category_slug" class="input" value="{{ form.category_slug.value|default:'' }}" maxlength="64">
+            </div>
+          </div>
+          <p class="be-hint">Topic chips on /blog filter by this category.</p>
+
+          <label class="be-label" for="id_topic_label">Image overlay tag</label>
+          <input type="text" name="topic_label" id="id_topic_label" class="input" value="{{ form.topic_label.value|default:'' }}" maxlength="128" placeholder="e.g. Fan Experience &amp; Culture">
+
+          <label class="be-toggle">
+            {{ form.is_featured }}
+            <span>
+              <strong>Feature this post</strong>
+              <small>Shows in the big featured slot at the top of /blog page 1. When published, replaces the current featured post.</small>
+            </span>
+          </label>
+        </section>
+      </div>
+
+      <details class="be-card be-details" {% if form.seo_title.errors or form.seo_description.errors %}open{% endif %}>
+        <summary><h3>Search engine (SEO)</h3><span class="be-muted">Optional — falls back to title and excerpt</span></summary>
+        <label class="be-label" for="id_seo_title">SEO title</label>
+        <input type="text" name="seo_title" id="id_seo_title" class="input" value="{{ form.seo_title.value|default:'' }}" maxlength="255">
+        <p class="be-counter"><span id="be-seo-title-count">0</span> / 60</p>
+        <label class="be-label" for="id_seo_description">Meta description</label>
+        <textarea name="seo_description" id="id_seo_description" class="input" rows="3" maxlength="320">{{ form.seo_description.value|default:'' }}</textarea>
+        <p class="be-counter"><span id="be-seo-desc-count">0</span> / 160</p>
+        <div class="be-serp" aria-label="Google result preview">
+          <span class="be-serp__url" id="be-serp-url"></span>
+          <span class="be-serp__title" id="be-serp-title"></span>
+          <span class="be-serp__desc" id="be-serp-desc"></span>
+        </div>
+      </details>
+
+      <details class="be-card be-details" {% if form.href.errors %}open{% endif %}>
+        <summary><h3>Advanced</h3><span class="be-muted">Custom link and ordering</span></summary>
+        <label class="be-label" for="id_href">Custom card link</label>
+        <input type="text" name="href" id="id_href" class="input" value="{{ form.href.value|default:'' }}" maxlength="512" placeholder="Leave blank for /blog/your-slug">
+        {% if form.href.errors %}<p class="be-error">{{ form.href.errors|join:" " }}</p>{% endif %}
+        <p class="be-hint">Use an external https:// URL only if the article lives on another site.</p>
+        <label class="be-label" for="id_sort_order">Tie-break order</label>
+        <input type="number" name="sort_order" id="id_sort_order" class="input" min="0" value="{{ form.sort_order.value|default:0 }}">
+        <p class="be-hint">Posts are newest-first; this only orders posts published on the same date.</p>
+      </details>
+
+      {% if post %}
+        <p class="be-danger"><a href="{% url 'dashboard:blog-post-delete' post.pk %}">Delete this post permanently</a></p>
+      {% endif %}
+    </div>
+
+    <aside class="be-preview" aria-label="Live preview">
+      <div class="be-preview__inner">
+        <div class="be-preview__head">
+          <strong>Live preview</strong>
+          <div class="be-seg" role="tablist" aria-label="Preview">
+            <button type="button" class="is-active" data-pv-tab="card" role="tab">Card on /blog</button>
+            <button type="button" data-pv-tab="featured" role="tab">Featured slot</button>
+            <button type="button" data-pv-tab="article" role="tab">Article page</button>
+          </div>
+          <div class="be-seg be-seg--small" aria-label="Device">
+            <button type="button" class="is-active" data-pv-device="desktop">Desktop</button>
+            <button type="button" data-pv-device="mobile">Mobile</button>
+          </div>
+        </div>
+
+        <p class="be-where" id="be-where"
+           data-slot-page="{{ grid_slot.page|default:'' }}"
+           data-slot-pos="{{ grid_slot.slot|default:'' }}"
+           data-slot-per="{{ grid_slot.per_page|default:'' }}"></p>
+
+        <div class="be-frame" id="be-frame">
+          <div class="be-pane" data-pv-pane="card">
+            <div class="be-site-crumb">1boxoffice.com/blog</div>
+            <div class="bf-grid">
+              <article class="bf-card bf-card--live">
+                <span class="bf-you">Your post</span>
+                <div class="bf-card__media">
+                  <img data-pv="image" alt="" hidden>
+                  <div class="bf-noimg" data-pv="noimage">Add a featured image</div>
+                  <span class="bf-topic" data-pv="topic" hidden></span>
+                </div>
+                <div class="bf-card__body">
+                  <div class="bf-card__meta">
+                    <span class="bf-badge" data-pv="badge" hidden></span><span></span>
+                    <span class="bf-date" data-pv="date-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span data-pv="date"></span></span>
+                  </div>
+                  <h3 class="bf-card__title" data-pv="title"></h3>
+                  <p class="bf-card__excerpt" data-pv="excerpt"></p>
+                  <span class="bf-readmore">Read More →</span>
+                </div>
+              </article>
+              <div class="bf-ghost" aria-hidden="true"><div></div><span></span><span></span><span></span></div>
+              <div class="bf-ghost" aria-hidden="true"><div></div><span></span><span></span><span></span></div>
+            </div>
+          </div>
+
+          <div class="be-pane" data-pv-pane="featured" hidden>
+            <div class="be-site-crumb">1boxoffice.com/blog · top of page 1</div>
+            <article class="bf-feature">
+              <div class="bf-feature__media">
+                <img data-pv="image" alt="" hidden>
+                <div class="bf-noimg" data-pv="noimage">Add a featured image</div>
+              </div>
+              <div class="bf-feature__body">
+                <span class="bf-badge" data-pv="badge" hidden></span>
+                <h2 class="bf-feature__title" data-pv="title"></h2>
+                <p class="bf-card__excerpt" data-pv="excerpt"></p>
+                <p class="bf-date" data-pv="date-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span data-pv="date"></span></p>
+              </div>
+            </article>
+          </div>
+
+          <div class="be-pane" data-pv-pane="article" hidden>
+            <div class="be-site-crumb" data-pv="url"></div>
+            <article class="ba">
+              <nav class="ba-crumbs">Home <span>/</span> Blog <span>/</span> <b data-pv="title"></b></nav>
+              <span class="bf-badge" data-pv="badge" hidden></span>
+              <h1 class="ba-title" data-pv="title"></h1>
+              <p class="ba-standfirst" data-pv="standfirst" hidden></p>
+              <p class="ba-meta"><span data-pv="author-wrap"><span data-pv="author"></span> · </span>Updated <span data-pv="date"></span> · <span data-pv="read"></span></p>
+              <div class="ba-hero">
+                <img data-pv="image" alt="" hidden>
+                <div class="bf-noimg" data-pv="noimage">Add a featured image</div>
+              </div>
+              <nav class="ba-toc" data-pv="toc" hidden><strong>In this guide</strong><ol></ol></nav>
+              <div class="ba-body blog-prose" data-pv="body"></div>
+              <aside class="ba-author" data-pv="author-box" hidden>
+                <span class="ba-author__avatar" data-pv="author-initials"></span>
+                <div>
+                  <small>Written by</small>
+                  <strong data-pv="author"></strong>
+                  <p data-pv="author-bio" hidden></p>
+                </div>
+              </aside>
+            </article>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+<section class="seo-card" style="margin-top:24px;padding:20px">
+  <h2>Arabic translation</h2><p>Edit the English article above and its Arabic text here. Links and publication settings remain shared.</p>
+  {% for pair in form.arabic_pairs %}<div style="padding:16px 0;border-bottom:1px solid var(--border,#e2e7ef)">
+    <h3 style="font-size:14px;font-weight:500">{{ pair.label }}</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+      <label>English source<textarea class="input" rows="3" readonly lang="en" dir="ltr">{{ pair.english }}</textarea></label>
+      <label>العربية {{ pair.arabic }}{{ pair.arabic.errors }}</label>
+    </div>
+  </div>{% endfor %}
+</section>
+</form>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+<script src="{% static 'dashboard/blog-editor-blocks.js' %}"></script>
+<script src="{% static 'dashboard/blog-editor.js' %}?v=20261116-blog-workspace"></script>
+{% endblock %}

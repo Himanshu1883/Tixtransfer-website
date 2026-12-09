@@ -1,0 +1,52 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Delete event{% endblock %}
+{% block subtitle %}{{ event.match_name }}{% endblock %}
+{% block top_actions %}
+  <a class="btn secondary" href="{% url 'dashboard:event-detail' event.pk %}">Back to event</a>
+{% endblock %}
+{% block content %}
+<style>
+  .event-delete-card {
+    max-width: 520px;
+    border: 1px solid rgba(175, 31, 36, 0.22);
+    border-radius: var(--radius);
+    background: #fffbfb;
+    padding: 20px 22px;
+  }
+  .event-delete-card h2 { margin: 0 0 10px; font-size: 15px; color: #af1f24; }
+  .event-delete-card p, .event-delete-card li { margin: 0 0 12px; font-size: 13px; color: var(--muted); line-height: 1.55; }
+  .event-delete-card ul { margin: 0 0 16px; padding-inline-start: 18px; }
+  .event-delete-card .toolbar { margin-bottom: 0; }
+  .btn.btn-danger-solid { background: #af1f24; color: #fff; border: 0; }
+  .btn.btn-danger-solid:hover { background: #8f181c; color: #fff; }
+</style>
+<div class="event-delete-card">
+  <h2>Delete this event?</h2>
+  <p>
+    <strong>{{ event.match_name|default:event.pk }}</strong>
+    {% if event.match_date %} · {{ event.match_date }}{% endif %}
+    will be removed from the catalog.
+  </p>
+  {% if cms_pages %}
+  <p>These CMS event pages will be deleted with it:</p>
+  <ul>{% for page in cms_pages %}<li>{{ page.title }} ({{ page.slug }})</li>{% endfor %}</ul>
+  {% endif %}
+  {% if blockers %}
+  <p><strong>This event cannot be deleted yet.</strong></p>
+  <ul>{% for blocker in blockers %}<li>{{ blocker }}</li>{% endfor %}</ul>
+  <p><a href="{% url 'dashboard:event-lifecycle' %}?event_id={{ event.pk|urlencode }}">Open event lifecycle</a> to cancel it instead.</p>
+  <div class="toolbar">
+    <a class="btn secondary" href="{% url 'dashboard:event-detail' event.pk %}">Back</a>
+  </div>
+  {% else %}
+  <p>This cannot be undone. Cancelled or refunded orders stay in the orders list.</p>
+  <form method="post">
+    {% csrf_token %}
+    <div class="toolbar">
+      <button class="btn btn-danger-solid" type="submit">Yes, delete event</button>
+      <a class="btn secondary" href="{% url 'dashboard:event-detail' event.pk %}">Cancel</a>
+    </div>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}

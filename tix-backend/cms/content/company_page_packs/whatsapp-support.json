@@ -1,0 +1,55 @@
+{
+  "slug": "whatsapp-support",
+  "title": "WhatsApp Support",
+  "seo_title": "WhatsApp Support",
+  "seo_description": "",
+  "extra": {
+    "source_url": "https://www.1boxoffice.com/en",
+    "scraped_at": "2026-10-05",
+    "source_sha256": "",
+    "content_status": "scraped-footer-link",
+    "ui_only": true,
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "WhatsApp Support",
+        "href": "/whatsapp-support"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "key": "hero",
+      "heading": "WhatsApp Support",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      },
+      "items": [],
+      "sort_order": 10
+    },
+    {
+      "key": "support",
+      "heading": "Customer support",
+      "body": "",
+      "extra": {
+        "source": "cms",
+        "layout": "contact_links"
+      },
+      "items": [
+        {
+          "title": "Chat on WhatsApp",
+          "body": "",
+          "href": "https://wa.me/+447498070285",
+          "extra": {},
+          "slug": "chat-on-whatsapp-1",
+          "sort_order": 10
+        }
+      ],
+      "sort_order": 20
+    }
+  ]
+}

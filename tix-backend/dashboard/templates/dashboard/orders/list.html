@@ -1,0 +1,107 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}Orders &amp; Reservations{% endblock %}
+{% block heading %}Orders &amp; reservations{% endblock %}
+{% block subtitle %}Customer orders: payment, booking with SeatsBrokers and delivery.{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/orders.css' %}"><link rel="stylesheet" href="{% static 'dashboard/orders-modern.css' %}">{% endblock %}
+
+{% block workspace_topbar %}<div class="om-topbar"><form method="get" class="om-top-search"><span aria-hidden="true">⌕</span><input type="search" name="q" value="{{ search }}" placeholder="Search orders, customers, events, tickets…" aria-label="Quick search orders" id="om-quick-search"><kbd>⌘ K</kbd></form><div class="om-account"><span class="om-date">{% include "dashboard/orders/icon.html" with name="calendar" %}{{ dashboard_today|date:'M j, Y' }}</span><span>{{ dashboard_user.email }}</span><a class="orders-button" href="{% url 'dashboard:logout' %}">Logout</a></div></div>{% endblock %}
+{% block content %}
+{% include "dashboard/orders/icons.html" %}
+<div class="orders-page">
+<nav class="om-breadcrumb" aria-label="Breadcrumb"><a href="{% url 'dashboard:home' %}">Dashboard</a><span>/</span><span>Orders &amp; Reservations</span></nav>
+<header class="om-heading"><div><h1>Orders &amp; Reservations</h1><p>Manage customer orders, payments, SeatsBrokers bookings, and delivery details.</p></div><div><a class="orders-button" id="orders-export-top" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}export=csv">{% include 'dashboard/orders/icon.html' with name='download' %}<span>Export</span></a><a class="orders-button orders-button--primary" href="{% url 'dashboard:customers' %}">{% include 'dashboard/cms/includes/team_icon.html' with name='people' %}Customers</a></div></header>
+  <section class="orders-stats" aria-label="Order overview">
+    <article class="orders-stat"><span class="orders-stat__icon">{% include 'dashboard/orders/icon.html' with name='cart' %}</span><div class="orders-stat__body"><h2>Total Orders</h2><strong class="orders-stat__value">{{ order_stats.total }}</strong><p>All customer orders</p></div>{% include 'dashboard/orders/activity.html' with bars=order_activity.total label='Orders' %}</article>
+    <article class="orders-stat orders-stat--green"><span class="orders-stat__icon">{% include 'dashboard/orders/icon.html' with name='check' %}</span><div class="orders-stat__body"><h2>Confirmed</h2><strong class="orders-stat__value">{{ order_stats.confirmed }}</strong><p>{{ order_stats.confirmed_percent }}% of total</p></div>{% include 'dashboard/orders/activity.html' with bars=order_activity.confirmed label='Confirmed orders' %}</article>
+    <article class="orders-stat orders-stat--orange"><span class="orders-stat__icon">{% include 'dashboard/orders/icon.html' with name='clock' %}</span><div class="orders-stat__body"><h2>Pending</h2><strong class="orders-stat__value">{{ order_stats.pending }}</strong><p>{{ order_stats.awaiting_payment }} awaiting payment</p></div>{% include 'dashboard/orders/activity.html' with bars=order_activity.pending label='Pending orders' %}</article>
+    <article class="orders-stat orders-stat--pink"><span class="orders-stat__icon">{% include 'dashboard/orders/icon.html' with name='close' %}</span><div class="orders-stat__body"><h2>Failed / Refunded</h2><strong class="orders-stat__value">{{ order_stats.problems }}</strong><p>{{ order_stats.problems_percent }}% of total</p></div>{% include 'dashboard/orders/activity.html' with bars=order_activity.problems label='Failed and refunded orders' %}</article>
+    <article class="orders-stat orders-stat--revenue">
+      <span class="orders-stat__icon">{% include "dashboard/orders/icon.html" with name="bars" %}</span>
+      <div class="orders-stat__body">
+        <div class="orders-stat__heading"><h2>Total revenue</h2>
+          <select name="revenue_period" form="orders-filters" aria-label="Revenue period" data-submit-filter>
+            <option value="all"{% if revenue_period == 'all' %} selected{% endif %}>All time</option>
+            <option value="month"{% if revenue_period == 'month' %} selected{% endif %}>This month</option>
+            <option value="30days"{% if revenue_period == '30days' %} selected{% endif %}>Last 30 days</option>
+            <option value="today"{% if revenue_period == 'today' %} selected{% endif %}>Today</option>
+          </select>
+        </div>
+        {% for total in revenue_totals %}<strong class="orders-stat__money">{{ total.currency }} {{ total.amount }}</strong>{% empty %}<strong class="orders-stat__money">0.00</strong>{% endfor %}
+        <p>{% if revenue_totals %}Paid bookings · by currency{% else %}No paid bookings yet{% endif %}</p>
+      </div>
+    </article>
+  </section>
+
+  <form class="orders-filters" id="orders-filters" method="get" data-user-id="{{ dashboard_user.pk }}">
+<div class="om-filter-row om-filter-row--primary">
+
+    <label class="orders-filter om-search-filter"><span>Search</span><div class="orders-search">{% include 'dashboard/orders/icon.html' with name='search' %}<input type="search" name="q" value="{{ search }}" placeholder="Order ID, customer, event, email…"></div></label>
+    <label class="orders-filter"><span>Status</span><select name="status"><option value="">All Status</option>{% for value, label in status_options %}<option value="{{ value }}"{% if selected_status == value %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    <label class="orders-filter"><span>Event</span><select name="event"><option value="">All events</option>{% for value,label in event_options %}<option value="{{ value }}" {% if selected_event == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+    <div class="orders-filter"><span id="orders-date-label">Date range</span>
+      <details class="orders-date" data-popover>
+        <summary aria-labelledby="orders-date-label orders-date-value">{% include "dashboard/orders/icon.html" with name="calendar" %}<span id="orders-date-value">{% if start_date or end_date %}{{ start_date|default:"Any date" }} – {{ end_date|default:"Any date" }}{% else %}Select date range{% endif %}</span></summary>
+        <div class="orders-popover orders-date__fields"><label>From<input type="date" name="start_date" value="{{ start_date }}"></label><label>To<input type="date" name="end_date" value="{{ end_date }}"></label><button class="orders-button orders-button--primary" type="submit">Apply dates</button></div>
+      </details>
+    </div>
+    <label class="orders-filter"><span>Currency</span><select name="currency"><option value="">All Currencies</option>{% for currency in currencies %}<option value="{{ currency }}"{% if selected_currency == currency %} selected{% endif %}>{{ currency }}</option>{% endfor %}</select></label>
+</div><div class="om-filter-row om-filter-row--secondary">
+<label class="orders-filter"><span>Delivery type</span><select name="delivery"><option value="">All types</option>{% for value in delivery_options %}<option {% if selected_delivery == value %}selected{% endif %}>{{ value }}</option>{% endfor %}</select></label>
+<label class="orders-filter"><span>Payment status</span><select name="payment"><option value="">All payments</option>{% for value,label in payment_options %}<option value="{{ value }}" {% if selected_payment == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+<label class="orders-filter"><span>SeatsBrokers status</span><select name="supplier"><option value="">All SeatsBrokers statuses</option>{% for value in supplier_options %}<option {% if selected_supplier == value %}selected{% endif %}>{{ value }}</option>{% endfor %}</select></label>
+<label class="orders-filter"><span>Event country</span><select name="country"><option value="">All countries</option>{% for value in country_options %}<option {% if selected_country == value %}selected{% endif %}>{{ value }}</option>{% endfor %}</select></label>
+<label class="orders-filter"><span>Sort by</span><select name="sort"><option value="newest" {% if sort == 'newest' %}selected{% endif %}>Newest first</option><option value="oldest" {% if sort == 'oldest' %}selected{% endif %}>Oldest first</option></select></label>
+<div class="orders-filter-actions"><button class="orders-button orders-button--primary" type="submit">Apply Filters</button><a class="orders-button orders-button--reset" href="{% url 'dashboard:orders' %}">Reset</a><details class="om-saved-filter" data-popover><summary class="orders-button">Save filter</summary><div class="orders-popover"><p>Keep these filters in this browser.</p><button class="orders-button" id="om-save-filter" type="button">Save current filter</button><a class="orders-button" id="om-load-filter" hidden>Load saved filter</a><button class="orders-button" id="om-clear-filter" hidden type="button">Remove saved filter</button></div></details></div>
+</div>
+  </form>
+  {% for error in filter_errors %}<p class="orders-error" role="alert">{{ error }}</p>{% endfor %}
+
+  <div class="om-list-toolbar"><nav class="om-tabs" aria-label="Order status"><a href="?{{ tabs_querystring }}" {% if not selected_bucket and not selected_status %}aria-current="page"{% endif %}>All Orders ({{ order_stats.total }})</a><a href="?{{ tabs_querystring }}&amp;bucket=pending" {% if selected_bucket == 'pending' %}aria-current="page"{% endif %}>Pending ({{ order_stats.pending }})</a><a href="?{{ tabs_querystring }}&amp;bucket=confirmed" {% if selected_bucket == 'confirmed' %}aria-current="page"{% endif %}>Confirmed ({{ order_stats.confirmed }})</a><a href="?{{ tabs_querystring }}&amp;bucket=failed" {% if selected_bucket == 'failed' %}aria-current="page"{% endif %}>Failed ({{ order_stats.failed }})</a><a href="?{{ tabs_querystring }}&amp;bucket=refunded" {% if selected_bucket == 'refunded' %}aria-current="page"{% endif %}>Refunded ({{ order_stats.refunded }})</a></nav><div class="om-view" role="group" aria-label="Order display"><button type="button" data-orders-view="table" aria-pressed="true">{% include 'dashboard/cms/includes/team_icon.html' with name='list' %}Table</button><button type="button" data-orders-view="cards" aria-pressed="false">{% include 'dashboard/cms/includes/team_icon.html' with name='grid' %}Cards</button></div></div>
+  <section class="orders-panel" aria-labelledby="orders-table-title">
+    <header class="orders-panel__header"><h2 id="orders-table-title">{{ result_count }} orders &amp; reservations</h2>
+      <div class="orders-panel__tools"><span class="orders-selection" id="orders-selection" aria-live="polite"></span>
+        <a class="orders-button" id="orders-export" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}export=csv">{% include "dashboard/orders/icon.html" with name="download" %}<span>Export</span></a>
+        <details class="orders-columns" data-popover><summary class="orders-button orders-button--icon" aria-label="Table settings" title="Table settings">{% include "dashboard/orders/icon.html" with name="settings" %}</summary>
+          <div class="orders-popover"><strong>Show columns</strong><label><input type="checkbox" checked data-column-toggle="reference">Order</label><label><input type="checkbox" checked data-column-toggle="customer">Customer</label><label><input type="checkbox" checked data-column-toggle="event">Event</label><label><input type="checkbox" checked data-column-toggle="tickets">Tickets</label><label><input type="checkbox" checked data-column-toggle="created">Created</label></div>
+        </details>
+      </div>
+    </header>
+    <div class="orders-table-scroll">
+      <table class="orders-table">
+        <thead><tr>
+          <th class="orders-check"><input type="checkbox" aria-label="Select all orders on this page" id="orders-select-all"{% if not orders %} disabled{% endif %}></th>
+          <th data-column="reference" data-label="Order">Order</th><th data-column="customer" data-label="Customer">Customer</th><th data-column="event" data-label="Event">Event</th><th data-column="tickets" data-label="Tickets">Tickets</th><th>Amount</th><th>Status</th><th>Payment</th>
+          <th data-column="created" data-label="Date" aria-sort="{% if sort == 'oldest' %}ascending{% else %}descending{% endif %}"><a class="orders-sort" href="?{% if sort_querystring %}{{ sort_querystring }}&amp;{% endif %}sort={% if sort == 'oldest' %}newest{% else %}oldest{% endif %}" aria-label="Sort created date, {% if sort == 'oldest' %}newest{% else %}oldest{% endif %} first">Created {% include "dashboard/orders/icon.html" with name="sort" %}</a></th><th class="orders-actions-heading">Actions</th>
+        </tr></thead>
+        <tbody>{% for row in orders %}
+          <tr data-order="{{ row.booking.pk }}">
+            <td class="orders-check"><input type="checkbox" value="{{ row.booking.pk }}" data-select-order aria-label="Select order {{ row.booking.booking_no }}"></td>
+            <td class="orders-reference" data-column="reference" data-label="Order"><div><a href="{% url 'dashboard:order-detail' row.booking.pk %}">{{ row.booking.booking_no }}</a><button class="orders-copy" type="button" data-copy="{{ row.booking.booking_no }}" aria-label="Copy order {{ row.booking.booking_no }}" title="Copy order reference">{% include "dashboard/orders/icon.html" with name="copy" %}</button></div>{% if row.booking.supplier_booking_no %}<span class="orders-secondary">SB {{ row.booking.supplier_booking_no }}</span>{% endif %}{% if row.partner %}<span class="orders-secondary">via {{ row.partner }}</span>{% endif %}</td>
+            <td data-column="customer" data-label="Customer"><a class="orders-customer" href="{% url 'dashboard:customer-detail' row.booking.pk %}"><span class="orders-avatar{% if not row.customer %} orders-avatar--guest{% endif %}" aria-hidden="true">{{ row.initials }}</span><div><strong>{{ row.customer|default:"Guest" }}</strong><span class="orders-secondary">{{ row.booking.email|default:"—" }}</span></div></a></td>
+            <td data-column="event" data-label="Event"><div class="orders-event"><span class="orders-event__image">{% include "dashboard/orders/icon.html" with name="ticket" %}{% if row.image %}<img src="{{ row.image }}" alt="" loading="lazy">{% endif %}</span><span><strong>{{ row.event }}</strong>{% if row.venue_label %}<span class="orders-secondary">{{ row.venue_label }}</span>{% endif %}{% if row.event_date %}<span class="orders-secondary">{{ row.event_date }}</span>{% endif %}</span></div></td>
+            <td class="orders-ticket" data-column="tickets" data-label="Tickets">{{ row.booking.quantity }} × {{ row.ticket }}{% if row.ticket_location %}<span class="orders-secondary">{{ row.ticket_location }}</span>{% endif %}{% if row.delivery_type %}<span class="orders-secondary">{{ row.delivery_type }}</span>{% endif %}</td>
+            <td class="orders-total" data-label="Amount">{% if row.formatted_amount != '—' %}{{ row.currency }} {% endif %}{{ row.formatted_amount }}</td>
+            <td data-label="Status"><span class="orders-status orders-status--{{ row.status }}">{{ row.status_label }}</span></td>
+            <td data-label="Payment"><span class="om-payment{% if row.payment_received %} om-payment--received{% endif %}">{% if row.payment_provider == 'Stripe' %}<b class="om-stripe-mark" aria-hidden="true">S</b>{% endif %}{{ row.payment_provider|default:'No payment' }}</span><span class="orders-secondary">{{ row.payment_label }}</span></td>
+            <td class="orders-created" data-column="created" data-label="Date">{{ row.booking.created_at|date:"d M Y" }},<span class="orders-secondary">{{ row.booking.created_at|date:"H:i" }}</span></td>
+            <td><div class="orders-row-actions"><button class="orders-button orders-button--icon" type="button" data-view-order="{{ row.booking.pk }}" aria-label="Quick view order {{ row.booking.booking_no }}" title="View order">{% include "dashboard/orders/icon.html" with name="eye" %}</button><details class="orders-row-menu" data-popover><summary class="orders-button orders-button--icon" aria-label="More actions for {{ row.booking.booking_no }}" title="More actions">{% include "dashboard/orders/icon.html" with name="more" %}</summary><div class="orders-popover"><button type="button" data-view-order="{{ row.booking.pk }}">Quick view</button><a href="{% url 'dashboard:order-detail' row.booking.pk %}">Open order</a><button type="button" data-copy="{{ row.booking.booking_no }}">Copy order reference</button>{% if row.booking.email %}<button type="button" data-copy="{{ row.booking.email }}">Copy email</button>{% endif %}</div></details></div></td>
+          </tr>
+        {% empty %}<tr><td colspan="10"><div class="orders-empty">{% include "dashboard/orders/icon.html" with name="search" %}<h3>No orders found</h3><p>Try another search or adjust your filters.</p><a class="orders-button" href="{% url 'dashboard:orders' %}">Clear filters</a></div></td></tr>{% endfor %}</tbody>
+      </table>
+    </div>
+    <footer class="orders-footer"><span>Showing {{ page_obj.start_index }} to {{ page_obj.end_index }} of {{ result_count }} results</span>
+      <nav class="orders-pagination" aria-label="Orders pages">
+        {% if page_obj.has_previous %}<a class="orders-button orders-button--icon" aria-label="Previous page" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}page={{ page_obj.previous_page_number }}">{% include "dashboard/orders/icon.html" with name="left" %}</a>{% else %}<button class="orders-button orders-button--icon" disabled aria-label="Previous page">{% include "dashboard/orders/icon.html" with name="left" %}</button>{% endif %}
+        {% for number in page_range %}{% if number == page_obj.paginator.ELLIPSIS %}<span class="orders-page-ellipsis">{{ number }}</span>{% else %}<a class="orders-button orders-page-number{% if number == page_obj.number %} is-current{% endif %}"{% if number == page_obj.number %} aria-current="page"{% endif %} aria-label="Page {{ number }}" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}page={{ number }}">{{ number }}</a>{% endif %}{% endfor %}
+        {% if page_obj.has_next %}<a class="orders-button orders-button--icon" aria-label="Next page" href="?{% if querystring %}{{ querystring }}&amp;{% endif %}page={{ page_obj.next_page_number }}">{% include "dashboard/orders/icon.html" with name="right" %}</a>{% else %}<button class="orders-button orders-button--icon" disabled aria-label="Next page">{% include "dashboard/orders/icon.html" with name="right" %}</button>{% endif %}
+        <select name="per_page" form="orders-filters" aria-label="Orders per page" data-submit-filter>{% for size in page_sizes %}<option value="{{ size }}"{% if per_page == size %} selected{% endif %}>{{ size }} / page</option>{% endfor %}</select>
+      </nav>
+    </footer>
+  </section>
+  <div id="orders-toast" class="orders-toast" role="status" hidden></div>
+  <dialog class="orders-dialog" id="orders-detail" aria-labelledby="orders-detail-title"><header><div><span class="orders-eyebrow">ORDER</span><h2 id="orders-detail-title">Order details</h2></div><button type="button" class="orders-button orders-button--icon" data-close-dialog aria-label="Close order details">{% include "dashboard/orders/icon.html" with name="close" %}</button></header><dl id="orders-detail-fields"></dl><footer><button type="button" class="orders-button orders-button--primary" data-close-dialog>Done</button></footer></dialog>
+  {{ order_details|json_script:"orders-detail-data" }}
+</div>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/orders.js' %}" defer></script><script src="{% static 'dashboard/orders-modern.js' %}" defer></script>{% endblock %}

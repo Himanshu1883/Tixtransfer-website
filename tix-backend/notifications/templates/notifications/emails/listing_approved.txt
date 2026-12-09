@@ -1,0 +1,6 @@
+Good news — your listing {{ listing.public_ref }} for {{ event }} is now live.
+
+Buyers can see your {{ listing.quantity }} x {{ seat }} on the event page. We'll email you as soon as they sell.
+
+1BoxOffice
+{{ site_url }}

@@ -1,0 +1,12 @@
+{
+  "slug": "the-thorns",
+  "format": "team_storefront_sections_v1",
+  "entity_kind": "team",
+  "source": {
+    "url": "https://www.1boxoffice.com/en/the-thorns-tickets",
+    "editorial_status": "not_provided",
+    "reason": "HTTP 404",
+    "checked_at": "2026-11-20T07:24:09.968303+00:00"
+  },
+  "source_sections": []
+}

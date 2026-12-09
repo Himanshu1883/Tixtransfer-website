@@ -1,0 +1,26 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}Storefront SEO files · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/website-files.css' %}">{% endblock %}
+{% block workspace_topbar %}{% url 'dashboard:seo-manager' as page_search_url %}{% include 'dashboard/includes/workspace_topbar.html' with search_action=page_search_url search_placeholder='Find a website page…' %}{% endblock %}
+{% block content %}
+<header class="ws-heading"><div><div class="ws-eyebrow">Website preferences</div><h1>Storefront SEO files</h1><p>Create, upload and edit files for <a href="{{ storefront_url }}" target="_blank" rel="noopener">{{ storefront_url }}</a>.</p></div>{% if is_robots %}<a class="ws-button" href="{{ live_url }}" target="_blank" rel="noopener">View live robots.txt ↗</a>{% endif %}</header>
+<nav class="file-tabs" aria-label="SEO files"><a href="?file=robots.txt" {% if is_robots %}aria-current="page"{% endif %}>robots.txt</a><a href="?file=.htaccess" {% if not is_robots %}aria-current="page"{% endif %}>.htaccess</a></nav>
+<div class="file-layout"><section class="ws-panel file-editor">
+<header><div><h2>{{ filename }}</h2><p>{% if is_robots %}Choose generated defaults or publish a complete custom override.{% else %}Create or update .htaccess in the connected storefront Apache folder. Drafts stay private.{% endif %}</p></div><span class="ws-badge">{% if not is_robots %}{% if not target.connected %}Hosting not connected{% elif target.exists %}Storefront file found{% else %}Ready to create{% endif %}{% elif is_custom %}Custom published{% else %}Generated defaults{% endif %}</span></header>
+<form method="post" enctype="multipart/form-data">{% if target.changed_externally %}<p class="file-change-note" role="status">The storefront file has changed since the last publication from this editor. Review its current contents below before replacing it with your draft.</p>{% endif %}{% csrf_token %}{{ form.revision }}{{ form.target_revision }}
+{{ form.non_field_errors }}{{ form.revision.errors }}
+<label for="{{ form.mode.id_for_label }}">File source</label>{{ form.mode }}{{ form.mode.errors }}
+<p class="ws-muted">Select generated defaults and publish to remove your custom override.</p>
+<label for="{{ form.content.id_for_label }}">File contents</label>{{ form.content }}{{ form.content.errors }}
+<div class="file-upload"><label for="{{ form.upload.id_for_label }}">{{ form.upload.label }}</label>{{ form.upload }}{{ form.upload.errors }}<button class="ws-button" name="action" value="import">Load upload into editor</button><small>Loading or previewing a file does not publish it.</small></div>
+<div class="file-actions"><button class="ws-button" name="action" value="preview">Preview</button><button class="ws-button" name="action" value="draft">Save draft</button><button class="ws-button ws-button--primary" name="action" value="publish" {% if not is_robots and not target.connected %}disabled aria-describedby="hosting-status"{% endif %}>{% if is_robots %}Publish robots.txt{% elif target.exists %}Publish .htaccess{% else %}Create .htaccess{% endif %}</button></div>
+</form>
+{% if preview != None %}<section class="file-preview"><h2>Preview · not published</h2><pre>{{ preview }}</pre></section>{% endif %}
+</section><aside>
+<section class="ws-panel file-help" id="hosting-status"><h2>{% if is_robots %}Storefront publication{% else %}Storefront hosting{% endif %}</h2><p>{% if is_robots %}Drafts stay private. Publishing updates the storefront’s /robots.txt. A custom file replaces generated rules, including crawler policies configured elsewhere.{% else %}{% if target.connected %}The storefront folder is connected. Publishing writes the file there, creating it if needed. Apache must be configured to read .htaccess for the rules to take effect.{% else %}{{ target.message }}{% endif %}{% endif %}</p>{% if is_robots %}<p>Disallow controls crawling, not access permissions or guaranteed removal from search results. Use page indexing settings for noindex.</p>{% else %}<p>This is the storefront’s server configuration, not a public download URL. Text format is checked here; Apache syntax and enabled modules must be checked on the hosting server.</p>{% endif %}<a class="ws-button" href="?file={{ filename }}&amp;download=draft">Download saved draft</a><a class="ws-button" href="?file={{ filename }}&amp;download=published">Download {% if is_robots %}published file{% else %}stored file{% endif %}</a></section>
+<details class="ws-panel file-help"><summary>{% if is_robots %}Published contents{% else %}{% if target.connected %}Current storefront contents{% else %}Stored file contents{% endif %}{% endif %}</summary><pre>{{ published_content }}</pre></details>
+<section class="ws-panel file-help"><h2>Recent changes</h2><ul class="file-history">{% for entry in history %}<li><span>{{ entry.action|title }}</span><time>{{ entry.date|date:'d M Y, H:i' }}</time><small>Admin {{ entry.actor }}</small></li>{% empty %}<li>No saved changes yet.</li>{% endfor %}</ul></section>
+</aside></div>
+{% endblock %}
+
+{% block extra_scripts %}{{ default_content|json_script:"file-defaults" }}<script src="{% static 'dashboard/website-files.js' %}" defer></script>{% endblock %}

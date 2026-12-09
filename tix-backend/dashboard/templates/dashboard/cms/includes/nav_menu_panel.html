@@ -1,0 +1,62 @@
+{% comment %}
+  Expects: node, menu_move_url, menu_edit_url, menu_delete_url, nav_item_add_url, nav_item_move_url, nav_item_edit_url, nav_item_delete_url
+{% endcomment %}
+<section class="cms-panel">
+  <div class="cms-panel-head">
+    <div>
+      <div class="cms-kicker">{{ node.menu.key }}</div>
+      <div>{{ node.menu.label }}{% if not node.menu.is_visible %} <span class="muted">hidden</span>{% endif %}</div>
+    </div>
+    <div class="cms-actions">
+      <form method="post" action="{% url menu_move_url node.menu.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+      <form method="post" action="{% url menu_move_url node.menu.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+      <a class="btn secondary" href="{% url menu_edit_url node.menu.pk %}">Edit</a>
+      <a class="btn secondary" href="{% url nav_item_add_url %}?menu={{ node.menu.pk }}">Add item</a>
+      <a class="btn secondary" href="{% url menu_delete_url node.menu.pk %}">Delete</a>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Label</th><th>Slug</th><th>Href</th><th></th></tr></thead>
+      <tbody>
+        {% for row in node.rows %}
+          <tr>
+            <td>{{ row.item.label }}{% if not row.item.is_visible %} <span class="muted">hidden</span>{% endif %}</td>
+            <td class="muted">{{ row.item.slug }}</td>
+            <td class="muted">{{ row.item.href }}</td>
+            <td>
+              <div class="cms-actions">
+                <form method="post" action="{% url nav_item_move_url row.item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+                <form method="post" action="{% url nav_item_move_url row.item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+                <a href="{% url nav_item_edit_url row.item.pk %}">Edit</a>
+                {% if allow_subnav %}
+                  <a href="{% url nav_item_add_url %}?menu={{ node.menu.pk }}&parent={{ row.item.pk }}">Subnav</a>
+                {% endif %}
+                <a href="{% url nav_item_delete_url row.item.pk %}">Delete</a>
+              </div>
+            </td>
+          </tr>
+          {% if allow_subnav %}
+            {% for child in row.children %}
+              <tr>
+                <td class="cms-indent">{{ child.label }}{% if not child.is_visible %} <span class="muted">hidden</span>{% endif %}</td>
+                <td class="muted">{{ child.slug }}</td>
+                <td class="muted">{{ child.href }}</td>
+                <td>
+                  <div class="cms-actions">
+                    <form method="post" action="{% url nav_item_move_url child.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+                    <form method="post" action="{% url nav_item_move_url child.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+                    <a href="{% url nav_item_edit_url child.pk %}">Edit</a>
+                    <a href="{% url nav_item_delete_url child.pk %}">Delete</a>
+                  </div>
+                </td>
+              </tr>
+            {% endfor %}
+          {% endif %}
+        {% empty %}
+          <tr><td colspan="4" class="muted">No items in this menu.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

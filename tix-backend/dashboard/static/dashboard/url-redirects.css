@@ -1,0 +1,45 @@
+/* SEO > URL redirects (list and add/edit), built on workspace.css. */
+.ws-heading h1,.ur-panel h2,.ur-form-panel h2{font-weight:400}
+.ur-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ur-panel .ws-filters{margin-bottom:8px}
+.ur-count{margin:0 0 12px}
+.ur-table-wrap{overflow-x:auto;border-top:1px solid #e9eef5;margin:0 -17px}
+.ur-table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+.ur-table th{font-weight:400;color:#65748b;background:#f8fafc;padding:12px 16px;white-space:nowrap}
+.ur-table td{padding:14px 16px;border-top:1px solid #e6ebf2;vertical-align:top;color:#435b7d}
+.ur-row--inactive td{background:#fbfcfe}
+.ur-row--inactive .ur-path{color:#8597af}
+.ur-path{display:block;max-width:380px;min-width:160px;overflow-wrap:anywhere;color:#243955;font-size:12px}
+.ur-sub{display:block;margin-top:6px;font-size:11px;line-height:1.6;color:#6c7d93;max-width:380px;overflow-wrap:anywhere}
+.ur-date{white-space:nowrap}
+.ur-actions{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;align-items:flex-start}
+.ur-remove{position:relative}
+.ur-remove summary{list-style:none}
+.ur-remove summary::-webkit-details-marker{display:none}
+.ur-remove[open] form{position:absolute;right:0;top:36px;z-index:5;width:280px;padding:14px;background:#fff;border:1px solid #e4eaf3;border-radius:10px;box-shadow:0 10px 30px #1526421f}
+.ur-remove p{margin:0 0 10px;font-size:12px;line-height:1.6;color:#435b7d;white-space:normal;overflow-wrap:anywhere}
+.ur-danger{background:#e10926;border-color:#e10926;color:#fff}
+.ur-danger:hover{background:#c90822;border-color:#c90822}
+.ur-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ur-panel .pager{padding:16px 0 0}
+
+.ur-form-panel{max-width:1100px}
+.ur-alert{margin:0 0 16px;padding:12px 14px;border-radius:8px;background:#ffedf0;color:#a11d36;font-size:12px}
+.ur-alert p{margin:0}
+.ur-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ur-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.ur-field--wide{grid-column:1/-1}
+.ur-field label{font-size:12px;color:#435b7d;font-weight:500}
+.ur-field label span[aria-hidden]{color:#e10926}
+.ur-field input[type=text],.ur-field select{height:40px;padding:8px 11px;border:1px solid #dfe7f2;border-radius:7px;font:13px Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#29405f;background:#fff;width:100%;min-width:0}
+.ur-field input:focus,.ur-field select:focus{outline:2px solid #9bbfff;outline-offset:1px}
+.ur-field--error input,.ur-field--error select{border-color:#e62349}
+.ur-help{font-size:11px;line-height:1.5;color:#8597af;font-weight:400}
+.ur-error{font-size:11px;color:#cf2845}
+.ur-checks{flex-direction:row;flex-wrap:wrap;gap:28px}
+.ur-check{display:flex!important;align-items:center;gap:9px;flex-wrap:wrap;cursor:pointer}
+.ur-check input{width:16px;height:16px;accent-color:#e10926}
+.ur-form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px;padding-top:16px;border-top:1px solid #eef2f8}
+
+@media(max-width:900px){.ur-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ur-fields{grid-template-columns:1fr}}
+@media(max-width:700px){.ur-table-wrap{margin:0 -13px}.ur-table,.ur-table tbody{display:block}.ur-table thead{display:none}.ur-table tr{display:grid;grid-template-columns:1fr 1fr;padding:10px 16px;border-top:1px solid #e6ebf2}.ur-table td{display:block;border:0;padding:8px 0;min-width:0}.ur-table td:first-child,.ur-table td:nth-child(2),.ur-table td:last-child{grid-column:1/-1}.ur-table td[data-label]::before{content:attr(data-label);display:block;font-size:10px;color:#73839a;margin-bottom:6px}.ur-path,.ur-sub{max-width:none;min-width:0}.ur-actions{justify-content:flex-start}.ur-remove[open] form{left:0;right:auto;width:min(280px,80vw)}.ur-table .ws-empty{padding:16px 0}}

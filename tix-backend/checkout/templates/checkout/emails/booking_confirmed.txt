@@ -1,0 +1,20 @@
+{% autoescape off %}Hi {{ first_name }},
+
+Your booking is confirmed — you're going to {{ event_name }}!
+
+Order reference: {{ booking.booking_no }}
+
+{{ event_name }}{% if event_date %}
+{{ event_date }}{% endif %}{% if venue %}
+{{ venue }}{% endif %}
+{{ booking.quantity }} x {{ seat }}{% if ticket_type %} · {{ ticket_type }}{% endif %}
+Paid: {{ booking.total|money:booking.currency }}
+{% if attendees %}
+Ticket holders:{% for a in attendees %}
+  Ticket {{ forloop.counter }}: {{ a.first_name }} {{ a.last_name }}{{ a.full_name }}{{ a.name }}{% endfor %}
+{% endif %}
+We'll email you again as soon as your tickets are ready to be delivered.
+
+Team 1BoxOffice
+{{ site_url }}
+{% endautoescape %}

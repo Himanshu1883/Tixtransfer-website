@@ -1,0 +1,44 @@
+{% if panel %}
+<section class="catalog-order-panel catalog-order-panel--music catalog-order-panel--dnd" id="music-categories-{{ panel.nav_item_id }}">
+  <div class="catalog-order-panel__head">
+    <div>
+      <div class="catalog-order-panel__title">Music categories</div>
+      <p class="muted catalog-order-panel__copy">
+        Add or import categories here. Open a category below to search for artists, add custom links, and manage events.
+      </p>
+    </div>
+    <div class="cms-actions">
+      <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ panel.menu_id }}&amp;parent={{ panel.nav_item_id }}">+ Add category</a>
+      <form method="post" action="{% url 'dashboard:cms-nav-sync-music-categories' panel.nav_item_id %}">
+        {% csrf_token %}
+        <button class="btn secondary" type="submit">Import from catalog</button>
+      </form>
+    </div>
+  </div>
+  {% if panel.discovered_labels %}
+    <p class="muted catalog-order-panel__copy">In catalog (not yet assigned): {{ panel.discovered_labels|join:", " }}</p>
+  {% endif %}
+
+  <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ panel.nav_item_id }}">
+    {% for row in panel.rows %}
+      <li
+        class="nav-sortable-row{% if not row.is_visible %} nav-sortable-row--hidden{% endif %}"
+        draggable="true"
+        data-nav-id="{{ row.id }}"
+      >
+        <span class="nav-sortable-row__handle" title="Drag to reorder" aria-hidden="true">⋮⋮</span>
+        <div class="nav-sortable-row__main">
+          <span class="nav-sortable-row__title">{{ row.label }}{% if not row.is_visible %} <span class="muted">hidden</span>{% endif %}</span>
+          <span class="muted nav-sortable-row__meta">{{ row.catalog_category }} · {{ row.href }}</span>
+        </div>
+        <div class="nav-sortable-row__actions">
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-edit' row.id %}">Edit</a>
+          <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-nav-item-delete' row.id %}">Delete</a>
+        </div>
+      </li>
+    {% empty %}
+      <li class="muted">No categories yet. Import from catalog or search above.</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

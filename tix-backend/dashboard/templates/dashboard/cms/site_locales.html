@@ -1,0 +1,44 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Site locales{% endblock %}
+{% block subtitle %}Languages exposed on GET /api/cms/locales/ and ?lang= on CMS APIs{% endblock %}
+{% block top_actions %}
+  <a class="btn" href="{% url 'dashboard:site-locale-add' %}">Add locale</a>
+{% endblock %}
+{% block content %}
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>Label</th>
+        <th>Direction</th>
+        <th>Default</th>
+        <th>Active</th>
+        <th>Order</th>
+        <th style="width:140px"></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in locales %}
+        <tr>
+          <td><code>{{ row.code }}</code></td>
+          <td>{{ row.label }}</td>
+          <td>{{ row.direction }}</td>
+          <td>{% if row.is_default %}Yes{% else %}—{% endif %}</td>
+          <td>{% if row.is_active %}Yes{% else %}No{% endif %}</td>
+          <td class="muted">{{ row.sort_order }}</td>
+          <td>
+            <a class="btn secondary" style="padding:4px 12px;font-size:11px" href="{% url 'dashboard:site-locale-edit' row.pk %}">Edit</a>
+            <a class="btn secondary" style="padding:4px 12px;font-size:11px" href="{% url 'dashboard:site-locale-delete' row.pk %}">Delete</a>
+          </td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="7" class="muted">No locales yet — add English and Arabic to match the storefront.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+<p class="muted" style="margin-top:1rem">
+  Per-field translations (nav labels, catalog names) use <code>cms_locale_strings</code> — import via <code>manage.py import_cms_locale</code> or Django admin.
+</p>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Storefront users{% endblock %}
+{% block subtitle %}Storefront accounts from signup and login API{% endblock %}
+{% block content %}
+{% include "dashboard/includes/filters.html" %}
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Email</th>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Status</th>
+        <th>Joined</th>
+        <th style="width:88px"></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for user in users %}
+        <tr>
+          <td>{{ user.email }}</td>
+          <td>{{ user.name|default:"—" }}</td>
+          <td><span class="user-pill user-pill--role-user">Customer</span></td>
+          <td>
+            {% if user.is_active %}
+              <span class="user-pill user-pill--active">Active</span>
+            {% else %}
+              <span class="user-pill user-pill--inactive">Inactive</span>
+            {% endif %}
+          </td>
+          <td class="muted">{{ user.created_at|date:"Y-m-d" }}</td>
+          <td><a class="btn secondary" style="padding:4px 12px;font-size:11px" href="{% url 'dashboard:user-edit' user.pk %}">Manage</a></td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="6" class="muted">No users match your filters.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "dashboard/includes/pager.html" %}
+{% endblock %}

@@ -1,0 +1,11 @@
+<form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+  {% csrf_token %}
+  <input type="hidden" name="action" value="set_featured">
+  <input type="hidden" name="tab" value="{{ row.tab }}">
+  <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+  <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+  {% if row.cms_item_id %}<input type="hidden" name="cms_item_id" value="{{ row.cms_item_id }}">{% endif %}
+  <input type="hidden" name="featured" value="{% if row.featured %}0{% else %}1{% endif %}">
+  <span class="muted">{% if row.featured %}Featured{% else %}Not featured{% endif %}</span>
+  <button class="btn secondary btn--compact" type="submit" aria-label="{% if row.featured %}Unfeature{% else %}Feature{% endif %} {{ row.title }}">{% if row.featured %}Unfeature{% else %}Feature{% endif %}</button>
+</form>

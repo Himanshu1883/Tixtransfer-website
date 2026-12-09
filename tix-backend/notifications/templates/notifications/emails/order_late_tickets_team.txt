@@ -1,0 +1,10 @@
+Tickets not delivered yet — {{ booking.booking_no }}
+
+{{ event_name }} starts {{ event_date }} (in about {{ hours_left }} hours), and this order's tickets haven't been delivered.
+
+Order status: {{ booking.get_status_display }}
+Customer: {{ customer_name|default:"—" }} · {{ booking.email }}
+Tickets: {{ booking.quantity }} x {{ seat }}{% if ticket_type %} · {{ ticket_type }}{% endif %}{% if booking.supplier_booking_no %}
+SeatsBrokers order: {{ booking.supplier_booking_no }}{% endif %}
+
+Chase the seller{% if admin_url %}: {{ admin_url }}{% else %}.{% endif %}

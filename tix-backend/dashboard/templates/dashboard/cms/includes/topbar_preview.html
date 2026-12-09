@@ -1,0 +1,116 @@
+{% with page=preview %}
+<div class="topbar-preview" data-topbar-preview{% if highlight_nav_slug %} data-highlight-nav-slug="{{ highlight_nav_slug }}"{% endif %}>
+  {% if utility_preview.visible %}
+  <div class="topbar-preview__prefs">
+    <div class="topbar-preview__trust">
+      {% for item in utility_preview.ratings %}
+      <a class="topbar-preview__trust-link" href="{{ item.href }}" {% if item.open_in_new_tab %}target="_blank" rel="noopener"{% endif %}>
+        <span class="topbar-preview__stars" aria-hidden="true"></span>
+        <span class="topbar-preview__rating">{{ item.extra.rating }}</span>
+        <span class="topbar-preview__reviews">{{ item.label }} {{ item.extra.count|default:0 }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% if page.extra.utility_tagline %}<p class="topbar-preview__tagline">{{ page.extra.utility_tagline }}</p>{% elif page.extra.tagline %}<p class="topbar-preview__tagline">{{ page.extra.tagline }}</p>{% endif %}
+    <div class="topbar-preview__prefs-actions">
+      {% for dropdown in utility_preview.dropdowns %}
+      <div class="topbar-preview__pref-wrap">
+        <button type="button" class="topbar-preview__pref-chip" data-pref-toggle="{{ dropdown.kind }}" aria-expanded="false" aria-label="{{ dropdown.item.label }}">
+          <span data-pref-label="{{ dropdown.kind }}">{{ dropdown.selected }}</span><span class="topbar-preview__chev-sm"></span>
+        </button>
+        <div class="topbar-preview__pref-menu" data-pref-panel="{{ dropdown.kind }}" hidden>
+          <p class="topbar-preview__pref-menu-title">{{ dropdown.item.label }}</p>
+          {% for option in dropdown.options %}
+          <button type="button" class="topbar-preview__pref-option" data-pref-set="{{ dropdown.kind }}" data-pref-value="{{ option.extra.code }}">{{ option.label }}{% if option.extra.symbol %} · {{ option.extra.symbol }}{% endif %}</button>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+      {% for item in utility_preview.links %}<a class="topbar-preview__pref-link" href="{{ item.href }}" {% if item.open_in_new_tab %}target="_blank" rel="noopener"{% endif %}>{{ item.label }}</a>{% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="topbar-preview__header" data-topbar-header>
+    <div class="topbar-preview__header-inner">
+      <div class="topbar-preview__brand-nav">
+        <a class="topbar-preview__logo-link" href="{% firstof topbar_logo_href page.extra.logo_href '/' %}" target="_blank" rel="noopener">
+          {% if topbar_preview_inline_logo %}
+            <span class="topbar-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+          {% elif topbar_logo_url %}
+            <img
+              class="topbar-preview__logo"
+              src="{{ topbar_logo_url }}"
+              alt="{{ page.extra.brand_name|default:'1BoxOffice' }}"
+              data-logo-fallback
+            >
+            <span class="topbar-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+          {% elif page.extra.logo_dark_url or page.extra.logo_url %}
+            <img
+              class="topbar-preview__logo"
+              src="{% firstof page.extra.logo_dark_url page.extra.logo_url %}"
+              alt="{{ page.extra.brand_name|default:'1BoxOffice' }}"
+              data-logo-fallback
+            >
+            <span class="topbar-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+          {% else %}
+            <span class="topbar-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+          {% endif %}
+        </a>
+        <nav class="topbar-preview__nav" data-topbar-nav aria-label="Main navigation">
+          {% for menu in page.menus %}
+            {% if menu.key == 'primary' %}
+              {% for item in menu.items %}
+                <button
+                  type="button"
+                  class="topbar-preview__nav-link{% if item.children or item.extra.mega %} has-mega{% endif %}"
+                  data-nav-item="{{ item.slug }}"
+                  aria-expanded="false"
+                  aria-controls="mega-{{ item.slug }}"
+                >
+                  <span data-preview-nav-label>{{ item.label }}</span>
+                  {% if item.children or item.extra.mega %}<span class="topbar-preview__chev"></span>{% endif %}
+                </button>
+              {% endfor %}
+            {% endif %}
+          {% endfor %}
+        </nav>
+      </div>
+      <div class="topbar-preview__actions">
+        {% for menu in page.menus %}
+          {% if menu.key == 'actions' %}
+            {% for item in menu.items %}
+              {% if item.label == 'Login' %}
+                <a class="topbar-preview__btn topbar-preview__btn--primary" href="{{ item.href }}" target="_blank" rel="noopener">{{ item.label }}</a>
+              {% else %}
+                <a class="topbar-preview__btn topbar-preview__btn--outline" href="{{ item.href }}" target="_blank" rel="noopener">{{ item.label }}</a>
+              {% endif %}
+            {% endfor %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="topbar-preview__mega-host" data-topbar-mega-host>
+    {% for item in mega_nav_roots %}
+      <div
+        class="topbar-preview__mega-panel"
+        id="mega-{{ item.slug }}"
+        data-mega-panel="{{ item.slug }}"
+        role="region"
+        aria-label="{{ item.label }} menu"
+        hidden
+      >
+        {% if item.id %}
+          <p class="topbar-preview__mega-edit muted">
+            <a href="{% url 'dashboard:cms-nav-item-edit' item.id %}">Edit column titles &amp; mega settings</a>
+          </p>
+        {% endif %}
+        {% include "dashboard/cms/includes/mega_panel_preview.html" with item=item %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% if cascade_nav_json %}{{ cascade_nav_json|json_script:"cascade-nav-trees" }}{% endif %}
+{% endwith %}

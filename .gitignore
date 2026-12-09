@@ -1,4 +1,60 @@
-.next/
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Django collectstatic output
+staticfiles/
+media/
+private_media/
+
+# Marketing images: source of truth is S3 + cms_media_assets (see site_images/README.md)
+tix-backend/site_images/**
+!tix-backend/site_images/README.md
+
+# Local scrape staging (recreated by import_more_tickets_images)
+tmp-*-scraped-images/
+tmp-site-images/
+tmp-event-bg/
+tmp-team-bg/
+tmp-blog-cards/
+tmp-blog-articles/
+tmp/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Cursor / AI assistant (local only — do not push)
+.cursor/
+
+# Agent instruction files (optional local; not product code)
+AGENTS.md
+CLAUDE.md
+
+
+# Runtime and local verification artifacts
+.pytest_cache/
+var/
+*.log
+
+# Frontend build output and dependencies
 node_modules/
-.env*.local
+.next/
 *.tsbuildinfo
+
+# Keep the frontend-specific framework instructions
+!tix-frontend/AGENTS.md

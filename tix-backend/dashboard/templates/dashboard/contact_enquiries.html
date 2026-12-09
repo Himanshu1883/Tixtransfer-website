@@ -1,0 +1,14 @@
+{% extends 'dashboard/base.html' %}
+{% block title %}Contact enquiries · 1BoxOffice{% endblock %}
+{% block content %}
+<h1>Contact enquiries</h1>
+<p><a href="{% url 'dashboard:company-page-editor' 'contact-us' %}">Contact Us settings</a></p>
+{% for row in rows %}
+<article class="card" style="padding:20px;margin-bottom:16px">
+<p>{{ row.first_name }} {{ row.last_name }} · {{ row.created_at|date:'d M Y, H:i' }}</p>
+<p>{{ row.email }} · {{ row.phone }} · {{ row.country }} · {{ row.locale|upper }}</p>
+<div dir="auto">{{ row.message|linebreaksbr }}</div>
+</article>
+{% empty %}<p>No contact enquiries yet.</p>{% endfor %}
+<p>{% if rows.has_previous %}<a href="?page={{ rows.previous_page_number }}">Previous</a>{% endif %} Page {{ rows.number }} of {{ rows.paginator.num_pages }} {% if rows.has_next %}<a href="?page={{ rows.next_page_number }}">Next</a>{% endif %}</p>
+{% endblock %}

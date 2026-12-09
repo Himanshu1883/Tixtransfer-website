@@ -1,0 +1,23 @@
+{% autoescape off %}Hi {{ first_name }},
+
+{% if updated %}The seller sent updated tickets for {{ event_name }} — please use these and discard the earlier ones.{% elif partial %}The seller has sent part of your order for {{ event_name }}; the rest will follow and we'll email you again.{% else %}Your tickets for {{ event_name }} have been delivered.{% endif %}
+{% if event_date %}
+{{ event_date }}{% endif %}{% if venue %}
+{{ venue }}{% endif %}
+Order {{ booking.booking_no }} · {{ booking.quantity }} x {{ seat }} · {{ delivery.kind_label }}
+{% for t in tickets %}
+Ticket {{ t.file.serial|default:forloop.counter }}:{% if t.url %}
+  Download: {{ t.url }}{% endif %}{% if t.file.qr_link_ios %}
+  iPhone: {{ t.file.qr_link_ios }}{% endif %}{% if t.file.qr_link_android %}
+  Android: {{ t.file.qr_link_android }}{% endif %}
+{% endfor %}{% if instructions %}
+Instructions: {{ instructions.0.url }}
+{% endif %}{% if delivery.tracking_number %}
+Sent by {{ delivery.delivery_provider|default:"courier" }} — tracking number {{ delivery.tracking_number }}{% if delivery.tracking_link %}
+Track: {{ delivery.tracking_link }}{% endif %}
+{% endif %}
+Keep your tickets safe and don't share them — each can only be scanned once.
+
+Team 1BoxOffice
+{{ site_url }}
+{% endautoescape %}

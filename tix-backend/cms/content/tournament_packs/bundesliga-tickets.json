@@ -1,0 +1,1433 @@
+{
+  "slug": "bundesliga-tickets",
+  "format": "storefront_sections_v1",
+  "seo_title": "Bundesliga Tickets 2026/27 Season | 1BoxOffice",
+  "seo_description": "Buy Bundesliga tickets for the 2026/27 season, including Der Klassiker and the Revierderby on 1BoxOffice. Verified sellers, 150% guarantee.",
+  "hero_heading": "Bundesliga Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "Bundesliga Tickets",
+      "body": "Buy Bundesliga tickets for the 2026/27 season and you follow German football's top flight through a campaign that opens on 28 August 2026 and runs to the final round on 22 May 2027. Bayern Munich defend their crown, Leverkusen, Dortmund and Leipzig give chase, and Schalke's return brings the Revierderby back to the calendar. All 306 matches across the 18-club season are listed here, with seats available even after club channels sell out, and among the most affordable in European football.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buy Bundesliga tickets for the 2026/27 season and you follow German football's top flight through a campaign that opens on 28 August 2026 and runs to the final round on 22 May 2027. Bayern Munich defend their crown, Leverkusen, Dortmund and Leipzig give chase, and Schalke's return brings the Revierderby back to the calendar. All 306 matches across the 18-club season are listed here, with seats available even after club channels sell out, and among the most affordable in European football.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/tournaments/bundesliga.png"
+    },
+    {
+      "key": "intro-marketplace",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for the German clubs, the derbies that clear inventory first, how German clubs release tickets and how to complete a purchase in minutes. To compare the Bundesliga against other leagues and cups first, the full football tickets hub lists every competition we stock.",
+          "level": null,
+          "links": [
+            {
+              "label": "football tickets",
+              "href": "https://www.1boxoffice.com/en/football-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for the German clubs, the derbies that clear inventory first, how German clubs release tickets and how to complete a purchase in minutes. To compare the Bundesliga against other leagues and cups first, the full football tickets hub lists every competition we stock."
+    },
+    {
+      "key": "ticket-prices-by-club",
+      "heading": "Bundesliga Ticket Prices by Club for 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bundesliga ticket prices are the most accessible of Europe's five major leagues, the product of a fan culture that has long kept German football affordable and grounds full. Even Bayern Munich and Borussia Dortmund price standard seats below the levels routine in England, and the mid-table and promoted clubs offer some of the finest value in European football. The table below sets out typical resale ranges for standard seating at each of the 18 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Stadium",
+              "Seating Plan",
+              "Demand Level",
+              "Typical Resale Range"
+            ],
+            [
+              "Augsburg",
+              "WWK Arena",
+              "WWK Arena seating plan",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Bayer Leverkusen",
+              "BayArena",
+              "BayArena seating plan",
+              "High",
+              "£35 – £180+"
+            ],
+            [
+              "Bayern Munich",
+              "Allianz Arena",
+              "Allianz Arena seating plan",
+              "Very high",
+              "£50 – £280+"
+            ],
+            [
+              "Borussia Dortmund",
+              "Signal Iduna Park",
+              "Signal Iduna Park seating plan",
+              "Very high",
+              "£40 – £240+"
+            ],
+            [
+              "Borussia Mönchengladbach",
+              "Borussia-Park",
+              "Borussia-Park seating plan",
+              "High",
+              "£35 – £150+"
+            ],
+            [
+              "Eintracht Frankfurt",
+              "Deutsche Bank Park",
+              "Deutsche Bank Park seating plan",
+              "High",
+              "£35 – £170+"
+            ],
+            [
+              "FC Köln",
+              "RheinEnergieStadion",
+              "Guide in club page",
+              "High",
+              "£35 – £160+"
+            ],
+            [
+              "Hamburger SV",
+              "Volksparkstadion",
+              "Volksparkstadion seating plan",
+              "High",
+              "£35 – £160+"
+            ],
+            [
+              "Hoffenheim",
+              "PreZero Arena",
+              "PreZero Arena seating plan",
+              "Moderate",
+              "£30 – £130+"
+            ],
+            [
+              "Mainz 05",
+              "Mewa Arena",
+              "Mewa Arena seating plan",
+              "Moderate",
+              "£30 – £130+"
+            ],
+            [
+              "RB Leipzig",
+              "Red Bull Arena",
+              "Red Bull Arena seating plan",
+              "High",
+              "£35 – £170+"
+            ],
+            [
+              "SC Freiburg",
+              "Europa-Park Stadion",
+              "Europa-Park Stadion seating plan",
+              "Moderate",
+              "£30 – £140+"
+            ],
+            [
+              "SC Paderborn",
+              "Home Deluxe Arena",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Schalke 04",
+              "Veltins-Arena",
+              "Guide in club page",
+              "Very high",
+              "£40 – £200+"
+            ],
+            [
+              "SV Elversberg",
+              "Ursapharm-Arena",
+              "Guide in club page",
+              "Moderate",
+              "£30 – £120+"
+            ],
+            [
+              "Union Berlin",
+              "Stadion An der Alten Försterei",
+              "Guide in club page",
+              "High",
+              "£35 – £150+"
+            ],
+            [
+              "VfB Stuttgart",
+              "MHPArena",
+              "MHPArena seating plan",
+              "High",
+              "£35 – £170+"
+            ],
+            [
+              "Werder Bremen",
+              "Weserstadion",
+              "Weserstadion seating plan",
+              "High",
+              "£35 – £150+"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Augsburg",
+              "href": "https://www.1boxoffice.com/en/augsburg-tickets"
+            },
+            {
+              "label": "WWK Arena",
+              "href": "https://www.1boxoffice.com/en/wwk-arena-tickets"
+            },
+            {
+              "label": "WWK Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/wwk-arena/seating-plan"
+            },
+            {
+              "label": "Bayer Leverkusen",
+              "href": "https://www.1boxoffice.com/en/bayer-leverkusen-tickets"
+            },
+            {
+              "label": "BayArena",
+              "href": "https://www.1boxoffice.com/en/bay-arena-tickets"
+            },
+            {
+              "label": "BayArena seating plan",
+              "href": "https://www.1boxoffice.com/en/bay-arena/seating-plan"
+            },
+            {
+              "label": "Bayern Munich",
+              "href": "https://www.1boxoffice.com/en/bayern-munich-tickets"
+            },
+            {
+              "label": "Allianz Arena",
+              "href": "https://www.1boxoffice.com/en/allianz-arena-stadium-tickets"
+            },
+            {
+              "label": "Allianz Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/allianz-arena-stadium/seating-plan"
+            },
+            {
+              "label": "Borussia Dortmund",
+              "href": "https://www.1boxoffice.com/en/borussia-dortmund-tickets"
+            },
+            {
+              "label": "Signal Iduna Park",
+              "href": "https://www.1boxoffice.com/en/signal-iduna-park-stadium-tickets"
+            },
+            {
+              "label": "Signal Iduna Park seating plan",
+              "href": "https://www.1boxoffice.com/en/signal-iduna-park-stadium/seating-plan"
+            },
+            {
+              "label": "Borussia Mönchengladbach",
+              "href": "https://www.1boxoffice.com/en/borussia-monchengladbach-tickets"
+            },
+            {
+              "label": "Borussia-Park",
+              "href": "https://www.1boxoffice.com/en/borussia-park-tickets"
+            },
+            {
+              "label": "Borussia-Park seating plan",
+              "href": "https://www.1boxoffice.com/en/borussia-park/seating-plan"
+            },
+            {
+              "label": "Eintracht Frankfurt",
+              "href": "https://www.1boxoffice.com/en/eintracht-frankfurt-tickets"
+            },
+            {
+              "label": "Deutsche Bank Park",
+              "href": "https://www.1boxoffice.com/en/deutsche-bank-park-stadium-tickets"
+            },
+            {
+              "label": "Deutsche Bank Park seating plan",
+              "href": "https://www.1boxoffice.com/en/deutsche-bank-park-stadium/seating-plan"
+            },
+            {
+              "label": "FC Köln",
+              "href": "https://www.1boxoffice.com/en/fc-koln-tickets"
+            },
+            {
+              "label": "Hamburger SV",
+              "href": "https://www.1boxoffice.com/en/hamburger-sv-tickets"
+            },
+            {
+              "label": "Volksparkstadion",
+              "href": "https://www.1boxoffice.com/en/volksparkstadion-hamburg-stadium-tickets"
+            },
+            {
+              "label": "Volksparkstadion seating plan",
+              "href": "https://www.1boxoffice.com/en/volksparkstadion-hamburg-stadium/seating-plan"
+            },
+            {
+              "label": "Hoffenheim",
+              "href": "https://www.1boxoffice.com/en/hoffenheim-tickets"
+            },
+            {
+              "label": "PreZero Arena",
+              "href": "https://www.1boxoffice.com/en/rhein-neckar-arena-tickets"
+            },
+            {
+              "label": "PreZero Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/rhein-neckar-arena/seating-plan"
+            },
+            {
+              "label": "Mainz 05",
+              "href": "https://www.1boxoffice.com/en/mainz-05-tickets"
+            },
+            {
+              "label": "Mewa Arena",
+              "href": "https://www.1boxoffice.com/en/opel-arena-tickets"
+            },
+            {
+              "label": "Mewa Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/opel-arena/seating-plan"
+            },
+            {
+              "label": "RB Leipzig",
+              "href": "https://www.1boxoffice.com/en/rb-leipzig-tickets"
+            },
+            {
+              "label": "Red Bull Arena",
+              "href": "https://www.1boxoffice.com/en/red-bull-arena-leipzig-tickets"
+            },
+            {
+              "label": "Red Bull Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/red-bull-arena-leipzig/seating-plan"
+            },
+            {
+              "label": "SC Freiburg",
+              "href": "https://www.1boxoffice.com/en/sc-freiburg-tickets"
+            },
+            {
+              "label": "Europa-Park Stadion",
+              "href": "https://www.1boxoffice.com/en/europa-park-stadium-tickets"
+            },
+            {
+              "label": "Europa-Park Stadion seating plan",
+              "href": "https://www.1boxoffice.com/en/europa-park-stadium/seating-plan"
+            },
+            {
+              "label": "Union Berlin",
+              "href": "https://www.1boxoffice.com/en/union-berlin-tickets"
+            },
+            {
+              "label": "VfB Stuttgart",
+              "href": "https://www.1boxoffice.com/en/stuttgart-tickets"
+            },
+            {
+              "label": "MHPArena",
+              "href": "https://www.1boxoffice.com/en/mhparena-tickets"
+            },
+            {
+              "label": "MHPArena seating plan",
+              "href": "https://www.1boxoffice.com/en/mhparena/seating-plan"
+            },
+            {
+              "label": "Werder Bremen",
+              "href": "https://www.1boxoffice.com/en/werder-bremen-tickets"
+            },
+            {
+              "label": "Weserstadion",
+              "href": "https://www.1boxoffice.com/en/the-weserstadion-tickets"
+            },
+            {
+              "label": "Weserstadion seating plan",
+              "href": "https://www.1boxoffice.com/en/the-weserstadion/seating-plan"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Der Klassiker, the Revierderby and any visit from Bayern sit above these baselines. German grounds combine large capacities with famously loyal season ticket bases, so big-club fixtures can still sell out despite the accessible pricing.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Bundesliga ticket prices are the most accessible of Europe's five major leagues, the product of a fan culture that has long kept German football affordable and grounds full. Even Bayern Munich and Borussia Dortmund price standard seats below the levels routine in England, and the mid-table and promoted clubs offer some of the finest value in European football. The table below sets out typical resale ranges for standard seating at each of the 18 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.\n\nClub | Stadium | Seating Plan | Demand Level | Typical Resale Range\nAugsburg | WWK Arena | WWK Arena seating plan | Moderate | £30 – £120+\nBayer Leverkusen | BayArena | BayArena seating plan | High | £35 – £180+\nBayern Munich | Allianz Arena | Allianz Arena seating plan | Very high | £50 – £280+\nBorussia Dortmund | Signal Iduna Park | Signal Iduna Park seating plan | Very high | £40 – £240+\nBorussia Mönchengladbach | Borussia-Park | Borussia-Park seating plan | High | £35 – £150+\nEintracht Frankfurt | Deutsche Bank Park | Deutsche Bank Park seating plan | High | £35 – £170+\nFC Köln | RheinEnergieStadion | Guide in club page | High | £35 – £160+\nHamburger SV | Volksparkstadion | Volksparkstadion seating plan | High | £35 – £160+\nHoffenheim | PreZero Arena | PreZero Arena seating plan | Moderate | £30 – £130+\nMainz 05 | Mewa Arena | Mewa Arena seating plan | Moderate | £30 – £130+\nRB Leipzig | Red Bull Arena | Red Bull Arena seating plan | High | £35 – £170+\nSC Freiburg | Europa-Park Stadion | Europa-Park Stadion seating plan | Moderate | £30 – £140+\nSC Paderborn | Home Deluxe Arena | Guide in club page | Moderate | £30 – £120+\nSchalke 04 | Veltins-Arena | Guide in club page | Very high | £40 – £200+\nSV Elversberg | Ursapharm-Arena | Guide in club page | Moderate | £30 – £120+\nUnion Berlin | Stadion An der Alten Försterei | Guide in club page | High | £35 – £150+\nVfB Stuttgart | MHPArena | MHPArena seating plan | High | £35 – £170+\nWerder Bremen | Weserstadion | Weserstadion seating plan | High | £35 – £150+\n\nPrices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. Der Klassiker, the Revierderby and any visit from Bayern sit above these baselines. German grounds combine large capacities with famously loyal season ticket bases, so big-club fixtures can still sell out despite the accessible pricing."
+    },
+    {
+      "key": "average-prices",
+      "heading": "How Much Are Bundesliga Tickets on Average?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A standard Bundesliga match ticket on the resale market typically costs between £40 and £100 for regular fixtures, the lowest entry point of Europe's five major leagues. Matches at the Allianz Arena and Signal Iduna Park run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and Der Klassiker operating on its own scale. The most affordable fixtures across the league start around £30 at promoted and mid-table clubs, and standing places, where available, are cheaper still.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Five factors move the price of any given seat. Seat type leads, since German grounds sell both seated and standing places and a Sitzplatz costs more than a Stehplatz. Seat location follows, with central Tribüne positions costing most. The opposition comes next, because a visit from Bayern or Dortmund lifts every band. Fixture timing matters, with derby rounds and the title run-in carrying premiums. Hospitality tiers sit on a separate scale, covered further down this page.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A standard Bundesliga match ticket on the resale market typically costs between £40 and £100 for regular fixtures, the lowest entry point of Europe's five major leagues. Matches at the Allianz Arena and Signal Iduna Park run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and Der Klassiker operating on its own scale. The most affordable fixtures across the league start around £30 at promoted and mid-table clubs, and standing places, where available, are cheaper still.\n\nFive factors move the price of any given seat. Seat type leads, since German grounds sell both seated and standing places and a Sitzplatz costs more than a Stehplatz. Seat location follows, with central Tribüne positions costing most. The opposition comes next, because a visit from Bayern or Dortmund lifts every band. Fixture timing matters, with derby rounds and the title run-in carrying premiums. Hospitality tiers sit on a separate scale, covered further down this page."
+    },
+    {
+      "key": "source-der-klassiker-and-the-derbies-of-bundesliga",
+      "heading": "Der Klassiker and the Derbies of Bundesliga",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "German football turns on a handful of rivalry fixtures, and they move resale inventory faster than anything else on the calendar. Der Klassiker between Bayern Munich and Borussia Dortmund is the standout, the meeting of the country's two most decorated modern clubs, and it fills both the Allianz Arena and Signal Iduna Park long before kick-off. The Revierderby between Schalke and Dortmund returns to the top flight this season with Schalke's promotion, and it is widely regarded as the most intense derby in Germany, a Ruhr-region rivalry where the away allocation sells out the instant it is released.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two more fixtures carry heavy demand. The Rhine derby between Köln and Mönchengladbach is one of the oldest in the German game, and the Nordderby between Hamburger SV and Werder Bremen returns with Hamburg back in the division, reuniting two of the north's biggest clubs. Inventory for all of these is thinner than for ordinary fixtures, because German season ticket holders release fewer seats for the matches that mean most to them.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "If one of these derbies is the reason for your trip, buy as soon as listings appear. For German rivalry fixtures prices climb toward kick-off and rarely fall.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "German football turns on a handful of rivalry fixtures, and they move resale inventory faster than anything else on the calendar. Der Klassiker between Bayern Munich and Borussia Dortmund is the standout, the meeting of the country's two most decorated modern clubs, and it fills both the Allianz Arena and Signal Iduna Park long before kick-off. The Revierderby between Schalke and Dortmund returns to the top flight this season with Schalke's promotion, and it is widely regarded as the most intense derby in Germany, a Ruhr-region rivalry where the away allocation sells out the instant it is released.\n\nTwo more fixtures carry heavy demand. The Rhine derby between Köln and Mönchengladbach is one of the oldest in the German game, and the Nordderby between Hamburger SV and Werder Bremen returns with Hamburg back in the division, reuniting two of the north's biggest clubs. Inventory for all of these is thinner than for ordinary fixtures, because German season ticket holders release fewer seats for the matches that mean most to them.\n\nIf one of these derbies is the reason for your trip, buy as soon as listings appear. For German rivalry fixtures prices climb toward kick-off and rarely fall."
+    },
+    {
+      "key": "source-safe-standing-and-the-terraces-of-german-footb",
+      "heading": "Safe Standing and the Terraces of German Football",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Bundesliga is the one major European league that has kept safe-standing terraces, and it is a defining feature of the German matchday. Most grounds sell standing places, the Stehplätze, in dedicated sections behind the goals, and they are both the cheapest tickets in the ground and the loudest. The most famous of them is Borussia Dortmund's Südtribüne, the Yellow Wall, which holds around 25,000 standing supporters and is the largest single terrace in European football.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Standing places are worth understanding before you buy. They are the most affordable route into a Bundesliga match, often a fraction of the price of a seat, and they carry the fiercest atmosphere. For European nights the terraces are converted to seating under continental regulations, so a standing section available for a league match may not exist for a Champions League fixture at the same ground. First-time visitors who want the atmosphere without standing for 90 minutes should choose a lower Tribüne block instead.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The Bundesliga is the one major European league that has kept safe-standing terraces, and it is a defining feature of the German matchday. Most grounds sell standing places, the Stehplätze, in dedicated sections behind the goals, and they are both the cheapest tickets in the ground and the loudest. The most famous of them is Borussia Dortmund's Südtribüne, the Yellow Wall, which holds around 25,000 standing supporters and is the largest single terrace in European football.\n\nStanding places are worth understanding before you buy. They are the most affordable route into a Bundesliga match, often a fraction of the price of a seat, and they carry the fiercest atmosphere. For European nights the terraces are converted to seating under continental regulations, so a standing section available for a league match may not exist for a Champions League fixture at the same ground. First-time visitors who want the atmosphere without standing for 90 minutes should choose a lower Tribüne block instead."
+    },
+    {
+      "key": "no-membership",
+      "heading": "Can You Buy Bundesliga Tickets Without a Membership?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes. Membership rules govern club channels, not the resale market. Many German clubs give members and season ticket holders first access, and for the marquee fixtures those allocations clear before any general sale opens, with some clubs requiring club membership to buy directly at all. For overseas buyers, the membership requirement alone can make club channels impractical.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no membership, supporter card or purchase history is required to buy. This matters most for Der Klassiker and the derbies, and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Yes. Membership rules govern club channels, not the resale market. Many German clubs give members and season ticket holders first access, and for the marquee fixtures those allocations clear before any general sale opens, with some clubs requiring club membership to buy directly at all. For overseas buyers, the membership requirement alone can make club channels impractical.\n\nA resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no membership, supporter card or purchase history is required to buy. This matters most for Der Klassiker and the derbies, and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture."
+    },
+    {
+      "key": "when-on-sale",
+      "heading": "When Do Bundesliga Tickets Go On Sale?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "German clubs release home tickets in phases, usually opening two to five weeks before each match. Members and season ticket holders come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and German clubs often wait for that confirmation before opening sales.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Resale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was set, which is why Der Klassiker and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the rivalry fixtures.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "German clubs release home tickets in phases, usually opening two to five weeks before each match. Members and season ticket holders come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and German clubs often wait for that confirmation before opening sales.\n\nResale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was set, which is why Der Klassiker and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the rivalry fixtures."
+    },
+    {
+      "key": "sold-out-guide",
+      "heading": "How to Get Tickets for Sold Out Bundesliga Matches",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sold out notice on a German club's site is the start of the search, not the end. Season ticket holders cover the majority of every Bundesliga ground, and the league's average attendance is the highest in world football, so demand routinely outstrips supply. When travel, work or family plans intervene, those supporters list their seats for resale, and that released inventory is the supply that fills the resale market after club channels close.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on Der Klassiker in any section, should take the early one.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A sold out notice on a German club's site is the start of the search, not the end. Season ticket holders cover the majority of every Bundesliga ground, and the league's average attendance is the highest in world football, so demand routinely outstrips supply. When travel, work or family plans intervene, those supporters list their seats for resale, and that released inventory is the supply that fills the resale market after club channels close.\n\nTiming follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on Der Klassiker in any section, should take the early one."
+    },
+    {
+      "key": "hospitality",
+      "heading": "Bundesliga Hospitality and VIP Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Germany's grounds range from the modern business seats at the Allianz Arena and Signal Iduna Park to the corporate suites at the newer arenas. Entry-level packages at most clubs start around £150 to £300 per person for lounge access with a premium seat. Mid-tier experiences with dining run £300 to £600, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,000 for marquee fixtures.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "VIP packages earn their price in three situations. They are frequently the last inventory standing for Der Klassiker and the derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Germany's grounds range from the modern business seats at the Allianz Arena and Signal Iduna Park to the corporate suites at the newer arenas. Entry-level packages at most clubs start around £150 to £300 per person for lounge access with a premium seat. Mid-tier experiences with dining run £300 to £600, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,000 for marquee fixtures.\n\nVIP packages earn their price in three situations. They are frequently the last inventory standing for Der Klassiker and the derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering."
+    },
+    {
+      "key": "seat-guide",
+      "heading": "Choosing Your Seats at a German Stadium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "German grounds label their stands by compass direction, and knowing a few words helps you buy with confidence. The Haupttribüne is the main stand and the priciest, the Gegentribüne is the stand opposite, and the Nordtribüne and Südtribüne behind each goal are where the standing terraces and the loudest support gather. The logic below holds at every Bundesliga stadium.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Area",
+              "What It Suits",
+              "Pricing Bracket",
+              "General Guidance"
+            ],
+            [
+              "Haupttribüne (main stand)",
+              "First-time visitors and the classic view",
+              "Highest standard",
+              "Central seats on the halfway line give the most balanced view and strong cover from the elements"
+            ],
+            [
+              "Gegentribüne (opposite stand)",
+              "Value seekers wanting a strong angle",
+              "Medium",
+              "The stand facing the main tribune offers good sightlines at a clear discount"
+            ],
+            [
+              "Nord and Süd terraces",
+              "Atmosphere seekers",
+              "Lowest",
+              "The standing sections behind the goals, home to the ultras, the loudest and cheapest tickets in the ground"
+            ],
+            [
+              "Upper tiers",
+              "Budget-conscious seated buyers",
+              "Lower to medium",
+              "The higher seated rows keep usable views at a low price"
+            ],
+            [
+              "Business and hospitality",
+              "Special occasions and groups",
+              "Highest",
+              "Padded central seats and hospitality suites, sold as premium products or packages"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A word on the terraces: they are the heart of German matchday culture, but they are standing sections and no place for visiting colours. First-time buyers and neutrals are safest in the Haupttribüne or Gegentribüne, where mixed audiences are routine and everyone has a seat.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "German grounds label their stands by compass direction, and knowing a few words helps you buy with confidence. The Haupttribüne is the main stand and the priciest, the Gegentribüne is the stand opposite, and the Nordtribüne and Südtribüne behind each goal are where the standing terraces and the loudest support gather. The logic below holds at every Bundesliga stadium.\n\nArea | What It Suits | Pricing Bracket | General Guidance\nHaupttribüne (main stand) | First-time visitors and the classic view | Highest standard | Central seats on the halfway line give the most balanced view and strong cover from the elements\nGegentribüne (opposite stand) | Value seekers wanting a strong angle | Medium | The stand facing the main tribune offers good sightlines at a clear discount\nNord and Süd terraces | Atmosphere seekers | Lowest | The standing sections behind the goals, home to the ultras, the loudest and cheapest tickets in the ground\nUpper tiers | Budget-conscious seated buyers | Lower to medium | The higher seated rows keep usable views at a low price\nBusiness and hospitality | Special occasions and groups | Highest | Padded central seats and hospitality suites, sold as premium products or packages\n\nA word on the terraces: they are the heart of German matchday culture, but they are standing sections and no place for visiting colours. First-time buyers and neutrals are safest in the Haupttribüne or Gegentribüne, where mixed audiences are routine and everyone has a seat."
+    },
+    {
+      "key": "away-tickets",
+      "heading": "Bundesliga Away Tickets and Visiting Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Away allocations in Germany are among the most generous in Europe, a product of the country's strong supporter culture. Visiting clubs receive a designated section, often larger than the equivalent in England or Italy, and German away ends are known for travelling in numbers. Those away sections still rarely reach the resale market, however, since visiting season ticket holders take up most of the allocation.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical consequence favours neutral and travelling buyers. The home sections of most German grounds are open to visitors provided colours stay discreet, though the terraces behind the goals remain strictly home territory. Fans wanting complete comfort should choose a Haupttribüne or Gegentribüne seat. Anyone hoping to sit with the away support should check the allocation early, since these sell through the visiting club and seldom appear on the resale market.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Away allocations in Germany are among the most generous in Europe, a product of the country's strong supporter culture. Visiting clubs receive a designated section, often larger than the equivalent in England or Italy, and German away ends are known for travelling in numbers. Those away sections still rarely reach the resale market, however, since visiting season ticket holders take up most of the allocation.\n\nThe practical consequence favours neutral and travelling buyers. The home sections of most German grounds are open to visitors provided colours stay discreet, though the terraces behind the goals remain strictly home territory. Fans wanting complete comfort should choose a Haupttribüne or Gegentribüne seat. Anyone hoping to sit with the away support should check the allocation early, since these sell through the visiting club and seldom appear on the resale market."
+    },
+    {
+      "key": "delivery-entry",
+      "heading": "Ticket Delivery and Entry at Bundesliga Stadiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bundesliga tickets are increasingly digital, though Germany still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Delivery Type",
+              "What to Check"
+            ],
+            [
+              "Mobile transfer",
+              "The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile"
+            ],
+            [
+              "Pass wallet delivery",
+              "Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground"
+            ],
+            [
+              "Named e-ticket",
+              "Common in Germany and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name"
+            ],
+            [
+              "Membership card entry",
+              "Some sellers provide entry linked to a club card; the listing will explain the handover and any collection step"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Carry your passport or photo ID, since German stadium security checks identification and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Many German grounds are cash-free for food and drink, using a stadium card or contactless payment, and bag rules vary by club with the strictest policies at the derbies.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Bundesliga tickets are increasingly digital, though Germany still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.\n\nDelivery Type | What to Check\nMobile transfer | The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile\nPass wallet delivery | Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground\nNamed e-ticket | Common in Germany and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name\nMembership card entry | Some sellers provide entry linked to a club card; the listing will explain the handover and any collection step\n\nCarry your passport or photo ID, since German stadium security checks identification and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Many German grounds are cash-free for food and drink, using a stadium card or contactless payment, and bag rules vary by club with the strictest policies at the derbies."
+    },
+    {
+      "key": "how-to-buy",
+      "heading": "How to Buy Bundesliga Tickets on 1BoxOffice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Find your fixture Browse the Bundesliga listings or go straight to a club page from the price table above, then select the match you want to attend.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Create an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.",
+          "level": null,
+          "links": [
+            {
+              "label": "1BoxOffice register",
+              "href": "https://www.1boxoffice.com/en/register"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Select your seat Compare sections, blocks and prices on the listing page, using the Tribüne and terrace guidance above to match the area to your budget.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your order Confirm the fixture date, section, seat or standing type, quantity and delivery method shown in the listing notes, and check for any name-matching note before proceeding.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 5",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 6",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Track your order Follow delivery progress through the track order page, and contact support if your matchday plans change.",
+          "level": null,
+          "links": [
+            {
+              "label": "track order",
+              "href": "https://www.1boxoffice.com/en/track-order"
+            }
+          ]
+        }
+      ],
+      "body": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.\n\nStep 1\n\nFind your fixture Browse the Bundesliga listings or go straight to a club page from the price table above, then select the match you want to attend.\n\nStep 2\n\nCreate an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.\n\nStep 3\n\nSelect your seat Compare sections, blocks and prices on the listing page, using the Tribüne and terrace guidance above to match the area to your budget.\n\nStep 4\n\nReview your order Confirm the fixture date, section, seat or standing type, quantity and delivery method shown in the listing notes, and check for any name-matching note before proceeding.\n\nStep 5\n\nComplete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.\n\nStep 6\n\nTrack your order Follow delivery progress through the track order page, and contact support if your matchday plans change."
+    },
+    {
+      "key": "value-tips",
+      "heading": "Tips for Better-Value Bundesliga Tickets",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Take a standing place. Where terraces are sold, the Stehplätze are the cheapest tickets in the ground and carry the finest atmosphere for domestic matches.",
+            "Watch the big clubs away from home. Bayern or Dortmund at a mid-table ground cost a fraction of the same fixture at their own stadium.",
+            "Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while the spring matches inherit title, European and relegation stakes.",
+            "Use the Gegentribüne. The stand opposite the main tribune offers strong sightlines at a lower-priced entry point for most fixtures.",
+            "Consider the promoted clubs. Elversberg, Paderborn and Schalke's smaller away fixtures offer some of the lowest entry prices in the league."
+          ],
+          "links": []
+        }
+      ],
+      "body": "- Take a standing place. Where terraces are sold, the Stehplätze are the cheapest tickets in the ground and carry the finest atmosphere for domestic matches.\n- Watch the big clubs away from home. Bayern or Dortmund at a mid-table ground cost a fraction of the same fixture at their own stadium.\n- Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while the spring matches inherit title, European and relegation stakes.\n- Use the Gegentribüne. The stand opposite the main tribune offers strong sightlines at a lower-priced entry point for most fixtures.\n- Consider the promoted clubs. Elversberg, Paderborn and Schalke's smaller away fixtures offer some of the lowest entry prices in the league."
+    },
+    {
+      "key": "international-buyers",
+      "heading": "Bundesliga Tickets for International Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Bundesliga draws one of the strongest travelling audiences in Europe, with especially heavy demand from the neighbouring Netherlands, the wider Gulf and across the continent, and digital delivery has removed most of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Amsterdam, Riyadh, London or New York receives German Bundesliga tickets the same way as a buyer in Munich. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying German football tickets from outside Germany.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two planning points matter in Germany. First, some tickets are name-matched, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and German stadium offices will not re-seat a split group on matchday. A weekend built around a single Bundesliga fixture pairs naturally with the host city, and Munich, Dortmund, Berlin and Hamburg are all served by direct flights from the major hubs, which is a large part of why the league attracts steady ticket-and-trip interest from overseas.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The Bundesliga draws one of the strongest travelling audiences in Europe, with especially heavy demand from the neighbouring Netherlands, the wider Gulf and across the continent, and digital delivery has removed most of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Amsterdam, Riyadh, London or New York receives German Bundesliga tickets the same way as a buyer in Munich. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying German football tickets from outside Germany.\n\nTwo planning points matter in Germany. First, some tickets are name-matched, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and German stadium offices will not re-seat a split group on matchday. A weekend built around a single Bundesliga fixture pairs naturally with the host city, and Munich, Dortmund, Berlin and Hamburg are all served by direct flights from the major hubs, which is a large part of why the league attracts steady ticket-and-trip interest from overseas."
+    },
+    {
+      "key": "season-overview",
+      "heading": "The 2026/27 Bundesliga Season",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2026/27 campaign is the 64th season of Germany's top flight and opens on 28 August 2026, with the final round on 22 May 2027. The season runs across 34 matchdays and 306 matches, in the 18-club format the Bundesliga has used throughout its history. The fixture calendar was confirmed ahead of the season, so listings for every match are already live.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Key Detail",
+              "2026/27 Season"
+            ],
+            [
+              "Opening weekend",
+              "28 August 2026"
+            ],
+            [
+              "Final matchweek",
+              "Saturday 22 May 2027"
+            ],
+            [
+              "Format",
+              "18 clubs, 34 matchdays, 306 matches"
+            ],
+            [
+              "Reigning champions",
+              "Bayern Munich, 34th title"
+            ],
+            [
+              "Promoted clubs",
+              "Schalke 04, SV Elversberg and SC Paderborn"
+            ],
+            [
+              "Relegated out",
+              "Wolfsburg, Heidenheim and St. Pauli"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Schalke 04 return as 2. Bundesliga champions after three seasons away, alongside Elversberg, who reach the top flight for the first time, and Paderborn through the promotion play-off. They replace Wolfsburg, Heidenheim and St. Pauli. For buyers, the practical effect is three grounds new to the season's rotation and, above all, the return of the Revierderby, which concentrates demand the moment the fixture list is set.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The 2026/27 campaign is the 64th season of Germany's top flight and opens on 28 August 2026, with the final round on 22 May 2027. The season runs across 34 matchdays and 306 matches, in the 18-club format the Bundesliga has used throughout its history. The fixture calendar was confirmed ahead of the season, so listings for every match are already live.\n\nKey Detail | 2026/27 Season\nOpening weekend | 28 August 2026\nFinal matchweek | Saturday 22 May 2027\nFormat | 18 clubs, 34 matchdays, 306 matches\nReigning champions | Bayern Munich, 34th title\nPromoted clubs | Schalke 04, SV Elversberg and SC Paderborn\nRelegated out | Wolfsburg, Heidenheim and St. Pauli\n\nSchalke 04 return as 2. Bundesliga champions after three seasons away, alongside Elversberg, who reach the top flight for the first time, and Paderborn through the promotion play-off. They replace Wolfsburg, Heidenheim and St. Pauli. For buyers, the practical effect is three grounds new to the season's rotation and, above all, the return of the Revierderby, which concentrates demand the moment the fixture list is set."
+    },
+    {
+      "key": "previous-season",
+      "heading": "How the 2025/26 Season Shaped Demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bayern Munich won the 2025/26 Bundesliga, their 34th title, with Harry Kane finishing as the league's top scorer. Bayern, Borussia Dortmund, RB Leipzig and VfB Stuttgart carried Germany into the Champions League, while Hoffenheim, Bayer Leverkusen and Freiburg took the Europa League and Conference League places. The season's attendance again led the world, underlining why Bundesliga tickets sell through so quickly.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Those outcomes feed directly into 2026/27 pricing. A dominant champion keeps demand high whenever Bayern travel, Leverkusen and Dortmund lead the chase, and a group of clubs balancing European nights with domestic weekends creates the midweek congestion buyers should plan around. Demand tracks recent form as closely as it tracks the fixture itself.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Bayern Munich won the 2025/26 Bundesliga, their 34th title, with Harry Kane finishing as the league's top scorer. Bayern, Borussia Dortmund, RB Leipzig and VfB Stuttgart carried Germany into the Champions League, while Hoffenheim, Bayer Leverkusen and Freiburg took the Europa League and Conference League places. The season's attendance again led the world, underlining why Bundesliga tickets sell through so quickly.\n\nThose outcomes feed directly into 2026/27 pricing. A dominant champion keeps demand high whenever Bayern travel, Leverkusen and Dortmund lead the chase, and a group of clubs balancing European nights with domestic weekends creates the midweek congestion buyers should plan around. Demand tracks recent form as closely as it tracks the fixture itself."
+    },
+    {
+      "key": "winners-table",
+      "heading": "Most Successful Bundesliga Clubs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One club dominates the Bundesliga roll of honour, and the concentration at the top explains the pricing pattern shown earlier on this page. The leading title counts across the Bundesliga era, from 1963, stand as follows.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Bundesliga Titles",
+              "Most Recent"
+            ],
+            [
+              "Bayern Munich",
+              "34",
+              "2025/26"
+            ],
+            [
+              "Borussia Dortmund",
+              "5",
+              "2011/12"
+            ],
+            [
+              "Borussia Mönchengladbach",
+              "5",
+              "1976/77"
+            ],
+            [
+              "Werder Bremen",
+              "4",
+              "2003/04"
+            ],
+            [
+              "Hamburger SV",
+              "3",
+              "1982/83"
+            ],
+            [
+              "VfB Stuttgart",
+              "3",
+              "2006/07"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Bayern Munich's 34 Bundesliga titles are a scale of dominance matched by few clubs anywhere in Europe. The Bundesliga began in 1963, and the gap between Bayern and the rest of the field is the single clearest driver of which fixtures cost most, since a Bayern away day fills any ground in Germany.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "That dominance shapes the resale market in a way buyers can use. Because Bayern feature in the season's marquee fixture home and away, and because their visits sell out every ground in the country, the calendar's dearest matches are largely predictable from the fixture list. Buying early for a Bayern away day, Der Klassiker or the Revierderby is the sensible approach, while a mid-season fixture between two settled mid-table clubs is where the value tends to sit.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "One club dominates the Bundesliga roll of honour, and the concentration at the top explains the pricing pattern shown earlier on this page. The leading title counts across the Bundesliga era, from 1963, stand as follows.\n\nClub | Bundesliga Titles | Most Recent\nBayern Munich | 34 | 2025/26\nBorussia Dortmund | 5 | 2011/12\nBorussia Mönchengladbach | 5 | 1976/77\nWerder Bremen | 4 | 2003/04\nHamburger SV | 3 | 1982/83\nVfB Stuttgart | 3 | 2006/07\n\nBayern Munich's 34 Bundesliga titles are a scale of dominance matched by few clubs anywhere in Europe. The Bundesliga began in 1963, and the gap between Bayern and the rest of the field is the single clearest driver of which fixtures cost most, since a Bayern away day fills any ground in Germany.\n\nThat dominance shapes the resale market in a way buyers can use. Because Bayern feature in the season's marquee fixture home and away, and because their visits sell out every ground in the country, the calendar's dearest matches are largely predictable from the fixture list. Buying early for a Bayern away day, Der Klassiker or the Revierderby is the sensible approach, while a mid-season fixture between two settled mid-table clubs is where the value tends to sit."
+    },
+    {
+      "key": "faqs",
+      "heading": "Frequently Asked Questions About Bundesliga Tickets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1. Where can I buy Bundesliga tickets securely?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Bundesliga tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "2. Who sells verified German Bundesliga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "1BoxOffice sells German Bundesliga tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a German club membership."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "3. How much are Bundesliga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Allianz Arena and Signal Iduna Park for strong opposition, with exact ranges by club shown in the pricing table on this page."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "4. Why are Bundesliga tickets so affordable?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "German fan culture and club pricing have long kept the Bundesliga cheaper than England or Spain, and the availability of standing places brings entry prices down further than any other major league."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "5. How much are Der Klassiker tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Der Klassiker between Bayern and Dortmund sits at the top of the German market, so expect standard resale seats from around £100 to £300, with hospitality often the only availability in the final days."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "6. Can I buy Bundesliga tickets without a membership?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "7. When do Bundesliga tickets go on sale?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "8. What is a Stehplatz standing ticket?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A Stehplatz is a standing place on the terraces behind the goals, unique to the Bundesliga among major leagues, and it is both the cheapest ticket in the ground and the one with the fiercest atmosphere."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "9. Can I buy last minute Bundesliga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though Der Klassiker and the derbies are the exceptions where late availability is thin and prices stay firm."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "10. How do I get tickets for sold out Bundesliga matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "11. What is the Revierderby?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The Revierderby is the fixture between Schalke and Borussia Dortmund, the most intense derby in German football, and it returns to the calendar in 2026/27 following Schalke's promotion."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "12. Are there lower-priced Bundesliga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The most affordable routes are standing places where available, autumn fixtures, the Gegentribüne and upper tiers, and matches at promoted or mid-table clubs, where entry starts around £30."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "13. Which area is best to sit in at a Bundesliga match?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The central Haupttribüne offers the most balanced view and best cover, the Gegentribüne gives strong sightlines at a lower price, and the terraces behind the goals hold the loudest support but are standing sections."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "14. What is Borussia Dortmund's Yellow Wall?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The Yellow Wall is Signal Iduna Park's Südtribüne, a standing terrace holding around 25,000 supporters and the largest single terrace in European football."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "15. Can I buy Bundesliga tickets for a group?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "16. How are Bundesliga tickets delivered?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some German tickets carry a holder name checked against ID at entry."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "17. Can international fans buy Bundesliga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive German football tickets the same way as buyers in Germany, subject to any name-matching on a given fixture."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "18. How many games are in a Bundesliga season?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "19. Do Bundesliga ticket prices change with team form?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20. When does the 2026/27 Bundesliga season start?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The season opens on 28 August 2026 and runs to the final round on Saturday 22 May 2027, across 34 matchdays."
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Season dates, fixture details and club information sourced from the Deutsche Fußball Liga's published 2026/27 calendar, club matchday guides and German football records. 1BoxOffice is an independent resale marketplace and is not affiliated with the Deutsche Fußball Liga or any of its member clubs.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "1. Where can I buy Bundesliga tickets securely?\n\n- Bundesliga tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee.\n\n2. Who sells verified German Bundesliga tickets?\n\n- 1BoxOffice sells German Bundesliga tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a German club membership.\n\n3. How much are Bundesliga tickets?\n\n- Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Allianz Arena and Signal Iduna Park for strong opposition, with exact ranges by club shown in the pricing table on this page.\n\n4. Why are Bundesliga tickets so affordable?\n\n- German fan culture and club pricing have long kept the Bundesliga cheaper than England or Spain, and the availability of standing places brings entry prices down further than any other major league.\n\n5. How much are Der Klassiker tickets?\n\n- Der Klassiker between Bayern and Dortmund sits at the top of the German market, so expect standard resale seats from around £100 to £300, with hospitality often the only availability in the final days.\n\n6. Can I buy Bundesliga tickets without a membership?\n\n- Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors.\n\n7. When do Bundesliga tickets go on sale?\n\n- Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live.\n\n8. What is a Stehplatz standing ticket?\n\n- A Stehplatz is a standing place on the terraces behind the goals, unique to the Bundesliga among major leagues, and it is both the cheapest ticket in the ground and the one with the fiercest atmosphere.\n\n9. Can I buy last minute Bundesliga tickets?\n\n- Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though Der Klassiker and the derbies are the exceptions where late availability is thin and prices stay firm.\n\n10. How do I get tickets for sold out Bundesliga matches?\n\n- A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from.\n\n11. What is the Revierderby?\n\n- The Revierderby is the fixture between Schalke and Borussia Dortmund, the most intense derby in German football, and it returns to the calendar in 2026/27 following Schalke's promotion.\n\n12. Are there lower-priced Bundesliga tickets?\n\n- The most affordable routes are standing places where available, autumn fixtures, the Gegentribüne and upper tiers, and matches at promoted or mid-table clubs, where entry starts around £30.\n\n13. Which area is best to sit in at a Bundesliga match?\n\n- The central Haupttribüne offers the most balanced view and best cover, the Gegentribüne gives strong sightlines at a lower price, and the terraces behind the goals hold the loudest support but are standing sections.\n\n14. What is Borussia Dortmund's Yellow Wall?\n\n- The Yellow Wall is Signal Iduna Park's Südtribüne, a standing terrace holding around 25,000 supporters and the largest single terrace in European football.\n\n15. Can I buy Bundesliga tickets for a group?\n\n- Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together.\n\n16. How are Bundesliga tickets delivered?\n\n- Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some German tickets carry a holder name checked against ID at entry.\n\n17. Can international fans buy Bundesliga tickets?\n\n- Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive German football tickets the same way as buyers in Germany, subject to any name-matching on a given fixture.\n\n18. How many games are in a Bundesliga season?\n\n- The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season.\n\n19. Do Bundesliga ticket prices change with team form?\n\n- Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften.\n\n20. When does the 2026/27 Bundesliga season start?\n\n- The season opens on 28 August 2026 and runs to the final round on Saturday 22 May 2027, across 34 matchdays.\n\nSeason dates, fixture details and club information sourced from the Deutsche Fußball Liga's published 2026/27 calendar, club matchday guides and German football records. 1BoxOffice is an independent resale marketplace and is not affiliated with the Deutsche Fußball Liga or any of its member clubs."
+    },
+    {
+      "key": "source-german-and-european-competitions",
+      "heading": "German and European Competitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bundesliga clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "UEFA Champions League Tickets",
+            "UEFA Europa League Tickets",
+            "UEFA Conference League Tickets"
+          ],
+          "links": [
+            {
+              "label": "UEFA Champions League Tickets",
+              "href": "https://www.1boxoffice.com/en/champions-league-tickets"
+            },
+            {
+              "label": "UEFA Europa League Tickets",
+              "href": "https://www.1boxoffice.com/en/europa-league-tickets"
+            },
+            {
+              "label": "UEFA Conference League Tickets",
+              "href": "https://www.1boxoffice.com/en/conference-league-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "Bundesliga clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.\n\n- UEFA Champions League Tickets\n- UEFA Europa League Tickets\n- UEFA Conference League Tickets"
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [
+    [
+      "1. Where can I buy Bundesliga tickets securely?",
+      "Bundesliga tickets are sold through club channels, which often require a membership, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no membership needed and every order carries a 150% money-back guarantee."
+    ],
+    [
+      "2. Who sells verified German Bundesliga tickets?",
+      "1BoxOffice sells German Bundesliga tickets from verified sellers only, which is the secure route for buyers who cannot access club channels or a German club membership."
+    ],
+    [
+      "3. How much are Bundesliga tickets?",
+      "Standard resale seats typically cost £30 to £100 for regular fixtures, rising to £150 to £250 at the Allianz Arena and Signal Iduna Park for strong opposition, with exact ranges by club shown in the pricing table on this page."
+    ],
+    [
+      "4. Why are Bundesliga tickets so affordable?",
+      "German fan culture and club pricing have long kept the Bundesliga cheaper than England or Spain, and the availability of standing places brings entry prices down further than any other major league."
+    ],
+    [
+      "5. How much are Der Klassiker tickets?",
+      "Der Klassiker between Bayern and Dortmund sits at the top of the German market, so expect standard resale seats from around £100 to £300, with hospitality often the only availability in the final days."
+    ],
+    [
+      "6. Can I buy Bundesliga tickets without a membership?",
+      "Yes, resale purchases require no club membership, supporter card or purchase history, which makes the resale market the standard route for non-members and international visitors."
+    ],
+    [
+      "7. When do Bundesliga tickets go on sale?",
+      "Club sales usually open two to five weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season are already live."
+    ],
+    [
+      "8. What is a Stehplatz standing ticket?",
+      "A Stehplatz is a standing place on the terraces behind the goals, unique to the Bundesliga among major leagues, and it is both the cheapest ticket in the ground and the one with the fiercest atmosphere."
+    ],
+    [
+      "9. Can I buy last minute Bundesliga tickets?",
+      "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though Der Klassiker and the derbies are the exceptions where late availability is thin and prices stay firm."
+    ],
+    [
+      "10. How do I get tickets for sold out Bundesliga matches?",
+      "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+    ],
+    [
+      "11. What is the Revierderby?",
+      "The Revierderby is the fixture between Schalke and Borussia Dortmund, the most intense derby in German football, and it returns to the calendar in 2026/27 following Schalke's promotion."
+    ],
+    [
+      "12. Are there lower-priced Bundesliga tickets?",
+      "The most affordable routes are standing places where available, autumn fixtures, the Gegentribüne and upper tiers, and matches at promoted or mid-table clubs, where entry starts around £30."
+    ],
+    [
+      "13. Which area is best to sit in at a Bundesliga match?",
+      "The central Haupttribüne offers the most balanced view and best cover, the Gegentribüne gives strong sightlines at a lower price, and the terraces behind the goals hold the loudest support but are standing sections."
+    ],
+    [
+      "14. What is Borussia Dortmund's Yellow Wall?",
+      "The Yellow Wall is Signal Iduna Park's Südtribüne, a standing terrace holding around 25,000 supporters and the largest single terrace in European football."
+    ],
+    [
+      "15. Can I buy Bundesliga tickets for a group?",
+      "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for larger parties hospitality packages are often the simplest way to keep everyone together."
+    ],
+    [
+      "16. How are Bundesliga tickets delivered?",
+      "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket, with the exact method stated in each listing's notes, and some German tickets carry a holder name checked against ID at entry."
+    ],
+    [
+      "17. Can international fans buy Bundesliga tickets?",
+      "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive German football tickets the same way as buyers in Germany, subject to any name-matching on a given fixture."
+    ],
+    [
+      "18. How many games are in a Bundesliga season?",
+      "The 18-club format means each club plays 34 league matches, 17 at home and 17 away, for a total of 306 fixtures across the season."
+    ],
+    [
+      "19. Do Bundesliga ticket prices change with team form?",
+      "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+    ],
+    [
+      "20. When does the 2026/27 Bundesliga season start?",
+      "The season opens on 28 August 2026 and runs to the final round on Saturday 22 May 2027, across 34 matchdays."
+    ]
+  ],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/bundesliga-tickets",
+    "fetched_at": "2026-10-07T07:09:02.192346+00:00",
+    "sha256": "cf5d5331cdc74cf4b8e6f5838cd4ecb597ef39d9715f0fd169092e2e929df497",
+    "section_count": 23,
+    "editorial_status": "available",
+    "table_count": 5
+  }
+}

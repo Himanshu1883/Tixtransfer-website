@@ -1,0 +1,10 @@
+{% if section.extra.blocks %}
+  {% for block in section.extra.blocks %}
+    {% if block.type == 'paragraph' or block.type == 'text' %}<div class="hp-preview__body" data-preview-body>{% if block.html %}{{ block.html|safe }}{% else %}{{ block.text|linebreaksbr }}{% endif %}</div>
+    {% elif block.type == 'image' %}<img src="{{ block.url }}" alt="{{ block.alt }}" loading="lazy" style="max-width:100%;height:auto">
+    {% elif block.type == 'button' %}<span class="hp-preview__cta" data-preview-cta>{{ block.label }}</span>
+    {% elif block.type == 'heading' %}<h3>{{ block.text }}</h3>
+    {% elif block.type == 'list' %}<ul>{% for item in block.items %}<li>{{ item }}</li>{% endfor %}</ul>
+    {% elif block.type == 'table' %}<div style="overflow:auto"><table>{% for row in block.rows %}<tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}</table></div>{% endif %}
+  {% endfor %}
+{% else %}<p class="hp-preview__body" data-preview-body>{{ section.body }}</p>{% endif %}

@@ -1,0 +1,168 @@
+{% comment %}Renders mega menu columns from API/preview item.children — no static links.{% endcomment %}
+{% with mega=item.extra.mega %}
+  {% if mega == 'tournament_cascade' or mega == 'football_cascade' or mega == 'category_tournament_cascade' %}
+    {% with first_tournament=item.children|first %}
+    {% with first_team=first_tournament.children|first %}
+    <div class="topbar-preview__mega-grid topbar-preview__mega-grid--3" data-mega-cascade="tournament">
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{% if mega == "category_tournament_cascade" %}Categories{% else %}{{ item.extra.mega_column_labels.tournaments|default:"Tournaments" }}{% endif %}</h4>
+        <ul>
+          {% for child in item.children %}
+            <li{% if forloop.first %} class="is-active"{% endif %}>
+              <a
+                href="{{ child.href }}"
+                target="_blank"
+                rel="noopener"
+                data-cascade-tournament-index="{{ forloop.counter0 }}"
+              >{{ child.label }}</a>
+            </li>
+          {% empty %}
+            <li class="muted">No catalog tournaments yet.</li>
+          {% endfor %}
+        </ul>
+        <a class="topbar-preview__view-all" href="{{ item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{% if mega == "category_tournament_cascade" %}Tournaments{% else %}{{ item.extra.mega_column_labels.teams|default:"Teams" }}{% endif %}</h4>
+        <ul data-cascade-teams>
+          {% if first_tournament %}
+            {% for team in first_tournament.children %}
+              <li{% if forloop.first %} class="is-active"{% endif %}>
+                <a href="{{ team.href }}" target="_blank" rel="noopener">{{ team.label }}</a>
+              </li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+        <a class="topbar-preview__view-all" data-cascade-view-teams href="{{ first_tournament.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.events|default:"Events" }}</h4>
+        <ul data-cascade-events>
+          {% if first_team %}
+            {% for match in first_team.children %}
+              <li><a href="{{ match.href }}" target="_blank" rel="noopener">{{ match.label }}</a></li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+        <a class="topbar-preview__view-all" data-cascade-view-events href="{{ first_team.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+    </div>
+    {% endwith %}
+    {% endwith %}
+  {% elif mega == 'music_category_cascade' %}
+    {% with first_category=item.children|first %}
+    {% with first_performer=first_category.children|first %}
+    <div class="topbar-preview__mega-grid topbar-preview__mega-grid--3" data-mega-cascade="music">
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.categories|default:"Categories" }}</h4>
+        <ul>
+          {% for child in item.children %}
+            <li{% if forloop.first %} class="is-active"{% endif %}>
+              <a
+                href="{{ child.href }}"
+                target="_blank"
+                rel="noopener"
+                data-music-category-index="{{ forloop.counter0 }}"
+              >{{ child.label }}</a>
+            </li>
+          {% empty %}
+            <li class="muted">No categories yet.</li>
+          {% endfor %}
+        </ul>
+        <a class="topbar-preview__view-all" href="{{ item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.performers|default:"Performers" }}</h4>
+        <ul data-music-performers>
+          {% if first_category %}
+            {% for performer in first_category.children %}
+              <li{% if forloop.first %} class="is-active"{% endif %}>
+                <a href="{{ performer.href }}" target="_blank" rel="noopener" data-music-performer-index="{{ forloop.counter0 }}">{{ performer.label }}</a>
+              </li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+        <a class="topbar-preview__view-all" data-music-view-performers href="{{ first_category.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.events|default:"Events" }}</h4>
+        <ul data-music-events>
+          {% if first_performer %}
+            {% for match in first_performer.children %}
+              <li><a href="{{ match.href }}" target="_blank" rel="noopener">{{ match.label }}</a></li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+        <a class="topbar-preview__view-all" data-music-view-events href="{{ first_performer.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+    </div>
+    {% endwith %}
+    {% endwith %}
+  {% elif mega == 'performer_cascade' %}
+    {% with first_performer=item.children|first %}
+    <div class="topbar-preview__mega-grid topbar-preview__mega-grid--2" data-mega-cascade="performer">
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.performers|default:"Performers" }}</h4>
+        <ul>
+          {% for child in item.children %}
+            <li{% if forloop.first %} class="is-active"{% endif %}>
+              <a
+                href="{{ child.href }}"
+                target="_blank"
+                rel="noopener"
+                data-cascade-performer-index="{{ forloop.counter0 }}"
+              >{{ child.label }}</a>
+            </li>
+          {% empty %}
+            <li class="muted">No catalog performers yet.</li>
+          {% endfor %}
+        </ul>
+        <a class="topbar-preview__view-all" href="{{ item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.extra.mega_column_labels.events|default:"Events" }}</h4>
+        <ul data-cascade-events>
+          {% if first_performer %}
+            {% for match in first_performer.children %}
+              <li><a href="{{ match.href }}" target="_blank" rel="noopener">{{ match.label }}</a></li>
+            {% endfor %}
+          {% endif %}
+        </ul>
+        <a class="topbar-preview__view-all" data-cascade-view-events href="{{ first_performer.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+    </div>
+    {% endwith %}
+  {% elif mega == 'column_mega' %}
+    <div class="topbar-preview__mega-grid topbar-preview__mega-grid--3" data-mega-cascade="columns">
+      {% for column in item.children %}
+        <div class="topbar-preview__mega-col" data-mega-col>
+          <h4>{{ column.label }}</h4>
+          <ul>
+            {% for link in column.children %}
+              <li><a href="{{ link.href }}" target="_blank" rel="noopener">{{ link.label }}</a></li>
+            {% endfor %}
+          </ul>
+          <a class="topbar-preview__view-all" href="{{ column.href|default:item.href }}" target="_blank" rel="noopener">View all →</a>
+        </div>
+      {% empty %}
+        <div class="topbar-preview__mega-col" data-mega-col>
+          <p class="muted">Add column groups under this nav item in the admin accordion.</p>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="topbar-preview__mega-grid topbar-preview__mega-grid--{% if item.children|length > 8 %}2{% else %}1{% endif %}">
+      <div class="topbar-preview__mega-col" data-mega-col>
+        <h4>{{ item.label }}</h4>
+        <ul>
+          {% for child in item.children %}
+            <li><a href="{{ child.href }}" target="_blank" rel="noopener">{{ child.label }}</a></li>
+          {% empty %}
+            <li class="muted">No catalog links yet.</li>
+          {% endfor %}
+        </ul>
+        <a class="topbar-preview__view-all" href="{{ item.href }}" target="_blank" rel="noopener">View all →</a>
+      </div>
+    </div>
+  {% endif %}
+{% endwith %}

@@ -1,0 +1,87 @@
+{% extends "dashboard/base.html" %}
+{% block title %}Currencies & exchange rates{% endblock %}
+{% block heading %}Currencies &amp; exchange rates{% endblock %}
+{% block subtitle %}SeatsBrokers prices events in their own currency, so card prices are converted here. Event ticket pages always show the event's own currency.{% endblock %}
+{% block top_actions %}
+<form method="post">{% csrf_token %}<button class="btn" type="submit" name="action" value="update-rates">Update rates now</button></form>
+{% endblock %}
+{% block content %}
+<style>
+  .cur-card { background: #fff; border: 1px solid var(--line, #e4eaf3); border-radius: 14px; overflow: hidden; }
+  .cur-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .cur-table th { padding: 11px 12px; text-align: left; font-size: 11px; font-weight: 650; letter-spacing: .02em; color: #6a7c95; background: #f7f9fc; border-bottom: 1px solid #e4eaf3; white-space: nowrap; }
+  .cur-table td { padding: 10px 12px; border-bottom: 1px solid #eef2f7; vertical-align: middle; }
+  .cur-table tr:last-child td { border-bottom: 0; }
+  .cur-table tr.is-disabled td { opacity: .55; }
+  .cur-code { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: #14213b; }
+  .cur-code b { display: grid; place-items: center; min-width: 30px; height: 30px; padding: 0 6px; border-radius: 9px; background: #eef7f2; color: #0c7a47; font-size: 12px; }
+  .cur-base { margin-left: 6px; padding: 2px 7px; border-radius: 999px; background: #eaf0ff; color: #3b54c9; font-size: 10px; font-weight: 650; }
+  .cur-table .input { width: 100%; min-width: 0; padding: 7px 9px; font-size: 13px; }
+  .cur-narrow { width: 90px; }
+  .cur-rate { width: 130px; }
+  .cur-used { font-variant-numeric: tabular-nums; color: #14213b; white-space: nowrap; }
+  .cur-used small, .cur-meta { display: block; font-size: 11px; color: #8290a6; }
+  .cur-switch { appearance: none; -webkit-appearance: none; position: relative; width: 38px; height: 22px; margin: 0; border-radius: 999px; background: #cbd5e1; cursor: pointer; transition: background .18s; vertical-align: middle; }
+  .cur-switch::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(20, 33, 59, .25); transition: transform .18s; }
+  .cur-switch:checked { background: #0c9a58; }
+  .cur-switch:checked::after { transform: translateX(16px); }
+  .cur-switch:focus-visible { outline: 2px solid #0c9a58; outline-offset: 2px; }
+  .cur-default { width: 17px; height: 17px; accent-color: #0c9a58; vertical-align: middle; }
+  .cur-errors { color: #b91c1c; font-size: 11px; margin-top: 4px; }
+  .cur-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-top: 1px solid #e4eaf3; background: #fafbfd; }
+  .cur-note { margin: 0; font-size: 12px; color: #74829a; max-width: 640px; line-height: 1.6; }
+  .cur-add { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding: 16px; border: 1px dashed #c9d5e6; border-radius: 14px; background: #fafbfd; }
+  .cur-add label { display: flex; flex-direction: column; gap: 5px; font-size: 11px; font-weight: 650; color: #6a7c95; }
+  .cur-add .input { width: 150px; }
+  .cur-add .cur-add-code { width: 90px; text-transform: uppercase; }
+  .cur-scroll { overflow-x: auto; }
+</style>
+
+<form method="post" class="cur-card">
+  {% csrf_token %}{{ formset.management_form }}
+  {% if formset.non_form_errors %}<div class="cur-errors" style="padding:12px 16px">{{ formset.non_form_errors }}</div>{% endif %}
+  <div class="cur-scroll">
+    <table class="cur-table">
+      <thead>
+        <tr>
+          <th>Currency</th><th>Name</th><th class="cur-narrow">Symbol</th><th class="cur-rate">Rate per 1 {{ base }}</th>
+          <th class="cur-narrow">Markup %</th><th>Rate used</th><th>Auto-update</th><th>Shown on site</th><th>Default</th><th class="cur-narrow">Order</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for form in formset %}
+        {% with c=form.instance %}
+        <tr class="{% if not c.is_enabled %}is-disabled{% endif %}">
+          <td>{% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}<span class="cur-code"><b>{{ c.symbol }}</b>{{ c.code }}</span>{% if c.code == base %}<span class="cur-base">Base</span>{% endif %}</td>
+          <td>{{ form.name }}{% if form.name.errors %}<div class="cur-errors">{{ form.name.errors|join:" " }}</div>{% endif %}</td>
+          <td>{{ form.symbol }}{% if form.symbol.errors %}<div class="cur-errors">{{ form.symbol.errors|join:" " }}</div>{% endif %}</td>
+          <td>{{ form.rate }}{% if form.rate.errors %}<div class="cur-errors">{{ form.rate.errors|join:" " }}</div>{% endif %}</td>
+          <td>{{ form.markup_percent }}{% if form.markup_percent.errors %}<div class="cur-errors">{{ form.markup_percent.errors|join:" " }}</div>{% endif %}</td>
+          <td class="cur-used">
+            {% if c.effective_rate %}{{ c.effective_rate|floatformat:4 }}<small>100 {{ base }} = {{ c.symbol }} {% widthratio c.effective_rate 1 100 %}</small>{% else %}<small>No rate yet — not shown on the site</small>{% endif %}
+            <span class="cur-meta">{% if c.code == base %}Base currency{% elif c.rate_source %}{{ c.rate_source }}{% if c.rate_updated_at %} · {{ c.rate_updated_at|date:"d M Y, H:i" }}{% endif %}{% endif %}</span>
+          </td>
+          <td>{% if c.code == base %}<span class="cur-meta">—</span>{% else %}<input type="checkbox" class="cur-switch" role="switch" name="{{ form.auto_update.html_name }}" id="{{ form.auto_update.id_for_label }}" {% if form.auto_update.value %}checked{% endif %} aria-label="Auto-update {{ c.code }} rate">{% endif %}</td>
+          <td><input type="checkbox" class="cur-switch" role="switch" name="{{ form.is_enabled.html_name }}" id="{{ form.is_enabled.id_for_label }}" {% if form.is_enabled.value %}checked{% endif %} aria-label="Show {{ c.code }} on the site"></td>
+          <td><input type="checkbox" class="cur-default" name="{{ form.is_default.html_name }}" id="{{ form.is_default.id_for_label }}" {% if form.is_default.value %}checked{% endif %} aria-label="{{ c.code }} is the default currency"></td>
+          <td>{{ form.sort_order }}</td>
+        </tr>
+        {% endwith %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="cur-footer">
+    <p class="cur-note">Rates update daily from live market rates for currencies with auto-update on. Typing a rate keeps it (auto-update switches off). Markup is added when converting into that currency. A currency needs a rate to appear in the site's currency menu.</p>
+    <button class="btn btn-primary" type="submit" name="action" value="save">Save changes</button>
+  </div>
+</form>
+
+<form method="post" class="cur-add">
+  {% csrf_token %}
+  <label>Code<input class="input cur-add-code" name="new_code" maxlength="3" placeholder="CHF" required></label>
+  <label>Symbol<input class="input" name="new_symbol" maxlength="8" placeholder="CHF" required></label>
+  <label>Name<input class="input" name="new_name" maxlength="64" placeholder="Swiss Franc"></label>
+  <button class="btn" type="submit" name="action" value="add">Add currency</button>
+</form>
+{% endblock %}

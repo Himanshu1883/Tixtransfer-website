@@ -1,0 +1,12 @@
+{
+  "slug": "paris-saint-germain",
+  "format": "team_storefront_sections_v1",
+  "entity_kind": "team",
+  "source": {
+    "url": "https://www.1boxoffice.com/en/paris-saint-germain-tickets",
+    "editorial_status": "not_provided",
+    "reason": "Source redirects away from the team page: /en/ligue1-tickets",
+    "checked_at": "2026-11-20T07:22:12.630803+00:00"
+  },
+  "source_sections": []
+}

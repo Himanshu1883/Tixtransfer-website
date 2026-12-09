@@ -1,0 +1,114 @@
+[
+  {
+    "source_url": "https://www.1boxoffice.com/en/asap-rocky-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "403cdbd52371222f915d0f256af9da5f8c873d1743b278773561d7eb08a972ee",
+    "evidence_summary": "The artist biography identifies Rocky as a rapper from Harlem."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/andrea-bocelli-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "00b08f369a0644bcbc83fd6802f14beeea46d5ad8b19f6533120925e9c6823c4",
+    "evidence_summary": "The introduction identifies Bocelli as an Italian tenor."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/beyonce-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "76883ec159b67e237058ca12f82df85772e884a49c9f2a11c2301a17237029ab",
+    "evidence_summary": "The article describes Beyonce as an individual performer and discusses her shows."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/celine-dion-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "277400376eb61bace4781115afe6ee79bd2f7b19b73b593508bd84288f053eff",
+    "evidence_summary": "The residency article describes Dion individually and discusses her headline performances."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/coldplay-tickets",
+    "schema_type": "music_group",
+    "verified_on": "2026-11-26",
+    "source_sha256": "990f7a3a3ecaf92860c14fb1ad0b0b42f81c0a5f88dcd144aa316d05d44e012a",
+    "evidence_summary": "The introduction and tour history explicitly describe Coldplay as a band."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/dave-chappelle-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "eb7af397458e727c7386c3adf6b94289d60b7a268e2bb8d6adecaa4890543300",
+    "evidence_summary": "The introduction identifies Chappelle as a stand-up comedian."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/ed-sheeran-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "506894a0d2334a05d9372a2ebe52aba1d319b0538689512b13404a9212faa8c8",
+    "evidence_summary": "The article describes Sheeran individually as the artist performing his tour."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/fadel-chaker-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "1a99c92a6d2c10c2182511bc6139bc98cc0fc2ad73193f7a96d74a8b04827ad4",
+    "evidence_summary": "The biography identifies Chaker as a singer born in Sidon."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/kanye-west-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "0cbc6aa87818ea33c91f7016b27df83efe2683e8be6a1095d82d045b4ea5fd68",
+    "evidence_summary": "The introduction identifies West individually as the artist also known as Ye."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/katy-perry-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "758ed671610e15216bb03fbdf3b2dd9f2371d21b6e05fee6e9b160b320cd2b7e",
+    "evidence_summary": "The biography identifies Perry as an American singer."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/kevin-hart-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "78683a02b27249ed5a5e41103d5284d65268bd5c8f7e4a532646c4e101f19a0e",
+    "evidence_summary": "The introduction identifies Hart as a stand-up comedian."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/lady-gaga-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "eb3e69c3afa12a7347c457a5e7efb2f78e02892ee17346c1d6dd600ab90b3d82",
+    "evidence_summary": "The article describes Gaga individually, including her vocals and piano performances."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/lewis-capaldi-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "d0a9c1bbcd971c192615f25984cbedd6366f782ac2789e146d5ac6b5922c7633",
+    "evidence_summary": "The introduction identifies Capaldi as a Scottish singer-songwriter."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/max-amini-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "c5a0ad5657a9ecd395e42df9ecf128c9d2388eea18c2286f64055d36161acbaa",
+    "evidence_summary": "The biography identifies Amini as an Iranian-American comedian."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/russell-peters-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "07c124538d1a624bdbae3468ced5832fe640a968913a9df52bed57d35b3a28a8",
+    "evidence_summary": "The introduction identifies Peters as a Canadian stand-up comedian."
+  },
+  {
+    "source_url": "https://www.1boxoffice.com/en/taylor-swift-tickets",
+    "schema_type": "person",
+    "verified_on": "2026-11-26",
+    "source_sha256": "395e7b6f9febb51df90aac69e90cefeb5b393ab76086650228745c5de4b6930c",
+    "evidence_summary": "The introduction describes Swift individually as a live performer and discusses her tour."
+  }
+]

@@ -1,0 +1,18 @@
+{% with design=section.extra.reference_design %}
+<section class="hp-preview__section" style="padding:24px;border-bottom:1px solid #e3e8ec">
+<p style="color:#1e7b3e;font-size:12px">{{ section.subheading }}</p><h2>{{ section.heading }}</h2><div>{{ section.body|linebreaks }}</div>
+{% if design.table %}<div style="overflow:auto"><table style="width:100%;font-size:12px;border-collapse:collapse">{% for row in design.table %}<tr {% if forloop.first %}style="background:#07111f;color:white"{% endif %}>{% for cell in row %}<td style="padding:8px;border:1px solid #e3e8ec">{{ cell }}</td>{% endfor %}</tr>{% endfor %}</table></div>{% endif %}
+{% for row in design.ranges %}<p>{{ row.l }} <strong style="float:right">{{ row.txt }}</strong></p>{% endfor %}
+{% for row in design.cards %}<div style="border:1px solid #e3e8ec;border-radius:12px;padding:12px;margin:8px 0"><h3>{{ row.k }}</h3><b>{{ row.v }}</b><p>{{ row.n }}</p></div>{% endfor %}
+{% for row in design.items %}<p><strong>{{ row.b }}</strong> {{ row.t }}{% for segment in row.seg %}{{ segment.0 }}{% endfor %}</p>{% endfor %}
+{% for row in design.facts %}<p><strong>{{ row.k }}</strong> {{ row.v }}</p>{% endfor %}
+{% for row in design.steps %}<p><strong>{{ forloop.counter }}. {{ row.h }}</strong><br>{% for segment in row.seg %}{{ segment.0 }}{% endfor %}</p>{% endfor %}
+{% for group in design.groups %}<h3>{{ group.h }}</h3>{% for card in group.cards %}<h4>{{ card.h }}</h4>{% for paragraph in card.paras %}<p>{{ paragraph }}</p>{% endfor %}{% endfor %}{% endfor %}
+{% for row in design.eras %}<details><summary>{{ row.range }} · {{ row.h }}</summary>{% for item in row.items %}<p>{{ item.d }} · {{ item.t }}</p>{% endfor %}</details>{% endfor %}
+{% for row in design.people %}<h3>{{ row.name }}</h3><p>{{ row.role }}</p><p>{{ row.text }}</p>{% endfor %}
+{% for row in design.bars %}<p>{{ row.k }} · {{ row.n }}<br>{{ row.d }}</p>{% endfor %}
+{% for row in design.seasons %}<h3>{{ row.y }} · {{ row.badge }}</h3><p>{{ row.t }}</p>{% endfor %}
+{% for row in design.players %}<p>{{ row.no }} · {{ row.name }} · {{ row.pos }}</p>{% endfor %}
+{% for row in design.faqs %}<details><summary>{{ row.q }}</summary><p>{{ row.a }}</p></details>{% endfor %}
+{% for row in design.post %}<p>{{ row.x }}</p>{% endfor %}
+</section>{% endwith %}

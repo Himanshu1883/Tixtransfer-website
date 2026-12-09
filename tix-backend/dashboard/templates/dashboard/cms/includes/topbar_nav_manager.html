@@ -1,0 +1,326 @@
+{% url 'dashboard:cms-nav-item-reorder' as nav_reorder_url %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var navReorderUrl = '{{ nav_reorder_url }}';
+
+  function csrfToken() {
+    var m = document.cookie.match(/csrftoken=([^;]+)/);
+    return m ? m[1] : '';
+  }
+
+  function toast(msg) {
+    var el = document.getElementById('topbar-nav-toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('is-visible');
+    setTimeout(function () { el.classList.remove('is-visible'); }, 2200);
+  }
+
+  // Keep the current menu open after saving, hiding or ordering a link.
+  var sections = document.querySelectorAll('[data-nav-section]');
+  sections.forEach(function (section) {
+    try { var saved = sessionStorage.getItem('topbar:' + section.id); section.open = saved === 'open' || (saved === null && !!section.querySelector('[data-sports-editor]')); } catch (e) {}
+    section.addEventListener('toggle', function () {
+      try { sessionStorage.setItem('topbar:' + section.id, section.open ? 'open' : 'closed'); } catch (e) {}
+    });
+  });
+  document.querySelector('[data-nav-expand]')?.addEventListener('click', function () { sections.forEach(function (s) { s.open = true; }); });
+  document.querySelector('[data-nav-collapse]')?.addEventListener('click', function () { sections.forEach(function (s) { s.open = false; }); });
+  document.querySelector('[data-nav-filter]')?.addEventListener('input', function (event) {
+    var query = event.target.value.trim().toLowerCase();
+    var count = 0;
+    document.querySelectorAll('[data-nav-root]').forEach(function (row) {
+      row.hidden = !row.dataset.navLabel.toLowerCase().includes(query);
+      if (!row.hidden) count++;
+    });
+    document.querySelector('[data-nav-empty]').hidden = count > 0;
+  });
+  document.querySelectorAll('[data-category-panel]').forEach(function (panel) {
+    panel.querySelector('[data-category-filter]').addEventListener('input', function (event) {
+      var query = event.target.value.trim().toLowerCase();
+      var count = 0;
+      panel.querySelectorAll('[data-category-row]').forEach(function (row) {
+        row.hidden = !row.dataset.categoryLabel.toLowerCase().includes(query);
+        if (!row.hidden) count++;
+      });
+      panel.querySelector('[data-category-empty]').hidden = count > 0;
+    });
+  });
+
+  /* —— Catalog picker for nav —— */
+  document.querySelectorAll('[data-nav-catalog-picker]').forEach(function (root) {
+    if (root.dataset.pickerInit) return;
+    root.dataset.pickerInit = '1';
+    var searchUrl = root.getAttribute('data-search-url');
+    var kindBtns = root.querySelectorAll('.catalog-picker__kind');
+    var activeKind = kindBtns.length ? kindBtns[0].getAttribute('data-kind') : root.dataset.defaultKind;
+    var input = root.querySelector('[data-picker-input]');
+    var results = root.querySelector('[data-picker-results]');
+    var empty = root.querySelector('[data-picker-empty]');
+    var addBtn = root.querySelector('[data-picker-add-btn]');
+    var entitiesInput = root.querySelector('[data-picker-entities-input]');
+    var selected = {};
+    var timer = null;
+    var searchSequence = 0;
+
+    function selectionKey(row) {
+      return row.entity_type + ':' + row.entity_id;
+    }
+
+    function syncAddButton() {
+      var count = Object.keys(selected).length;
+      addBtn.disabled = count === 0;
+      addBtn.textContent = count ? 'Add selected (' + count + ')' : 'Add selected';
+      entitiesInput.value = JSON.stringify(Object.values(selected));
+    }
+
+    kindBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeKind = btn.getAttribute('data-kind');
+        kindBtns.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        runSearch();
+      });
+    });
+
+    function escapeHtml(text) {
+      var div = document.createElement('div');
+      div.textContent = text || '';
+      return div.innerHTML;
+    }
+
+    function runSearch() {
+      var sequence = ++searchSequence;
+      var q = (input.value || '').trim();
+      if (q.length < 2) {
+        results.hidden = true;
+        empty.hidden = true;
+        results.innerHTML = '';
+        return;
+      }
+      var url = searchUrl + '?kind=' + encodeURIComponent(activeKind) + '&q=' + encodeURIComponent(q);
+      fetch(url, { credentials: 'same-origin', headers: { Accept: 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error('Search failed'); return r.json(); })
+        .then(function (data) {
+          if (sequence !== searchSequence) return;
+          var rows = data.results || [];
+          results.innerHTML = '';
+          if (!rows.length) {
+            results.hidden = true;
+            empty.hidden = false;
+            return;
+          }
+          empty.hidden = true;
+          results.hidden = false;
+          empty.textContent = 'No matches.';
+          rows.forEach(function (row) {
+            var li = document.createElement('li');
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'catalog-picker__hit';
+            var key = selectionKey(row);
+            if (selected[key]) btn.classList.add('is-selected');
+            btn.innerHTML = '<input type="checkbox" ' + (selected[key] ? 'checked' : '') + ' tabindex="-1" aria-hidden="true" />' +
+              '<span><strong>' + escapeHtml(row.title) + '</strong><small>' + escapeHtml(row.subtitle || row.detail || '') + '</small></span>';
+            btn.addEventListener('click', function () {
+              if (selected[key]) {
+                delete selected[key];
+                btn.classList.remove('is-selected');
+                btn.querySelector('input').checked = false;
+              } else {
+                selected[key] = { entity_type: row.entity_type, entity_id: row.entity_id };
+                btn.classList.add('is-selected');
+                btn.querySelector('input').checked = true;
+              }
+              syncAddButton();
+            });
+            li.appendChild(btn);
+            results.appendChild(li);
+          });
+        }).catch(function () {
+          if (sequence !== searchSequence) return;
+          results.hidden = true;
+          empty.hidden = false;
+          empty.textContent = 'Search could not load. Please try again.';
+        });
+    }
+
+    input.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, 280);
+    });
+    syncAddButton();
+  });
+
+  /* —— Drag-and-drop: CMS nav items —— */
+  function wireNavSortable(list) {
+    if (list.dataset.navSortableInit) return;
+    list.dataset.navSortableInit = '1';
+    var dragEl = null;
+    var originalRows = [];
+    var saving = false;
+
+    function collectOrder() {
+      return Array.prototype.map.call(
+        list.querySelectorAll(':scope > [data-nav-id]'),
+        function (el) { return parseInt(el.getAttribute('data-nav-id'), 10); }
+      );
+    }
+
+    function persistOrder() {
+      saving = true;
+      var parent = list.getAttribute('data-nav-sortable-parent');
+      var menuId = list.getAttribute('data-nav-sortable-menu');
+      var body = { order: collectOrder() };
+      if (menuId) body.menu_id = parseInt(menuId, 10);
+      else if (parent) body.parent_id = parseInt(parent, 10);
+      else body.parent_id = null;
+
+      fetch(navReorderUrl, {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          'X-CSRFToken': csrfToken(),
+        },
+        body: JSON.stringify(body),
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+        .then(function (res) {
+          if (!res.ok) throw new Error((res.data && res.data.error) || 'Reorder failed');
+          toast('Order saved');
+          window.location.reload();
+        })
+        .catch(function (err) {
+          originalRows.forEach(function (row) { list.appendChild(row); });
+          toast(err.message || 'Could not save order');
+        }).finally(function () { saving = false; });
+    }
+
+    list.addEventListener('dragstart', function (e) {
+      var row = e.target.closest('[data-nav-id]');
+      if (!row || row.parentElement !== list) return;
+      e.stopPropagation();
+      if (saving) { e.preventDefault(); return; }
+      originalRows = Array.from(list.children);
+      dragEl = row;
+      row.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+    });
+
+    list.addEventListener('dragend', function () {
+      if (dragEl) dragEl.classList.remove('is-dragging');
+      dragEl = null;
+    });
+
+    list.addEventListener('dragover', function (e) {
+      if (!dragEl) return;
+      e.preventDefault();
+      var over = e.target.closest('[data-nav-id]');
+      if (!over || over === dragEl || over.parentElement !== list) return;
+      e.stopPropagation();
+      var rect = over.getBoundingClientRect();
+      var after = e.clientY > rect.top + rect.height / 2;
+      if (after) over.after(dragEl);
+      else over.before(dragEl);
+    });
+
+    list.addEventListener('drop', function (e) {
+      if (!dragEl) return;
+      e.preventDefault();
+      e.stopPropagation();
+      persistOrder();
+    });
+  }
+
+  document.querySelectorAll('[data-nav-sortable]').forEach(wireNavSortable);
+
+  /* —— Tournament list (catalog mega menus) —— */
+  document.querySelectorAll('[data-tournament-sortable]').forEach(function (list) {
+    if (list.dataset.tournamentSortableInit) return;
+    list.dataset.tournamentSortableInit = '1';
+    var panel = list.closest('[data-tournament-order-panel]');
+    var reorderUrl = panel && panel.getAttribute('data-reorder-url');
+    var dragEl = null;
+
+    function tournamentOrder() {
+      return Array.prototype.map.call(
+        list.querySelectorAll('[data-tournament-id]'),
+        function (el) { return el.getAttribute('data-tournament-id'); }
+      );
+    }
+
+    function saveTournamentOrder() {
+      if (!reorderUrl) return;
+      fetch(reorderUrl, {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+          'X-CSRFToken': csrfToken(),
+        },
+        body: JSON.stringify({ action: 'reorder', order: tournamentOrder() }),
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Save failed');
+          toast('Tournament order saved');
+        })
+        .catch(function () { toast('Could not save tournament order'); });
+    }
+
+    list.addEventListener('dragstart', function (e) {
+      var row = e.target.closest('[data-tournament-id]');
+      if (!row || row.parentElement !== list) return;
+      e.stopPropagation();
+      dragEl = row;
+      row.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+    });
+
+    list.addEventListener('dragend', function () {
+      if (dragEl) dragEl.classList.remove('is-dragging');
+      dragEl = null;
+    });
+
+    list.addEventListener('dragover', function (e) {
+      if (!dragEl) return;
+      e.preventDefault();
+      var over = e.target.closest('[data-tournament-id]');
+      if (!over || over === dragEl) return;
+      var rect = over.getBoundingClientRect();
+      var after = e.clientY > rect.top + rect.height / 2;
+      if (after) over.after(dragEl);
+      else over.before(dragEl);
+    });
+
+    list.addEventListener('drop', function (e) {
+      e.preventDefault();
+      if (dragEl) saveTournamentOrder();
+    });
+
+    list.querySelectorAll('[data-tournament-remove]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var tid = btn.getAttribute('data-tournament-id');
+        if (!reorderUrl || !tid) return;
+        fetch(reorderUrl, {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+            'X-CSRFToken': csrfToken(),
+          },
+          body: JSON.stringify({ action: 'toggle_hidden', tournament_id: tid }),
+        })
+          .then(function (r) { if (!r.ok) throw new Error('Save failed'); return r.json(); })
+          .then(function () { window.location.reload(); })
+          .catch(function () { toast('Could not update'); });
+      });
+    });
+  });
+});
+</script>
+<div class="hp-mgr-toast hp-mgr-toast--top hp-mgr-toast--light" id="topbar-nav-toast" role="status" aria-live="polite"></div>

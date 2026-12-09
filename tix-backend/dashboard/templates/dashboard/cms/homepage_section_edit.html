@@ -1,0 +1,462 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">
+<link rel="stylesheet" href="{% static 'dashboard/blog-editor.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/content-blocks.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/homepage-section-editor.css' %}">
+{% endblock %}
+{% block heading %}{% endblock %}
+{% block subtitle %}{% endblock %}
+{% block content %}
+{% include "dashboard/cms/includes/homepage_manager_styles.html" %}
+<div class="be hp-se" id="hp-section-editor">
+  <header class="be-topbar">
+    <nav class="be-crumbs" aria-label="Breadcrumb">
+      <a href="{{ section_manager_url }}">{{ cms_page.title }}</a>
+      <span>/</span>
+      <span>{{ section_display_title|default:title }}</span>
+    </nav>
+    <div class="be-topbar__status">
+      {% if page_section %}
+        {% if page_section.is_visible %}
+          <span class="be-pill be-pill--live">● Visible</span>
+        {% else %}
+          <span class="be-pill">Hidden</span>
+        {% endif %}
+      {% else %}
+        <span class="be-pill">New section</span>
+      {% endif %}
+      <span class="be-muted" id="section-save-status" role="status">{% if page_section %}Saved {{ page_section.updated_at|date:"d M Y, H:i" }}{% else %}Not saved yet{% endif %}</span>
+    </div>
+    <div class="be-topbar__actions">
+      <a class="btn secondary" href="{{ section_manager_url }}">Back to page</a>
+      <button class="btn" type="submit" form="hp-section-form">Save changes</button>
+    </div>
+  </header>
+
+  {% if form.submission_enabled %}<p><a href="{% url 'dashboard:contact-enquiries' %}">View contact enquiries</a></p>{% endif %}
+  {% if form.errors %}
+    <div class="be-alert" role="alert">
+      <p style="margin:0 0 8px;font-weight:600">Please fix the following:</p>
+      {{ form.non_field_errors }}
+      {% for field in form %}{% for error in field.errors %}
+        <div>{{ field.label }}: {{ error }}</div>
+      {% endfor %}{% endfor %}
+    </div>
+  {% endif %}
+
+  <div class="be-shell hp-section-editor-shell">
+    <div class="be-main">
+      <nav class="hp-se-tabs" role="tablist" aria-label="Section settings">
+        <div class="be-seg hp-se-seg">
+          <button type="button" class="hp-edit-tabs__btn is-active" data-hp-edit-tab="content" role="tab" aria-selected="true">Content</button>
+          <button type="button" class="hp-edit-tabs__btn" data-hp-edit-tab="display" role="tab">Display</button>
+          <button type="button" class="hp-edit-tabs__btn" data-hp-edit-tab="data" role="tab">Data</button>
+          <button type="button" class="hp-edit-tabs__btn" data-hp-edit-tab="seo" role="tab">SEO</button>
+        </div>
+      </nav>
+
+      <div class="be-blocks hp-se-toolbar" role="toolbar" aria-label="Section tools">
+        <span class="be-blocks__label">Tools</span>
+        {% if cms_page.page_type == 'homepage' and page_section.key == 'hero' %}<a class="hp-se-pill-link" href="{% url 'dashboard:cms-homepage-heroes' page_section.pk %}">Create a new hero / manage heroes</a>{% endif %}
+        <a class="hp-se-pill-link" href="{% url 'dashboard:section-library-picker' cms_page.pk %}">Import sections</a>
+        <a class="hp-se-pill-link" href="{% url 'dashboard:cms-section-add' %}?hub={{ cms_page.slug }}&amp;blank=1">Create custom section</a>
+        {% if page_section %}<span class="be-muted hp-se-toolbar__key">Key: <code>{{ page_section.key }}</code></span>{% endif %}
+      </div>
+
+      {% if cms_page.page_type == 'homepage' and page_section.key == 'hero' and page_section.extra.active_homepage_hero %}
+      <div class="be-alert" role="status">An occasion hero is active. The preview shows that hero; the fields below edit the default hero. <a href="{% url 'dashboard:cms-homepage-heroes' page_section.pk %}?edit={{ page_section.extra.active_homepage_hero }}#hero-editor">Edit the active hero</a>.</div>
+      {% endif %}
+      <form method="post" enctype="multipart/form-data" class="hp-se-form" id="hp-section-form" novalidate>
+        {% csrf_token %}
+        <input type="hidden" name="edit_tab" id="hp-edit-tab-field" value="{{ initial_edit_tab|default:'content' }}">
+
+        <div class="hp-edit-panel" data-hp-edit-panel="content">
+          <section class="be-card">
+            <div class="be-card__head">
+              <div>
+                <h3>Content &amp; copy</h3>
+                <p class="be-muted">Headings, body text, and CTAs your visitors see in this block.</p>
+              </div>
+            </div>
+            {% include "dashboard/cms/includes/homepage_section_form_fields.html" with fields=hp_form_content_fields %}
+          </section>
+          {{ form.content_blocks }}
+          <section class="be-card" id="content-block-editor" aria-label="Section content">
+            <div class="be-card__head">
+              <div>
+                <h3>Content blocks</h3>
+                <p class="be-muted">Rich text, images, and buttons for long-form section content.</p>
+              </div>
+            </div>
+            <div class="be-blocks cb-insert-toolbar" role="toolbar" aria-label="Insert content block">
+              <span class="be-blocks__label">Insert block</span>
+              <button type="button" data-add-block="paragraph">☰ Text editor</button>
+              <button type="button" data-add-block="table">▦ Table</button>
+              <button type="button" data-add-block="image">▣ Image</button>
+              <button type="button" data-add-block="button">➜ Buy button</button>
+              <button type="button" id="cb-preview-button" class="cb-preview-btn">Preview content</button>
+            </div>
+            <div id="content-block-list"></div>
+            <iframe id="cb-preview" title="Content preview" sandbox="" hidden></iframe>
+          </section>
+        </div>
+
+        <div class="hp-edit-panel" data-hp-edit-panel="display" hidden>
+          <section class="be-card">
+            <div class="be-card__head">
+              <div>
+                <h3>Layout &amp; appearance</h3>
+                <p class="be-muted">Background, spacing, visibility, and section images.</p>
+              </div>
+            </div>
+            {% include "dashboard/cms/includes/homepage_section_form_fields.html" with fields=hp_form_display_fields %}
+          </section>
+          {% if venue_map %}
+          <section class="be-card venue-map-panel" aria-labelledby="venue-map-heading">
+            <div class="be-card__head">
+              <div>
+                <h3 id="venue-map-heading">Seating map on the storefront</h3>
+                <p class="be-muted">A custom upload overrides SeatsBrokers. Clear the image URL and save to restore the synced map.</p>
+              </div>
+            </div>
+            <dl style="display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0 0 16px;font-size:12px">
+              <dt class="be-muted">Showing</dt><dd style="margin:0"><span class="be-pill{% if venue_map.source != 'none' %} be-pill--live{% endif %}">{{ venue_map.source_label }}</span></dd>
+              {% if venue_map.svg_url %}<dt class="be-muted">Map file</dt><dd style="margin:0;overflow-wrap:anywhere"><a href="{{ venue_map.svg_url }}" target="_blank" rel="noopener">{{ venue_map.svg_url }}</a></dd>{% endif %}
+              <dt class="be-muted">Coloured blocks</dt><dd style="margin:0">{{ venue_map.coloured_blocks }} blocks · {{ venue_map.categories }} categories</dd>
+              <dt class="be-muted">SeatsBrokers venue</dt><dd style="margin:0"><code>{{ venue_map.venue_id }}</code>{% if venue_map.synced_at %} · last synced {{ venue_map.synced_at|date:'d M Y, H:i' }}{% endif %}</dd>
+            </dl>
+            <button type="submit" class="btn secondary" form="venue-map-sync-form">Sync map from SeatsBrokers</button>
+          </section>
+          {% endif %}
+        </div>
+
+        <div class="hp-edit-panel" data-hp-edit-panel="data" hidden>
+          <section class="be-card">
+            <div class="be-card__head">
+              <div>
+                <h3>Section configuration</h3>
+                <p class="be-muted">Structured fields, tabs, and advanced options for this section type.</p>
+              </div>
+            </div>
+            {% include "dashboard/cms/includes/homepage_section_form_fields.html" with fields=hp_form_data_fields %}
+            {% if not page_section %}<p class="be-muted">Save once to unlock card lists and catalog items below.</p>{% endif %}
+          </section>
+        </div>
+
+        <div class="hp-edit-panel hp-se-panel-seo" data-hp-edit-panel="seo" hidden>
+          <section class="be-card">
+            <div class="be-card__head">
+              <div>
+                <h3>Search &amp; discovery</h3>
+                <p class="be-muted">Section copy lives on the Content tab; use page SEO for meta tags and snippets.</p>
+              </div>
+            </div>
+            {% if page_settings_href %}
+              <p class="be-muted">Page-level SEO: <a href="{{ page_settings_href }}">Page SEO settings</a>.</p>
+            {% endif %}
+            {% if page_settings_href and page_section %}
+              <a class="btn" href="{{ page_settings_href }}#section-{{ page_section.pk }}">Manage this section’s SEO &amp; snippets</a>
+            {% endif %}
+          </section>
+        </div>
+      </form>
+
+      <div class="hp-edit-panel" data-hp-edit-panel="data" hidden>{% include "dashboard/cms/includes/homepage_section_items_panel.html" %}</div>
+      {% if venue_map %}<form method="post" action="{% url 'dashboard:cms-venue-map-sync' page_section.pk %}" id="venue-map-sync-form" hidden>{% csrf_token %}</form>{% endif %}
+
+      {% if page_section %}
+        <p class="be-danger hp-se-footer"><a href="{% url 'dashboard:cms-section-delete' page_section.pk %}">Delete this section permanently</a></p>
+      {% endif %}
+    </div>
+
+    {% if preview %}
+      {% include "dashboard/cms/includes/homepage_live_preview.html" with preview_sticky=True preview_kicker="Live section preview" highlight_section_key=page_section.key|default:"" homepage_composite_preview=homepage_composite_preview %}
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+{% include "dashboard/cms/includes/fixture_pricing_control.html" %}
+<script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js" defer></script>
+<script src="{% static 'dashboard/blog-editor-blocks.js' %}" defer></script>
+<script src="{% static 'dashboard/content-blocks.js' %}" defer></script>
+{% if preview %}
+  {% include "dashboard/cms/includes/homepage_preview_scripts.html" %}
+{% endif %}
+{% if form.side_photo_image %}
+  {% include "dashboard/cms/includes/side_photo_blueprint.html" %}
+{% endif %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var sectionKey = '{{ page_section.key|default:""|escapejs }}';
+  var previewFrame = document.getElementById('hp-mgr-preview-frame');
+  var tabs = document.querySelectorAll('[data-hp-edit-tab]');
+  var panels = document.querySelectorAll('[data-hp-edit-panel]');
+  var tabField = document.getElementById('hp-edit-tab-field');
+  function showTab(name) {
+    if (!['content','display','data','seo'].includes(name)) name = 'content';
+    tabs.forEach(function (tab) {
+      var on = tab.dataset.hpEditTab === name;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+      tab.id = 'section-tab-' + tab.dataset.hpEditTab;
+      tab.setAttribute('aria-controls', 'section-panel-' + tab.dataset.hpEditTab);
+    });
+    panels.forEach(function (panel) {
+      panel.hidden = panel.dataset.hpEditPanel !== name;
+      panel.id = 'section-panel-' + panel.dataset.hpEditPanel + '-' + Array.from(panels).indexOf(panel);
+      panel.setAttribute('role','tabpanel');
+      panel.setAttribute('aria-labelledby','section-tab-' + panel.dataset.hpEditPanel);
+    });
+    if (tabField) tabField.value = name;
+    if (previewFrame && sectionKey && typeof window.focusHomepagePreviewSection === 'function') {
+      window.focusHomepagePreviewSection(previewFrame, sectionKey, { center: true, inset: 8 });
+    }
+  }
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () { showTab(tab.dataset.hpEditTab); });
+  });
+  var params = new URLSearchParams(window.location.search);
+  var initialTab = params.get('edit_tab') || (tabField && tabField.value) || 'content';
+  showTab(initialTab);
+  tabs.forEach(function(tab, index) {tab.addEventListener('keydown', function(e) {if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(index+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showTab(tabs[next].dataset.hpEditTab);tabs[next].focus();}});});
+  var form=document.getElementById('hp-section-form'),dirty=false;
+  form.addEventListener('input',function(){dirty=true;var s=document.getElementById('section-save-status');if(s){s.textContent='Unsaved changes';s.classList.add('is-dirty');}});
+  form.addEventListener('change',function(){dirty=true;var s=document.getElementById('section-save-status');if(s){s.textContent='Unsaved changes';s.classList.add('is-dirty');}});
+  form.addEventListener('invalid',function(e){
+    var panel=e.target.closest('[data-hp-edit-panel]');
+    if(panel) showTab(panel.dataset.hpEditPanel);
+  },true);
+  form.addEventListener('submit',function(){dirty=false;});
+  window.addEventListener('beforeunload',function(e){if(dirty){e.preventDefault();e.returnValue='';}});
+  document.addEventListener('keydown',function(e){if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='s'){e.preventDefault();form.requestSubmit();}});
+
+  var previewBlock = sectionKey ? document.getElementById('hp-preview-block-' + sectionKey) : null;
+
+  function bindPreviewField(fieldName, selector, formatter) {
+    var input = document.getElementById('id_' + fieldName);
+    if (!input || !previewBlock) return;
+    var targets = previewBlock.querySelectorAll(selector);
+    if (!targets.length) return;
+    function apply() {
+      var value = input.value || '';
+      var text = formatter ? formatter(value, input) : value;
+      targets.forEach(function (target) { target.textContent = text; });
+    }
+    input.addEventListener('input', apply);
+    input.addEventListener('change', apply);
+    apply();
+  }
+
+  bindPreviewField('heading', '[data-preview-heading]');
+  bindPreviewField('subheading', '[data-preview-subheading]');
+  bindPreviewField('body', '[data-preview-body]');
+  bindPreviewField('search_placeholder', '[data-preview-search]');
+  bindPreviewField('trust_line', '[data-preview-trust]');
+  bindPreviewField('stats_trust_kicker', '[data-preview-stats-kicker]');
+
+  (function bindNewsletterPlaceholder() {
+    var input = document.getElementById('id_newsletter_placeholder');
+    if (!input || !previewBlock) return;
+    var target = previewBlock.querySelector('[data-preview-newsletter-placeholder]');
+    if (!target) return;
+    function apply() {
+      var value = input.value || '';
+      target.setAttribute('placeholder', value || 'Enter your email');
+    }
+    input.addEventListener('input', apply);
+    input.addEventListener('change', apply);
+    apply();
+  })();
+
+  (function bindReviewsMeta() {
+    if (!previewBlock) return;
+    var ratingInput = document.getElementById('id_reviews_rating');
+    var countInput = document.getElementById('id_reviews_count');
+    var sourceInput = document.getElementById('id_reviews_source');
+    var target = previewBlock.querySelector('[data-preview-reviews-meta]');
+    if (!target) return;
+    function apply() {
+      var rating = ratingInput ? (ratingInput.value || '').trim() : '';
+      var count = countInput ? (countInput.value || '').trim() : '';
+      var source = sourceInput ? (sourceInput.value || '').trim() : '';
+      var parts = ['★★★★★'];
+      if (rating) parts.push(rating);
+      if (count) parts.push('· ' + count + ' reviews');
+      if (source) parts.push('· ' + source);
+      target.textContent = parts.join(' ');
+    }
+    [ratingInput, countInput, sourceInput].forEach(function (input) {
+      if (!input) return;
+      input.addEventListener('input', apply);
+      input.addEventListener('change', apply);
+    });
+    apply();
+  })();
+
+  (function bindCtaLabel() {
+    var input = document.getElementById('id_cta_label');
+    if (!input || !previewBlock) return;
+    function apply() {
+      var value = input.value || '';
+      previewBlock.querySelectorAll('[data-preview-cta]').forEach(function (el) {
+        if (el.tagName === 'A') el.textContent = value ? value + ' \u2192' : '';
+        else el.textContent = value;
+      });
+    }
+    input.addEventListener('input', apply);
+    input.addEventListener('change', apply);
+    apply();
+  })();
+
+  (function bindCtaHref() {
+    var hrefInput = document.getElementById('id_cta_href');
+    if (!hrefInput || !previewBlock) return;
+    function apply() {
+      var url = (hrefInput.value || '').trim();
+      previewBlock.querySelectorAll('[data-preview-cta][href]').forEach(function (link) {
+        if (url) link.setAttribute('href', url);
+      });
+    }
+    hrefInput.addEventListener('input', apply);
+    hrefInput.addEventListener('change', apply);
+    apply();
+  })();
+
+  function showPreviewForInput(input) {
+    if (!input) return;
+    var wrap = document.querySelector('[data-cms-image-preview-for="' + input.id + '"]');
+    if (!wrap) return;
+    var img = wrap.querySelector('img');
+    if (!img) return;
+    // Only the section's own background photo drives the hero preview (not side photos / cards).
+    var isBackground = input.id.indexOf('id_background_image_url') === 0;
+    if (input.type === 'file' && input.files && input.files[0]) {
+      img.src = URL.createObjectURL(input.files[0]);
+      wrap.hidden = false;
+      if (isBackground) updateHeroPreviewBg(img.src);
+      return;
+    }
+    if (input.type !== 'file') {
+      var url = (input.value || '').trim();
+      if (url) {
+        img.src = url;
+        wrap.hidden = false;
+        if (isBackground) updateHeroPreviewBg(url);
+      } else {
+        wrap.hidden = true;
+      }
+    }
+  }
+
+  function updateHeroPreviewBg(url) {
+    var hero = previewBlock ? previewBlock.querySelector('.hp-preview__hero') : document.querySelector('.hp-preview__hero');
+    if (!hero) return;
+    if (url) {
+      hero.classList.add('hp-preview__hero--has-bg');
+      hero.style.setProperty('--hp-hero-bg', "url('" + url.replace(/'/g, "\\'") + "')");
+    } else {
+      hero.classList.remove('hp-preview__hero--has-bg');
+      hero.style.removeProperty('--hp-hero-bg');
+    }
+  }
+
+  function resolvePreviewAssetUrl(url) {
+    var value = (url || '').trim();
+    if (!value) return '';
+    if (value.indexOf('/images/') === 0 || value.indexOf('/assets/') === 0) {
+      var base = '{{ frontend_url|default:""|escapejs }}'.replace(/\/$/, '');
+      return base ? base + value : value;
+    }
+    return value;
+  }
+
+  function bindBrandStoryPreview() {
+    if (!previewBlock || sectionKey !== 'brand-story') return;
+    var badgeInput = document.getElementById('id_brand_badges');
+    var badgeList = previewBlock.querySelector('[data-preview-badges]');
+    function syncBadges() {
+      if (!badgeInput || !badgeList) return;
+      var parts = (badgeInput.value || '').split(/[,\n]/).map(function (part) { return part.trim(); }).filter(Boolean);
+      badgeList.innerHTML = '';
+      parts.forEach(function (label) {
+        var item = document.createElement('li');
+        item.setAttribute('data-preview-badge', '');
+        item.textContent = label;
+        badgeList.appendChild(item);
+      });
+      badgeList.hidden = parts.length === 0;
+    }
+    if (badgeInput) {
+      badgeInput.addEventListener('input', syncBadges);
+      badgeInput.addEventListener('change', syncBadges);
+      syncBadges();
+    }
+    ['football_field', 'football_hero', 'concert', 'football_ball'].forEach(function (slot) {
+      var input = document.getElementById('id_mosaic_image_' + slot);
+      var img = previewBlock.querySelector('[data-preview-mosaic="' + slot + '"]');
+      if (!input || !img) return;
+      function syncTile() {
+        var url = resolvePreviewAssetUrl(input.value);
+        if (url) {
+          img.src = url;
+          img.hidden = false;
+        } else {
+          img.removeAttribute('src');
+          img.hidden = true;
+        }
+      }
+      input.addEventListener('input', syncTile);
+      input.addEventListener('change', syncTile);
+      syncTile();
+    });
+  }
+  bindBrandStoryPreview();
+
+  function bindMarketplacePreview() {
+    if (!previewBlock || sectionKey !== 'marketplace') return;
+    ['football', 'concert', 'f1', 'stadium'].forEach(function (slot) {
+      var input = document.getElementById('id_marketplace_image_' + slot);
+      var img = previewBlock.querySelector('[data-preview-marketplace-image="' + slot + '"]');
+      if (!input || !img) return;
+      function syncTile() {
+        var url = resolvePreviewAssetUrl(input.value);
+        if (url) {
+          img.src = url;
+          img.hidden = false;
+        } else {
+          img.removeAttribute('src');
+          img.hidden = true;
+        }
+      }
+      input.addEventListener('input', syncTile);
+      input.addEventListener('change', syncTile);
+      syncTile();
+    });
+  }
+  bindMarketplacePreview();
+
+  if (previewFrame && sectionKey && typeof window.focusHomepagePreviewSection === 'function') {
+    window.focusHomepagePreviewSection(previewFrame, sectionKey, { center: true, inset: 8 });
+  }
+
+  document.querySelectorAll('#id_background_image_url, #id_image_url, input[type="text"][id$="_image"], input[id^="id_mosaic_image_"], input[id^="id_marketplace_image_"]').forEach(function (input) {
+    showPreviewForInput(input);
+    input.addEventListener('input', function () { showPreviewForInput(input); });
+    input.addEventListener('change', function () { showPreviewForInput(input); });
+  });
+  document.querySelectorAll('input[type="file"][id$="_upload"]').forEach(function (input) {
+    input.addEventListener('change', function () { showPreviewForInput(input); });
+  });
+});
+</script>
+<style>
+.cms-image-preview { margin-top:8px; }
+.cms-image-preview__img { max-width:100%; max-height:160px; border-radius:8px; border:1px solid var(--border,#e5e7eb); object-fit:cover; }
+.hp-edit-form-errors { padding:12px 16px; margin:0 0 12px; background:#fef2f2; border-radius:8px; }
+</style>
+{% endblock %}

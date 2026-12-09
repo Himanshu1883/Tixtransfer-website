@@ -1,0 +1,132 @@
+{% url 'dashboard:cms-media-upload' as cms_media_upload_url %}
+<style>
+.cms-image-preview { margin-top: 8px; }
+.cms-image-preview__img {
+  max-width: 100%;
+  max-height: 160px;
+  border-radius: 8px;
+  border: 1px solid var(--line, #e5e7eb);
+  object-fit: cover;
+}
+.cms-image-upload-status { font-size: 0.85rem; margin-top: 4px; }
+.cms-image-upload-status.is-error { color: var(--danger, #af1f24); }
+.cms-image-upload-status.is-ok { color: var(--ok, #1b7d47); }
+</style>
+<script>
+(function () {
+  if (window.cmsUploadExtrasReady) return;
+  window.cmsUploadExtrasReady = true;
+  var uploadUrl = '{{ cms_media_upload_url|escapejs }}';
+
+  function csrfToken() {
+    var input = document.querySelector('input[name="csrfmiddlewaretoken"]');
+    return input ? input.value : '';
+  }
+
+  function pairedUrlInput(uploadInput) {
+    if (!uploadInput || !uploadInput.id || !uploadInput.id.endsWith('_upload')) return null;
+    var baseId = uploadInput.id.slice(0, -'_upload'.length);
+    return document.getElementById(baseId);
+  }
+
+  function ensurePreview(targetInput) {
+    if (!targetInput || !targetInput.id) return null;
+    var wrap = document.querySelector('[data-cms-image-preview-for="' + targetInput.id + '"]');
+    if (wrap) return wrap;
+    wrap = document.createElement('div');
+    wrap.className = 'cms-image-preview';
+    wrap.dataset.cmsImagePreviewFor = targetInput.id;
+    wrap.hidden = true;
+    var img = document.createElement('img');
+    img.className = 'cms-image-preview__img';
+    img.alt = 'Preview';
+    wrap.appendChild(img);
+    var parent = targetInput.closest('p') || targetInput.parentNode;
+    if (parent) parent.appendChild(wrap);
+    return wrap;
+  }
+
+  function ensureStatus(uploadInput) {
+    var existing = uploadInput.parentNode.querySelector('.cms-image-upload-status');
+    if (existing) return existing;
+    var el = document.createElement('div');
+    el.className = 'cms-image-upload-status muted';
+    uploadInput.parentNode.appendChild(el);
+    return el;
+  }
+
+  function showPreview(input, src) {
+    if (!src) return;
+    var wrap = ensurePreview(input);
+    if (!wrap) return;
+    var img = wrap.querySelector('img');
+    if (img) img.src = src;
+    wrap.hidden = false;
+  }
+
+  function bindUrlField(input) {
+    showPreview(input, (input.value || '').trim());
+    input.addEventListener('input', function () {
+      showPreview(input, (input.value || '').trim());
+    });
+  }
+
+  function uploadFile(uploadInput, file) {
+    var urlInput = pairedUrlInput(uploadInput);
+    var status = ensureStatus(uploadInput);
+    var allowSvg = uploadInput.getAttribute('data-allow-svg') === '1';
+    if (!/\.(jpe?g|png|gif|webp|avif|bmp|tiff?)$/i.test(file.name) && !(allowSvg && /\.svg$/i.test(file.name))) {
+      status.textContent = allowSvg
+        ? 'Upload an SVG, JPG, PNG or WebP image.'
+        : 'Upload a JPG, PNG, GIF or WebP image (stored as WebP automatically).';
+      status.className = 'cms-image-upload-status is-error';
+      uploadInput.value = '';
+      return;
+    }
+    status.textContent = 'Uploading…';
+    status.className = 'cms-image-upload-status muted';
+    var body = new FormData();
+    body.append('file', file);
+    if (allowSvg) body.append('allow_svg', '1');
+    fetch(uploadUrl, {
+      method: 'POST',
+      headers: { 'X-CSRFToken': csrfToken() },
+      body: body,
+      credentials: 'same-origin',
+    })
+      .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
+      .then(function (result) {
+        if (!result.ok) {
+          throw new Error((result.data && result.data.error) || 'Upload failed');
+        }
+        if (urlInput) {
+          urlInput.value = result.data.url;
+          urlInput.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        uploadInput.value = '';
+        showPreview(urlInput || uploadInput, result.data.url);
+        status.textContent = 'Uploaded to media library. Save the form to apply other changes.';
+        status.className = 'cms-image-upload-status is-ok';
+      })
+      .catch(function (err) {
+        status.textContent = err.message || 'Upload failed';
+        status.className = 'cms-image-upload-status is-error';
+        showPreview(uploadInput, URL.createObjectURL(file));
+      });
+  }
+
+  document.querySelectorAll('input[type="file"][id$="_upload"]').forEach(function (uploadInput) {
+    if (uploadInput.dataset.cmsUploadBound) return;
+    uploadInput.dataset.cmsUploadBound = '1';
+    var urlInput = pairedUrlInput(uploadInput);
+    if (urlInput) bindUrlField(urlInput);
+    uploadInput.addEventListener('change', function () {
+      var file = uploadInput.files && uploadInput.files[0];
+      if (!file) return;
+      showPreview(uploadInput, URL.createObjectURL(file));
+      uploadFile(uploadInput, file);
+    });
+  });
+})();
+</script>
+{% include "dashboard/cms/includes/fixture_pricing_control.html" %}

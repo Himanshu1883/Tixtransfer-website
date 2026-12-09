@@ -1,0 +1,124 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block heading %}Topbar{% endblock %}
+{% block subtitle %}Utility bar, main nav and header actions — main navigation tree matches the public API{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'dashboard/sports-navigation.css' %}?v=2">
+{% include "dashboard/cms/includes/pages_ui_styles.html" %}
+<style>@media(max-width:700px){.nav-acc__summary{flex-wrap:wrap}.nav-acc__actions{flex-wrap:wrap;width:100%}}</style>
+{% endblock %}
+{% block content %}
+<div class="be pui-layout topbar-workspace">
+<form method="post" id="topbar-nav-action" hidden>{% csrf_token %}</form>
+<div class="be-blocks pui-toolbar" role="toolbar">
+  <span class="be-blocks__label">Tools</span>
+  <a class="hp-se-pill-link hp-se-pill-link--primary" href="{% url 'dashboard:cms-page-settings' 'topbar' %}">Page slug &amp; SEO</a>
+  <a class="hp-se-pill-link" href="{% url 'dashboard:cms-menu-add' %}">Add menu group</a>
+  <a class="hp-se-pill-link" href="{% url 'dashboard:tournaments' %}">Tournaments</a>
+  <a class="hp-se-pill-link" href="{% url 'dashboard:events' %}">Events</a>
+  <a class="hp-se-pill-link" href="{% url 'dashboard:performers' %}">Performers</a>
+  <span class="be-muted pui-toolbar__note">API: /api/cms/navigation/</span>
+</div>
+{% include "dashboard/cms/includes/topbar_sticky_preview.html" %}
+<div class="topbar-workspace__main">
+    <section class="cms-panel" id="utility-bar">
+      <div class="cms-panel-head"><div><h2>Utility bar</h2><p class="muted">Manage the message and review widget shown above your storefront navigation.</p></div></div>
+      <form method="post">{% csrf_token %}
+        {{ utility_form.non_field_errors }}
+        {% for field in utility_form %}<div class="form-group">{{ field.label_tag }}{{ field }}{{ field.errors }}{% if field.help_text %}<p class="muted">{{ field.help_text }}</p>{% endif %}</div>{% endfor %}
+        <button type="submit" class="btn">Save utility bar</button>
+      </form>
+    </section>
+    <section class="cms-panel cms-panel--primary-nav" id="main-navigation">
+      <div class="cms-panel-head">
+        <div>
+          <div class="cms-kicker">Main navigation</div>
+          <div>Same JSON tree as the navigation API</div>
+          <p class="muted cms-section-copy">
+            Sports uses categories → tournaments → events. Add custom links, edit names, or drag handles to reorder.
+            {% if catalog_stats %}
+              {{ catalog_stats.tree_tournaments }} tournament{{ catalog_stats.tree_tournaments|pluralize }} in tree
+              · {{ catalog_stats.upcoming_events }} upcoming event{{ catalog_stats.upcoming_events|pluralize }}
+              {% if catalog_stats.football_tournaments %}· {{ catalog_stats.football_tournaments }} football competition{{ catalog_stats.football_tournaments|pluralize }}{% endif %}
+            {% endif %}
+          </p>
+        </div>
+        <div class="cms-actions">
+          {% if primary_menu %}
+            <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ primary_menu.pk }}">Add root link</a>
+          {% endif %}
+        </div>
+      </div>
+      {% include "dashboard/cms/includes/primary_nav_accordion.html" %}
+    </section>
+
+    {% for node in menu_tree %}
+      <section class="cms-panel">
+        <div class="cms-panel-head">
+          <div>
+            <div class="cms-kicker">{{ node.menu.key }}</div>
+            <div>{{ node.menu.label }}{% if not node.menu.is_visible %} <span class="muted">hidden</span>{% endif %}</div>
+          </div>
+          <div class="cms-actions">
+            <form method="post" action="{% url 'dashboard:cms-menu-move' node.menu.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+            <form method="post" action="{% url 'dashboard:cms-menu-move' node.menu.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+            <a class="btn secondary" href="{% url 'dashboard:cms-menu-edit' node.menu.pk %}">Menu name &amp; visibility</a>
+            <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ node.menu.pk }}">Add item</a>
+            <a class="btn secondary" href="{% url 'dashboard:cms-menu-delete' node.menu.pk %}">Delete</a>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Label</th><th>Slug</th><th>Href</th><th></th></tr></thead>
+            <tbody>
+              {% for row in node.rows %}
+                <tr>
+                  <td>{{ row.item.label }}{% if not row.item.is_visible %} <span class="muted">hidden</span>{% endif %}</td>
+                  <td class="muted">{{ row.item.slug }}</td>
+                  <td class="muted">{{ row.item.href }}</td>
+                  <td>
+                    <div class="cms-actions">
+                      <form method="post" action="{% url 'dashboard:cms-nav-item-move' row.item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+                      <form method="post" action="{% url 'dashboard:cms-nav-item-move' row.item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+                      <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-edit' row.item.pk %}">Edit</a>
+                      {% if node.menu.key == 'primary' %}
+                        <a href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ node.menu.pk }}&parent={{ row.item.pk }}">Subnav</a>
+                      {% endif %}
+                      <a href="{% url 'dashboard:cms-nav-item-delete' row.item.pk %}">Delete</a>
+                    </div>
+                  </td>
+                </tr>
+                {% for child in row.children %}
+                  <tr>
+                    <td class="cms-indent">{{ child.label }}{% if not child.is_visible %} <span class="muted">hidden</span>{% endif %}</td>
+                    <td class="muted">{{ child.slug }}</td>
+                    <td class="muted">{{ child.href }}</td>
+                    <td>
+                      <div class="cms-actions">
+                        <form method="post" action="{% url 'dashboard:cms-nav-item-move' child.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+                        <form method="post" action="{% url 'dashboard:cms-nav-item-move' child.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+                        <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-edit' child.pk %}">Edit</a>
+                        <a href="{% url 'dashboard:cms-nav-item-delete' child.pk %}">Delete</a>
+                      </div>
+                    </td>
+                  </tr>
+                {% endfor %}
+              {% empty %}
+                <tr><td colspan="4" class="muted">No items in this menu.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    {% endfor %}
+</div>
+{{ football_nav_json|json_script:"football-nav-tree" }}
+{{ sports_nav_json|json_script:"sports-nav-tree" }}
+{{ music_nav_json|json_script:"music-nav-tree" }}
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="{% static 'dashboard/sports-navigation.js' %}" defer></script>
+{% include "dashboard/cms/includes/topbar_nav_manager.html" %}
+{% include "dashboard/cms/includes/topbar_preview_scripts.html" %}
+{% endblock %}

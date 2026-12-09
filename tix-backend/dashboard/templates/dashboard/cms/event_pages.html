@@ -1,0 +1,69 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}Event pages{% endblock %}
+{% block subtitle %}CMS for single event detail — sync from catalog or edit per event.{% endblock %}
+{% block top_actions %}
+  <form method="post" action="{% url 'dashboard:sync-event-cms-pages' %}">
+    {% csrf_token %}
+    <button class="btn secondary" type="submit">Sync all event pages</button>
+  </form>
+{% endblock %}
+{% block content %}
+<div class="be hp-se pui-directory">
+  <form method="get" class="be-card pui-directory__search">
+    <label class="be-sr" for="pui-event-q">Search event pages</label>
+    <input class="input" id="pui-event-q" type="search" name="q" value="{{ search }}" placeholder="Search event name…">
+    <button class="btn" type="submit">Search</button>
+    {% if search %}<a class="btn secondary" href="{% url 'dashboard:event-pages' %}">Clear</a>{% endif %}
+  </form>
+  <section class="be-card">
+    <div class="be-card__head">
+      <div>
+        <h3>Event pages</h3>
+        <p class="be-muted">Open a page to manage its sections with the same editor as Homepage.</p>
+      </div>
+    </div>
+    <div class="table-wrap hp-se-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Event</th>
+            <th>Tournament</th>
+            <th>Date</th>
+            <th>CMS slug</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in rows %}
+            <tr>
+              <td><strong><a href="{% url 'dashboard:event-detail' row.event.pk %}">{{ row.event.match_name }}</a></strong></td>
+              <td>{{ row.event.tournament_name }}</td>
+              <td>{{ row.event.match_date }}</td>
+              <td>
+                {% if row.cms_page %}
+                  <code>{{ row.cms_page.slug }}</code>
+                {% else %}
+                  <span class="be-muted">Not synced</span>
+                {% endif %}
+              </td>
+              <td>
+                <div class="pui-row-actions">
+                  <a class="hp-se-table-btn" href="{% url 'dashboard:event-cms-page' row.event.pk %}">{% if row.cms_page %}Edit page{% else %}Create page{% endif %}</a>
+                </div>
+              </td>
+            </tr>
+          {% empty %}
+            <tr><td colspan="5" class="be-muted">No events found.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% if page_obj %}
+    {% include "dashboard/includes/pager.html" with page_obj=page_obj %}
+  {% endif %}
+  <p class="be-muted">Public API: <code>/api/cms/events/&lt;slug&gt;/</code> includes CMS sections and the full <code>event</code> record.</p>
+</div>
+{% endblock %}

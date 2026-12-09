@@ -1,0 +1,80 @@
+{% if page_section %}
+  {% with section=page_section %}
+    {% if cms_page.slug == 'blog' and section.key == 'articles' %}
+      {% include "dashboard/cms/includes/blog_posts_panel.html" %}
+    {% else %}
+    <section class="be-card hp-se-items-card hp-section-editor__items">
+      <div class="hp-section-editor__items-head be-card__head">
+        <div>
+          <h3>Components &amp; content</h3>
+          <p class="be-muted hp-section-editor__items-lead">
+            Events, tournaments, and cards in this section. Use <strong>Data</strong> tab controls to pick tabs (e.g. Trending), hide, or delete.
+          </p>
+        </div>
+        {% if section.pk not in catalog_section_ids %}
+          <a class="hp-se-pill-link hp-se-pill-link--primary" href="{% url 'dashboard:cms-section-item-add' %}?section={{ section.pk }}">+ Add component</a>
+        {% endif %}
+      </div>
+
+      {% if section.pk in catalog_section_ids %}
+        {% include "dashboard/cms/includes/homepage_catalog_data_panel.html" %}
+      {% else %}
+        <div class="table-wrap hp-se-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Title</th>
+                {% if section.extra.tabs %}<th>Tab</th>{% endif %}
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for item in section.items.all %}
+                <tr class="{% if not item.is_visible %}hp-item-row--hidden{% endif %}">
+                  <td>
+                    <strong>{{ item.title }}</strong>
+                    {% if item.subtitle %}<span class="muted"> — {{ item.subtitle|truncatechars:40 }}</span>{% endif %}
+                  </td>
+                  {% if section.extra.tabs %}
+                    <td class="muted">{{ item.extra.tab|default:section.extra.tabs.0 }}</td>
+                  {% endif %}
+                  <td>
+                    {% if item.is_visible %}<span class="hp-mgr-badge">Visible</span>{% else %}<span class="hp-mgr-badge hp-mgr-badge--muted">Hidden</span>{% endif %}
+                  </td>
+                  <td>
+                    <div class="cms-actions hp-item-actions">
+                      <form method="post" action="{% url 'dashboard:cms-section-item-toggle' item.pk %}">
+                        {% csrf_token %}
+                        <button class="hp-se-table-btn" type="submit">
+                          {% if item.is_visible %}Hide{% else %}Show{% endif %}
+                        </button>
+                      </form>
+                      <form method="post" action="{% url 'dashboard:cms-section-item-move' item.pk %}">
+                        {% csrf_token %}
+                        <button class="hp-se-table-btn" name="direction" value="up" type="submit">↑</button>
+                      </form>
+                      <form method="post" action="{% url 'dashboard:cms-section-item-move' item.pk %}">
+                        {% csrf_token %}
+                        <button class="hp-se-table-btn" name="direction" value="down" type="submit">↓</button>
+                      </form>
+                      <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-edit' item.pk %}">Edit</a>
+                      <a class="hp-se-table-btn" href="{% url 'dashboard:cms-section-item-delete' item.pk %}">Delete</a>
+                    </div>
+                  </td>
+                </tr>
+              {% empty %}
+                <tr>
+                  <td colspan="{% if section.extra.tabs %}4{% else %}3{% endif %}" class="muted">
+                    No components yet.
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      {% endif %}
+    </section>
+    {% endif %}
+  {% endwith %}
+{% endif %}

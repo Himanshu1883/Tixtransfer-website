@@ -1,0 +1,7 @@
+New listing to review: {{ listing.public_ref }}
+
+Event: {{ event }}
+Tickets: {{ listing.quantity }} x {{ seat }} at {{ listing.price|money:listing.currency }} each
+Seller: {{ listing.user.name|default:"—" }} · {{ listing.user.email }}
+
+Review it{% if admin_url %}: {{ admin_url }}{% else %} in Admin → Customer listings.{% endif %}

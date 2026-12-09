@@ -1,0 +1,56 @@
+{% extends 'dashboard/base.html' %}
+{% load static %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'dashboard/section-library.css' %}">
+{% include 'dashboard/cms/includes/pages_ui_styles.html' %}
+{% endblock %}
+{% block heading %}Add sections to {{ cms_page.title }}{% endblock %}
+{% block subtitle %}Search reusable content or copy sections from another page.{% endblock %}
+{% block content %}
+<div class="be hp-se pui-directory">
+  <header class="be-topbar">
+    <nav class="be-crumbs" aria-label="Breadcrumb">
+      <a href="{{ cancel_url }}">{{ cms_page.title }}</a>
+      <span>/</span>
+      <span>Import sections</span>
+    </nav>
+    <div class="be-topbar__actions">
+      <a class="hp-se-pill-link" href="{{ cancel_url }}">Back to page</a>
+      <a class="hp-se-pill-link" href="{{ blank_url }}">Create a new section</a>
+      <a class="hp-se-pill-link hp-se-pill-link--primary" href="{% url 'dashboard:common-sections' %}">Manage Common Sections</a>
+    </div>
+  </header>
+  <form class="be-card pui-directory__search" method="get">
+    <label class="be-label" for="sl-q">Find a section</label>
+    <input class="input" id="sl-q" type="search" name="q" value="{{ search }}" placeholder="For example: ticket delivery, FAQs…">
+    <label class="be-label" for="sl-source">Search in</label>
+    <select class="input" id="sl-source" name="source">
+      <option value="common" {% if source_filter == 'common' %}selected{% endif %}>Common Sections</option>
+      <option value="all" {% if source_filter == 'all' %}selected{% endif %}>All pages</option>
+      {% for source in sources %}{% if source.page_type != 'section_library' %}<option value="{{ source.pk }}" {% if source_filter == source.pk|stringformat:'s' %}selected{% endif %}>{{ source.title }}</option>{% endif %}{% endfor %}
+    </select>
+    <button class="btn" type="submit">Search</button>
+  </form>
+  <p class="be-muted">{{ page_obj.paginator.count }} section{{ page_obj.paginator.count|pluralize }} found. Imported copies can be edited independently. Live catalog lists use the destination page’s catalog settings.</p>
+  {% if error %}<p class="sl-error" role="alert">{{ error }}</p>{% endif %}
+  <form method="post" id="sl-import" data-page="{{ cms_page.pk }}" data-invalid="{% if error %}true{% else %}false{% endif %}">
+    {% csrf_token %}
+    <div class="sl-grid">
+      {% for section in page_obj %}
+        <label class="sl-card"><input type="checkbox" name="sections" value="{{ section.pk }}" data-title="{{ section.heading|default:section.key }}">
+          <span>
+            <span class="sl-title">{{ section.heading|default:section.key }}</span>
+            <span class="sl-source">{{ section.page.title }}</span>
+            <small>{{ section.item_count }} item{{ section.item_count|pluralize }}{% if not section.is_visible %} · Hidden{% endif %}</small>
+            {% if section.preview_text %}<span class="sl-excerpt">{{ section.preview_text|truncatechars:160 }}</span>{% endif %}
+          </span>
+        </label>
+      {% empty %}<div class="sl-empty">No sections found. Search all pages, choose another page, or create a new section.</div>{% endfor %}
+    </div>
+    <div class="sl-selection" id="sl-selection" aria-label="Selected sections"></div>
+    <div class="sl-actions"><span id="sl-count" role="status">Select sections to import</span><button class="btn secondary" type="button" id="sl-clear" hidden>Clear selection</button><button class="btn" type="submit" id="sl-submit">Import selected sections</button></div>
+  </form>
+  {% include 'dashboard/includes/pager.html' %}
+</div>
+<script src="{% static 'dashboard/section-library.js' %}" defer></script>
+{% endblock %}

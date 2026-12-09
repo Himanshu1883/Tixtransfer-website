@@ -1,0 +1,7 @@
+Seller card hold FAILED — {{ booking.booking_no }}
+
+Listing {{ listing.public_ref }} sold ({{ sale.quantity }} ticket(s) for {{ event }}), but the hold of {{ sale.amount|money:sale.currency }} on the seller's card failed.
+Reason: {{ reason }}
+Seller: {{ listing.user.name|default:"—" }} · {{ listing.user.email }}
+
+The buyer's order is not protected by a hold. Place the hold again or contact the seller{% if admin_url %}: {{ admin_url }}{% else %}.{% endif %}

@@ -1,0 +1,12 @@
+{
+  "slug": "agf",
+  "format": "team_storefront_sections_v1",
+  "entity_kind": "team",
+  "source": {
+    "url": "https://www.1boxoffice.com/en/agf-tickets",
+    "editorial_status": "not_provided",
+    "reason": "No team editorial sections found",
+    "checked_at": "2026-11-20T07:22:14.319982+00:00"
+  },
+  "source_sections": []
+}

@@ -1,0 +1,10 @@
+<nav class="ep-tabs" aria-label="Content management">
+<a href="{% url 'dashboard:cms-bilingual' %}{% if cms_page %}?page_id={{ cms_page.pk }}{% endif %}" {% if active == 'cms-bilingual' %}aria-current="page"{% endif %}>English &amp; Arabic</a>
+<a href="{% url 'dashboard:editorial-workspace' %}{% if cms_page %}?page_id={{ cms_page.pk }}{% endif %}" {% if active == 'editorial' %}aria-current="page"{% endif %}>Drafts &amp; publishing</a>
+<a href="{% url 'dashboard:live-content' %}{% if cms_page %}?page_id={{ cms_page.pk }}{% endif %}" {% if active == 'live-content' %}aria-current="page"{% endif %}>Live content</a>
+<a href="{% url 'dashboard:bulk-content' %}" {% if active == 'bulk-content' %}aria-current="page"{% endif %}>Bulk content</a>
+<a href="{% url 'dashboard:internal-links' %}" {% if active == 'internal-links' %}aria-current="page"{% endif %}>Internal links</a>
+<a href="{% url 'dashboard:search-console' %}" {% if active == 'search-console' %}aria-current="page"{% endif %}>Search Console</a>
+<a href="{% url 'dashboard:translation-settings' %}" {% if active == 'translation-settings' %}aria-current="page"{% endif %}>Translation settings</a>
+<a href="{% url 'dashboard:trust-content' %}" {% if active == 'trust-content' %}aria-current="page"{% endif %}>People &amp; trust content</a>
+<a href="{% url 'dashboard:seo-manager' %}">All pages</a></nav>

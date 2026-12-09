@@ -1,0 +1,20 @@
+<div class="seo-score-workspace" id="seo-scores">
+  <div class="seo-scorecards">
+    {% for report in readiness.reports %}
+    <article class="seo-scorecard" data-score-card="{{ report.key }}" data-tone="{{ report.tone }}">
+      <div class="seo-score-ring" style="--score:{{ report.score }}" role="meter" aria-label="{{ report.title }} — CMS readiness" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ report.score }}"><span><b data-score-value>{{ report.score }}</b><small>/ 100</small></span></div>
+      <div><h3>{{ report.title }}</h3><strong data-score-status>{{ report.status }}</strong><p><span data-score-passed>{{ report.passed }}</span> / {{ report.total }} checks passed</p><a href="#seo-score-checks" data-score-details>View checklist ↓</a></div>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="seo-score-actions"><span id="seo-score-state" role="status">Based on saved CMS settings</span><button type="button" class="seo-button" id="seo-recalculate">{% include "dashboard/cms/includes/manager_icon.html" with name="reset" %}Recalculate scores</button></div>
+  <p class="seo-score-scope">Configuration readiness, not a ranking or citation prediction. Recalculate to check your unsaved edits.</p>
+  <details id="seo-score-checks" class="seo-score-checks"><summary>Score breakdown &amp; improvements</summary>
+    <p>{{ readiness.scope }}</p>
+    {% for report in readiness.reports %}
+    <div class="seo-score-report" data-score-report="{{ report.key }}"><h3>{{ report.title }} <span>100 weighted points</span></h3>
+      <p class="seo-score-cap" data-score-cap{% if not report.capped %} hidden{% endif %}>An eligibility restriction limits this score. Unpublished or noindex pages are capped at 40; AI scores with text snippets disabled are capped at 50.</p>
+      <ul>{% for check in report.checks %}<li data-score-check="{{ check.id }}" data-result="{{ check.status }}"><span class="seo-check-marker" aria-hidden="true">{% if check.status == 'passed' %}✓{% elif check.status == 'unverified' %}?{% else %}!{% endif %}</span><div><a href="#{{ check.target }}" data-score-target>{{ check.title }}</a><p data-check-detail>{{ check.detail }}</p><small data-check-status>{% if check.status == 'passed' %}Passed{% elif check.status == 'unverified' %}Unverified{% else %}Needs work{% endif %}</small></div><strong><span data-check-earned>{{ check.earned }}</span> / {{ check.weight }}</strong></li>{% endfor %}</ul>
+    </div>{% endfor %}
+  </details>
+</div>

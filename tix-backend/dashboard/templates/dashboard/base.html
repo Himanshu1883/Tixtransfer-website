@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Tixtransfer Admin{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="{% static 'dashboard/admin-base.css' %}?v=1">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var root = document.querySelector('[data-catalog-accordion]');
+      if (!root) return;
+      root.querySelectorAll('.catalog-parent-open').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+          event.stopPropagation();
+        });
+      });
+      root.querySelectorAll('.catalog-parent').forEach(function (panel) {
+        panel.addEventListener('toggle', function () {
+          if (!panel.open) return;
+          root.querySelectorAll('.catalog-parent').forEach(function (other) {
+            if (other !== panel) other.open = false;
+          });
+        });
+      });
+    });
+  </script>
+  {% block extra_head %}{% endblock %}
+  <link rel="stylesheet" href="{% static 'dashboard/admin-sidebar.css' %}?v=20261103-4">
+  <link rel="stylesheet" href="{% static 'dashboard/admin-premium.css' %}">
+  <script src="{% static 'dashboard/admin-sidebar.js' %}?v=20261103-3" defer></script>
+<style>
+.cms-selection-cell{width:40px;min-width:40px;max-width:40px;padding:10px!important;text-align:center!important;vertical-align:middle!important}
+.cms-selection-cell input[type=checkbox]{display:inline-block;width:16px;height:16px;margin:0;accent-color:#bd1725;cursor:pointer}
+.cms-selection-cell input:focus-visible{outline:2px solid #bd1725;outline-offset:3px}
+.page-settings-access{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0 8px}
+.page-settings-access .page-back{gap:8px}
+.page-settings-access .page-back span{font-size:18px;line-height:1}
+.page-settings-access a{display:inline-flex;align-items:center;min-height:36px;padding:8px 14px;border:1px solid #e1e5ec;border-radius:10px;background:#fff;color:#18243b;text-decoration:none;font:400 12px Poppins,sans-serif}
+.page-settings-access a:hover{background:#f7f8fb;border-color:#cbd3df}
+.page-settings-access a:focus-visible{outline:2px solid #bd1725;outline-offset:3px}
+</style>
+<link rel="stylesheet" href="{% static 'dashboard/admin-demo-v4.css' %}">
+{% if arabic_panel %}<link rel="stylesheet" href="{% static 'dashboard/arabic-panel.css' %}">{% endif %}
+</head>
+<body>
+{% if request.resolver_match.url_name == 'login' %}
+  {% block login %}{% endblock %}
+{% else %}
+<div class="shell">
+  {% include "dashboard/includes/admin_sidebar.html" %}
+  <main class="main{% if active == 'dashboard' %} main--dashboard{% elif company_directory or company_editor %} main--company-pages{% elif active == 'popular-teams' %} main--popular-teams{% elif active == 'popular-tournaments' %} main--popular-tournaments{% elif entity_visual_manager %} main--homepage main--entity-manager{% elif team_editor %} main--team-pages main--team-editor{% elif event_directory %} main--team-pages main--events{% elif event_catalog_editor %} main--team-pages main--event-editor{% elif tournament_catalog_editor %} main--team-pages main--tournament-catalog-editor{% elif tournament_catalog %} main--team-pages main--tournament-catalog{% elif venue_directory %} main--team-pages main--venues{% elif team_directory %} main--team-pages{% elif tournament_directory %} main--tournament-pages{% elif active == 'orders' %} main--orders{% if orders_modern %} main--orders-modern{% endif %}{% if order_detail_modern %} main--order-detail{% endif %}{% elif homepage_seo %} main--seo{% elif request_ticket_manager %} main--homepage main--request-ticket{% elif football_manager %} main--homepage main--football{% elif manager_title and not tournament_workspace %} main--homepage{% endif %}{% if workspace %} main--workspace{% endif %}{% block main_class %}{% endblock %}">
+    {% block workspace_topbar %}{% endblock %}
+    <nav class="page-settings-access" aria-label="Page actions">
+      <a class="page-back" href="{{ page_back_href }}"><span aria-hidden="true">←</span> Back</a>
+      {% if request.dashboard_user.role == request.dashboard_user.ROLE_ADMIN and request.dashboard_user %}
+      <form id="storefront-cache-reset" method="post" action="{% url 'dashboard:reset-storefront-cache' %}" style="margin-inline-start:auto">
+        {% csrf_token %}
+        <span role="status"></span>
+        <button class="btn secondary" type="submit">Clear storefront cache</button>
+      </form>
+      <script src="{% static 'dashboard/cache-reset.js' %}" defer></script>
+      {% endif %}
+      {% if arabic_panel %}<a class="arp-jump" href="#arabic-panel">Edit Arabic <span lang="ar" dir="rtl">العربية</span></a>{% endif %}
+      {% if global_page_settings_href %}<a href="{{ global_page_settings_href }}">Page settings &amp; SEO</a>{% endif %}
+    </nav>
+    <div class="top">
+      <div>
+        {% include "dashboard/includes/breadcrumbs.html" %}
+        <h1 class="page-title">{% block heading %}Admin{% endblock %}</h1>
+        <div class="page-subtitle">{% block subtitle %}{% endblock %}</div>
+      </div>
+      <div class="top-actions">
+        {% block top_actions %}{% endblock %}
+        {% if dashboard_user %}<span class="user-email">{{ dashboard_user.email }}</span>{% endif %}
+        <a class="btn secondary" href="{% url 'dashboard:logout' %}">Logout</a>
+      </div>
+    </div>
+    {% if messages %}
+      <ul class="messages">
+        {% for message in messages %}
+          <li class="{{ message.tags }}">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if admin_filter_errors %}<ul class="messages" role="alert">{% for error in admin_filter_errors %}<li class="error">{{ error }}</li>{% endfor %}</ul>{% endif %}
+    {% block content %}{% endblock %}
+    {% if arabic_panel %}{% include "dashboard/includes/arabic_panel.html" %}{% endif %}
+  </main>
+</div>
+{% endif %}
+<script src="{% static 'dashboard/table-input.js' %}" defer></script>
+<script src="{% static 'dashboard/admin-live-search.js' %}" defer></script>
+<script src="{% static 'dashboard/admin-bulk-delete.js' %}" defer></script>
+<script src="{% static 'dashboard/admin-demo-v4.js' %}" defer></script>
+{% if arabic_panel %}<script src="{% static 'dashboard/arabic-panel.js' %}" defer></script>{% endif %}
+{% block extra_scripts %}{% endblock %}
+{% include "dashboard/includes/cms_image_upload_extras.html" %}
+<script>document.body.dataset.cmsMediaUpload = "{% url 'dashboard:cms-media-upload' %}"; document.body.dataset.cmsMediaLibrary = "{% url 'dashboard:cms-media' %}";</script>
+<script src="{% static 'dashboard/media-picker.js' %}" defer></script>
+<script src="{% static 'dashboard/catalog-multiselect.js' %}" defer></script>
+</body>
+</html>

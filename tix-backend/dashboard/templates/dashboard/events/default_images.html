@@ -1,0 +1,24 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}Default event images · 1BoxOffice Admin{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/team-pages.css' %}"><link rel="stylesheet" href="{% static 'dashboard/events.css' %}?v=20261121-defaults6">{% endblock %}
+{% block content %}
+<nav class="tm-breadcrumb" aria-label="Breadcrumb"><a href="{% url 'dashboard:home' %}">Dashboard</a><span>/</span><a href="{% url 'dashboard:events' %}">Events</a><span>/</span><span>Default images</span></nav>
+<header class="tm-heading"><div class="tm-heading-copy"><span class="tm-icon tm-icon--orange">{% include 'dashboard/cms/includes/team_icon.html' with name='cards' %}</span><div><h1>Default event images</h1><p>Used when a football or music event has no photo. A saved event photo is shown instead.</p></div></div><a class="tm-button" href="{% url 'dashboard:events' %}">Back to events</a></header>
+<div class="ev-default-grid">
+{% for row in rows %}
+<form class="ev-default-card" method="post" enctype="multipart/form-data" data-default-card>{% csrf_token %}
+  <input type="hidden" name="key" value="{{ row.key }}">
+  <div class="ev-default-frame" data-default-preview>{% if row.image_url %}<img src="{{ row.image_url }}" alt="">{% else %}<span>No image yet</span>{% endif %}</div>
+  <div class="ev-default-body">
+    <h2>{{ row.label }}</h2>
+    <p>{% if row.key == 'football' %}Football events with no photo.{% else %}Music and concert events with no photo.{% endif %}</p>
+    <label>Choose a new image<input type="file" name="{{ row.key }}" accept="image/jpeg,image/png,image/webp"></label>
+    <button class="tm-button tm-button--primary" type="submit" data-default-save disabled>Save image</button>
+  </div>
+</form>
+{% empty %}
+<p class="tm-muted">Default images are not available yet. Refresh this page to try again.</p>
+{% endfor %}
+</div>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/event-defaults.js' %}?v=20261121-defaults6" defer></script>{% endblock %}

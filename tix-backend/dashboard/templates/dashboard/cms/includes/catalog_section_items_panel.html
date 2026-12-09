@@ -1,0 +1,127 @@
+{% comment %}
+  Live catalog rows for CMS sections (same entities as /api/cms/…). Hide via section.extra.catalog_hidden;
+  optional SectionItem overrides per entity_type:entity_id survive catalog sync refreshes.
+{% endcomment %}
+{% with panel=section.catalog_admin_panel %}
+{% if panel %}
+  <form id="bulk-section-{{ section.pk }}" method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+    {% csrf_token %}<input type="hidden" name="action" value="delete">
+    <label><input type="checkbox" onchange="document.querySelectorAll('[form=bulk-section-{{ section.pk }}]').forEach(c => c.checked=this.checked)"> Select all</label>
+    <button class="btn secondary" type="submit">Delete selected</button>
+  </form>
+
+  <p class="muted cms-section-copy" style="margin-top:8px">
+    {{ panel.visible_catalog_count }} visible catalog row{{ panel.visible_catalog_count|pluralize }}
+    {% if panel.hidden_catalog_count %}· {{ panel.hidden_catalog_count }} hidden{% endif %}
+    · matches live API merge (limits in section settings).
+  </p>
+  {% if panel.mode == 'accordion' %}
+    <p class="muted cms-section-copy">
+      Mega-menu order and hide rules use
+      {% if primary_nav and hub_slug == 'music-show-tickets' %}
+        <a href="#music-categories-{{ music_category_panel.nav_item_id }}">Music categories</a> (below)
+      {% elif primary_nav %}
+        <a href="{% url 'dashboard:cms-nav-catalog-tournaments' primary_nav.pk %}">Tournament order</a>
+      {% elif football_nav %}
+        <a href="{% url 'dashboard:cms-nav-catalog-tournaments' football_nav.pk %}">Tournament order</a>
+      {% else %}
+        primary nav settings
+      {% endif %}
+      . Section hide applies to accordion nodes on this page.
+    </p>
+  {% endif %}
+  <div class="table-wrap">
+    <table class="catalog-order-table">
+      <thead>
+        <tr>
+          <th class="cms-selection-cell"><span class="sr-only">Select</span></th><th>Title</th>
+          <th>Entity</th>
+          {% if section.extra.tabs %}<th>Tab</th>{% endif %}
+          <th>Status</th>
+          {% if panel.mode == "items" %}<th>Featured</th>{% endif %}
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in panel.rows %}
+          <tr class="{% if row.is_hidden %}catalog-order-table__row--hidden{% endif %}">
+            <td class="cms-selection-cell"><input type="checkbox" form="bulk-section-{{ section.pk }}" name="entries" value="{% if row.entity_type %}{{ row.entity_type }}:{{ row.entity_id }}{% else %}cms:{{ row.cms_item_id }}{% endif %}" aria-label="Select {{ row.title }}"></td><td>
+              {% if row.bg_image %}<img src="{{ row.bg_image }}" alt="" loading="lazy" width="56" height="34" style="object-fit:cover;border-radius:5px;vertical-align:middle;margin-right:8px" title="Catalog background">{% endif %}
+              {{ row.title }}
+              {% if row.subtitle %}<span class="muted"> — {{ row.subtitle|truncatechars:48 }}</span>{% endif %}
+              {% if row.kind == 'manual' %}<span class="muted">manual</span>{% endif %}
+              {% if row.has_override %}<span class="catalog-order-badge catalog-order-badge--on">override</span>{% endif %}
+            </td>
+            <td class="muted">
+              {% if row.entity_type %}{{ row.entity_type }}:{{ row.entity_id }}{% else %}—{% endif %}
+              {% if row.event_count %}<span class="muted"> · {{ row.event_count }} events</span>{% endif %}
+            </td>
+            {% if section.extra.tabs %}
+              <td class="muted">{{ row.tab }}</td>
+            {% endif %}
+            <td>
+              {% if row.is_hidden %}<span class="muted">hidden</span>{% else %}<span class="muted">visible</span>{% endif %}
+            </td>
+            {% if panel.mode == "items" %}<td>{% include "dashboard/cms/includes/card_featured_control.html" %}</td>{% endif %}
+            <td>
+              <div class="cms-actions catalog-order-panel__actions">
+                {% if row.kind == 'catalog' and row.entity_type %}
+                  <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                    {% csrf_token %}
+                    <input type="hidden" name="action" value="toggle_hidden">
+                    <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                    <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                    <button class="btn secondary btn--compact" type="submit">{% if row.is_hidden %}Show{% else %}Hide{% endif %}</button>
+                  </form>
+                      {% if row.cms_item_id %}
+                    <a class="btn secondary" href="{% url 'dashboard:cms-section-item-edit' row.cms_item_id %}">Edit override</a>
+                    <a class="btn secondary" href="{% url 'dashboard:cms-section-item-delete' row.cms_item_id %}">Delete</a>
+                  {% else %}
+                    <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                      {% csrf_token %}
+                      <input type="hidden" name="action" value="create_override">
+                      <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                      <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                      <button class="btn secondary" type="submit">Override</button>
+                    </form>
+                    <form method="post" action="{% url 'dashboard:cms-section-catalog-curation' section.pk %}">
+                      {% csrf_token %}
+                      <input type="hidden" name="action" value="delete">
+                      <input type="hidden" name="entity_type" value="{{ row.entity_type }}">
+                      <input type="hidden" name="entity_id" value="{{ row.entity_id }}">
+                      <button class="btn secondary" type="submit">Delete</button>
+                    </form>
+                  {% endif %}
+                  {% if row.entity_type == 'tournament' %}
+                    <a class="btn secondary" href="{% url 'dashboard:tournament-edit' row.entity_id %}">Catalog</a>
+                  {% elif row.entity_type == 'event' %}
+                    <a class="btn secondary" href="{% url 'dashboard:event-detail' row.entity_id %}">Catalog</a>
+                  {% endif %}
+                {% elif row.cms_item_id %}
+                  <form method="post" action="{% url 'dashboard:cms-section-item-toggle' row.cms_item_id %}">{% csrf_token %}<button class="btn secondary btn--compact" type="submit">Hide / show</button></form>
+                  <form method="post" action="{% url 'dashboard:cms-section-item-move' row.cms_item_id %}">{% csrf_token %}<button class="btn secondary btn--compact" name="direction" value="up" type="submit">↑</button></form>
+                  <form method="post" action="{% url 'dashboard:cms-section-item-move' row.cms_item_id %}">{% csrf_token %}<button class="btn secondary btn--compact" name="direction" value="down" type="submit">↓</button></form>
+                  <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-section-item-edit' row.cms_item_id %}">Edit</a>
+                  <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-section-item-delete' row.cms_item_id %}">Delete</a>
+                {% endif %}
+              </div>
+            </td>
+          </tr>
+        {% empty %}
+          <tr>
+            <td colspan="{% if section.extra.tabs %}5{% else %}4{% endif %}" class="muted">
+              No catalog rows yet. Run catalog sync or adjust section limits.
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% include "dashboard/cms/includes/catalog_picker_embed.html" with section=section catalog_picker_kinds=section.catalog_picker_kinds %}
+  <p class="muted cms-section-copy" style="margin-top:6px">
+    <a href="{% url 'dashboard:cms-section-item-add' %}?section={{ section.pk }}{% if cms_page.page_type != 'homepage' %}&amp;hub={{ cms_page.slug }}{% endif %}">Add from catalog</a>
+    ·
+    <a href="{% url 'dashboard:cms-section-item-add' %}?section={{ section.pk }}{% if cms_page.page_type != 'homepage' %}&amp;hub={{ cms_page.slug }}{% endif %}&amp;manual=1">Custom card (no catalog link)</a>
+  </p>
+{% endif %}
+{% endwith %}

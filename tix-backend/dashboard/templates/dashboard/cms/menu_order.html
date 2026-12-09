@@ -1,0 +1,77 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}Menu order · 1BoxOffice Admin{% endblock %}
+{% block heading %}Menu order{% endblock %}
+{% block subtitle %}Choose which links show first in the Sports, Football and Music menus. The preview on the right updates as you save.{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'dashboard/sports-navigation.css' %}?v=2">
+<link rel="stylesheet" href="{% static 'dashboard/menu-order.css' %}?v=11">
+{% endblock %}
+{% block content %}
+<div class="mo" data-menu-order>
+  <form method="post" id="topbar-nav-action" hidden>{% csrf_token %}</form>
+
+  {% if menu_items %}
+  <nav class="mo-tabs" role="tablist" aria-label="Menus">
+    {% for menu in menu_items %}
+    <button type="button" class="mo-tab{% if menu.slug == selected_menu.slug %} is-active{% endif %}" role="tab" data-menu-tab="{{ menu.slug }}" aria-selected="{% if menu.slug == selected_menu.slug %}true{% else %}false{% endif %}" aria-controls="mo-panel-{{ menu.id }}">
+      <span class="mo-tab__name">{{ menu.label }}</span>
+      <span class="mo-tab__meta">{{ menu.visible_count }} links · {% if menu.custom_order %}Custom order{% else %}Default order{% endif %}</span>
+    </button>
+    {% endfor %}
+  </nav>
+
+  <div class="mo-layout">
+    <div class="mo-main">
+      {% for menu in menu_items %}
+      <section class="mo-panel" id="mo-panel-{{ menu.id }}" role="tabpanel" data-menu-panel="{{ menu.slug }}" {% if menu.slug != selected_menu.slug %}hidden{% endif %}>
+        <header class="mo-panel__head">
+          <div>
+            <p class="mo-kicker">{{ menu.label }}</p>
+            <h2>Arrange the {{ menu.label }} menu</h2>
+            <p class="mo-help">{{ menu.order_hint }} Type a position number, or drag a row, to put any link first or anywhere in the list. Changes save on their own.</p>
+          </div>
+          <dl class="mo-stats">
+            <div><dt>Visible links</dt><dd>{{ menu.visible_count }}</dd></div>
+            {% if menu.extra.mega == 'category_tournament_cascade' %}<div><dt>With tournaments</dt><dd>{{ menu.with_children }}</dd></div>{% endif %}
+            <div><dt>Order</dt><dd data-order-state="{{ menu.slug }}">{% if menu.custom_order %}Custom{% else %}Default{% endif %}</dd></div>
+          </dl>
+        </header>
+        {% with sport=menu %}
+          {% include "dashboard/cms/includes/nav_category_panel.html" %}
+        {% endwith %}
+      </section>
+      {% endfor %}
+    </div>
+
+    <aside class="mo-preview" aria-label="Live menu preview">
+      <div class="mo-preview__head">
+        <div>
+          <p class="mo-kicker">Live preview</p>
+          <h2>How the menu looks on the site</h2>
+        </div>
+        <span class="mo-preview__status" data-preview-status role="status" aria-live="polite">Up to date</span>
+      </div>
+      <p class="mo-help">Hover a link in the first column to see its tournaments and events. Hidden links are left out, as on the site.</p>
+      <div class="mo-preview__frame">
+        <div class="mo-preview__chrome" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <em>1boxoffice.com</em>
+        </div>
+        {% include "dashboard/cms/includes/topbar_preview.html" %}
+      </div>
+    </aside>
+  </div>
+  {% else %}
+  <section class="mo-panel"><p class="mo-help">No mega menus were found in the main navigation. Add one in <a href="{% url 'dashboard:topbar' %}">Topbar</a>.</p></section>
+  {% endif %}
+</div>
+{{ football_nav_json|json_script:"football-nav-tree" }}
+{{ sports_nav_json|json_script:"sports-nav-tree" }}
+{{ music_nav_json|json_script:"music-nav-tree" }}
+{% endblock %}
+{% block extra_scripts %}
+<script src="{% static 'dashboard/sports-navigation.js' %}?v=5" defer></script>
+{% include "dashboard/cms/includes/topbar_preview_scripts.html" %}
+<script src="{% static 'dashboard/menu-order.js' %}?v=3" defer></script>
+{% endblock %}

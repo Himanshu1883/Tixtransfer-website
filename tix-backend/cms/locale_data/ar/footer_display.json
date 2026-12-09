@@ -1,0 +1,30 @@
+{
+  "labels": {
+    "Andrea Bocelli": "أندريا بوتشيلي",
+    "Beyonce": "بيونسيه",
+    "Coldplay": "كولدبلاي",
+    "Dave Chappelle": "ديف تشابيل",
+    "Ed Sheeran": "إد شيران",
+    "Facebook": "فيسبوك",
+    "Instagram": "إنستغرام",
+    "Kevin Hart": "كيفن هارت",
+    "Lady Gaga": "ليدي غاغا",
+    "NFL": "الدوري الوطني لكرة القدم الأمريكية",
+    "Performers": "الفنانون",
+    "Quick links": "روابط سريعة",
+    "Social": "وسائل التواصل الاجتماعي",
+    "Sports Tickets": "تذاكر الرياضة",
+    "Teams": "الفرق",
+    "TikTok": "تيك توك",
+    "YouTube": "يوتيوب"
+  },
+  "unresolved": [],
+  "source": "Arabic API audit, 2026-10-16",
+  "preserved_identifiers": [
+    "event/session codes",
+    "currency codes",
+    "locale codes",
+    "1BoxOffice",
+    "X"
+  ]
+}

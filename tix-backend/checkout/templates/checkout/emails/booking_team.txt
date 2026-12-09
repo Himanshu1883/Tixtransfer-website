@@ -1,0 +1,38 @@
+{% autoescape off %}ORDER INFORMATION
+Order ID: {{ booking.booking_no }} (Pending){% if booking.supplier_booking_no %} · SeatsBrokers {{ booking.supplier_booking_no }}{% endif %}
+{{ event_name }}{% if event_date %}
+{{ event_date }}{% endif %}{% if stadium %}
+{{ stadium }}{% endif %}{% if tournament %}
+{{ tournament }}{% endif %}
+
+Ticket category: {{ ticket_category }}
+Qty: {{ booking.quantity }}
+Ticket Type: {{ ticket_type }}
+Listing Note(s): {{ listing_notes }}
+Section: {{ section|default:"-" }}
+Block: {{ block|default:"N/A" }}
+Row: {{ row|default:"N/A" }}
+
+Seller: {{ seller }}
+Cost Per Ticket: {{ cost_per_ticket|money:booking.currency }}
+
+Courier: {{ courier|default:"-" }}
+Tracking #: {{ tracking_number|default:"-" }}
+
+CUSTOMER INFORMATION
+{{ customer_name }}{% if phone %}
+Phone: {{ phone }}{% endif %}
+Email: {{ booking.email }}
+
+Purchase Date: {{ purchase_datetime }}
+Payment Status: {{ payment_status }}
+Payment Method: {{ payment_method }}
+Ticket Total: {{ ticket_total|money:booking.currency }}
+Service Fee: {{ service_fee|money:booking.currency }}
+Total Paid: {{ booking.total|money:booking.currency }}{% if partner %}
+
+Partner: {{ partner }}
+Partner Fee: {{ partner_fee|money:booking.currency }}{% endif %}{% if admin_url %}
+
+Admin: {{ admin_url }}{% endif %}
+{% endautoescape %}

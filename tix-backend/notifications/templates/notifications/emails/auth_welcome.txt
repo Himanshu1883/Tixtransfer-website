@@ -1,0 +1,8 @@
+Hi {{ display_name }},
+
+Thank you for registering with 1BoxOffice. Your email is verified and your account is ready.
+
+You can now sign in to track orders, save favourites, and buy tickets with confidence.
+
+Welcome aboard,
+Team 1BoxOffice

@@ -1,0 +1,10 @@
+Thank you for listing your tickets with 1BoxOffice.
+
+Listing: {{ listing.public_ref }}
+Event: {{ event }}
+Tickets: {{ listing.quantity }} x {{ seat }} at {{ listing.price|money:listing.currency }} each
+
+Your listing is now in review. We'll email you as soon as it's live (usually within one working day). You can follow it in My Account → My Listings.
+
+1BoxOffice
+{{ site_url }}

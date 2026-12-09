@@ -1,0 +1,33 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Delete backend user{% endblock %}
+{% block subtitle %}{{ managed_user.email }}{% endblock %}
+{% block top_actions %}
+  <a class="btn secondary" href="{% url 'dashboard:backend-user-edit' managed_user.pk %}">Back to manage</a>
+{% endblock %}
+{% block content %}
+<style>
+  .user-delete-card {
+    max-width: 440px;
+    border: 1px solid rgba(175, 31, 36, 0.22);
+    border-radius: var(--radius);
+    background: #fffbfb;
+    padding: 20px 22px;
+  }
+  .user-delete-card h2 { margin: 0 0 10px; font-size: 15px; color: #af1f24; }
+  .user-delete-card p { margin: 0 0 18px; font-size: 13px; color: var(--muted); line-height: 1.55; }
+  .btn.btn-danger-solid { background: #af1f24; color: #fff; border: 0; }
+</style>
+<div class="user-delete-card">
+  <h2>Delete this backend user?</h2>
+  <p>
+    <strong>{{ managed_user.email }}</strong> will lose dashboard access immediately.
+  </p>
+  <form method="post">
+    {% csrf_token %}
+    <div class="toolbar">
+      <button class="btn btn-danger-solid" type="submit">Yes, delete user</button>
+      <a class="btn secondary" href="{% url 'dashboard:backend-user-edit' managed_user.pk %}">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

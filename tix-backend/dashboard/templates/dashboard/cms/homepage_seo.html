@@ -1,0 +1,86 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}{{ cms_page.title }} SEO · 1BoxOffice{% endblock %}
+{% block heading %}{{ cms_page.title }} — SEO settings{% endblock %}
+{% block subtitle %}Manage how this page is understood, discovered, and shared.{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/homepage-seo.css' %}">{% include 'dashboard/cms/includes/pages_ui_styles.html' %}{% endblock %}
+{% block top_actions %}
+<a class="seo-button" href="{{ editor_url }}">← Back to page</a>
+<a class="seo-button" href="{% url 'dashboard:seo-manager' %}">All pages</a>
+{% if advanced_url %}<a class="seo-button" href="{{ advanced_url }}">Page configuration</a>{% endif %}
+<button type="submit" form="homepage-seo-form" class="seo-button seo-button--primary">{% include "dashboard/cms/includes/manager_icon.html" with name="save" %}Save SEO settings</button>
+{% endblock %}
+{% block content %}
+<div class="seo-overview">
+  <div><span class="seo-overview-icon">{% include "dashboard/cms/includes/manager_icon.html" with name="search" %}</span><div><strong>Search &amp; AI discovery</strong><p>One workspace for this page</p></div></div>
+  <div><strong>{{ section_count }}</strong><span>Sections to manage</span></div>
+  <div><strong>{{ visible_count }}</strong><span>Visible sections</span></div>
+  <div><span class="seo-status{% if not cms_page.is_published %} seo-status--draft{% endif %}">{% if cms_page.is_published %}Published{% else %}Draft{% endif %}</span><span>Page status</span></div>
+</div>
+<form method="post" id="homepage-seo-form" data-canonical-fallback="{{ canonical_fallback }}">
+{% csrf_token %}
+{% for field in form.hidden_fields %}{{ field }}{% endfor %}
+{{ section_formset.management_form }}{{ item_formset.management_form }}
+{% if form.errors or section_formset.errors or section_formset.non_form_errors or item_formset.errors or item_formset.non_form_errors %}
+<div class="seo-errors" role="alert"><strong>Please fix the following before saving:</strong>
+  {{ form.non_field_errors }}{{ section_formset.non_form_errors }}{{ item_formset.non_form_errors }}
+  <ul>{% for field in form %}{% for error in field.errors %}<li><a href="#{{ field.id_for_label }}">{{ field.label }}: {{ error }}</a></li>{% endfor %}{% endfor %}
+  {% for row in section_rows %}{% for field in row.form %}{% for error in field.errors %}<li><a href="#{{ field.id_for_label }}">{{ row.label }} — {{ field.label }}: {{ error }}</a></li>{% endfor %}{% endfor %}{{ row.form.non_field_errors }}
+  {% for item in row.items %}{% for field in item %}{% for error in field.errors %}<li><a href="#{{ field.id_for_label }}">{{ item.instance.title }} — {{ field.label }}: {{ error }}</a></li>{% endfor %}{% endfor %}{{ item.non_field_errors }}{% endfor %}{% endfor %}</ul>
+</div>
+{% endif %}
+<nav class="seo-nav" aria-label="SEO settings categories">
+  <a href="#seo-search" data-seo-nav="seo-search" aria-current="true">Search appearance</a>
+  <a href="#seo-sections" data-seo-nav="seo-sections">Section SEO <span>{{ section_count }}</span></a>
+  <a href="#seo-social" data-seo-nav="seo-social">Social sharing</a>
+  <a href="#seo-indexing" data-seo-nav="seo-indexing">Indexing</a>
+  <a href="#seo-identity" data-seo-nav="seo-identity">Structured data</a>
+  <a href="#seo-ai" data-seo-nav="seo-ai">AI crawlers</a>
+  <a href="#seo-languages" data-seo-nav="seo-languages">Languages &amp; sitemap</a>
+  <a href="#seo-verification" data-seo-nav="seo-verification">Verification</a>
+  <a href="#seo-page" data-seo-nav="seo-page">Page settings</a>
+</nav>
+<div class="seo-layout">
+  <div class="seo-editor">
+    {% for group in groups %}
+    <section class="seo-card" id="seo-{{ group.key }}" data-seo-panel>
+      <header><span class="seo-eyebrow">{{ cms_page.title|upper }} / {{ group.key|upper }}</span><h2>{{ group.title }}</h2><p>{{ group.description }}</p></header>
+      {% if group.key == 'search' %}{% include "dashboard/cms/includes/seo_scores.html" %}{% endif %}
+      {% if not is_homepage and group.key == 'ai' %}<p class="seo-note">Website-wide settings are inherited. <a href="{% url 'dashboard:cms-page-settings' 'homepage' %}#seo-ai">Manage shared crawler settings ↗</a></p>{% endif %}
+      {% if group.key == 'ai' %}<div class="seo-note">Search access and model training are independent choices. These controls generate a robots.txt fragment for your storefront. Google AI search features use the indexing and snippet settings.</div>{% endif %}
+      {% if group.key == 'identity' %}<div class="seo-note">Generates WebSite, WebPage, optional Organization, and section markup. Hidden sections and sections excluded from snippets are omitted. Ratings and reviews are never generated automatically.</div>{% endif %}
+      <div class="seo-fields">{% for field in group.fields %}{% include "dashboard/cms/includes/seo_field.html" %}{% endfor %}</div>
+      {% if group.key == 'ai' %}<details class="seo-technical"><summary>Saved robots.txt fragment</summary><pre>{{ saved_seo.robots_txt_fragment|default:"No overrides. Existing crawler rules are kept." }}</pre><p>The storefront robots.txt reads these shared policies. Keep crawler access separate from page indexing.</p></details>{% endif %}
+      {% if group.key == 'languages' %}<p class="seo-footnote">Only list published translations. Each language page should link back to the others. This supplies sitemap data; the storefront serves the sitemap XML.</p>{% endif %}
+    </section>
+    {% endfor %}
+    <section class="seo-card seo-card--sections" id="seo-sections" data-seo-panel>
+      <header><span class="seo-eyebrow">{{ cms_page.title|upper }} / SECTIONS</span><h2>Every section, clearly described</h2><p>Set heading structure, accessible images, section links, and snippet visibility for each block.</p></header>
+      <div class="seo-section-toolbar"><label><span class="seo-sr-only">Find a section</span><input type="search" id="seo-section-search" placeholder="Find a section…" class="input"></label><button class="seo-button" type="button" id="seo-expand">Expand all</button></div>
+      <p class="seo-note seo-section-note">Sections share the page title, canonical URL and indexing rules. Edit visible headings and copy in the section editor; the structured data follows that content.</p>
+      {% for row in section_rows %}
+      <details class="seo-section" id="section-{{ row.section.pk }}" data-section-search="{{ row.label }} {{ row.section.key }}"{% if row.form.errors %} open{% endif %}>
+        <summary><span class="seo-section-number">{{ forloop.counter }}</span><div><strong>{{ row.label }}</strong><span>{{ row.section.heading|striptags|truncatechars:75|default:row.section.key }}</span></div><span class="seo-status{% if not row.section.is_visible %} seo-status--draft{% endif %}">{% if row.section.is_visible %}Visible{% else %}Hidden{% endif %}</span><span class="seo-chevron" aria-hidden="true">⌄</span></summary>
+        <div class="seo-section-body">
+          {{ row.form.id }}{{ row.form.non_field_errors }}
+          <div class="seo-section-link"><code>{{ row.section.key }}</code>{% if row.section.pk %}<a href="{% url 'dashboard:cms-section-edit' row.section.pk %}">Edit visible content ↗</a>{% endif %}</div>
+          <div class="seo-fields seo-fields--section">{% for field in row.form.visible_fields %}{% include "dashboard/cms/includes/seo_field.html" %}{% endfor %}</div>
+          {% if row.items %}<details class="seo-item-images"><summary>Card image descriptions <span>{{ row.items|length }}</span></summary><p class="seo-help">CMS-managed cards in this section. Catalog-generated cards use catalog content; edit catalog overrides in the section editor.</p>
+          {% for item in row.items %}<div class="seo-item">{{ item.id }}<strong>{{ item.instance.title|striptags|default:"Untitled card" }}</strong>{% if not item.instance.is_visible %}<span class="seo-help">Hidden card</span>{% endif %}{% for field in item.visible_fields %}{% include "dashboard/cms/includes/seo_field.html" %}{% endfor %}</div>{% endfor %}
+          </details>{% endif %}
+        </div>
+      </details>
+      {% empty %}<p class="seo-note">Add a section to manage its SEO settings here.</p>{% endfor %}
+      <p id="seo-no-sections" hidden>No matching sections.</p>
+    </section>
+    <div class="seo-savebar"><span id="seo-save-state" role="status">{% if cms_page.updated_at %}Last saved {{ cms_page.updated_at|date:"d M Y, H:i" }}{% endif %}</span><button class="seo-button seo-button--primary" type="submit">Save SEO settings</button></div>
+  </div>
+  <aside class="seo-preview" aria-label="Metadata previews">
+    <section class="seo-card seo-preview-card"><header><span class="seo-eyebrow">LIVE PREVIEW</span><h2>Search appearance</h2></header><div class="seo-search-preview"><div class="seo-preview-brand"><span aria-hidden="true">1B</span><div><strong id="seo-preview-name">{{ cms_page.title }}</strong><small id="seo-preview-url">{{ saved_seo.canonical_url }}</small></div></div><h3 id="seo-preview-title">{{ saved_seo.title }}</h3><p id="seo-preview-description">{{ saved_seo.description|default:"Add a description to introduce this page to visitors." }}</p></div><div class="seo-preview-lengths"><span>Title <b id="seo-title-count">0</b> characters</span><span>Description <b id="seo-description-count">0</b> characters</span></div><p class="seo-help">An illustrative preview. Search engines choose the final title and snippet.</p></section>
+    <section class="seo-card seo-preview-card"><header><h2>Social share card</h2></header><div class="seo-social-image"><img id="seo-preview-image" alt="" hidden><span id="seo-preview-image-placeholder">{% include "dashboard/cms/includes/manager_icon.html" with name="sections" %}<span>Your social image</span></span></div><div class="seo-social-copy"><small id="seo-social-domain"></small><h3 id="seo-social-title"></h3><p id="seo-social-description"></p></div></section>
+    <section class="seo-card seo-preview-card seo-integration"><h3>From CMS to your storefront</h3><p>The storefront reads these settings for page metadata, structured data, robots.txt and sitemap.xml. Scores assess CMS configuration; verify the public page after publishing.</p><a href="{{ api_url }}" target="_blank" rel="noopener">View public page API ↗</a><details class="seo-technical"><summary>Saved head metadata</summary><pre>{{ metadata_json }}</pre></details></section>
+  </aside>
+</div>
+</form>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/homepage-seo.js' %}" defer></script>{% endblock %}

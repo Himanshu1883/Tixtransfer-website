@@ -1,0 +1,17 @@
+<aside class="sidebar admin-sidebar">
+<div class="an-brand-row"><a class="brand" href="{% url 'dashboard:home' %}" aria-label="Tixtransfer dashboard">{% include 'dashboard/includes/logo.svg' %}</a><span class="an-brand-tag">Admin</span><button type="button" class="an-mobile-toggle" aria-controls="admin-navigation" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button></div>
+<div class="sidebar-scroll" id="admin-navigation">
+<div class="an-search" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="an-sr-only" for="an-search-input">Find a page or tool</label><input type="search" id="an-search-input" placeholder="Find a page or tool…" autocomplete="off" data-an-search><kbd aria-hidden="true">/</kbd></div>
+<p class="an-search-empty" data-an-search-empty hidden>No matching pages. Try another word.</p>
+<nav class="admin-nav" aria-label="Admin">
+<div class="an-pinned" data-an-block>
+{% include 'dashboard/includes/sidebar_link.html' with item=admin_navigation.dashboard %}
+{% if dashboard_is_support %}{% include 'dashboard/includes/sidebar_link.html' with item=admin_navigation.orders %}{% include 'dashboard/includes/sidebar_link.html' with item=admin_navigation.customers %}{% endif %}
+</div>
+{% for group in admin_navigation.groups %}<details class="an-group" data-nav-group="{{ group.key }}" data-an-block name="admin-sections" {% if group.expanded %}open{% endif %}><summary class="an-group-title"><span class="an-icon an-icon--{{ group.tone }} an-ico--{{ group.icon }}">{% include 'dashboard/includes/sidebar_icon.html' with name=group.icon %}</span><span class="an-group-text"><span class="an-group-name">{{ group.title }}</span>{% if group.hint %}<span class="an-group-hint">{{ group.hint }}</span>{% endif %}</span><span class="an-chevron"></span></summary><div class="an-group-content">
+{% if group.sections %}{% for section in group.sections %}<div class="an-section" data-an-section><p class="an-section-label">{{ section.title }}</p>{% for item in section.items %}{% include 'dashboard/includes/sidebar_link.html' %}{% endfor %}</div>{% endfor %}
+{% else %}{% for item in group.items %}{% include 'dashboard/includes/sidebar_link.html' %}{% endfor %}{% endif %}
+</div></details>{% endfor %}
+</nav></div>
+{% if dashboard_user %}<div class="an-account"><span class="an-account__avatar" aria-hidden="true">{{ dashboard_user.email|first|upper }}</span><span class="an-account__text"><strong>{{ dashboard_user.name|default:dashboard_user.email }}</strong><small>{{ dashboard_user.email }}</small></span><a class="an-account__logout" href="{% url 'dashboard:logout' %}" title="Logout" aria-label="Logout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l5-5-5-5M15 12H4"/></svg></a></div>{% endif %}
+</aside>

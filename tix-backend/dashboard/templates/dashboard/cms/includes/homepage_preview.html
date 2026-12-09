@@ -1,0 +1,629 @@
+{% load cms_preview %}
+{% if cities_directory_preview %}
+{% include "dashboard/cms/includes/cities_directory_preview.html" %}
+{% elif venues_directory_preview %}
+{% include "dashboard/cms/includes/venues_directory_preview.html" %}
+{% elif countries_directory_preview %}
+{% include "dashboard/cms/includes/countries_directory_preview.html" %}
+{% elif faqs_page_preview %}
+{% include "dashboard/cms/includes/faqs_page_preview.html" %}
+{% elif contact_us_page_preview %}
+{% include "dashboard/cms/includes/contact_us_page_preview.html" %}
+{% elif about_us_page_preview %}
+{% include "dashboard/cms/includes/about_us_page_preview.html" %}
+{% elif sell_tickets_page_preview %}
+{% include "dashboard/cms/includes/sell_tickets_page_preview.html" %}
+{% elif blog_page_preview %}
+{% include "dashboard/cms/includes/blog_page_preview.html" %}
+{% elif cms_page.page_type == 'request_ticket' %}
+{% include 'dashboard/cms/includes/request_ticket_preview.html' %}
+{% else %}
+{% with page=preview %}
+{% homepage_composite_anchor page 'seo-content' 'marketplace' as about_pair_anchor %}
+<div class="hp-preview" data-hp-preview{% if homepage_composite_preview %} data-composite-preview="1"{% endif %} data-hp-preview-root>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% if page.breadcrumbs %}
+    <nav class="hp-preview__breadcrumbs" aria-label="Breadcrumb">
+      {% for crumb in page.breadcrumbs %}
+        {% if not forloop.last %}
+          <a href="{{ crumb.href }}">{{ crumb.label }}</a>
+          <span class="hp-preview__crumb-sep">/</span>
+        {% else %}
+          <span>{{ crumb.label }}</span>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% for section in page.sections %}
+    <div
+      id="hp-preview-block-{{ section.key }}"
+      class="hp-preview__block{% if homepage_composite_preview and about_pair_anchor and section.key == about_pair_anchor %} hp-preview__block--about-row{% endif %}"
+      data-hp-section-key="{{ section.key }}"
+      {% if homepage_composite_preview and about_pair_anchor and section.key == about_pair_anchor %}data-hp-about-row="1"{% endif %}
+    >
+    {% if section.key == 'hero' %}
+      {% if section.extra.active_hero.image_url %}
+      <section style="position:relative;background:#07111f;overflow:hidden" aria-label="Active homepage hero">
+        <img src="{{ section.extra.active_hero.image_url|preview_asset_url }}" alt="{{ section.extra.active_hero.alt }}" style="display:block;width:100%;height:auto">
+        {% if section.extra.active_hero.heading or section.extra.active_hero.subheading or section.extra.active_hero.badges %}<div style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;background:rgba(0,0,0,.45);padding:16px">
+          {% if section.extra.active_hero.heading %}<strong style="font-size:22px">{{ section.extra.active_hero.heading }}</strong>{% endif %}
+          {% if section.extra.active_hero.subheading %}<span>{{ section.extra.active_hero.subheading }}</span>{% endif %}
+          {% if section.extra.active_hero.badges %}<div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:8px">{% for badge in section.extra.active_hero.badges %}<span style="border:1px solid white;border-radius:20px;padding:4px 8px">{{ badge.label }}</span>{% endfor %}</div>{% endif %}
+        </div>{% endif %}
+      </section>
+      {% else %}
+      {% with hero_bg=section|hero_bg_url %}
+      <section class="hp-preview__section hp-preview__hero{% if hero_bg %} hp-preview__hero--has-bg{% endif %}"{% if hero_bg %} style="--hp-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+        {% if section.heading %}
+          {% cms_level_heading section.heading section.extra.heading_tag|default:"h1" "hp-preview__hero-title" "heading" %}
+        {% endif %}
+        {% if section.subheading %}
+          {% cms_level_heading section.subheading section.extra.subheading_tag|default:"h2" "hp-preview__hero-sub" "subheading" %}
+        {% endif %}
+        <div class="hp-preview__search">
+          <span class="hp-preview__search-icon"></span>
+          <span data-preview-search>{% firstof page.search.placeholder section.extra.search_placeholder "Search teams, artists, venues…" %}</span>
+        </div>
+        <ul class="hp-preview__chips">
+          {% for item in section.items %}
+            <li>
+              <a href="{{ item.href }}" class="hp-preview__chip" target="_blank" rel="noopener">
+                {% if item.image_url %}
+                  <img src="{{ item.image_url|preview_asset_url }}" alt="" class="hp-preview__chip-icon">
+                {% endif %}
+                {{ item.title }}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+        {% if section.extra.trust_line %}
+          <p class="hp-preview__trust-line" data-preview-trust>{{ section.extra.trust_line }}</p>
+        {% endif %}
+      </section>
+      {% endwith %}
+      {% endif %}
+
+    {% elif section.key == 'featured-events' or section.key == 'featured-fixtures' or section.key == 'upcoming-fixtures' %}
+      <section class="hp-preview__section"{% if section.key == 'upcoming-fixtures' %} data-hp-tab-group=""{% else %} data-hp-tab-group="{{ section.key }}"{% endif %}>
+        {% with default_tab=section.extra.tabs.0 %}
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+          {% if section.cta_label %}
+            <a class="hp-preview__link" data-preview-cta href="{{ section.cta_href }}" target="_blank" rel="noopener">{{ section.cta_label }} →</a>
+          {% endif %}
+        </div>
+        {% if section.extra.tabs %}
+        <div class="hp-preview__tabs" role="tablist">
+          {% for tab in section.extra.tabs %}
+            <button type="button" class="hp-preview__tab{% if forloop.first %} is-active{% endif %}" data-hp-tab="{{ tab }}" role="tab">{{ tab }}</button>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <div class="hp-preview__carousel-wrap">
+          <button type="button" class="hp-preview__carousel-btn" data-hp-scroll="prev" aria-label="Previous">‹</button>
+          <div class="hp-preview__carousel" data-hp-carousel>
+            {% if section.extra.tabs %}
+              {% for tab in section.extra.tabs %}
+                {% for item in section|section_items_for_tab:tab %}
+              <article
+                class="hp-preview__event-card"
+                data-hp-tab-panel="{{ tab }}"{% if tab != default_tab %} hidden{% endif %}
+              >
+                {% with event_bg=item.bg_image|default:item.image_url %}
+                <div class="hp-preview__event-media{% if event_bg %} hp-preview__event-media--has-bg{% endif %}"{% if event_bg %} style="background-image: url('{{ event_bg|preview_asset_url|escapejs }}');"{% endif %}>
+                  {% if item.image_url %}
+                    <img src="{{ item.image_url|preview_asset_url }}" alt="" class="{% if item.bg_image %}hp-preview__event-media-fg{% endif %}">
+                  {% endif %}
+                  <span class="hp-preview__event-tag">{{ item.subtitle }}</span>
+                </div>
+                {% endwith %}
+                <div class="hp-preview__event-body">
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.extra.date }}</p>
+                  <p class="hp-preview__muted">{{ item.extra.venue }}</p>
+                  <p class="hp-preview__price">{{ item.extra.price }}</p>
+                </div>
+              </article>
+                {% endfor %}
+              {% endfor %}
+            {% else %}
+              {% for item in section.items %}
+              <article class="hp-preview__event-card">
+                {% with event_bg=item.bg_image|default:item.image_url %}
+                <div class="hp-preview__event-media{% if event_bg %} hp-preview__event-media--has-bg{% endif %}"{% if event_bg %} style="background-image: url('{{ event_bg|preview_asset_url|escapejs }}');"{% endif %}>
+                  {% if item.image_url %}
+                    <img src="{{ item.image_url|preview_asset_url }}" alt="" class="{% if item.bg_image %}hp-preview__event-media-fg{% endif %}">
+                  {% endif %}
+                  <span class="hp-preview__event-tag">{{ item.subtitle }}</span>
+                </div>
+                {% endwith %}
+                <div class="hp-preview__event-body">
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.extra.date }}</p>
+                  <p class="hp-preview__muted">{{ item.extra.venue }}</p>
+                  <p class="hp-preview__price">{{ item.extra.price }}</p>
+                </div>
+              </article>
+              {% endfor %}
+            {% endif %}
+          </div>
+          <button type="button" class="hp-preview__carousel-btn" data-hp-scroll="next" aria-label="Next">›</button>
+        </div>
+        {% endwith %}
+      </section>
+
+    {% elif section.key == 'popular-competitions' or section.key == 'major-leagues' %}
+      <section class="hp-preview__section hp-preview__section--alt" data-hp-tab-group="{{ section.key }}">
+        {% with default_tab=section.extra.tabs.0 %}
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+          {% if section.cta_label %}
+            <a class="hp-preview__link" data-preview-cta href="{{ section.cta_href }}" target="_blank" rel="noopener">{{ section.cta_label }} →</a>
+          {% endif %}
+        </div>
+        {% if section.extra.tabs %}
+        <div class="hp-preview__tabs" role="tablist">
+          {% for tab in section.extra.tabs %}
+            <button type="button" class="hp-preview__tab{% if forloop.first %} is-active{% endif %}" data-hp-tab="{{ tab }}" role="tab">{{ tab }}</button>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <div class="hp-preview__mosaic">
+          {% if section.extra.tabs %}
+            {% for tab in section.extra.tabs %}
+              {% with tab_items=section|section_items_for_tab:tab %}
+              {% with wide_idx=tab_items|popular_mosaic_wide_index %}
+              {% for item in tab_items|slice:":7" %}
+            <a
+              href="{{ item.href }}"
+              class="hp-preview__mosaic-card{% if forloop.counter0 == wide_idx %} is-featured{% endif %}"
+              target="_blank"
+              rel="noopener"
+              data-hp-tab-panel="{{ tab }}"{% if tab != default_tab %} hidden{% endif %}
+            >
+              {% with card_img=item.bg_image|default:item.image_url %}
+                {% if card_img %}<img src="{{ card_img|preview_asset_url }}" alt="">{% endif %}
+              {% endwith %}
+              <div class="hp-preview__mosaic-overlay"></div>
+              <div class="hp-preview__mosaic-copy">
+                {% if item.badge %}<span class="hp-preview__badge">{{ item.badge }}</span>{% endif %}
+                <strong>{{ item.title }}</strong>
+                <span>{{ item.subtitle|default:item.body }}</span>
+              </div>
+            </a>
+              {% endfor %}
+              {% endwith %}
+              {% endwith %}
+            {% endfor %}
+          {% else %}
+            {% with tab_items=section.items %}
+            {% with wide_idx=tab_items|popular_mosaic_wide_index %}
+            {% for item in tab_items|slice:":7" %}
+            <a
+              href="{{ item.href }}"
+              class="hp-preview__mosaic-card{% if forloop.counter0 == wide_idx %} is-featured{% endif %}"
+              target="_blank"
+              rel="noopener"
+            >
+              {% with card_img=item.bg_image|default:item.image_url %}
+                {% if card_img %}<img src="{{ card_img|preview_asset_url }}" alt="">{% endif %}
+              {% endwith %}
+              <div class="hp-preview__mosaic-overlay"></div>
+              <div class="hp-preview__mosaic-copy">
+                {% if item.badge %}<span class="hp-preview__badge">{{ item.badge }}</span>{% endif %}
+                <strong>{{ item.title }}</strong>
+                <span>{{ item.subtitle|default:item.body }}</span>
+              </div>
+            </a>
+            {% endfor %}
+            {% endwith %}
+            {% endwith %}
+          {% endif %}
+        </div>
+        {% endwith %}
+      </section>
+
+    {% elif section.extra.tabs %}
+      <section class="hp-preview__section" data-hp-tab-group="{{ section.key }}">
+        {% with default_tab=section.extra.tabs.0 %}
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+          {% if section.cta_label %}
+            <a class="hp-preview__link" data-preview-cta href="{{ section.cta_href }}" target="_blank" rel="noopener">{{ section.cta_label }} →</a>
+          {% endif %}
+        </div>
+        <div class="hp-preview__tabs" role="tablist">
+          {% for tab in section.extra.tabs %}
+            <button type="button" class="hp-preview__tab{% if forloop.first %} is-active{% endif %}" data-hp-tab="{{ tab }}" role="tab">{{ tab }}</button>
+          {% endfor %}
+        </div>
+        <ul class="hp-preview__tab-items">
+          {% for item in section.items %}
+            {% with item_tab=item.extra.tab|default:default_tab %}
+            <li data-hp-tab-panel="{{ item_tab }}" {% if item_tab != default_tab %}hidden{% endif %}>
+              <a href="{{ item.href }}" target="_blank" rel="noopener"><strong>{{ item.title }}</strong></a>
+              {% if item.body %}<span class="hp-preview__muted">{{ item.body }}</span>{% endif %}
+            </li>
+            {% endwith %}
+          {% endfor %}
+        </ul>
+        {% endwith %}
+      </section>
+
+    {% elif section.key == 'ticket-prices' %}
+      <section class="hp-preview__section">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        {% if section.body or section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+        {% if section.extra.pricing_table %}
+          <table class="hp-preview__table">
+            <thead>
+              <tr>
+                {% for col in section.extra.pricing_table.columns %}
+                  <th>{{ col }}</th>
+                {% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in section.extra.pricing_table.rows %}
+                <tr>
+                  {% for cell in row %}
+                    <td>{{ cell }}</td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% endif %}
+        {% if section.extra.footnote %}<p class="hp-preview__muted">{{ section.extra.footnote }}</p>{% endif %}
+      </section>
+
+    {% elif section.key == 'hospitality' or section.key == 'no-membership' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        {% if section.body or section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+        {% if section.items %}
+          <div class="hp-preview__benefits">
+            {% for item in section.items %}
+              <article class="hp-preview__benefit">
+                <strong>{{ item.title }}</strong>
+                <p>{{ item.body }}</p>
+              </article>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </section>
+
+    {% elif section.key == 'season-calendar' or section.key == 'football-history' or section.key == 'live-music-history' %}
+      <section class="hp-preview__section">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        {% if section.body or section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+        <ol class="hp-preview__timeline">
+          {% for item in section.items %}
+            <li>
+              {% if item.extra.year %}<span class="hp-preview__muted">{{ item.extra.year }}</span>{% endif %}
+              {% if item.title %}<strong>{{ item.title }}</strong>{% endif %}
+              <p>{{ item.body }}</p>
+              {% if item.extra.ticket_impact %}<small class="hp-preview__muted">Ticket impact: {{ item.extra.ticket_impact }}</small>{% endif %}
+            </li>
+          {% endfor %}
+        </ol>
+      </section>
+
+    {% elif section.key == 'match-types' or section.key == 'show-types' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        <div class="hp-preview__benefits">
+          {% for item in section.items %}
+            <article class="hp-preview__benefit">
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.body }}</p>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'teams' %}
+      <section class="hp-preview__section">
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+          {% if section.cta_label %}
+            <a class="hp-preview__link" data-preview-cta href="{{ section.cta_href }}" target="_blank" rel="noopener">{{ section.cta_label }} →</a>
+          {% endif %}
+        </div>
+        {% if section.body or section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+        <div class="hp-preview__teams">
+          {% for item in section.items %}
+            <a href="{{ item.href }}" class="hp-preview__team-card" target="_blank" rel="noopener">
+              {% if item.bg_image %}<img class="hp-preview__team-bg" src="{{ item.bg_image|preview_asset_url }}" alt="">{% elif item.image_url %}<img class="hp-preview__team-bg" src="{{ item.image_url|preview_asset_url }}" alt="">{% endif %}
+              <div class="hp-preview__team-overlay"></div>
+              <div class="hp-preview__team-copy">
+                {% if item.extra.logo_url %}
+                  <img class="hp-preview__team-logo" src="{{ item.extra.logo_url }}" alt="">
+                {% endif %}
+                <strong>{{ item.title }}</strong>
+                <span>{{ item.extra.event_count }} events</span>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'reviews' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        <p class="hp-preview__trust-line" data-preview-reviews-meta>★★★★★ {{ section.extra.rating }} · {{ section.extra.review_count }} reviews{% if section.extra.source %} · {{ section.extra.source }}{% endif %}</p>
+        <div class="hp-preview__reviews">
+          {% for item in section.items|slice:":3" %}
+            <article class="hp-preview__review-card">
+              <div class="hp-preview__stars-sm">{% if item.extra.review_stars == "1" %}★☆☆☆☆{% elif item.extra.review_stars == "2" %}★★☆☆☆{% elif item.extra.review_stars == "3" %}★★★☆☆{% elif item.extra.review_stars == "4" %}★★★★☆{% else %}★★★★★{% endif %}</div>
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.body }}</p>
+              <small>{{ item.extra.author }} · {{ item.extra.country }}</small>
+            </article>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'brand-story' %}
+      <section class="hp-preview__section hp-preview__brand">
+        <div class="hp-preview__brand-layout">
+          <div class="hp-preview__brand-copy">
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+            {% if section.body %}
+              <p class="hp-preview__brand-body" data-preview-body>{{ section.body }}</p>
+            {% endif %}
+            {% if section.extra.badges %}
+              <ul class="hp-preview__brand-badges" data-preview-badges>
+                {% for badge in section.extra.badges %}
+                  <li data-preview-badge>{{ badge }}</li>
+                {% endfor %}
+              </ul>
+            {% else %}
+              <ul class="hp-preview__brand-badges" data-preview-badges hidden></ul>
+            {% endif %}
+          </div>
+          <div class="hp-preview__brand-mosaic" aria-hidden="false">
+            {% brand_story_mosaic_slots as brand_mosaic_slots %}
+            {% for slot_key, slot_alt, slot_class in brand_mosaic_slots %}
+              <img
+                class="hp-preview__brand-tile {{ slot_class }}"
+                data-preview-mosaic="{{ slot_key }}"
+                src="{{ section.extra.mosaic|brand_story_mosaic_url:slot_key }}"
+                alt="{{ slot_alt }}"
+                {% if not section.extra.mosaic|brand_story_mosaic_url:slot_key %}hidden{% endif %}
+              >
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+    {% elif section.key == 'why-us' or section.key == 'how-to-buy' %}
+      <section class="hp-preview__section{% if homepage_composite_preview and section.key == 'why-us' %} hp-preview__section--trust-benefits{% endif %}">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        <div class="hp-preview__benefits">
+          {% for item in section.items %}
+            <article class="hp-preview__benefit"{% if item.id %} data-preview-benefit-id="{{ item.id }}"{% endif %}>
+              {% if item.extra.step %}<span class="hp-preview__step">{{ item.extra.step }}</span>{% endif %}
+              <strong data-preview-benefit-title>{{ item.title }}</strong>
+              <p data-preview-benefit-body>{{ item.body }}</p>
+            </article>
+          {% endfor %}
+        </div>
+        {% if section.key == 'why-us' %}
+        <div class="hp-preview__trust-ctas" aria-hidden="false">
+          <span class="hp-preview__trust-cta hp-preview__trust-cta--primary">Join Now — It&apos;s Free →</span>
+          <span class="hp-preview__trust-cta hp-preview__trust-cta--link">How It Works →</span>
+        </div>
+        {% endif %}
+      </section>
+
+    {% elif section.key == 'faqs' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        {% if section.body or section.extra.blocks %}{% include "dashboard/cms/includes/content_blocks_preview.html" %}{% endif %}
+        <div class="hp-preview__faqs">
+          {% for item in section.items %}
+            <details class="hp-preview__faq">
+              <summary>{{ item.title }}</summary>
+              <p>{{ item.body }}</p>
+            </details>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'tournaments' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+        </div>
+        <div class="hp-preview__accordion">
+          <div class="hp-preview__accordion-title">{{ section.extra.accordion_label|default:"Tournaments" }}</div>
+          {% for node in section.children %}
+            <details class="hp-preview__acc-item"{% if forloop.first %} open{% endif %}>
+              <summary>{{ node.label }}</summary>
+              <ul class="hp-preview__acc-teams">
+                {% for team in node.children %}
+                  <li>
+                    <strong>{{ team.label }}</strong>
+                    {% if team.children %}
+                      <ul>
+                        {% for event in team.children|slice:":4" %}
+                          <li><a href="{{ event.href }}" target="_blank" rel="noopener">{{ event.label }}</a></li>
+                        {% endfor %}
+                      </ul>
+                    {% endif %}
+                  </li>
+                {% endfor %}
+              </ul>
+            </details>
+          {% empty %}
+            <p class="hp-preview__muted">Sync football catalog data to populate competitions.</p>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'stats' %}
+      <section class="hp-preview__section hp-preview__section--dark{% if homepage_composite_preview %} hp-preview__section--trust-stats{% endif %}">
+        {% if section.extra.kicker %}
+          <span class="hp-preview__badge hp-preview__badge--light" data-preview-stats-kicker>{{ section.extra.kicker }}</span>
+        {% endif %}
+        {% if section.heading or section.subheading %}
+          {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker hp-preview__kicker--light" title_class="hp-preview__title hp-preview__title--light" %}
+        {% endif %}
+        <div class="hp-preview__stats">
+          {% for item in section.items %}
+            <div class="hp-preview__stat"{% if item.id %} data-preview-stat-id="{{ item.id }}"{% endif %}>
+              <span class="hp-preview__stat-value" data-preview-stat-value>{{ item.extra.value }}</span>
+              <strong data-preview-stat-title>{{ item.title }}</strong>
+              <span data-preview-stat-detail>{{ item.subtitle|default:item.body }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'marketplace' %}
+      {% if homepage_composite_preview and about_pair_anchor %}
+        {% if section.key == about_pair_anchor %}
+          {% homepage_section_by_key page 'seo-content' as seo_peer %}
+          {% include "dashboard/cms/includes/homepage_preview_about_marketplace_row.html" with seo_section=seo_peer marketplace_section=section %}
+        {% else %}
+          <div class="hp-preview__composite-peer" data-hp-composite-peer="marketplace" hidden aria-hidden="true"></div>
+        {% endif %}
+      {% else %}
+      <section class="hp-preview__section hp-preview__marketplace">
+        <div class="hp-preview__marketplace-card">
+          <span class="hp-preview__marketplace-pill" data-preview-subheading>{{ section.subheading|default:"Global resale marketplace" }}</span>
+          {% if section.heading %}
+            {% cms_level_heading section.heading section.extra.heading_tag|default:"h2" "hp-preview__marketplace-title" "heading" %}
+          {% endif %}
+          {% if section.body %}
+            <p class="hp-preview__marketplace-body" data-preview-body>{{ section.body }}</p>
+          {% endif %}
+          <ul class="hp-preview__marketplace-features">
+            <li>Verified listings from trusted sellers</li>
+            <li>Secure checkout and protected payments</li>
+            <li>Support from checkout to kick-off</li>
+          </ul>
+          {% if section.cta_label %}
+            <span class="hp-preview__marketplace-cta" data-preview-cta>{{ section.cta_label }} →</span>
+          {% endif %}
+        </div>
+        <div class="hp-preview__marketplace-imgs" data-preview-marketplace-grid>
+          {% marketplace_image_slots as marketplace_slots %}
+          {% for slot_key, slot_label in marketplace_slots %}
+            {% with img_url=section.extra.images|dict_get:slot_key %}
+            <figure class="hp-preview__marketplace-figure">
+              <img
+                class="hp-preview__marketplace-tile"
+                data-preview-marketplace-image="{{ slot_key }}"
+                src="{{ img_url|preview_asset_url }}"
+                alt="{{ slot_label }}"
+                {% if not img_url %}hidden{% endif %}
+              >
+              <figcaption class="muted">{{ slot_label }}</figcaption>
+            </figure>
+            {% endwith %}
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+    {% elif section.key == 'guides' %}
+      <section class="hp-preview__section hp-preview__section--alt">
+        <div class="hp-preview__section-head">
+          <div>
+            {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+          </div>
+          {% if section.cta_label %}
+            <a class="hp-preview__link" data-preview-cta href="{{ section.cta_href }}" target="_blank" rel="noopener">{{ section.cta_label }} →</a>
+          {% endif %}
+        </div>
+        <div class="hp-preview__articles">
+          {% for item in section.items %}
+            <a href="{{ item.href }}" class="hp-preview__article" target="_blank" rel="noopener">
+              {% if item.image_url %}<img src="{{ item.image_url|preview_asset_url }}" alt="">{% endif %}
+              <div>
+                <span class="hp-preview__muted">{{ item.subtitle }}</span>
+                <strong>{{ item.title }}</strong>
+                <p>{{ item.body }}</p>
+              </div>
+            </a>
+          {% endfor %}
+        </div>
+      </section>
+
+    {% elif section.key == 'newsletter' %}
+      <section class="hp-preview__section hp-preview__newsletter">
+        {% if section.heading %}
+          {% cms_level_heading section.heading section.extra.heading_tag|default:"h2" "hp-preview__title" "heading" %}
+        {% endif %}
+        {% include "dashboard/cms/includes/content_blocks_preview.html" %}
+        <form class="hp-preview__newsletter-form" onsubmit="return false;">
+          <input type="email" data-preview-newsletter-placeholder placeholder="{{ section.extra.placeholder|default:'Enter your email' }}" aria-label="Email">
+          <button type="submit" data-preview-cta>{{ section.cta_label|default:'Subscribe' }}</button>
+        </form>
+      </section>
+
+    {% elif section.key == 'seo-content' %}
+      {% if homepage_composite_preview and about_pair_anchor %}
+        {% if section.key == about_pair_anchor %}
+          {% homepage_section_by_key page 'marketplace' as marketplace_peer %}
+          {% include "dashboard/cms/includes/homepage_preview_about_marketplace_row.html" with seo_section=section marketplace_section=marketplace_peer %}
+        {% else %}
+          <div class="hp-preview__composite-peer" data-hp-composite-peer="seo-content" hidden aria-hidden="true"></div>
+        {% endif %}
+      {% else %}
+      <section class="hp-preview__section hp-preview__seo">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title hp-preview__title--sm" %}
+        {% include "dashboard/cms/includes/content_blocks_preview.html" %}
+        <div class="hp-preview__seo-pills">
+          {% for item in section.items %}
+            <div class="hp-preview__seo-pill">
+              <strong>{{ item.title }}</strong>
+              <span>{{ item.body }}</span>
+            </div>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+    {% else %}
+      <section class="hp-preview__section">
+        {% include "dashboard/cms/includes/section_headings.html" with section=section kicker_class="hp-preview__kicker" title_class="hp-preview__title" %}
+        {% include "dashboard/cms/includes/content_blocks_preview.html" %}
+        {% if section.cta_label %}<span class="hp-preview__cta" data-preview-cta>{{ section.cta_label }}</span>{% endif %}
+        {% for item in section.items %}<div><strong>{{ item.title }}</strong><p>{{ item.body }}</p></div>{% endfor %}
+      </section>
+    {% endif %}
+    </div>
+  {% empty %}
+    <p class="muted">Nothing to preview yet.</p>
+  {% endfor %}
+</div>
+{% endwith %}
+
+{% endif %}

@@ -1,0 +1,11 @@
+{% extends 'dashboard/base.html' %}
+{% block heading %}Sitemaps{% endblock %}
+{% block subtitle %}Review which pages search engines can discover and publish selected changes.{% endblock %}
+{% block content %}
+<p>{{ included }} eligible English pages · {{ excluded }} excluded pages{% if search %} matching your search{% endif %}. Arabic URLs appear after reviewed Arabic copy is published.</p>
+<p><a href="{{ site_url }}sitemap.xml" target="_blank" rel="noopener">Open storefront sitemap</a> · <a href="{% url 'dashboard:seo-manager' %}">Bulk indexing controls</a> · <a href="{% url 'dashboard:release-readiness' %}">Arabic publishing</a></p>
+<form method="get" style="display:flex;gap:12px;margin:20px 0"><input class="input" name="q" value="{{ search }}" placeholder="Search page title or URL" aria-label="Search pages"><select name="status" aria-label="Sitemap status"><option value="">All statuses</option>{% for key,label in reasons %}<option value="{{ key }}" {% if selected == key %}selected{% endif %}>{{ label }}</option>{% endfor %}<option value="arabic-pending" {% if selected == 'arabic-pending' %}selected{% endif %}>Arabic not published</option></select><button class="btn">Filter</button></form>
+<div class="card" style="overflow:auto"><table style="width:100%;border-collapse:collapse"><thead><tr><th>Page</th><th>English sitemap</th><th>Arabic sitemap</th><th>Publishing controls</th></tr></thead><tbody>{% for row in rows %}<tr><td style="padding:14px">{{ row.page.title }}<br><small>{{ row.url|default:row.page.slug }}</small></td><td>{{ row.reason }}</td><td>{% if not row.arabic %}Arabic review required{% elif row.included %}Included{% else %}{{ row.reason }}{% endif %}</td><td><a href="{{ row.seo_url }}#seo-indexing">Edit indexing &amp; sitemap</a><br><a href="{{ row.release_url }}">Review &amp; publish Arabic</a></td></tr>{% empty %}<tr><td colspan="4">No matching pages.</td></tr>{% endfor %}</tbody></table></div>
+{% include 'dashboard/includes/pager.html' %}
+<p>Editing a setting here opens the existing page editor. Nothing is published or enabled automatically. Draft, noindex, excluded, redirected and external-canonical pages remain excluded.</p>
+{% endblock %}

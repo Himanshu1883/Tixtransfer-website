@@ -1,0 +1,156 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}Footer{% endblock %}
+{% block subtitle %}Brand strip, guarantees, link columns, quick links and social — stored in the database.{% endblock %}
+{% block content %}
+<div class="be pui-layout">
+<div class="be-blocks pui-toolbar" role="toolbar">
+  <span class="be-blocks__label">Tools</span>
+  {% if brand_section %}
+    <a class="hp-se-pill-link hp-se-pill-link--primary" href="{% url 'dashboard:cms-footer-section-edit' brand_section.pk %}">Edit brand strip</a>
+  {% endif %}
+  {% if guarantees_section %}
+    <a class="hp-se-pill-link" href="{% url 'dashboard:cms-footer-section-edit' guarantees_section.pk %}">Edit guarantees</a>
+    <a class="hp-se-pill-link" href="{% url 'dashboard:cms-footer-section-item-add' %}?section={{ guarantees_section.pk %}">Add guarantee</a>
+  {% endif %}
+  <a class="hp-se-pill-link" href="{% url 'dashboard:cms-page-settings' 'footer' %}">Page slug &amp; SEO</a>
+  <a class="hp-se-pill-link" href="{% url 'dashboard:cms-footer-menu-add' %}">Add link column</a>
+  <span class="be-muted pui-toolbar__note">Public API: /api/cms/footer/</span>
+</div>
+<div class="cms-grid pui-grid">
+  <div>
+    {% if brand_section %}
+      {% with be=brand_section.extra %}
+      <section class="cms-panel">
+        <div class="cms-panel-head">
+          <div>
+            <div class="cms-kicker">brand-strip</div>
+            <div>Trust bar — logo, copy, Trustpilot, WhatsApp, payment icons</div>
+          </div>
+          <div class="cms-actions">
+            <a class="btn" href="{% url 'dashboard:cms-footer-section-edit' brand_section.pk %}">Edit brand strip</a>
+            <a class="btn secondary" href="{% url 'dashboard:cms-page-settings' 'footer' %}">Payment logos &amp; bottom bar</a>
+            <a class="btn secondary" href="{% url 'dashboard:topbar' %}">Logo (topbar)</a>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Field</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>Logo</td><td class="muted">From topbar · {% if footer_logo_url %}<a href="{{ footer_logo_url }}" target="_blank" rel="noopener">preview</a>{% else %}default SVG{% endif %}</td></tr>
+              <tr><td>Heading</td><td>{{ brand_section.heading|default:"—" }}</td></tr>
+              <tr><td>Subheading</td><td class="muted">{{ brand_section.subheading|default:"—" }}</td></tr>
+              <tr><td>Trustpilot rating</td><td>{{ be.trustpilot_rating|default:"—" }}</td></tr>
+              <tr><td>WhatsApp label</td><td>{{ be.whatsapp_label|default:"—" }}</td></tr>
+              <tr><td>WhatsApp link</td><td class="muted">{{ be.whatsapp_href|default:"—" }}</td></tr>
+              <tr><td>Column title tag</td><td class="muted">{{ be.column_heading_tag|default:"h4" }}</td></tr>
+              {% with pay=cms_page.extra.payment_assets %}
+              <tr><td>Visa icon</td><td class="muted">{% if pay.visa %}<a href="{{ pay.visa }}" target="_blank" rel="noopener">URL</a>{% else %}—{% endif %}</td></tr>
+              <tr><td>Mastercard icon</td><td class="muted">{% if pay.mastercard %}<a href="{{ pay.mastercard }}" target="_blank" rel="noopener">URL</a>{% else %}—{% endif %}</td></tr>
+              <tr><td>Google Pay icon</td><td class="muted">{% if pay.gpay %}<a href="{{ pay.gpay }}" target="_blank" rel="noopener">URL</a>{% else %}—{% endif %}</td></tr>
+              {% endwith %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      {% endwith %}
+    {% endif %}
+
+    <section class="cms-panel">
+      <div class="cms-panel-head">
+        <div>
+          <div class="cms-kicker">page extra</div>
+          <div>Parallax, locale/currency labels, copyright, offices line</div>
+        </div>
+        <div class="cms-actions">
+          <a class="btn secondary" href="{% url 'dashboard:cms-page-settings' 'footer' %}">Edit page settings</a>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Field</th><th>Value</th></tr></thead>
+          <tbody>
+            <tr><td>Parallax image</td><td class="muted">{% if cms_page.extra.parallax_image_url %}<a href="{{ cms_page.extra.parallax_image_url }}" target="_blank" rel="noopener">URL</a>{% else %}—{% endif %}</td></tr>
+            <tr><td>Locale label</td><td>{{ cms_page.extra.locale_label|default:"—" }}</td></tr>
+            <tr><td>Currency label</td><td>{{ cms_page.extra.currency_label|default:"—" }}</td></tr>
+            <tr><td>Copyright name</td><td>{{ cms_page.extra.copyright_name|default:"—" }}</td></tr>
+            <tr><td>Offices line</td><td class="muted">{{ cms_page.extra.offices_line|default:"—" }}</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {% if guarantees_section %}
+      <section class="cms-panel">
+        <div class="cms-panel-head">
+          <div>
+            <div class="cms-kicker">guarantees</div>
+            <div>Trust badges row</div>
+          </div>
+          <div class="cms-actions">
+            <a class="btn secondary" href="{% url 'dashboard:cms-footer-section-edit' guarantees_section.pk %}">Edit row</a>
+            <a class="btn secondary" href="{% url 'dashboard:cms-footer-section-item-add' %}?section={{ guarantees_section.pk }}">Add item</a>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Title</th><th>Detail</th><th></th></tr></thead>
+            <tbody>
+              {% for item in guarantees_section.items.all %}
+                <tr>
+                  <td>{{ item.title }}</td>
+                  <td class="muted">{{ item.body }}</td>
+                  <td>
+                    <div class="cms-actions">
+                      <form method="post" action="{% url 'dashboard:cms-footer-section-item-move' item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="up" type="submit">Up</button></form>
+                      <form method="post" action="{% url 'dashboard:cms-footer-section-item-move' item.pk %}">{% csrf_token %}<button class="btn secondary" name="direction" value="down" type="submit">Down</button></form>
+                      <a href="{% url 'dashboard:cms-footer-section-item-edit' item.pk %}">Edit</a>
+                      <a href="{% url 'dashboard:cms-footer-section-item-delete' item.pk %}">Delete</a>
+                    </div>
+                  </td>
+                </tr>
+              {% empty %}
+                <tr><td colspan="3" class="muted">No guarantee items yet.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    {% endif %}
+
+    {% for node in menu_tree %}
+      {% include "dashboard/cms/includes/nav_menu_panel.html" with node=node allow_subnav=False menu_move_url="dashboard:cms-footer-menu-move" menu_edit_url="dashboard:cms-footer-menu-edit" menu_delete_url="dashboard:cms-footer-menu-delete" nav_item_add_url="dashboard:cms-footer-nav-item-add" nav_item_move_url="dashboard:cms-footer-nav-item-move" nav_item_edit_url="dashboard:cms-footer-nav-item-edit" nav_item_delete_url="dashboard:cms-footer-nav-item-delete" %}
+    {% empty %}
+      <p class="muted">No link columns yet. Add a menu to get started.</p>
+    {% endfor %}
+
+    {% if utility_menu_tree %}
+      <p class="cms-kicker" style="margin:16px 0 8px">Bottom bar</p>
+      {% for node in utility_menu_tree %}
+        {% include "dashboard/cms/includes/nav_menu_panel.html" with node=node allow_subnav=False menu_move_url="dashboard:cms-footer-menu-move" menu_edit_url="dashboard:cms-footer-menu-edit" menu_delete_url="dashboard:cms-footer-menu-delete" nav_item_add_url="dashboard:cms-footer-nav-item-add" nav_item_move_url="dashboard:cms-footer-nav-item-move" nav_item_edit_url="dashboard:cms-footer-nav-item-edit" nav_item_delete_url="dashboard:cms-footer-nav-item-delete" %}
+      {% endfor %}
+    {% endif %}
+  </div>
+  <aside class="cms-preview cms-preview--footer">
+    <div class="cms-kicker">Live footer preview</div>
+    {% include "dashboard/cms/includes/footer_preview.html" %}
+  </aside>
+</div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.querySelector('[data-footer-preview]');
+  if (!root) return;
+  root.querySelectorAll('[data-logo-fallback]').forEach(function (img) {
+    img.addEventListener('error', function () {
+      img.hidden = true;
+      var fallback = img.nextElementSibling;
+      if (fallback) fallback.hidden = false;
+    });
+  });
+});
+</script>
+{% endblock %}

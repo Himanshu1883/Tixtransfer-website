@@ -1,0 +1,8 @@
+Reminder: the buyer is waiting for your tickets for {{ event }}.
+
+Please upload the ticket files for listing {{ listing.public_ref }} in My Account → My Listings by {{ upload_by|date:"d M Y" }}.
+
+As agreed when you listed, the hold of {{ sale.amount|money:sale.currency }} on your card ending {{ listing.card_last4 }} is released once the buyer has their tickets. If the tickets aren't delivered, the card can be charged.
+
+1BoxOffice
+{{ site_url }}

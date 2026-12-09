@@ -1,0 +1,361 @@
+<style>
+/* Dashboard home — content panels and KPIs on /admin/dashboard/ */
+
+.dash-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(7, 17, 31, 0.1);
+  background: #fff;
+  font-size: 12px;
+  color: #07111f;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dash-kpis {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.dash-kpi {
+  background: #fff;
+  border: 1px solid rgba(7, 17, 31, 0.06);
+  border-radius: 10px;
+  padding: 14px 14px 12px;
+  min-width: 0;
+}
+
+.dash-kpi__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: rgba(27, 125, 71, 0.08);
+  color: #1b7d47;
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+}
+
+.dash-kpi__label {
+  display: block;
+  font-size: 11px;
+  color: rgba(7, 17, 31, 0.48);
+  margin-bottom: 4px;
+}
+
+.dash-kpi__value {
+  display: block;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: #07111f;
+  line-height: 1.2;
+}
+
+.dash-kpi__trend {
+  display: block;
+  margin-top: 8px;
+  font-size: 11px;
+  color: #1b7d47;
+}
+
+.dash-mid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(220px, 0.75fr);
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: stretch;
+}
+
+.dash-panel {
+  background: #fff;
+  border: 1px solid rgba(7, 17, 31, 0.06);
+  border-radius: 10px;
+  padding: 16px 16px 14px;
+  min-width: 0;
+}
+
+.dash-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.dash-panel__head h2 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #07111f;
+}
+
+.dash-panel__head a {
+  font-size: 12px;
+  color: #1b7d47;
+}
+
+.dash-select-pill {
+  font-family: inherit;
+  font-size: 11px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(7, 17, 31, 0.1);
+  background: #fff;
+  color: rgba(7, 17, 31, 0.65);
+}
+
+.dash-chart-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 11px;
+  color: rgba(7, 17, 31, 0.55);
+  margin-bottom: 8px;
+}
+
+.dash-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dash-chart-legend i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.dash-chart-legend .leg-orders {
+  background: rgba(27, 125, 71, 0.35);
+}
+
+.dash-chart-legend .leg-revenue {
+  background: #af1f24;
+}
+
+.dash-chart-wrap {
+  position: relative;
+  height: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dash-chart-wrap svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.dash-donut {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.dash-donut__chart {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.dash-donut__chart svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.dash-donut__center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.dash-donut__center strong {
+  font-size: 15px;
+  font-weight: 500;
+  color: #07111f;
+  line-height: 1.1;
+}
+
+.dash-donut__center span {
+  font-size: 10px;
+  color: rgba(7, 17, 31, 0.45);
+}
+
+.dash-donut__legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 11px;
+  color: rgba(7, 17, 31, 0.65);
+}
+
+.dash-donut__legend li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.dash-donut__legend li span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dash-donut__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dash-quick {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dash-quick .btn {
+  width: 100%;
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.dash-quick .btn.secondary {
+  border-radius: 10px;
+  gap: 8px;
+}
+
+.dash-quick .btn.secondary svg {
+  flex-shrink: 0;
+}
+
+.dash-tables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dash-tables .dash-panel {
+  padding: 0;
+  overflow: hidden;
+}
+
+.dash-tables .dash-panel__head {
+  padding: 14px 16px 0;
+  margin-bottom: 10px;
+}
+
+.dash-tables .table-wrap {
+  border: 0;
+  border-radius: 0;
+}
+
+.dash-tables table {
+  font-size: 12px;
+}
+
+.dash-tables th {
+  background: transparent;
+  font-size: 11px;
+  padding-top: 4px;
+}
+
+.dash-tables td a {
+  color: #1b7d47;
+  font-weight: 400;
+}
+
+.dash-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 10px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.dash-badge--published,
+.dash-badge--confirmed {
+  background: rgba(27, 125, 71, 0.1);
+  color: #1b7d47;
+}
+
+.dash-badge--pending {
+  background: rgba(217, 119, 6, 0.12);
+  color: #b45309;
+}
+
+.dash-badge--shipped {
+  background: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+}
+
+.dash-badge--cancelled {
+  background: rgba(175, 31, 36, 0.1);
+  color: #af1f24;
+}
+
+.dash-bar-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.dash-bar-cell span {
+  font-size: 11px;
+  color: rgba(7, 17, 31, 0.55);
+  min-width: 3.5rem;
+  text-align: right;
+}
+
+.dash-bar {
+  width: 56px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(7, 17, 31, 0.06);
+  overflow: hidden;
+}
+
+.dash-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: #1b7d47;
+}
+
+@media (max-width: 1400px) {
+  .dash-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .dash-mid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .dash-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dash-tables {
+    grid-template-columns: 1fr;
+  }
+}
+</style>

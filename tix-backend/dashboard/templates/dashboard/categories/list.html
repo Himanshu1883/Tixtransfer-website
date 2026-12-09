@@ -1,0 +1,26 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Categories{% endblock %}
+{% block subtitle %}Parent categories and their subcategories{% endblock %}
+{% block content %}
+{% include "dashboard/includes/filters.html" %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Type</th><th>Parent</th><th>Tournaments</th><th>Events</th><th></th></tr></thead>
+    <tbody>
+      {% for category in categories %}
+        <tr>
+          <td><a href="{% url 'dashboard:category-detail' category.pk %}">{{ category.name }}</a></td>
+          <td>{% if category.parent_id %}Subcategory{% else %}Parent{% endif %}</td>
+          <td>{{ category.parent.name|default:"—" }}</td>
+          <td>{{ category.tournament_count }}</td>
+          <td>{{ category.event_count }}</td>
+          <td><a href="{% url 'dashboard:category-edit' category.pk %}">Edit</a></td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="6" class="muted">No categories match your filters.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "dashboard/includes/pager.html" %}
+{% endblock %}

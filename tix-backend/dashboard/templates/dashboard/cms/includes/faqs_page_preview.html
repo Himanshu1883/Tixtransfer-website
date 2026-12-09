@@ -1,0 +1,125 @@
+{% load cms_preview static %}
+<link rel="stylesheet" href="{% static 'dashboard/venues-directory-preview.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/company-pages-preview.css' %}">
+{% with page=preview %}
+<div class="hp-preview fp-preview" data-hp-preview>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% if page.breadcrumbs %}
+    <nav class="hp-preview__breadcrumbs vp-preview__crumbs" aria-label="Breadcrumb">
+      {% for crumb in page.breadcrumbs %}
+        {% if not forloop.last %}
+          <a href="{{ crumb.href }}">{{ crumb.label }}</a>
+          <span class="hp-preview__crumb-sep">/</span>
+        {% else %}
+          <span>{{ crumb.label }}</span>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% for section in page.sections %}
+    {% if section.is_visible %}
+      {% if section.key == 'hero' or section.key == 'faqs' %}
+    <div id="hp-preview-block-{{ section.key }}" class="hp-preview__block" data-hp-section-key="{{ section.key }}">
+      {% if section.key == 'hero' %}
+        {% with hero_bg=section|hero_bg_url %}
+        <section class="fp-hero{% if hero_bg %} fp-hero--bg{% endif %}"{% if hero_bg %} style="--fp-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+          {% if section.subheading %}<p class="fp-hero__eyebrow">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h1 class="fp-hero__title">{{ section.heading }}</h1>{% endif %}
+        </section>
+        {% endwith %}
+      {% elif section.key == 'faqs' %}
+        {% with groups=section|faq_preview_groups %}
+        <section class="fp-band">
+          <div class="fp-intro">
+            <div class="fp-intro__copy">
+              {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+              {% if section.heading %}<h2 class="fp-intro__title">{{ section.heading }}</h2>{% endif %}
+              {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+            </div>
+            {% if section.extra.search_placeholder %}
+              <div class="fp-search">{% include "dashboard/cms/includes/faq_icon.html" with name="search" %}<span>{{ section.extra.search_placeholder }}</span></div>
+            {% endif %}
+          </div>
+          {% if groups %}
+            <div class="fp-layout">
+              <div class="fp-rail" role="tablist" aria-label="FAQ categories">
+                {% for group in groups %}
+                  <span class="fp-rail__tab{% if forloop.first %} is-active{% endif %}" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}">
+                    <span class="fp-rail__icon">{% include "dashboard/cms/includes/faq_icon.html" with name=group.icon %}</span>
+                    <span class="fp-rail__label">{{ group.label }}</span>
+                    <span class="fp-rail__count">{{ group.count }}</span>
+                  </span>
+                {% endfor %}
+              </div>
+              {% with active=groups.0 %}
+              <div class="fp-panel">
+                <div class="fp-panel__head">
+                  <span class="fp-panel__icon">{% include "dashboard/cms/includes/faq_icon.html" with name=active.icon %}</span>
+                  <h3 class="fp-panel__title">{{ active.label }}</h3>
+                </div>
+                {% for item in active.items|slice:":4" %}
+                  <details class="fp-faq-card"{% if forloop.first %} open{% endif %}>
+                    <summary><span>{{ item.title }}</span><span class="fp-faq-card__toggle">{% include "dashboard/cms/includes/faq_icon.html" with name="plus" %}</span></summary>
+                    <p>{{ item.body|truncatechars:280 }}</p>
+                  </details>
+                {% empty %}
+                  <p class="fp-empty">{{ section.extra.empty_message|default:"Add FAQ items in the section editor." }}</p>
+                {% endfor %}
+                {% if active.items|length > 4 %}
+                  <p class="vp-muted">+ {{ active.items|length|add:"-4" }} more in this category on the live page</p>
+                {% endif %}
+              </div>
+              {% endwith %}
+            </div>
+          {% else %}
+            <p class="vp-muted">Add FAQ items in the section editor.</p>
+          {% endif %}
+        </section>
+        {% endwith %}
+      {% endif %}
+    </div>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+  <div class="fp-closing">
+    {% for section in page.sections %}
+      {% if section.is_visible and section.key == 'contact' %}
+        {% with contact_bg=section|hero_bg_url %}
+        <div class="fp-closing__card fp-closing__card--contact{% if contact_bg %} fp-closing__card--bg{% endif %}" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}"{% if contact_bg %} style="--fp-contact-bg: url('{{ contact_bg }}')"{% endif %}>
+          <span class="fp-closing__icon">{% include "dashboard/cms/includes/faq_icon.html" with name="headphones" %}</span>
+          {% if section.heading %}<h3>{{ section.heading }}</h3>{% endif %}
+          {% if section.body %}<p>{{ section.body }}</p>{% endif %}
+          {% if section.cta_label %}<span class="fp-pill">{{ section.cta_label }}{% include "dashboard/cms/includes/faq_icon.html" with name="arrow-right" %}</span>{% endif %}
+        </div>
+        {% endwith %}
+      {% elif section.is_visible and section.key == 'newsletter' %}
+        <div class="fp-closing__card fp-closing__card--newsletter" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          <span class="fp-closing__icon">{% include "dashboard/cms/includes/faq_icon.html" with name="mail" %}</span>
+          {% if section.heading %}<h3>{{ section.heading }}</h3>{% endif %}
+          {% if section.body %}<p>{{ section.body }}</p>{% endif %}
+          <form class="fp-newsletter-form" onsubmit="return false;">
+            <input type="email" placeholder="{{ section.extra.placeholder|default:'Enter your email…' }}" aria-label="Email">
+            <button type="submit">{{ section.cta_label|default:'Subscribe' }}</button>
+          </form>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+{% endwith %}

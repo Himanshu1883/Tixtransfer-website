@@ -1,0 +1,70 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}Breadcrumbs · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/url-redirects.css' %}"><link rel="stylesheet" href="{% static 'dashboard/breadcrumb-manager.css' %}">{% endblock %}
+{% block workspace_topbar %}{% include 'dashboard/includes/workspace_topbar.html' with search_placeholder='Search the admin…' %}{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb" aria-label="Breadcrumb">{% for crumb in breadcrumbs %}{% if not forloop.first %}<span>/</span>{% endif %}{% if crumb.url %}<a href="{{ crumb.url }}">{{ crumb.label }}</a>{% else %}<span>{{ crumb.label }}</span>{% endif %}{% endfor %}</nav>
+<header class="ws-heading">
+  <div><div class="ws-eyebrow">Content &amp; SEO</div><h1>Breadcrumbs</h1><p>Change the breadcrumb trail on event, tournament and team pages. Pages you do not change keep their automatic trail.</p></div>
+</header>
+
+<nav class="bc-tabs" aria-label="Page type">{% for tab in tabs %}<a class="bc-tab{% if tab.on %} bc-tab--on{% endif %}" href="{{ tab.url }}">{{ tab.label }}</a>{% endfor %}</nav>
+
+<section class="ws-panel bc-panel">
+  <header><div><h2>Merge edit</h2><p>Give many pages the same parent steps. Each page keeps its own last step. Select rows below, or apply to every row that matches the search.</p></div></header>
+  <form id="bc-bulk" method="post" class="bc-bulk">
+    {% csrf_token %}
+    <input type="hidden" name="kind" value="{{ kind }}"><input type="hidden" name="q" value="{{ filter_params.q }}"><input type="hidden" name="state" value="{{ filter_params.state }}">
+    <label class="bc-field" for="bc-parents">Parent steps <span class="ur-help">One step per line: <code>English name | /link | Arabic name</code>. The Arabic name is optional. Home is added for you.</span></label>
+    <textarea id="bc-parents" name="parents" rows="4" placeholder="Music &amp; Show Tickets | /music-and-show-tickets | تذاكر الموسيقى والعروض&#10;Concerts | /concert-tickets | الحفلات">{{ parents_text }}</textarea>
+    <div class="bc-scope">
+      <label><input type="radio" name="scope" value="selected" checked> Selected rows (<span data-bc-count>0</span>)</label>
+      <label><input type="radio" name="scope" value="filtered"> All {{ result_count }} row{{ result_count|pluralize }} that match this search{% if matches_over_limit %} (first {{ max_bulk }} only){% endif %}</label>
+    </div>
+    <div class="bc-actions">
+      <button class="ws-button ws-button--primary" type="submit" name="action" value="apply">Apply to pages</button>
+      <button class="ws-button" type="submit" name="action" value="reset" onclick="return confirm('Put these pages back to the automatic trail?')">Use automatic trail</button>
+    </div>
+  </form>
+</section>
+
+<section class="ws-panel ur-panel">
+  <header><div><h2>{{ kind_label }}</h2><p>Open a row to edit its whole trail. “Use as template” copies its parent steps into the merge edit above.</p></div></header>
+  <form class="ws-filters" method="get">
+    <input type="hidden" name="kind" value="{{ kind }}">
+    <label class="ws-filter-search">Search<input type="search" name="q" value="{{ search }}" placeholder="{% if kind == 'events' %}Event or tournament name…{% else %}Name or link…{% endif %}"></label>
+    <label>Trail<select name="state"><option value="">All</option><option value="manual"{% if state_filter == 'manual' %} selected{% endif %}>Changed by an admin</option><option value="auto"{% if state_filter == 'auto' %} selected{% endif %}>Automatic</option></select></label>
+    <button class="ws-button ws-button--primary" type="submit">Search</button>
+    <a class="ws-button" href="{{ clear_url }}">Clear all</a>
+  </form>
+  <p class="ws-muted ur-count">{{ result_count }} row{{ result_count|pluralize }}</p>
+  <div class="ur-table-wrap"><table class="ur-table">
+    <thead><tr><th><input type="checkbox" id="bc-all" aria-label="Select all rows on this page"></th><th>Name</th><th>Breadcrumb trail</th><th>Trail type</th><th><span class="ur-sr">Actions</span></th></tr></thead>
+    <tbody>
+    {% for row in rows %}
+      <tr>
+        <td><input type="checkbox" form="bc-bulk" name="ids" value="{{ row.key }}" class="bc-row" aria-label="Select {{ row.name }}"></td>
+        <td data-label="Name"><strong>{{ row.name }}</strong>{% if row.sub %}<span class="ur-sub">{{ row.sub }}</span>{% endif %}</td>
+        <td data-label="Breadcrumb trail"><span class="bc-trail">{{ row.trail_text }}</span></td>
+        <td data-label="Trail type"><span class="ws-badge{% if row.manual %} ws-badge--blue{% endif %}">{% if row.manual %}Changed by an admin{% else %}Automatic{% endif %}</span></td>
+        <td data-label="Actions"><div class="ur-actions"><a class="ws-button ws-button--small" href="{{ row.edit_url }}">Edit</a><a class="ws-button ws-button--small" href="?{{ querystring }}&amp;template={{ row.key|urlencode }}">Use as template</a></div></td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="5"><div class="ws-empty"><strong>No rows match</strong><p>Try another search or clear the filters.</p></div></td></tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% include 'dashboard/includes/pager.html' %}
+</section>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/workspace.js' %}" defer></script>
+<script>
+(function(){
+  var all = document.getElementById('bc-all'), counter = document.querySelector('[data-bc-count]');
+  function rows(){ return Array.prototype.slice.call(document.querySelectorAll('.bc-row')); }
+  function update(){ counter.textContent = rows().filter(function(box){ return box.checked; }).length; }
+  if (all) all.addEventListener('change', function(){ rows().forEach(function(box){ box.checked = all.checked; }); update(); });
+  document.addEventListener('change', function(event){ if (event.target.classList && event.target.classList.contains('bc-row')) update(); });
+  update();
+})();
+</script>{% endblock %}

@@ -1,0 +1,63 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'dashboard/tournament-editor.css' %}">
+{% if cms_page.extra.entity_kind == 'tournament' %}<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css">{% endif %}
+<div class="te-toolbar">
+  {% if library_workspace %}<span class="te-status">Create once, import into any CMS page.</span>{% elif company_workspace %}<a class="btn secondary" href="{% url 'dashboard:company-pages' %}">← Company &amp; Help Pages</a>{% else %}<a class="btn secondary" href="{% url 'dashboard:entity-pages' %}?kind=tournament">← All tournaments</a>{% endif %}
+  {% if not library_workspace %}<span class="te-status">{% if cms_page.is_published %}Published · saves update the website{% else %}Draft · not visible on the website{% endif %}</span>
+  <a class="btn secondary" href="{{ page_settings_href }}">Page settings & SEO</a>
+  {% if company_workspace %}<a class="btn secondary" href="/api/cms/{{ cms_page.slug }}/" target="_blank" rel="noopener">View published API ↗</a>{% else %}<a class="btn secondary" href="?preview=1" target="_blank" rel="noopener">Open preview ↗</a>{% endif %}{% endif %}
+</div>
+<div class="te-workspace">
+<aside class="te-sidebar">
+  <details open id="te-section-list"><summary>Page sections <span class="muted">{{ sections|length }}</span></summary>
+  <label class="te-search">Find a section<input type="search" class="input" id="te-search" placeholder="Search sections…"></label>
+  {% if cms_page.extra.entity_kind != 'tournament' %}<a href="?section=new" class="btn te-add">+ Add section</a>{% endif %}
+  <ol id="te-sections" data-reorder-url="{{ sections_reorder_url }}">
+  {% for section in sections %}<li data-id="{{ section.pk }}" {% if section.pk == current_section.pk %}class="te-selected"{% endif %}>
+    <button type="button" class="te-handle" draggable="true" aria-label="Reorder {{ section.heading|default:section.key }}. Use Alt and arrow keys or set its position below." title="Drag to reorder">⠿</button>
+    <a href="?section={{ section.pk }}" {% if section.pk == current_section.pk %}aria-current="page"{% endif %}>{{ section.heading|default:section.key }}{% if not section.is_visible %}<small>Hidden</small>{% endif %}</a>
+  </li>{% empty %}<li>Add your first section to start writing.</li>{% endfor %}
+  </ol>
+  {% if sections %}<div class="te-position"><label>Move selected section to position<input class="input" id="te-position" type="number" min="1" max="{{ sections|length }}" value="1"></label><button type="button" class="btn secondary" id="te-move">Move</button></div>
+  <button type="button" class="btn te-add" id="te-save-order" disabled>Save section order</button>{% endif %}
+  <p id="te-order-status" role="status" class="muted"></p>
+  </details>
+</aside>
+<main class="te-content">
+  <header><h2>{% if current_section %}{{ current_section.heading|default:current_section.key }}{% else %}New section{% endif %}</h2><p class="muted">{% if current_section %}Last saved {{ current_section.updated_at|date:'j M Y, H:i' }}{% else %}Give the section a title and start writing. You can reorder it later.{% endif %}</p></header>
+  {% if current_section.extra.source == 'catalog' %}<p class="te-note">Events and participants update from your catalog. Edit the section title and supporting text here.</p>{% endif %}
+  <form method="post" enctype="multipart/form-data" id="te-content-form">
+    {% csrf_token %}<input type="hidden" name="section_id" value="{{ section_id }}">
+    {% for field in form.hidden_fields %}{{ field }}{% endfor %}
+    {{ form.non_field_errors }}
+    {% for field in form.visible_fields %}
+      {% if field.name != 'cta_label' and field.name != 'cta_href' and field.name != 'background_image_url' and field.name != 'background_image_url_upload' and field.name != 'is_visible' and field.name|slice:':7' != 'banner_' %}
+      <div class="te-field">{{ field.label_tag }}{{ field }}{{ field.errors }}{% if field.help_text %}<small class="muted">{{ field.help_text }}</small>{% endif %}</div>
+      {% endif %}
+    {% endfor %}
+    {% if cms_page.extra.entity_kind == 'tournament' %}<button type="button" class="btn secondary te-add-text" id="te-add-text">+ Add text block</button>{% endif %}
+    {% if faq_formset %}
+    <section class="te-faqs"><h3>Questions & answers</h3>{{ faq_formset.management_form }}{{ faq_formset.non_form_errors }}
+    <div id="te-faq-rows">{% for faq in faq_formset %}<div class="te-faq">{% for field in faq.hidden_fields %}{{ field }}{% endfor %}{{ faq.non_field_errors }}{% for field in faq.visible_fields %}<div class="te-field">{{ field.label_tag }}{{ field }}{{ field.errors }}</div>{% endfor %}</div>{% endfor %}</div>
+    <template id="te-faq-empty"><div class="te-faq">{{ faq_formset.empty_form.as_p }}</div></template>
+    <button type="button" class="btn secondary" id="te-add-faq">+ Add question</button></section>
+    {% endif %}
+    {% if form.tournament_banner_enabled %}
+    <details class="te-options" open><summary>Hero banner</summary>
+      <p class="muted">Fixtures on sale, cheapest ticket and next match update from the catalogue. Set the copy around them here.</p>
+      {% for field in form.visible_fields %}{% if field.name|slice:':7' == 'banner_' %}<div class="te-field">{% if field.field.widget.input_type == 'checkbox' %}<label>{{ field }} {{ field.label }}</label>{% else %}{{ field.label_tag }}{{ field }}{% endif %}{{ field.errors }}{% if field.help_text %}<small class="muted">{{ field.help_text }}</small>{% endif %}</div>{% endif %}{% endfor %}
+    </details>
+    {% endif %}
+    <details class="te-options"><summary>Button & image</summary>
+      {% for field in form.visible_fields %}{% if field.name == 'cta_label' or field.name == 'cta_href' or field.name == 'background_image_url' or field.name == 'background_image_url_upload' %}<div class="te-field">{{ field.label_tag }}{{ field }}{{ field.errors }}</div>{% endif %}{% endfor %}
+      <p class="muted">An assigned catalog background takes priority on this page.</p>
+    </details>
+    <div class="te-savebar"><label>{{ form.is_visible }} {{ form.is_visible.label }}</label><span id="te-save-status" role="status"></span><button class="btn" type="submit">Save section</button></div>
+  </form>
+  {% if current_section and not faq_formset %}<div class="te-toolbar"><a class="btn secondary" href="{% url 'dashboard:cms-section-edit' current_section.pk %}?advanced=1&amp;edit_tab=data">Manage cards &amp; items</a><a class="btn secondary" href="{% url 'dashboard:cms-section-item-add' %}?section={{ current_section.pk }}">+ Add item</a></div>{% endif %}
+  {% if current_section and not library_workspace %}<form method="post" action="{% url 'dashboard:save-common-section' current_section.pk %}" class="te-options">{% csrf_token %}<button class="btn secondary">Save a copy to Common Sections</button></form>{% endif %}
+  {% if current_section %}<details class="te-options"><summary>More section options</summary><div class="te-toolbar"><a class="btn secondary" href="{% url 'dashboard:cms-section-edit' current_section.pk %}?advanced=1">Advanced settings</a><a class="btn secondary" href="{% url 'dashboard:cms-section-delete' current_section.pk %}">Delete section…</a></div></details>{% endif %}
+</main>
+</div>
+{% if cms_page.extra.entity_kind == 'tournament' %}<script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js" defer></script>{% endif %}
+<script src="{% static 'dashboard/tournament-editor.js' %}" defer></script>

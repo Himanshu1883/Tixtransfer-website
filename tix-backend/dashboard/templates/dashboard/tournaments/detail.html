@@ -1,0 +1,30 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}{{ tournament.tournament_name }}{% endblock %}
+{% block subtitle %}{{ tournament.parent_category_name }} / {{ tournament.category_name }}{% endblock %}
+{% block content %}
+<div class="toolbar">
+  <a class="btn" href="{% url 'dashboard:tournament-cms-page' tournament.pk %}">Edit CMS page</a>
+  <a class="btn secondary" href="{% url 'dashboard:tournament-edit' tournament.pk %}">Edit catalog row</a>
+  <span class="muted">{{ tournament.total_match }} matches in source feed</span>
+</div>
+<p class="section-title">Events</p>
+{% include "dashboard/includes/filters.html" %}
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Event</th><th>Performers</th><th>Venue</th><th>Date</th></tr></thead>
+    <tbody>
+      {% for event in events %}
+        <tr>
+          <td><a href="{% url 'dashboard:event-detail' event.pk %}">{{ event.match_name }}</a></td>
+          <td>{{ event.team_name_a }}{% if event.team_name_b %} vs {{ event.team_name_b }}{% endif %}</td>
+          <td>{{ event.stadium_name }}</td>
+          <td>{{ event.match_date }}</td>
+        </tr>
+      {% empty %}
+        <tr><td colspan="4" class="muted">No events linked to this tournament yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% include "dashboard/includes/pager.html" %}
+{% endblock %}

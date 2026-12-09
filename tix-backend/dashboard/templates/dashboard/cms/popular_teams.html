@@ -1,0 +1,66 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block title %}Popular teams · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/popular-teams.css' %}">{% include 'dashboard/cms/includes/pages_ui_styles.html' %}{% endblock %}
+{% block workspace_topbar %}
+<div class="pt-topbar">
+  <form class="pt-global-search" action="{% url 'dashboard:events' %}" method="get" role="search">{% include "dashboard/cms/includes/team_icon.html" with name="search" %}<input name="q" id="pt-global-search" type="search" aria-label="Search marketplace events" placeholder="Search events, tournaments, venues…"><kbd>⌘ K</kbd></form>
+  <div class="pt-account"><span class="pt-date">{% include "dashboard/cms/includes/team_icon.html" with name="calendar" %}{{ dashboard_today|date:"M j, Y" }}</span><span>{{ dashboard_user.email }}</span><a href="{% url 'dashboard:logout' %}">Logout</a></div>
+</div>
+{% endblock %}
+{% block heading %}<span class="pt-title-icon">{% include "dashboard/cms/includes/team_icon.html" with name="people" %}</span>Popular teams{% endblock %}
+{% block subtitle %}Manage the team cards shown on your homepage, with upcoming fixtures from your catalog.{% endblock %}
+{% block top_actions %}
+<a class="pt-button" href="{% url 'dashboard:homepage' %}">{% include "dashboard/cms/includes/team_icon.html" with name="home" %}Homepage manager</a>
+<a class="pt-button" href="{% url 'dashboard:cms-section-edit' page_section.pk %}">{% include "dashboard/cms/includes/team_icon.html" with name="settings" %}Section settings</a>
+<a class="pt-button pt-button--primary" href="{% url 'dashboard:cms-section-item-add' %}?section={{ page_section.pk }}">{% include "dashboard/cms/includes/team_icon.html" with name="plus" %}Add team card</a>
+{% endblock %}
+{% block content %}
+<section class="pt-panel pt-catalog" aria-labelledby="pt-catalog-title">
+  <header class="pt-catalog-header"><span class="pt-icon pt-icon--blue">{% include "dashboard/cms/includes/team_icon.html" with name="settings" %}</span><div><h2 id="pt-catalog-title">Active Catalog Filter</h2><p>Control which teams are shown automatically in this section.</p></div><a class="pt-button" href="{% url 'dashboard:cms-section-edit' page_section.pk %}?edit_tab=data">{% include "dashboard/cms/includes/team_icon.html" with name="edit" %}Edit filter</a></header>
+  <dl class="pt-facts">
+    <div><span class="pt-icon pt-icon--green">{% include "dashboard/cms/includes/team_icon.html" with name="cards" %}</span><div><dt>Max cards</dt><dd><strong>{{ filter_summary.limit }}</strong><small>Popular team selection</small></dd></div></div>
+    <div><span class="pt-icon pt-icon--blue">{% include "dashboard/cms/includes/team_icon.html" with name="external" %}</span><div><dt>Event scan</dt><dd>First {{ filter_summary.event_scan_cap }} upcoming<br>events in cache</dd></div></div>
+    <div><span class="pt-icon pt-icon--purple">{% include "dashboard/cms/includes/team_icon.html" with name="trophy" %}</span><div><dt>Category</dt><dd>Football / soccer<br>upcoming fixtures only</dd></div></div>
+    <div><span class="pt-icon pt-icon--orange">{% include "dashboard/cms/includes/team_icon.html" with name="people" %}</span><div><dt>Ordering</dt><dd>Teams ranked by how often<br>they appear in those fixtures</dd></div></div>
+    <div><span class="pt-icon pt-icon--gray">{% include "dashboard/cms/includes/team_icon.html" with name="hidden" %}</span><div><dt>Hidden catalog teams</dt><dd>{% if filter_summary.catalog_hidden_count %}{{ filter_summary.catalog_hidden_count }} hidden{% else %}None{% endif %}</dd></div></div>
+  </dl>
+  <div class="pt-note">{% include "dashboard/cms/includes/team_icon.html" with name="info" %}<span>{{ api_item_count }} published team{{ api_item_count|pluralize }} · Visibility changes apply to the homepage and Popular teams. Country and tournament describe the next scheduled fixture.</span></div>
+  {% if not cms_page.is_published or not page_section.is_visible %}<p class="pt-warning">{% include "dashboard/cms/includes/team_icon.html" with name="info" %}The homepage or teams section is unpublished. Visible cards will be published when the section is enabled.</p>{% endif %}
+</section>
+<section class="pt-panel pt-directory" aria-label="Team cards" id="pt-directory">
+  <div class="pt-toolbar">
+    <label class="pt-search">{% include "dashboard/cms/includes/team_icon.html" with name="search" %}<input type="search" id="pt-search" aria-label="Search team cards" placeholder="Search teams by name, country, or slug…"></label>
+    <label class="pt-filter">Country<select id="pt-country"><option value="">All countries</option>{% for country in countries %}<option>{{ country }}</option>{% endfor %}</select></label>
+    <label class="pt-filter">Tournament<select id="pt-tournament"><option value="">All tournaments</option>{% for tournament in tournaments %}<option>{{ tournament }}</option>{% endfor %}</select></label>
+    <label class="pt-filter">Status<select id="pt-status"><option value="">All statuses</option><option value="published">Published</option><option value="draft">Draft</option><option value="hidden">Hidden</option></select></label>
+    <button class="pt-button pt-js" id="pt-more-filters" type="button" aria-expanded="false" aria-controls="pt-extra-filters">{% include "dashboard/cms/includes/team_icon.html" with name="filter" %}Filters</button>
+    <button class="pt-button pt-js" id="pt-reset" type="button">{% include "dashboard/cms/includes/team_icon.html" with name="reset" %}Reset</button>
+    <div class="pt-view-tools"><span id="pt-result-count" role="status">{{ live_cards|length }} teams</span><div class="pt-view-switch pt-js" aria-label="Display style"><button type="button" data-view="grid" aria-label="Grid view" aria-pressed="false">{% include "dashboard/cms/includes/team_icon.html" with name="grid" %}</button><button type="button" data-view="list" aria-label="List view" aria-pressed="true">{% include "dashboard/cms/includes/team_icon.html" with name="list" %}</button></div></div>
+  </div>
+  <div id="pt-extra-filters" class="pt-extra-filters" hidden><label class="pt-filter">Card source<select id="pt-source"><option value="">All sources</option><option value="catalog">Catalog</option><option value="cms_override">CMS override</option><option value="cms">Custom card</option></select></label><label class="pt-check"><input type="checkbox" id="pt-has-events">Only teams with upcoming events</label></div>
+  <form id="pt-bulk" method="post" class="pt-bulk" hidden>{% csrf_token %}<span id="pt-selected-count">0 selected</span><button class="pt-button" name="action" value="show">Show selected</button><button class="pt-button" name="action" value="hide">Hide selected</button><button type="button" class="pt-clear" id="pt-clear-selection">Clear selection</button></form>
+  <p id="pt-action-message" class="pt-action-message" role="alert" hidden></p>
+  <div class="pt-table-scroll"><table class="pt-table"><thead><tr><th class="pt-select-col"><input type="checkbox" id="pt-select-all" aria-label="Select all displayed teams" class="pt-js"></th><th class="pt-rank">#</th><th>Team</th><th>Country</th><th>Tournament</th><th>Upcoming events</th><th>Next event</th><th>Status</th><th>Visibility</th><th>Source</th><th class="pt-actions-col">Actions</th></tr></thead><tbody>
+  {% for card in live_cards %}
+    <tr class="pt-team-row" data-search="{{ card.title|lower }} {{ card.href|lower }} {{ card.country|lower }} {{ card.tournament|lower }}" data-country="{{ card.country }}" data-tournament="{{ card.tournament }}" data-status="{{ card.status }}" data-source="{{ card.source }}" data-events="{{ card.event_count }}">
+      <td class="pt-select-col"><input class="pt-select pt-js" form="pt-bulk" name="keys" type="checkbox" value="{{ card.key }}" aria-label="Select {{ card.title }}"></td>
+      <td class="pt-rank">{{ card.rank }}</td>
+      <td class="pt-team-cell"><div class="pt-team"><span class="pt-logo"><span>{{ card.initials }}</span>{% if card.image_url %}<img src="{{ card.image_url }}" alt="" loading="lazy">{% endif %}</span><div><strong>{{ card.title }}</strong><span class="pt-team-href" title="{{ card.href }}">{{ card.href|default:"No storefront link" }}</span></div></div></td>
+      <td data-label="Country"><span class="pt-country">{% if card.country %}{% include "dashboard/cms/includes/team_icon.html" with name="globe" %}{{ card.country }}{% else %}<span class="pt-muted">—</span>{% endif %}</span></td>
+      <td data-label="Tournament"><span class="pt-tournament">{% if card.tournament_image %}<img src="{{ card.tournament_image }}" alt="" loading="lazy">{% endif %}{{ card.tournament|default:"—" }}</span></td>
+      <td data-label="Upcoming events"><span class="pt-event-count">{% include "dashboard/cms/includes/team_icon.html" with name="calendar" %}{{ card.event_count }}</span></td>
+      <td data-label="Next event" class="pt-next-event">{% if card.next_event %}<time datetime="{{ card.next_event|date:'c' }}">{{ card.next_event|date:"d M Y" }}<span>{{ card.next_event|date:"H:i" }}</span></time>{% else %}<span class="pt-muted">Not scheduled</span>{% endif %}</td>
+      <td class="pt-status-cell"><span class="pt-status pt-status--{{ card.status }}"><i></i>{{ card.status_label }}</span></td>
+      <td class="pt-visibility-cell"><form method="post" class="pt-visibility-form">{% csrf_token %}<input type="hidden" name="keys" value="{{ card.key }}"><button type="submit" class="pt-switch" role="switch" aria-checked="{{ card.is_visible|yesno:'true,false' }}" aria-label="Visibility for {{ card.title }}" name="action" value="{{ card.is_visible|yesno:'hide,show' }}" title="{{ card.is_visible|yesno:'Hide,Show' }} {{ card.title }}"><span></span></button></form></td>
+      <td class="pt-source-cell" data-label="Source">{{ card.source_label }}</td>
+      <td class="pt-actions-col"><details class="pt-row-menu"><summary aria-label="Actions for {{ card.title }}">{% include "dashboard/cms/includes/team_icon.html" with name="more" %}</summary><div class="pt-row-menu-content"><form method="post">{% csrf_token %}<input type="hidden" name="keys" value="{{ card.key }}"><button name="action" value="edit">{% include "dashboard/cms/includes/team_icon.html" with name="edit" %}{% if card.edit_pk %}Edit team card{% else %}Customize card{% endif %}</button></form>{% if card.href %}<a href="{{ card.preview_url }}" target="_blank" rel="noopener">{% include "dashboard/cms/includes/team_icon.html" with name="external" %}View team page</a>{% endif %}{% if card.bg_image %}<a href="{{ card.bg_image }}" target="_blank" rel="noopener">{% include "dashboard/cms/includes/team_icon.html" with name="cards" %}View background</a>{% endif %}</div></details></td>
+    </tr>
+  {% empty %}<tr><td colspan="11"><div class="pt-empty">{% include "dashboard/cms/includes/team_icon.html" with name="people" %}<h3>No team cards yet</h3><p>Add a team card or sync upcoming football events to populate this section.</p><a class="pt-button" href="{% url 'dashboard:cms-section-item-add' %}?section={{ page_section.pk }}">Add team card</a></div></td></tr>{% endfor %}
+  </tbody></table></div>
+  <div class="pt-empty" id="pt-no-results" hidden>{% include "dashboard/cms/includes/team_icon.html" with name="search" %}<h3>No teams match your filters</h3><p>Try a different name or clear your filters.</p><button class="pt-button" type="button" id="pt-empty-reset">Clear filters</button></div>
+  <footer class="pt-footer"><span id="pt-results-summary">Showing {{ live_cards|length }} team cards</span><span>Fixture times: {{ timezone_label }}</span></footer>
+</section>
+<noscript><p class="pt-note">Enable JavaScript to filter, switch views, and select multiple teams. Individual card actions remain available.</p></noscript>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/popular-teams.js' %}" defer></script>{% endblock %}

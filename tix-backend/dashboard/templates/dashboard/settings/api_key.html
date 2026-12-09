@@ -1,0 +1,187 @@
+{% extends "dashboard/base.html" %}
+{% block title %}API key{% endblock %}
+{% block heading %}API key{% endblock %}
+{% block subtitle %}Catalog and search JSON APIs under <code>/api/</code>{% endblock %}
+{% block content %}
+<style>
+  .api-key-field {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+    margin: 0 0 8px;
+  }
+  .api-key-field input[readonly] {
+    flex: 1;
+    min-width: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12px;
+    padding: 8px 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+  }
+  .api-key-field .btn {
+    flex-shrink: 0;
+    align-self: stretch;
+  }
+  .api-key-saved-btn {
+    background: var(--green);
+    color: #fff;
+    cursor: default;
+    pointer-events: none;
+    margin-top: 10px;
+  }
+  .api-key-saved-btn:hover {
+    background: var(--green);
+    color: #fff;
+  }
+  .api-key-copy-feedback {
+    font-size: 12px;
+    color: var(--green);
+    margin-left: 8px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+  .api-key-copy-feedback.is-visible {
+    opacity: 1;
+  }
+</style>
+<div class="table-wrap" style="padding:14px 12px;max-width:640px">
+  <p class="muted" style="margin-top:0">
+    Clients (Postman, integrations) must send header <strong>x-api-key</strong> with the secret below.
+    Public routes stay open without a key: <code>/api/health/</code>.
+    Local dev: with <code>DEBUG=True</code> or <code>API_KEY_ENFORCE=false</code>, the header is not required.
+  </p>
+
+  {% if show_saved_badge and has_db_key %}
+    <div class="callout ok" style="margin-bottom:16px">
+      Key saved to the database.
+      <div style="margin-top:10px">
+        <button type="button" class="btn api-key-saved-btn" aria-disabled="true">Saved to database</button>
+      </div>
+    </div>
+  {% endif %}
+
+  <dl class="kv" style="margin:16px 0">
+    <dt>Stored in</dt>
+    <dd>
+      {% if has_db_key %}
+        Database (admin-managed)
+      {% elif using_env_fallback %}
+        Environment fallback (<code>API_KEY</code> / <code>X_API_KEY</code>)
+      {% else %}
+        <span class="muted">Not configured — protected APIs are open until you generate a key</span>
+      {% endif %}
+    </dd>
+  </dl>
+
+  {% if has_db_key %}
+  <div style="margin-bottom:16px">
+    <label for="current-api-key" style="display:block;font-size:12px;font-weight:600;margin-bottom:6px">Current API key</label>
+    <div class="api-key-field">
+      <input
+        type="text"
+        id="current-api-key"
+        readonly
+        value="{{ current_api_key }}"
+        aria-label="Current API key"
+        autocomplete="off"
+        spellcheck="false"
+      >
+      <button type="button" class="btn secondary" id="api-key-copy">Copy</button>
+    </div>
+    <span class="api-key-copy-feedback" id="api-key-copy-feedback" role="status" aria-live="polite"></span>
+    <p class="muted" style="margin:8px 0 0;font-size:12px">
+      Visible to logged-in admins. Postman: collection variable <code>1BOX_API_KEY</code> or header <code>x-api-key</code>.
+    </p>
+  </div>
+  {% elif using_env_fallback %}
+  <p class="muted" style="font-size:12px;margin-bottom:16px">
+    The active key comes from the server environment and is not stored in the database. Generate a key here to manage and view it in the dashboard.
+  </p>
+  {% endif %}
+
+  <form method="post" style="margin-top:20px">
+    {% csrf_token %}
+    {% if has_db_key %}
+      <p class="muted" style="font-size:12px">
+        Rotating invalidates the previous key immediately. Update Postman and any integrations before you rotate.
+      </p>
+      <label style="display:flex;align-items:flex-start;gap:8px;margin:12px 0">
+        <input type="checkbox" name="confirm" value="1">
+        <span>I understand the old key will stop working</span>
+      </label>
+      <div class="toolbar" style="margin-bottom:0">
+        <button class="btn danger" type="submit" name="action" value="rotate">Rotate &amp; save to database</button>
+      </div>
+    {% else %}
+      <div class="toolbar" style="margin-bottom:0">
+        <button class="btn" type="submit" name="action" value="generate">Generate &amp; save to database</button>
+      </div>
+      {% if env_fallback_configured %}
+      <p class="muted" style="margin-top:12px;font-size:12px">
+        A key from <code>API_KEY</code> is active until you generate one here; the database value takes precedence.
+      </p>
+      {% endif %}
+    {% endif %}
+  </form>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+{% if has_db_key %}
+<script>
+(function () {
+  var copyBtn = document.getElementById('api-key-copy');
+  var input = document.getElementById('current-api-key');
+  var feedback = document.getElementById('api-key-copy-feedback');
+  if (!copyBtn || !input) return;
+
+  function showFeedback(message) {
+    if (!feedback) return;
+    feedback.textContent = message;
+    feedback.classList.add('is-visible');
+    window.setTimeout(function () {
+      feedback.classList.remove('is-visible');
+      feedback.textContent = '';
+    }, 2200);
+  }
+
+  function fallbackCopy(text) {
+    input.focus();
+    input.select();
+    input.setSelectionRange(0, text.length);
+    try {
+      return document.execCommand('copy');
+    } catch (e) {
+      return false;
+    }
+  }
+
+  copyBtn.addEventListener('click', function () {
+    var text = input.value;
+    if (!text) return;
+
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () {
+        showFeedback('Copied to clipboard');
+      }).catch(function () {
+        if (fallbackCopy(text)) {
+          showFeedback('Copied to clipboard');
+        } else {
+          showFeedback('Copy failed — select the key and copy manually');
+        }
+      });
+      return;
+    }
+
+    if (fallbackCopy(text)) {
+      showFeedback('Copied to clipboard');
+    } else {
+      showFeedback('Copy failed — select the key and copy manually');
+    }
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

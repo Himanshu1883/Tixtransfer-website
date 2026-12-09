@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "basketball-tickets",
+    "name": "Basketball",
+    "kind": "sports"
+  },
+  {
+    "slug": "boxing-tickets",
+    "name": "Boxing",
+    "kind": "sports"
+  },
+  {
+    "slug": "cricket-tickets",
+    "name": "Cricket",
+    "kind": "sports"
+  },
+  {
+    "slug": "f1-tickets",
+    "name": "F1",
+    "kind": "sports"
+  },
+  {
+    "slug": "golf-tickets",
+    "name": "Golf",
+    "kind": "sports"
+  },
+  {
+    "slug": "la-2028-tickets",
+    "name": "LA 2028",
+    "kind": "sports"
+  },
+  {
+    "slug": "motorsports-tickets",
+    "name": "Motorsports",
+    "kind": "sports"
+  },
+  {
+    "slug": "nfl-tickets",
+    "name": "NFL",
+    "kind": "sports"
+  },
+  {
+    "slug": "rugby-tickets",
+    "name": "Rugby",
+    "kind": "sports"
+  },
+  {
+    "slug": "tennis-tickets",
+    "name": "Tennis",
+    "kind": "sports"
+  },
+  {
+    "slug": "nba-tickets",
+    "name": "NBA",
+    "kind": "sports"
+  },
+  {
+    "slug": "ufc-tickets",
+    "name": "UFC",
+    "kind": "sports"
+  },
+  {
+    "slug": "wrestling-tickets",
+    "name": "Wrestling",
+    "kind": "sports"
+  },
+  {
+    "slug": "concert-tickets",
+    "name": "Concert",
+    "kind": "music"
+  },
+  {
+    "slug": "culture-theatre-arts-tickets",
+    "name": "Culture Theatre Arts",
+    "kind": "music"
+  },
+  {
+    "slug": "pop-tickets",
+    "name": "Pop",
+    "kind": "music"
+  },
+  {
+    "slug": "stand-up-comedy-tickets",
+    "name": "Stand Up Comedy",
+    "kind": "music"
+  },
+  {
+    "slug": "sightseeing-tickets",
+    "name": "Sightseeing",
+    "kind": "music"
+  },
+  {
+    "slug": "award-show-tickets",
+    "name": "Award Show",
+    "kind": "music"
+  },
+  {
+    "slug": "festivals-tickets",
+    "name": "Festivals",
+    "kind": "music"
+  },
+  {
+    "slug": "ballet-and-dance-tickets",
+    "name": "Ballet And Dance",
+    "kind": "music"
+  },
+  {
+    "slug": "alternative-indie-tickets",
+    "name": "Alternative Indie",
+    "kind": "music"
+  }
+]

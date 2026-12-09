@@ -1,0 +1,19 @@
+/* Content & SEO > Breadcrumbs, built on workspace.css and url-redirects.css. */
+.bc-tabs{display:flex;gap:8px;margin:0 0 16px;flex-wrap:wrap}
+.bc-tab{padding:8px 16px;border:1px solid #dfe7f2;border-radius:999px;font-size:12px;color:#435b7d;text-decoration:none;background:#fff}
+.bc-tab:hover{border-color:#9bbfff}
+.bc-tab--on{background:#243955;border-color:#243955;color:#fff}
+.bc-panel{margin-bottom:18px}
+.bc-bulk{display:flex;flex-direction:column;gap:10px;max-width:760px}
+.bc-field{font-size:12px;color:#435b7d;font-weight:500;display:flex;flex-direction:column;gap:4px}
+.bc-bulk textarea,.bc-textarea{width:100%;padding:10px 12px;border:1px solid #dfe7f2;border-radius:7px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#29405f;background:#fff;resize:vertical}
+.bc-bulk textarea:focus,.bc-textarea:focus{outline:2px solid #9bbfff;outline-offset:1px}
+.bc-scope{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#435b7d}
+.bc-scope label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.bc-actions{display:flex;gap:9px;flex-wrap:wrap}
+.bc-trail{display:block;font-size:12px;color:#243955;overflow-wrap:anywhere;max-width:560px}
+.bc-compare{margin-top:18px;padding:12px 14px;border:1px solid #e6ebf2;border-radius:8px;background:#f8fafc;font-size:12px;color:#435b7d}
+.bc-compare p{margin:0 0 6px}
+.bc-compare summary{cursor:pointer;color:#2459c7}
+.bc-pre{margin:8px 0 0;padding:10px;background:#fff;border:1px solid #e6ebf2;border-radius:6px;white-space:pre-wrap;font-size:12px}
+.ur-table th:first-child,.ur-table td:first-child{width:36px;padding-right:0}

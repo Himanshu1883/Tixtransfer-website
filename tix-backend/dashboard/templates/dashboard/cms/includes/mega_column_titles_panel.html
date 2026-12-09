@@ -1,0 +1,19 @@
+{% comment %}Quick access to mega menu column headings (Categories / Performers / Events, etc.){% endcomment %}
+{% if sport.id and sport.extra.mega_column_labels %}
+<section class="catalog-order-panel catalog-order-panel--titles">
+  <div class="catalog-order-panel__head">
+    <div>
+      <div class="catalog-order-panel__title">Mega menu column titles</div>
+      <p class="muted catalog-order-panel__copy">
+        Green headings in the live preview (e.g. change Performers → Artists).
+      </p>
+    </div>
+    <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-edit' sport.id %}">Edit column titles</a>
+  </div>
+  <ul class="mega-title-list">
+    {% for key, label in sport.extra.mega_column_labels.items %}
+      <li><span class="muted">{{ key }}</span> · {{ label }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

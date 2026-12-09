@@ -1,0 +1,65 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}{{ title }}{% endblock %}
+{% block subtitle %}Edit category sections, images, SEO, visibility and order here.{% endblock %}
+{% block top_actions %}
+  <form method="post" action="{% url category_sync_route %}">{% csrf_token %}
+    <button class="btn secondary" type="submit">Create missing pages</button>
+  </form>
+{% endblock %}
+{% block content %}
+<div class="be hp-se pui-directory">
+  <form method="get" class="be-card pui-directory__search">
+    <label class="be-sr" for="pui-q">Search category pages</label>
+    <input class="input" id="pui-q" type="search" name="q" value="{{ search }}" placeholder="Search category pages…">
+    <button class="btn" type="submit">Search</button>
+    {% if search %}<a class="btn secondary" href="?">Clear</a>{% endif %}
+  </form>
+  <section class="be-card">
+    <div class="be-card__head">
+      <div>
+        <h3>Category pages</h3>
+        <p class="be-muted">Open a page to manage its sections with the same editor as Homepage.</p>
+      </div>
+    </div>
+    <div class="table-wrap hp-se-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Storefront URL</th>
+            <th>Sections</th>
+            <th>Copy</th>
+            <th>Status</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in rows %}
+            <tr>
+              <td><strong><a href="{% url 'dashboard:entity-page-editor' row.slug %}">{{ row.title }}</a></strong></td>
+              <td><code>/{{ row.slug }}</code></td>
+              <td>{{ row.sections }}</td>
+              <td>{% if row.imported %}<span class="hp-ws-pill hp-ws-pill--live">Imported</span>{% else %}<span class="hp-ws-pill">Hub copy</span>{% endif %}</td>
+              <td>{% if row.page.is_published %}<span class="hp-ws-pill hp-ws-pill--live">Published</span>{% else %}<span class="hp-ws-pill">Hidden</span>{% endif %}</td>
+              <td>
+                <div class="pui-row-actions">
+                  <a class="hp-se-table-btn" href="{% url 'dashboard:entity-page-editor' row.slug %}">Edit page</a>
+                  <a class="hp-se-table-btn" href="{% url 'dashboard:entity-detail-page-settings' row.slug %}">SEO</a>
+                  {% if row.live_url %}<a class="hp-se-table-btn" href="{{ row.live_url }}" target="_blank" rel="noopener">View live</a>{% endif %}
+                </div>
+              </td>
+            </tr>
+          {% empty %}
+            <tr><td colspan="6" class="be-muted">No category pages yet. Use “Create missing pages”.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+  {% if missing %}
+    <p class="be-muted">Categories without a page yet: {% for row in missing %}<code>{{ row.slug }}</code>{% if not forloop.last %}, {% endif %}{% endfor %}. They are also created the first time someone opens them on the storefront.</p>
+  {% endif %}
+</div>
+{% endblock %}

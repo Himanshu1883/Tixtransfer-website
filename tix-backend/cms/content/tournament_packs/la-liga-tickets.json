@@ -1,0 +1,1524 @@
+{
+  "slug": "la-liga-tickets",
+  "format": "storefront_sections_v1",
+  "seo_title": "La Liga Tickets 2026/27 Season | 1BoxOffice",
+  "seo_description": "Buy La Liga tickets for the 2026/27 season, including El Clasico and every Madrid derby on 1BoxOffice. Verified sellers, 150% guarantee.",
+  "hero_heading": "La Liga Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "La Liga Tickets",
+      "body": "Buy La Liga tickets for the 2026/27 season and you are buying into Spanish football at its most confident moment in a generation. The world champions play here, the back-to-back title holders open the campaign at Spotify Camp Nou and both El Clasico dates are already in the calendar. All 380 matches from the opening weekend of 15 August 2026 to the final round on 30 May 2027 are listed here, with seats available even after club channels sell out.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buy La Liga tickets for the 2026/27 season and you are buying into Spanish football at its most confident moment in a generation. The world champions play here, the back-to-back title holders open the campaign at Spotify Camp Nou and both El Clasico dates are already in the calendar. All 380 matches from the opening weekend of 15 August 2026 to the final round on 30 May 2027 are listed here, with seats available even after club channels sell out.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/tournaments/la-liga.webp"
+    },
+    {
+      "key": "intro-marketplace",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order. This page gives a buyer everything needed before committing: current resale price ranges for all 20 clubs, the derby dates that clear inventory first, how Spanish clubs release tickets and how to complete a purchase in minutes. To compare LaLiga against other leagues and cups first, the full football tickets hub lists every competition we stock.",
+          "level": null,
+          "links": [
+            {
+              "label": "football tickets",
+              "href": "https://www.1boxoffice.com/en/football-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order. This page gives a buyer everything needed before committing: current resale price ranges for all 20 clubs, the derby dates that clear inventory first, how Spanish clubs release tickets and how to complete a purchase in minutes. To compare LaLiga against other leagues and cups first, the full football tickets hub lists every competition we stock."
+    },
+    {
+      "key": "ticket-prices-by-club",
+      "heading": "La Liga Ticket Prices by Club for 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La Liga ticket prices split into three worlds. Real Madrid and Barcelona operate at Premier League price levels, a middle band of European regulars sits comfortably below them and the rest of the league offers some of the strongest value in top-flight European football. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season. Every row links the club's ticket page with live fixture listings, the stadium's ticket page and its seating plan, so you can check the ground before choosing a block.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Stadium",
+              "Seating Plan",
+              "Demand Level",
+              "Typical Resale Range"
+            ],
+            [
+              "Alavés",
+              "Mendizorrotza",
+              "Mendizorrotza seating plan",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Athletic Club",
+              "San Mamés",
+              "San Mamés seating plan",
+              "High",
+              "£50 – £200+"
+            ],
+            [
+              "Atlético Madrid",
+              "Riyadh Air Metropolitano",
+              "Metropolitano seating plan",
+              "High",
+              "£60 – £250+"
+            ],
+            [
+              "Barcelona",
+              "Spotify Camp Nou",
+              "Camp Nou seating plan",
+              "Very high",
+              "£90 – £420+"
+            ],
+            [
+              "Celta Vigo",
+              "Balaídos",
+              "Balaídos seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Deportivo La Coruña",
+              "Riazor",
+              "Riazor seating plan",
+              "High",
+              "£40 – £170+"
+            ],
+            [
+              "Elche",
+              "Martínez Valero",
+              "Martínez Valero seating plan",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Espanyol",
+              "RCDE Stadium",
+              "RCDE Stadium seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Getafe",
+              "Coliseum",
+              "Coliseum seating plan",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Levante",
+              "Estadi Ciutat de València",
+              "Ciutat de València seating plan",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Málaga",
+              "La Rosaleda",
+              "La Rosaleda seating plan",
+              "High",
+              "£40 – £170+"
+            ],
+            [
+              "Osasuna",
+              "El Sadar",
+              "El Sadar seating plan",
+              "Moderate",
+              "£40 – £160+"
+            ],
+            [
+              "Racing Santander",
+              "El Sardinero",
+              "El Sardinero seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Rayo Vallecano",
+              "Vallecas",
+              "Vallecas seating plan",
+              "High",
+              "£45 – £180+"
+            ],
+            [
+              "Real Betis",
+              "La Cartuja",
+              "La Cartuja seating plan",
+              "High",
+              "£45 – £190+"
+            ],
+            [
+              "Real Madrid",
+              "Santiago Bernabéu",
+              "Bernabéu seating plan",
+              "Very high",
+              "£95 – £450+"
+            ],
+            [
+              "Real Sociedad",
+              "Reale Arena (Anoeta)",
+              "Reale Arena seating plan",
+              "Moderate",
+              "£45 – £180+"
+            ],
+            [
+              "Sevilla",
+              "Ramón Sánchez-Pizjuán",
+              "Sánchez-Pizjuán seating plan",
+              "High",
+              "£45 – £190+"
+            ],
+            [
+              "Valencia",
+              "Mestalla",
+              "Mestalla seating plan",
+              "Moderate",
+              "£40 – £170+"
+            ],
+            [
+              "Villarreal",
+              "Estadio de la Cerámica",
+              "La Cerámica seating plan",
+              "Moderate",
+              "£40 – £160+"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Alavés",
+              "href": "https://www.1boxoffice.com/en/alaves-tickets"
+            },
+            {
+              "label": "Mendizorrotza",
+              "href": "https://www.1boxoffice.com/en/mendizorrotza-stadium-tickets"
+            },
+            {
+              "label": "Mendizorrotza seating plan",
+              "href": "https://www.1boxoffice.com/en/mendizorrotza-stadium/seating-plan"
+            },
+            {
+              "label": "Athletic Club",
+              "href": "https://www.1boxoffice.com/en/athletic-bilbao-tickets"
+            },
+            {
+              "label": "San Mamés",
+              "href": "https://www.1boxoffice.com/en/san-mames-stadium-tickets"
+            },
+            {
+              "label": "San Mamés seating plan",
+              "href": "https://www.1boxoffice.com/en/san-mames-stadium/seating-plan"
+            },
+            {
+              "label": "Atlético Madrid",
+              "href": "https://www.1boxoffice.com/en/atletico-madrid-tickets"
+            },
+            {
+              "label": "Riyadh Air Metropolitano",
+              "href": "https://www.1boxoffice.com/en/riyadh-air-metropolitano-stadium-tickets"
+            },
+            {
+              "label": "Metropolitano seating plan",
+              "href": "https://www.1boxoffice.com/en/riyadh-air-metropolitano-stadium/seating-plan"
+            },
+            {
+              "label": "Barcelona",
+              "href": "https://www.1boxoffice.com/en/barcelona-tickets"
+            },
+            {
+              "label": "Spotify Camp Nou",
+              "href": "https://www.1boxoffice.com/en/spotify-camp-nou-tickets"
+            },
+            {
+              "label": "Camp Nou seating plan",
+              "href": "https://www.1boxoffice.com/en/spotify-camp-nou/seating-plan"
+            },
+            {
+              "label": "Celta Vigo",
+              "href": "https://www.1boxoffice.com/en/celta-vigo-tickets"
+            },
+            {
+              "label": "Balaídos",
+              "href": "https://www.1boxoffice.com/en/estadio-de-balaidos-tickets"
+            },
+            {
+              "label": "Balaídos seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-de-balaidos/seating-plan"
+            },
+            {
+              "label": "Deportivo La Coruña",
+              "href": "https://www.1boxoffice.com/en/deportivo-la-coruna-tickets"
+            },
+            {
+              "label": "Riazor",
+              "href": "https://www.1boxoffice.com/en/estadio-riazor-tickets"
+            },
+            {
+              "label": "Riazor seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-riazor/seating-plan"
+            },
+            {
+              "label": "Elche",
+              "href": "https://www.1boxoffice.com/en/elche-tickets"
+            },
+            {
+              "label": "Martínez Valero",
+              "href": "https://www.1boxoffice.com/en/estadio-martinez-valero-tickets"
+            },
+            {
+              "label": "Martínez Valero seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-martinez-valero/seating-plan"
+            },
+            {
+              "label": "Espanyol",
+              "href": "https://www.1boxoffice.com/en/espanyol-tickets"
+            },
+            {
+              "label": "RCDE Stadium",
+              "href": "https://www.1boxoffice.com/en/rcde-stadium-tickets"
+            },
+            {
+              "label": "RCDE Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/rcde-stadium/seating-plan"
+            },
+            {
+              "label": "Getafe",
+              "href": "https://www.1boxoffice.com/en/getafe-tickets"
+            },
+            {
+              "label": "Coliseum",
+              "href": "https://www.1boxoffice.com/en/estadio-coliseum-alfonso-perez-tickets"
+            },
+            {
+              "label": "Coliseum seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-coliseum-alfonso-perez/seating-plan"
+            },
+            {
+              "label": "Levante",
+              "href": "https://www.1boxoffice.com/en/levante-tickets"
+            },
+            {
+              "label": "Estadi Ciutat de València",
+              "href": "https://www.1boxoffice.com/en/estadio-ciudad-de-valencia-tickets"
+            },
+            {
+              "label": "Ciutat de València seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-ciudad-de-valencia/seating-plan"
+            },
+            {
+              "label": "Málaga",
+              "href": "https://www.1boxoffice.com/en/malaga-cf-tickets"
+            },
+            {
+              "label": "La Rosaleda",
+              "href": "https://www.1boxoffice.com/en/estadio-la-rosaleda-tickets"
+            },
+            {
+              "label": "La Rosaleda seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-la-rosaleda/seating-plan"
+            },
+            {
+              "label": "Osasuna",
+              "href": "https://www.1boxoffice.com/en/osasuna-tickets"
+            },
+            {
+              "label": "El Sadar",
+              "href": "https://www.1boxoffice.com/en/estadio-el-sadar-tickets"
+            },
+            {
+              "label": "El Sadar seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-el-sadar/seating-plan"
+            },
+            {
+              "label": "Racing Santander",
+              "href": "https://www.1boxoffice.com/en/racing-santander-tickets"
+            },
+            {
+              "label": "El Sardinero",
+              "href": "https://www.1boxoffice.com/en/estadio-el-sardinero-tickets"
+            },
+            {
+              "label": "El Sardinero seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-el-sardinero/seating-plan"
+            },
+            {
+              "label": "Rayo Vallecano",
+              "href": "https://www.1boxoffice.com/en/rayo-vallecano-tickets"
+            },
+            {
+              "label": "Vallecas",
+              "href": "https://www.1boxoffice.com/en/estadio-de-vallecas-tickets"
+            },
+            {
+              "label": "Vallecas seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-de-vallecas/seating-plan"
+            },
+            {
+              "label": "Real Betis",
+              "href": "https://www.1boxoffice.com/en/real-betis-tickets"
+            },
+            {
+              "label": "La Cartuja",
+              "href": "https://www.1boxoffice.com/en/estadio-la-cartuja-tickets"
+            },
+            {
+              "label": "La Cartuja seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-la-cartuja/seating-plan"
+            },
+            {
+              "label": "Real Madrid",
+              "href": "https://www.1boxoffice.com/en/real-madrid-tickets"
+            },
+            {
+              "label": "Santiago Bernabéu",
+              "href": "https://www.1boxoffice.com/en/santiago-bernabeu-stadium-tickets"
+            },
+            {
+              "label": "Bernabéu seating plan",
+              "href": "https://www.1boxoffice.com/en/santiago-bernabeu-stadium/seating-plan"
+            },
+            {
+              "label": "Real Sociedad",
+              "href": "https://www.1boxoffice.com/en/real-sociedad-tickets"
+            },
+            {
+              "label": "Reale Arena (Anoeta)",
+              "href": "https://www.1boxoffice.com/en/estadio-anoeta-tickets"
+            },
+            {
+              "label": "Reale Arena seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-anoeta/seating-plan"
+            },
+            {
+              "label": "Sevilla",
+              "href": "https://www.1boxoffice.com/en/sevilla-fc-tickets"
+            },
+            {
+              "label": "Ramón Sánchez-Pizjuán",
+              "href": "https://www.1boxoffice.com/en/estadio-ramon-sanchez-tickets"
+            },
+            {
+              "label": "Sánchez-Pizjuán seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-ramon-sanchez/seating-plan"
+            },
+            {
+              "label": "Valencia",
+              "href": "https://www.1boxoffice.com/en/valencia-tickets"
+            },
+            {
+              "label": "Mestalla",
+              "href": "https://www.1boxoffice.com/en/estadio-mestalla-tickets"
+            },
+            {
+              "label": "Mestalla seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-mestalla/seating-plan"
+            },
+            {
+              "label": "Villarreal",
+              "href": "https://www.1boxoffice.com/en/villarreal-cf-tickets"
+            },
+            {
+              "label": "Estadio de la Cerámica",
+              "href": "https://www.1boxoffice.com/en/estadio-de-la-ceramica-tickets"
+            },
+            {
+              "label": "La Cerámica seating plan",
+              "href": "https://www.1boxoffice.com/en/estadio-de-la-ceramica/seating-plan"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. El Clasico, both Madrid derbies and any fixture involving the champions or the world champions' home league debutants sit far above these baselines. Real Betis play home matches at La Cartuja while the Benito Villamarín is rebuilt, which adds capacity and softens prices compared with their old ground.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "La Liga ticket prices split into three worlds. Real Madrid and Barcelona operate at Premier League price levels, a middle band of European regulars sits comfortably below them and the rest of the league offers some of the strongest value in top-flight European football. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season. Every row links the club's ticket page with live fixture listings, the stadium's ticket page and its seating plan, so you can check the ground before choosing a block.\n\nClub | Stadium | Seating Plan | Demand Level | Typical Resale Range\nAlavés | Mendizorrotza | Mendizorrotza seating plan | Moderate | £35 – £140+\nAthletic Club | San Mamés | San Mamés seating plan | High | £50 – £200+\nAtlético Madrid | Riyadh Air Metropolitano | Metropolitano seating plan | High | £60 – £250+\nBarcelona | Spotify Camp Nou | Camp Nou seating plan | Very high | £90 – £420+\nCelta Vigo | Balaídos | Balaídos seating plan | Moderate | £35 – £150+\nDeportivo La Coruña | Riazor | Riazor seating plan | High | £40 – £170+\nElche | Martínez Valero | Martínez Valero seating plan | Moderate | £35 – £140+\nEspanyol | RCDE Stadium | RCDE Stadium seating plan | Moderate | £35 – £150+\nGetafe | Coliseum | Coliseum seating plan | Moderate | £35 – £140+\nLevante | Estadi Ciutat de València | Ciutat de València seating plan | Moderate | £35 – £140+\nMálaga | La Rosaleda | La Rosaleda seating plan | High | £40 – £170+\nOsasuna | El Sadar | El Sadar seating plan | Moderate | £40 – £160+\nRacing Santander | El Sardinero | El Sardinero seating plan | Moderate | £35 – £150+\nRayo Vallecano | Vallecas | Vallecas seating plan | High | £45 – £180+\nReal Betis | La Cartuja | La Cartuja seating plan | High | £45 – £190+\nReal Madrid | Santiago Bernabéu | Bernabéu seating plan | Very high | £95 – £450+\nReal Sociedad | Reale Arena (Anoeta) | Reale Arena seating plan | Moderate | £45 – £180+\nSevilla | Ramón Sánchez-Pizjuán | Sánchez-Pizjuán seating plan | High | £45 – £190+\nValencia | Mestalla | Mestalla seating plan | Moderate | £40 – £170+\nVillarreal | Estadio de la Cerámica | La Cerámica seating plan | Moderate | £40 – £160+\n\nPrices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. El Clasico, both Madrid derbies and any fixture involving the champions or the world champions' home league debutants sit far above these baselines. Real Betis play home matches at La Cartuja while the Benito Villamarín is rebuilt, which adds capacity and softens prices compared with their old ground."
+    },
+    {
+      "key": "average-prices",
+      "heading": "How Much Are La Liga Tickets on Average?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A standard La Liga match ticket on the resale market typically costs between £45 and £120 for regular fixtures, noticeably below equivalent seats in England. Matches at the Santiago Bernabéu and Spotify Camp Nou run higher, with ordinary seats for strong opposition regularly clearing £150 to £250, and El Clasico operating on its own scale entirely. The lowest entry points in the league sit around £35 at mid-table and promoted clubs.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Five factors move the price of any given seat. Seat location leads: central Tribuna positions cost most, high corners and the areas behind each goal cost least. The opposition comes next, since a visit from Real Madrid or Barcelona lifts every band at every ground in Spain. Fixture timing matters, with derby rounds and the spring run-in carrying premiums. Competition context counts double in a league where five clubs reached the Champions League. Hospitality tiers sit on a separate scale, covered further down this page.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A standard La Liga match ticket on the resale market typically costs between £45 and £120 for regular fixtures, noticeably below equivalent seats in England. Matches at the Santiago Bernabéu and Spotify Camp Nou run higher, with ordinary seats for strong opposition regularly clearing £150 to £250, and El Clasico operating on its own scale entirely. The lowest entry points in the league sit around £35 at mid-table and promoted clubs.\n\nFive factors move the price of any given seat. Seat location leads: central Tribuna positions cost most, high corners and the areas behind each goal cost least. The opposition comes next, since a visit from Real Madrid or Barcelona lifts every band at every ground in Spain. Fixture timing matters, with derby rounds and the spring run-in carrying premiums. Competition context counts double in a league where five clubs reached the Champions League. Hospitality tiers sit on a separate scale, covered further down this page."
+    },
+    {
+      "key": "source-el-clasico-tickets-and-the-derbies-of-202627",
+      "heading": "El Clasico Tickets and the Derbies of 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El Clasico tickets are the most searched-for single-fixture purchase in world football, and both 2026/27 dates are confirmed. Barcelona host Real Madrid at Spotify Camp Nou on Sunday 25 October 2026, and the return is at the Santiago Bernabéu on Sunday 9 May 2027, a date that could decide a third consecutive title race between the two. Resale listings for both matches are live now, and history is blunt about the direction of travel: prices for these fixtures climb as kick-off approaches and rarely soften.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Three more derbies shape the season's demand map. The Madrid derby falls in September at the Riyadh Air Metropolitano under the published calendar, with the return in the capital in April. The Seville derby between Sevilla and Real Betis remains the fiercest single-city fixture in Spain, and the Basque derby between Athletic Club and Real Sociedad packs San Mamés and the Reale Arena whichever ground hosts. Racing Santander and Deportivo La Coruña also restore two of northern Spain's great names to the top flight, and their meetings with Athletic and Celta Vigo carry regional heat the fixture computer cannot measure.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "If one of these matches is the reason for your trip, buy when listings appear. Derby inventory in Spain is thinner than in England because away followings are smaller and season ticket holders release fewer seats for the matches that matter most to them.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Gulf-based fans have a further route to the giants. The Spanish Super Cup has been staged in Saudi Arabia in recent seasons under the federation's current agreement, bringing a potential Clasico final to Riyadh each January without a flight to Spain. Tickets for that competition sit on their own page, linked in the competitions list at the end of this guide, and demand from across the region has grown every edition.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "El Clasico tickets are the most searched-for single-fixture purchase in world football, and both 2026/27 dates are confirmed. Barcelona host Real Madrid at Spotify Camp Nou on Sunday 25 October 2026, and the return is at the Santiago Bernabéu on Sunday 9 May 2027, a date that could decide a third consecutive title race between the two. Resale listings for both matches are live now, and history is blunt about the direction of travel: prices for these fixtures climb as kick-off approaches and rarely soften.\n\nThree more derbies shape the season's demand map. The Madrid derby falls in September at the Riyadh Air Metropolitano under the published calendar, with the return in the capital in April. The Seville derby between Sevilla and Real Betis remains the fiercest single-city fixture in Spain, and the Basque derby between Athletic Club and Real Sociedad packs San Mamés and the Reale Arena whichever ground hosts. Racing Santander and Deportivo La Coruña also restore two of northern Spain's great names to the top flight, and their meetings with Athletic and Celta Vigo carry regional heat the fixture computer cannot measure.\n\nIf one of these matches is the reason for your trip, buy when listings appear. Derby inventory in Spain is thinner than in England because away followings are smaller and season ticket holders release fewer seats for the matches that matter most to them.\n\nGulf-based fans have a further route to the giants. The Spanish Super Cup has been staged in Saudi Arabia in recent seasons under the federation's current agreement, bringing a potential Clasico final to Riyadh each January without a flight to Spain. Tickets for that competition sit on their own page, linked in the competitions list at the end of this guide, and demand from across the region has grown every edition."
+    },
+    {
+      "key": "no-membership",
+      "heading": "Can You Buy La Liga Tickets Without a Membership?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes. Membership rules only govern club channels, not the resale market. Most La Liga clubs are member institutions at heart, and their socios and season ticket holders absorb the bulk of every allocation before any public sale. At Real Madrid and Barcelona, general sales for high-demand fixtures are limited or never open at all, and club membership schemes carry waiting lists measured in years rather than months.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A resale marketplace removes that barrier entirely. Listings on 1BoxOffice come from verified sellers, typically socios and season ticket holders releasing seats they cannot use. No membership, residency or purchase history is required. This matters most for El Clasico and the derby fixtures, where club channels rarely reach open sale, and for visitors building a trip around one specific match rather than following a club week to week.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Yes. Membership rules only govern club channels, not the resale market. Most La Liga clubs are member institutions at heart, and their socios and season ticket holders absorb the bulk of every allocation before any public sale. At Real Madrid and Barcelona, general sales for high-demand fixtures are limited or never open at all, and club membership schemes carry waiting lists measured in years rather than months.\n\nA resale marketplace removes that barrier entirely. Listings on 1BoxOffice come from verified sellers, typically socios and season ticket holders releasing seats they cannot use. No membership, residency or purchase history is required. This matters most for El Clasico and the derby fixtures, where club channels rarely reach open sale, and for visitors building a trip around one specific match rather than following a club week to week."
+    },
+    {
+      "key": "when-on-sale",
+      "heading": "When Do La Liga Tickets Go On Sale?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spanish clubs release home tickets later and less predictably than English ones. Club sales typically open two to six weeks before each match, often only after the exact kick-off date and time are confirmed for broadcast, and members always come first. LaLiga confirms kick-off slots in batches a few weeks ahead, so a fixture listed for a Saturday can settle on the Friday night or Sunday evening quite late in the day.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Resale listings do not wait for that confirmation. Seats for the whole 2026/27 season went live once the calendar was published on 30 June 2026, which is why El Clasico and derby inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though never for the marquee fixtures.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Spanish clubs release home tickets later and less predictably than English ones. Club sales typically open two to six weeks before each match, often only after the exact kick-off date and time are confirmed for broadcast, and members always come first. LaLiga confirms kick-off slots in batches a few weeks ahead, so a fixture listed for a Saturday can settle on the Friday night or Sunday evening quite late in the day.\n\nResale listings do not wait for that confirmation. Seats for the whole 2026/27 season went live once the calendar was published on 30 June 2026, which is why El Clasico and derby inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though never for the marquee fixtures."
+    },
+    {
+      "key": "sold-out-guide",
+      "heading": "How to Get Tickets for Sold Out La Liga Matches",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sold out notice on a Spanish club's site is the start of the search, not the end. Season ticket holders cover most of every La Liga ground, and many clubs run seat-release schemes that let a socio free their seat for a match they cannot attend. Those released seats, plus listings from individual ticket holders, are the supply that fills the resale market after club channels close.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave; anyone set on a specific section, or on El Clasico in any section, should take the early one.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A sold out notice on a Spanish club's site is the start of the search, not the end. Season ticket holders cover most of every La Liga ground, and many clubs run seat-release schemes that let a socio free their seat for a match they cannot attend. Those released seats, plus listings from individual ticket holders, are the supply that fills the resale market after club channels close.\n\nTiming follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave; anyone set on a specific section, or on El Clasico in any section, should take the early one."
+    },
+    {
+      "key": "hospitality",
+      "heading": "La Liga Hospitality and VIP Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Spanish clubs have invested heavily in it since the Bernabéu and Camp Nou rebuilds added hospitality capacity on a scale new to LaLiga. Entry-level packages at most clubs start around £200 to £350 per person for lounge access with a padded seat. Mid-tier experiences with dining run £350 to £700, while top-end products at the two giants, including pitch-view restaurants and halfway-line suites, can exceed £1,200 for marquee fixtures.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "VIP packages earn their price in three situations. They are frequently the last inventory standing for El Clasico and the derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Spanish clubs have invested heavily in it since the Bernabéu and Camp Nou rebuilds added hospitality capacity on a scale new to LaLiga. Entry-level packages at most clubs start around £200 to £350 per person for lounge access with a padded seat. Mid-tier experiences with dining run £350 to £700, while top-end products at the two giants, including pitch-view restaurants and halfway-line suites, can exceed £1,200 for marquee fixtures.\n\nVIP packages earn their price in three situations. They are frequently the last inventory standing for El Clasico and the derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering."
+    },
+    {
+      "key": "seat-guide",
+      "heading": "Choosing Your Seats at a Spanish Stadium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Spanish grounds label their stands differently from English ones, and knowing four words unlocks every seating map in the league. Tribuna is the main lateral stand, Preferencia the opposite lateral, and Fondo Norte and Fondo Sur the ends behind each goal. The logic below holds at every La Liga stadium.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Area",
+              "What It Suits",
+              "Pricing Bracket",
+              "General Guidance"
+            ],
+            [
+              "Tribuna (main lateral)",
+              "First-time visitors and the classic view",
+              "Highest standard",
+              "Central Tribuna blocks between the areas give the most balanced view and the deepest shade at afternoon kick-offs"
+            ],
+            [
+              "Preferencia (opposite lateral)",
+              "Value seekers wanting a full-pitch view",
+              "Medium",
+              "The same sightlines as Tribuna at a meaningful discount, though sun exposure is higher at day matches"
+            ],
+            [
+              "Fondo (behind the goal)",
+              "Atmosphere seekers",
+              "Lower to medium",
+              "The singing sections at most Spanish grounds occupy one Fondo; expect to stand for long spells there"
+            ],
+            [
+              "Upper tiers and corners",
+              "Budget-conscious buyers",
+              "Lowest",
+              "Spanish stadiums are steep, so even high seats keep usable views at the lowest entry price"
+            ],
+            [
+              "Premium and hospitality",
+              "Special occasions and groups",
+              "Highest",
+              "Halfway-line positions sold as packages with lounge access, strongest at the Bernabéu and Camp Nou"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "One Spanish-specific factor deserves attention: the sun. Evening kick-offs dominate, but for afternoon matches the Tribuna side is usually shaded and the Preferencia side is not, which is worth the price difference in August and September heat.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Spanish grounds label their stands differently from English ones, and knowing four words unlocks every seating map in the league. Tribuna is the main lateral stand, Preferencia the opposite lateral, and Fondo Norte and Fondo Sur the ends behind each goal. The logic below holds at every La Liga stadium.\n\nArea | What It Suits | Pricing Bracket | General Guidance\nTribuna (main lateral) | First-time visitors and the classic view | Highest standard | Central Tribuna blocks between the areas give the most balanced view and the deepest shade at afternoon kick-offs\nPreferencia (opposite lateral) | Value seekers wanting a full-pitch view | Medium | The same sightlines as Tribuna at a meaningful discount, though sun exposure is higher at day matches\nFondo (behind the goal) | Atmosphere seekers | Lower to medium | The singing sections at most Spanish grounds occupy one Fondo; expect to stand for long spells there\nUpper tiers and corners | Budget-conscious buyers | Lowest | Spanish stadiums are steep, so even high seats keep usable views at the lowest entry price\nPremium and hospitality | Special occasions and groups | Highest | Halfway-line positions sold as packages with lounge access, strongest at the Bernabéu and Camp Nou\n\nOne Spanish-specific factor deserves attention: the sun. Evening kick-offs dominate, but for afternoon matches the Tribuna side is usually shaded and the Preferencia side is not, which is worth the price difference in August and September heat."
+    },
+    {
+      "key": "source-la-liga-away-sections-and-visiting-fans",
+      "heading": "La Liga Away Sections and Visiting Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Away culture in Spain is smaller than in England. Visiting clubs receive a modest allocation in a designated corner or upper section, distributed through the away club's own channels, and travelling support beyond the derbies and the two giants is often numbered in hundreds rather than thousands. Those away sections almost never reach the resale market.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical consequence favours neutral and travelling buyers: the rest of the ground is genuinely open. Fans of the visiting club regularly sit in home lateral stands without issue in Spain provided colours stay low-key and celebrations stay measured, though stewards can act on provocative behaviour and the singing Fondo of the home support is no place for it. Buyers wanting complete comfort should choose central Tribuna or Preferencia blocks, where mixed audiences are routine at every ground.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Away culture in Spain is smaller than in England. Visiting clubs receive a modest allocation in a designated corner or upper section, distributed through the away club's own channels, and travelling support beyond the derbies and the two giants is often numbered in hundreds rather than thousands. Those away sections almost never reach the resale market.\n\nThe practical consequence favours neutral and travelling buyers: the rest of the ground is genuinely open. Fans of the visiting club regularly sit in home lateral stands without issue in Spain provided colours stay low-key and celebrations stay measured, though stewards can act on provocative behaviour and the singing Fondo of the home support is no place for it. Buyers wanting complete comfort should choose central Tribuna or Preferencia blocks, where mixed audiences are routine at every ground."
+    },
+    {
+      "key": "delivery-entry",
+      "heading": "Ticket Delivery and Entry at La Liga Stadiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La Liga match tickets are now overwhelmingly digital, and the delivery method attached to each listing tells you exactly what to expect. Check the listing notes before ordering, then follow the seller's transfer instructions once the order is confirmed.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Delivery Type",
+              "What to Check"
+            ],
+            [
+              "Mobile transfer",
+              "The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile"
+            ],
+            [
+              "Pass wallet delivery",
+              "Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground"
+            ],
+            [
+              "Season card entry",
+              "Some Spanish sellers provide entry via a socio card collected locally; confirm the handover method in the listing notes before you buy"
+            ],
+            [
+              "E-ticket PDF",
+              "Still common in Spain; print a copy or save it offline, and check the name field matches the listing's entry instructions"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Carry your passport or photo ID, since Spanish stadium security requests identification more routinely than English grounds, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at the Bernabéu and Camp Nou.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "La Liga match tickets are now overwhelmingly digital, and the delivery method attached to each listing tells you exactly what to expect. Check the listing notes before ordering, then follow the seller's transfer instructions once the order is confirmed.\n\nDelivery Type | What to Check\nMobile transfer | The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile\nPass wallet delivery | Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground\nSeason card entry | Some Spanish sellers provide entry via a socio card collected locally; confirm the handover method in the listing notes before you buy\nE-ticket PDF | Still common in Spain; print a copy or save it offline, and check the name field matches the listing's entry instructions\n\nCarry your passport or photo ID, since Spanish stadium security requests identification more routinely than English grounds, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at the Bernabéu and Camp Nou."
+    },
+    {
+      "key": "how-to-buy",
+      "heading": "How to Buy La Liga Tickets on 1BoxOffice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Find your fixture Browse the La Liga listings or go straight to a club page from the price table above, then select the match you want to attend.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Create an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.",
+          "level": null,
+          "links": [
+            {
+              "label": "1BoxOffice register",
+              "href": "https://www.1boxoffice.com/en/register"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Select your seat Compare sections, blocks and prices on the listing page, using the Tribuna, Preferencia and Fondo guidance above to match the area to your budget.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes before proceeding to payment.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 5",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 6",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Track your order Follow delivery progress through the track order page, and contact support if your matchday plans change.",
+          "level": null,
+          "links": [
+            {
+              "label": "track order",
+              "href": "https://www.1boxoffice.com/en/track-order"
+            }
+          ]
+        }
+      ],
+      "body": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.\n\nStep 1\n\nFind your fixture Browse the La Liga listings or go straight to a club page from the price table above, then select the match you want to attend.\n\nStep 2\n\nCreate an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.\n\nStep 3\n\nSelect your seat Compare sections, blocks and prices on the listing page, using the Tribuna, Preferencia and Fondo guidance above to match the area to your budget.\n\nStep 4\n\nReview your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes before proceeding to payment.\n\nStep 5\n\nComplete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.\n\nStep 6\n\nTrack your order Follow delivery progress through the track order page, and contact support if your matchday plans change."
+    },
+    {
+      "key": "value-tips",
+      "heading": "Tips for Better-Value La Liga Tickets",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Watch the giants away from home. Real Madrid or Barcelona at a mid-table ground costs a fraction of the same fixture at the Bernabéu or Camp Nou, and provincial stadiums raise their game for the occasion.",
+            "Use the midweek rounds. LaLiga schedules several midweek matchdays across the season, and Tuesday to Thursday fixtures consistently price below weekend equivalents.",
+            "Buy autumn, not spring. August to October fixtures carry no table pressure and the softest prices, while April and May matches inherit title, European and relegation stakes.",
+            "Sit in Preferencia. The stand opposite the main Tribuna offers near-identical sightlines at a meaningful discount for evening kick-offs, when shade no longer matters.",
+            "Consider the promoted trio. Málaga, Racing Santander and Deportivo La Coruña offer low entry prices in big, atmospheric grounds, including when the giants visit."
+          ],
+          "links": []
+        }
+      ],
+      "body": "- Watch the giants away from home. Real Madrid or Barcelona at a mid-table ground costs a fraction of the same fixture at the Bernabéu or Camp Nou, and provincial stadiums raise their game for the occasion.\n- Use the midweek rounds. LaLiga schedules several midweek matchdays across the season, and Tuesday to Thursday fixtures consistently price below weekend equivalents.\n- Buy autumn, not spring. August to October fixtures carry no table pressure and the softest prices, while April and May matches inherit title, European and relegation stakes.\n- Sit in Preferencia. The stand opposite the main Tribuna offers near-identical sightlines at a meaningful discount for evening kick-offs, when shade no longer matters.\n- Consider the promoted trio. Málaga, Racing Santander and Deportivo La Coruña offer low entry prices in big, atmospheric grounds, including when the giants visit."
+    },
+    {
+      "key": "international-buyers",
+      "heading": "La Liga Tickets for International Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "International demand for Spanish league tickets has never been higher, with the national team holding the World Cup and the club game holding both Clasico giants. Digital delivery works identically wherever you are based, so buyers in Dubai, Riyadh, London or New York receive tickets the same way as buyers in Madrid. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two planning points matter more in Spain than elsewhere. First, kick-off times are confirmed late and skew to the evening, with 9pm and 10pm starts common, so book accommodation near the ground rather than relying on late transport. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and Spanish stadium offices will not re-seat a split group on matchday.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "For visitors from the Gulf the practicalities are friendlier than they first look. Madrid and Barcelona are served by direct flights from the region's main hubs, the late Spanish kick-offs leave the whole day free before the match and a weekend built around a Saturday evening fixture needs only two nights on the ground. Book the football first and the flights second, because the match date can still move with the broadcast schedule while your ticket remains valid for the rearranged slot.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "International demand for Spanish league tickets has never been higher, with the national team holding the World Cup and the club game holding both Clasico giants. Digital delivery works identically wherever you are based, so buyers in Dubai, Riyadh, London or New York receive tickets the same way as buyers in Madrid. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout.\n\nTwo planning points matter more in Spain than elsewhere. First, kick-off times are confirmed late and skew to the evening, with 9pm and 10pm starts common, so book accommodation near the ground rather than relying on late transport. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and Spanish stadium offices will not re-seat a split group on matchday.\n\nFor visitors from the Gulf the practicalities are friendlier than they first look. Madrid and Barcelona are served by direct flights from the region's main hubs, the late Spanish kick-offs leave the whole day free before the match and a weekend built around a Saturday evening fixture needs only two nights on the ground. Book the football first and the flights second, because the match date can still move with the broadcast schedule while your ticket remains valid for the rearranged slot."
+    },
+    {
+      "key": "season-overview",
+      "heading": "The 2026/27 La Liga Season",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2026/27 campaign is the 96th season of Spain's top flight and opens on the weekend of 15 August 2026, earlier than England's return, with the final round on Sunday 30 May 2027. The champions begin their pursuit of a third consecutive title at home to Athletic Club, while Real Madrid open against Real Sociedad at the Bernabéu. A handful of opening fixtures involving the clubs that supplied World Cup finalists move to midweek dates in late August to protect player recovery.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Key Detail",
+              "2026/27 Season"
+            ],
+            [
+              "Opening weekend",
+              "15 August 2026"
+            ],
+            [
+              "Champions' opener",
+              "Barcelona v Athletic Club, Spotify Camp Nou"
+            ],
+            [
+              "First El Clasico",
+              "Sunday 25 October 2026, Spotify Camp Nou"
+            ],
+            [
+              "Second El Clasico",
+              "Sunday 9 May 2027, Santiago Bernabéu"
+            ],
+            [
+              "Final matchweek",
+              "Sunday 30 May 2027"
+            ],
+            [
+              "Format",
+              "20 clubs, 38 matchweeks, 380 matches"
+            ],
+            [
+              "Promoted clubs",
+              "Racing Santander, Deportivo La Coruña and Málaga"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Racing Santander return as Segunda División champions after 14 years away, Deportivo La Coruña end an eight-year absence and Málaga complete the trio through the play-offs. They replace Mallorca, Girona and Real Oviedo. For buyers, the practical effect is three passionate football cities rejoining the calendar with grounds that will sell close to capacity whenever Real Madrid, Barcelona or a regional rival visits.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The 2026/27 campaign is the 96th season of Spain's top flight and opens on the weekend of 15 August 2026, earlier than England's return, with the final round on Sunday 30 May 2027. The champions begin their pursuit of a third consecutive title at home to Athletic Club, while Real Madrid open against Real Sociedad at the Bernabéu. A handful of opening fixtures involving the clubs that supplied World Cup finalists move to midweek dates in late August to protect player recovery.\n\nKey Detail | 2026/27 Season\nOpening weekend | 15 August 2026\nChampions' opener | Barcelona v Athletic Club, Spotify Camp Nou\nFirst El Clasico | Sunday 25 October 2026, Spotify Camp Nou\nSecond El Clasico | Sunday 9 May 2027, Santiago Bernabéu\nFinal matchweek | Sunday 30 May 2027\nFormat | 20 clubs, 38 matchweeks, 380 matches\nPromoted clubs | Racing Santander, Deportivo La Coruña and Málaga\n\nRacing Santander return as Segunda División champions after 14 years away, Deportivo La Coruña end an eight-year absence and Málaga complete the trio through the play-offs. They replace Mallorca, Girona and Real Oviedo. For buyers, the practical effect is three passionate football cities rejoining the calendar with grounds that will sell close to capacity whenever Real Madrid, Barcelona or a regional rival visits."
+    },
+    {
+      "key": "previous-season",
+      "heading": "How the 2025/26 Season Shaped Demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Barcelona won the 2025/26 title, their 29th and second in succession, and sealed it in the most demand-friendly way imaginable: a 2-0 home win over Real Madrid on 10 May 2026 with three matches to spare. Kylian Mbappé finished as the league's top scorer with 25 goals. Five Spanish clubs qualified for the Champions League, with Barcelona, Real Madrid, Villarreal, Atlético Madrid and Real Betis all in the league phase, while Real Sociedad reached the Europa League as Copa del Rey winners alongside Celta Vigo, and Getafe took the Conference League place.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Spain's World Cup victory in July 2026 then poured fuel on all of it. A league fielding the world champions' core, a two-season title rivalry between its two giants and seven clubs in Europe enters 2026/27 with demand pressure at every level of the table, which is exactly the environment in which waiting for prices to fall stops working.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Barcelona won the 2025/26 title, their 29th and second in succession, and sealed it in the most demand-friendly way imaginable: a 2-0 home win over Real Madrid on 10 May 2026 with three matches to spare. Kylian Mbappé finished as the league's top scorer with 25 goals. Five Spanish clubs qualified for the Champions League, with Barcelona, Real Madrid, Villarreal, Atlético Madrid and Real Betis all in the league phase, while Real Sociedad reached the Europa League as Copa del Rey winners alongside Celta Vigo, and Getafe took the Conference League place.\n\nSpain's World Cup victory in July 2026 then poured fuel on all of it. A league fielding the world champions' core, a two-season title rivalry between its two giants and seven clubs in Europe enters 2026/27 with demand pressure at every level of the table, which is exactly the environment in which waiting for prices to fall stops working."
+    },
+    {
+      "key": "winners-table",
+      "heading": "La Liga Winners by Club",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nine clubs have won the Spanish championship since its first edition in 1929, with the honours concentrated at the top on a scale no other major league matches. The leading title counts stand as follows.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "La Liga Titles",
+              "Most Recent"
+            ],
+            [
+              "Real Madrid",
+              "36",
+              "2023/24"
+            ],
+            [
+              "Barcelona",
+              "29",
+              "2025/26"
+            ],
+            [
+              "Atlético Madrid",
+              "11",
+              "2020/21"
+            ],
+            [
+              "Athletic Club",
+              "8",
+              "1983/84"
+            ],
+            [
+              "Valencia",
+              "6",
+              "2003/04"
+            ],
+            [
+              "Real Sociedad",
+              "2",
+              "1981/82"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The league has carried several names over its history, from the Primera División to today's LaLiga EA Sports branding, and searches still use all of them. Whatever you call it, the two-club concentration at the top of this table is the engine of the pricing pattern shown at the top of this page, and it is why La Liga match tickets involving either giant should always be treated as sell-out fixtures.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Nine clubs have won the Spanish championship since its first edition in 1929, with the honours concentrated at the top on a scale no other major league matches. The leading title counts stand as follows.\n\nClub | La Liga Titles | Most Recent\nReal Madrid | 36 | 2023/24\nBarcelona | 29 | 2025/26\nAtlético Madrid | 11 | 2020/21\nAthletic Club | 8 | 1983/84\nValencia | 6 | 2003/04\nReal Sociedad | 2 | 1981/82\n\nThe league has carried several names over its history, from the Primera División to today's LaLiga EA Sports branding, and searches still use all of them. Whatever you call it, the two-club concentration at the top of this table is the engine of the pricing pattern shown at the top of this page, and it is why La Liga match tickets involving either giant should always be treated as sell-out fixtures."
+    },
+    {
+      "key": "faqs",
+      "heading": "Frequently Asked Questions About La Liga Tickets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1. Where can I buy La Liga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "La Liga tickets are sold through club channels, which prioritise socios and members, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "2. Is it safe to buy La Liga tickets from a resale marketplace?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "3. How much are La Liga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Standard resale seats typically cost £35 to £120 for regular fixtures, rising to £150 to £250 at the Bernabéu and Camp Nou for strong opposition, with exact ranges by club shown in the pricing table on this page."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "4. What is the average price of a La Liga ticket?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Across a full season of resale activity the average standard seat lands between £60 and £100, pulled upwards by the two giants and downwards by midweek matches at mid-table grounds."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "5. How much are El Clasico tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "El Clasico operates on its own scale, with standard resale seats typically starting around £250 to £350 and central positions running well past £600, and prices climb rather than fall as the match approaches."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "6. Can I buy La Liga tickets without a club membership?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale purchases require no socio membership, residency or purchase history, which makes the resale market the standard route for non-members and international visitors."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "7. When do La Liga tickets go on sale?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was published on 30 June 2026."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "8. Do La Liga ticket prices change with team form?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "9. Can I buy last minute La Liga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though El Clasico and the derbies are the exceptions where late availability is thin and prices stay firm."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "10. How do I get tickets for sold out La Liga matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A sell-out through club channels does not mean no seats exist, because socios and season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "11. Can I buy La Liga tickets for a group?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "12. Are there lower-priced La Liga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The most affordable routes are autumn fixtures, midweek rounds, Preferencia and upper-tier seats and matches at mid-table or promoted clubs, where entry starts around £35."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "13. Which La Liga tickets are easiest to get?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Fixtures between mid-table clubs outside the derby calendar carry the widest availability and softest prices, particularly early-season matches before the table takes shape."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "14. What do La Liga hospitality tickets include?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Bernabéu and Camp Nou."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "15. What is included with La Liga VIP tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "VIP tiers add fine dining, halfway-line or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "16. How are La Liga tickets delivered?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Most orders arrive digitally by mobile transfer, wallet pass or e-ticket PDF, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "17. Can international fans buy La Liga tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive Spanish football tickets the same way as buyers in Spain, with no residency requirement."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "18. Is La Liga the same as the Primera Division?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, Primera División is the traditional name for Spain's top flight and LaLiga EA Sports is its current branding, so tickets for either name mean the same 20-club competition."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "19. Where do away fans sit at La Liga matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Visiting supporters get a small designated section distributed through their own club, and because away followings in Spain are modest, neutral buyers and low-key travelling fans routinely sit in the home lateral stands."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20. When does the 2026/27 La Liga season start?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The season opens on the weekend of 15 August 2026, with Barcelona hosting Athletic Club and Real Madrid facing Real Sociedad, and runs to the final round on Sunday 30 May 2027."
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Season dates, fixture details and club information sourced from LaLiga's published 2026/27 calendar, club matchday guides and OneFootball's fixture coverage.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "1. Where can I buy La Liga tickets?\n\n- La Liga tickets are sold through club channels, which prioritise socios and members, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed.\n\n2. Is it safe to buy La Liga tickets from a resale marketplace?\n\n- Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006.\n\n3. How much are La Liga tickets?\n\n- Standard resale seats typically cost £35 to £120 for regular fixtures, rising to £150 to £250 at the Bernabéu and Camp Nou for strong opposition, with exact ranges by club shown in the pricing table on this page.\n\n4. What is the average price of a La Liga ticket?\n\n- Across a full season of resale activity the average standard seat lands between £60 and £100, pulled upwards by the two giants and downwards by midweek matches at mid-table grounds.\n\n5. How much are El Clasico tickets?\n\n- El Clasico operates on its own scale, with standard resale seats typically starting around £250 to £350 and central positions running well past £600, and prices climb rather than fall as the match approaches.\n\n6. Can I buy La Liga tickets without a club membership?\n\n- Yes, resale purchases require no socio membership, residency or purchase history, which makes the resale market the standard route for non-members and international visitors.\n\n7. When do La Liga tickets go on sale?\n\n- Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was published on 30 June 2026.\n\n8. Do La Liga ticket prices change with team form?\n\n- Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften.\n\n9. Can I buy last minute La Liga tickets?\n\n- Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though El Clasico and the derbies are the exceptions where late availability is thin and prices stay firm.\n\n10. How do I get tickets for sold out La Liga matches?\n\n- A sell-out through club channels does not mean no seats exist, because socios and season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from.\n\n11. Can I buy La Liga tickets for a group?\n\n- Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together.\n\n12. Are there lower-priced La Liga tickets?\n\n- The most affordable routes are autumn fixtures, midweek rounds, Preferencia and upper-tier seats and matches at mid-table or promoted clubs, where entry starts around £35.\n\n13. Which La Liga tickets are easiest to get?\n\n- Fixtures between mid-table clubs outside the derby calendar carry the widest availability and softest prices, particularly early-season matches before the table takes shape.\n\n14. What do La Liga hospitality tickets include?\n\n- Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Bernabéu and Camp Nou.\n\n15. What is included with La Liga VIP tickets?\n\n- VIP tiers add fine dining, halfway-line or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price.\n\n16. How are La Liga tickets delivered?\n\n- Most orders arrive digitally by mobile transfer, wallet pass or e-ticket PDF, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases.\n\n17. Can international fans buy La Liga tickets?\n\n- Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive Spanish football tickets the same way as buyers in Spain, with no residency requirement.\n\n18. Is La Liga the same as the Primera Division?\n\n- Yes, Primera División is the traditional name for Spain's top flight and LaLiga EA Sports is its current branding, so tickets for either name mean the same 20-club competition.\n\n19. Where do away fans sit at La Liga matches?\n\n- Visiting supporters get a small designated section distributed through their own club, and because away followings in Spain are modest, neutral buyers and low-key travelling fans routinely sit in the home lateral stands.\n\n20. When does the 2026/27 La Liga season start?\n\n- The season opens on the weekend of 15 August 2026, with Barcelona hosting Athletic Club and Real Madrid facing Real Sociedad, and runs to the final round on Sunday 30 May 2027.\n\nSeason dates, fixture details and club information sourced from LaLiga's published 2026/27 calendar, club matchday guides and OneFootball's fixture coverage."
+    },
+    {
+      "key": "source-spanish-and-european-competitions",
+      "heading": "Spanish and European Competitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La Liga clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Copa del Rey Tickets",
+            "Spanish Super Cup Tickets",
+            "UEFA Champions League Tickets",
+            "UEFA Europa League Tickets",
+            "UEFA Conference League Tickets"
+          ],
+          "links": [
+            {
+              "label": "Copa del Rey Tickets",
+              "href": "https://www.1boxoffice.com/en/copa-del-rey-tickets"
+            },
+            {
+              "label": "Spanish Super Cup Tickets",
+              "href": "https://www.1boxoffice.com/en/spanish-super-cup-tickets"
+            },
+            {
+              "label": "UEFA Champions League Tickets",
+              "href": "https://www.1boxoffice.com/en/champions-league-tickets"
+            },
+            {
+              "label": "UEFA Europa League Tickets",
+              "href": "https://www.1boxoffice.com/en/europa-league-tickets"
+            },
+            {
+              "label": "UEFA Conference League Tickets",
+              "href": "https://www.1boxoffice.com/en/conference-league-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "La Liga clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.\n\n- Copa del Rey Tickets\n- Spanish Super Cup Tickets\n- UEFA Champions League Tickets\n- UEFA Europa League Tickets\n- UEFA Conference League Tickets"
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [
+    [
+      "1. Where can I buy La Liga tickets?",
+      "La Liga tickets are sold through club channels, which prioritise socios and members, or through resale marketplaces such as 1BoxOffice, where verified sellers list seats for every fixture with no membership needed."
+    ],
+    [
+      "2. Is it safe to buy La Liga tickets from a resale marketplace?",
+      "Buying is safe when the marketplace verifies its sellers and guarantees orders, which is why 1BoxOffice backs every purchase with a 150% money-back guarantee and has operated continuously since 2006."
+    ],
+    [
+      "3. How much are La Liga tickets?",
+      "Standard resale seats typically cost £35 to £120 for regular fixtures, rising to £150 to £250 at the Bernabéu and Camp Nou for strong opposition, with exact ranges by club shown in the pricing table on this page."
+    ],
+    [
+      "4. What is the average price of a La Liga ticket?",
+      "Across a full season of resale activity the average standard seat lands between £60 and £100, pulled upwards by the two giants and downwards by midweek matches at mid-table grounds."
+    ],
+    [
+      "5. How much are El Clasico tickets?",
+      "El Clasico operates on its own scale, with standard resale seats typically starting around £250 to £350 and central positions running well past £600, and prices climb rather than fall as the match approaches."
+    ],
+    [
+      "6. Can I buy La Liga tickets without a club membership?",
+      "Yes, resale purchases require no socio membership, residency or purchase history, which makes the resale market the standard route for non-members and international visitors."
+    ],
+    [
+      "7. When do La Liga tickets go on sale?",
+      "Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was published on 30 June 2026."
+    ],
+    [
+      "8. Do La Liga ticket prices change with team form?",
+      "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+    ],
+    [
+      "9. Can I buy last minute La Liga tickets?",
+      "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though El Clasico and the derbies are the exceptions where late availability is thin and prices stay firm."
+    ],
+    [
+      "10. How do I get tickets for sold out La Liga matches?",
+      "A sell-out through club channels does not mean no seats exist, because socios and season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+    ],
+    [
+      "11. Can I buy La Liga tickets for a group?",
+      "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together."
+    ],
+    [
+      "12. Are there lower-priced La Liga tickets?",
+      "The most affordable routes are autumn fixtures, midweek rounds, Preferencia and upper-tier seats and matches at mid-table or promoted clubs, where entry starts around £35."
+    ],
+    [
+      "13. Which La Liga tickets are easiest to get?",
+      "Fixtures between mid-table clubs outside the derby calendar carry the widest availability and softest prices, particularly early-season matches before the table takes shape."
+    ],
+    [
+      "14. What do La Liga hospitality tickets include?",
+      "Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Bernabéu and Camp Nou."
+    ],
+    [
+      "15. What is included with La Liga VIP tickets?",
+      "VIP tiers add fine dining, halfway-line or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price."
+    ],
+    [
+      "16. How are La Liga tickets delivered?",
+      "Most orders arrive digitally by mobile transfer, wallet pass or e-ticket PDF, with the exact method stated in each listing's notes, and delivery completes in time for entry even on same-day purchases."
+    ],
+    [
+      "17. Can international fans buy La Liga tickets?",
+      "Yes, digital delivery works identically worldwide, so buyers across the Gulf, Europe, Asia and the Americas receive Spanish football tickets the same way as buyers in Spain, with no residency requirement."
+    ],
+    [
+      "18. Is La Liga the same as the Primera Division?",
+      "Yes, Primera División is the traditional name for Spain's top flight and LaLiga EA Sports is its current branding, so tickets for either name mean the same 20-club competition."
+    ],
+    [
+      "19. Where do away fans sit at La Liga matches?",
+      "Visiting supporters get a small designated section distributed through their own club, and because away followings in Spain are modest, neutral buyers and low-key travelling fans routinely sit in the home lateral stands."
+    ],
+    [
+      "20. When does the 2026/27 La Liga season start?",
+      "The season opens on the weekend of 15 August 2026, with Barcelona hosting Athletic Club and Real Madrid facing Real Sociedad, and runs to the final round on Sunday 30 May 2027."
+    ]
+  ],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/la-liga-tickets",
+    "fetched_at": "2026-10-07T07:08:58.430519+00:00",
+    "sha256": "2a21aade3c6698da3be2e039cbb1e861a5d840727c1386e79f1476b008a7be9f",
+    "section_count": 22,
+    "editorial_status": "available",
+    "table_count": 5
+  }
+}

@@ -1,0 +1,18 @@
+{% for field in fields %}
+  <div class="hp-edit-field hp-se-field{% if field.name == 'background_image_url' or field.name == 'image_url' or field.name|slice:'-6:' == '_image' or field.name|slice:'-7:' == '_upload' or field.name|slice:'0:13' == 'mosaic_image_' or field.name|slice:'0:18' == 'marketplace_image_' %} hp-edit-field--image{% endif %}">
+    <label class="be-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+    {{ field }}
+    {% if field.name == 'background_image_url' or field.name == 'image_url' or field.name|slice:'-6:' == '_image' or field.name|slice:'0:13' == 'mosaic_image_' or field.name|slice:'0:18' == 'marketplace_image_' %}
+      <div class="cms-image-preview" data-cms-image-preview-for="{{ field.id_for_label }}" hidden>
+        <img alt="Preview" class="cms-image-preview__img">
+      </div>
+    {% endif %}
+    {% if field.name|slice:'-7:' == '_upload' %}
+      <div class="cms-image-preview" data-cms-image-preview-for="{{ field.id_for_label }}" hidden>
+        <img alt="Upload preview" class="cms-image-preview__img">
+      </div>
+    {% endif %}
+    {% if field.help_text %}<span class="muted">{{ field.help_text }}</span>{% endif %}
+    {% for error in field.errors %}<span class="muted" style="color:var(--danger)">{{ error }}</span>{% endfor %}
+  </div>
+{% endfor %}

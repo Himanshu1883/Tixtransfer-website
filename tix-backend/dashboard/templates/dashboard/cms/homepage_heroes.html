@@ -1,0 +1,27 @@
+{% extends 'dashboard/base.html' %}
+{% block content %}
+<style>
+.hero-library{max-width:1100px;margin:0 auto;padding:16px}.hero-library h1{font-size:24px;font-weight:500}.hero-library p{color:#657184}.hero-library-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.hero-card,.hero-create{background:#fff;border:1px solid #dde3eb;border-radius:14px;padding:20px}.hero-card img{display:block;width:100%;aspect-ratio:2.67;object-fit:contain;background:#eef1f3;border-radius:8px}.hero-card h2,.hero-create h2{font-size:17px;font-weight:500}.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}.hero-actions form{margin:0}.hero-active{color:#17753e;font-size:12px;font-weight:600}.hero-form{display:grid;gap:14px}.hero-form label{display:block;font-size:13px;margin-bottom:5px}.hero-form input:not([type=file]){width:100%;border:1px solid #d9dfe6;padding:10px;border-radius:8px}.hero-form small{color:#657184}.hero-form .errorlist{color:#b3192a}.hero-create{margin-top:26px}.hero-default{display:flex;align-items:center;justify-content:center;min-height:106px;border-radius:8px;background:#f5f7f7;color:#425367}
+</style>
+<div class="hero-library">
+  <p><a href="{% url 'dashboard:cms-section-edit' section.pk %}">← Back to homepage hero</a></p>
+  <h1>Homepage heroes</h1>
+  <p>Choose the hero shown on the homepage. The default hero keeps its existing content. To remove the entire hero section, use Delete in the homepage section manager.</p>
+  <div class="hero-library-grid">
+    <article class="hero-card"><div class="hero-default">Existing homepage hero</div><h2>Default hero</h2><p>Your current homepage hero, badges and trust content.</p>
+      <div class="hero-actions">{% if active_hero == 'default' %}<span class="hero-active">● Active</span>{% else %}<form method="post">{% csrf_token %}<input type="hidden" name="action" value="activate"><input type="hidden" name="hero_id" value="default"><button class="btn" type="submit">Use default hero</button></form>{% endif %}</div>
+    </article>
+    {% for hero in heroes %}
+    <article class="hero-card"><img src="{{ hero.image_url }}" alt="{{ hero.alt }}"><h2>{{ hero.name }}</h2><p>{{ hero.alt }}</p>
+      <div class="hero-actions">{% if active_hero == hero.id %}<span class="hero-active">● Active</span>{% else %}<form method="post">{% csrf_token %}<input type="hidden" name="action" value="activate"><input type="hidden" name="hero_id" value="{{ hero.id }}"><button class="btn" type="submit">Use hero</button></form>{% endif %}
+      <a class="btn secondary" href="?edit={{ hero.id }}#hero-editor">Edit</a>
+      <form method="post" onsubmit="return confirm('Delete this hero? If it is active, the default hero will be restored.');">{% csrf_token %}<input type="hidden" name="action" value="delete"><input type="hidden" name="hero_id" value="{{ hero.id }}"><button class="btn secondary" type="submit">Delete</button></form></div>
+    </article>{% endfor %}
+  </div>
+  <section id="hero-editor" class="hero-create"><h2>{% if editing %}Edit {{ editing.name }}{% else %}Create a new hero{% endif %}</h2><p>Upload a wide banner. The complete image is shown without cropping; the optional link makes the banner clickable. Please keep this page open while the image uploads.</p>
+    <form method="post" enctype="multipart/form-data" class="hero-form" onsubmit="const b=this.querySelector('button[type=submit]'); if(b){b.disabled=true;b.textContent='Saving…';}">{% csrf_token %}<input type="hidden" name="action" value="{% if editing %}update{% else %}create{% endif %}">{% if editing %}<input type="hidden" name="hero_id" value="{{ editing.id }}">{% endif %}
+    {{ form.non_field_errors }}{% for field in form %}<div><label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{{ field.errors }}{% if field.help_text %}<small>{{ field.help_text }}</small>{% endif %}</div>{% endfor %}
+    {% if editing %}<p>Leave the image empty to keep the current banner. <a href="{{ request.path }}#hero-editor">Create a different hero</a></p>{% endif %}<div><button class="btn" type="submit">Save hero</button></div></form>
+  </section>
+</div>
+{% endblock %}

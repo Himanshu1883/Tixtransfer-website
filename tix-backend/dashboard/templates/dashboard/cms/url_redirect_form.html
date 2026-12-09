@@ -1,0 +1,35 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}{{ title }} · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/url-redirects.css' %}">{% endblock %}
+{% block workspace_topbar %}{% include 'dashboard/includes/workspace_topbar.html' with search_placeholder='Search the admin…' %}{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb" aria-label="Breadcrumb">{% for crumb in breadcrumbs %}{% if not forloop.first %}<span>/</span>{% endif %}{% if crumb.url %}<a href="{{ crumb.url }}">{{ crumb.label }}</a>{% else %}<span>{{ crumb.label }}</span>{% endif %}{% endfor %}</nav>
+<header class="ws-heading">
+  <div><div class="ws-eyebrow">Technical SEO</div><h1>{{ title }}</h1><p>Fill in the URL redirect information.</p></div>
+  <div class="ws-heading-actions"><a class="ws-button" href="{{ back_url }}">Back</a><button class="ws-button ws-button--primary" type="submit" form="url-redirect-form">Save</button></div>
+</header>
+
+<section class="ws-panel ur-form-panel">
+  <header><div><h2>URL redirect</h2><p>Use paths on this site, such as <code>/en/old-page</code>. A full storefront link is converted to its path.</p></div></header>
+  {% if form.non_field_errors %}<div class="ur-alert" role="alert">{% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+  <form id="url-redirect-form" method="post" novalidate>
+    {% csrf_token %}
+    <div class="ur-fields">
+      {% for field in form %}{% if field.name != 'status' and field.name != 'sitemap_status' %}
+      <div class="ur-field{% if field.errors %} ur-field--error{% endif %}">
+        <label for="{{ field.id_for_label }}">{{ field.label }}{% if field.name != 'target_url' %} <span aria-hidden="true">*</span>{% endif %}</label>
+        {{ field }}
+        {% if field.name == 'target_url' %}<span class="ur-help">Not needed for 404 or 410.</span>{% endif %}
+        {% for error in field.errors %}<span class="ur-error">{{ error }}{% if field.name == 'source_url' and duplicate %} <a href="{% url 'dashboard:url-redirect-edit' duplicate.pk %}">Edit it</a>{% endif %}</span>{% endfor %}
+      </div>
+      {% endif %}{% endfor %}
+      <div class="ur-field ur-field--wide ur-checks">
+        <label class="ur-check" for="{{ form.status.id_for_label }}">{{ form.status }} Status <span class="ur-help">Active redirect</span></label>
+        <label class="ur-check" for="{{ form.sitemap_status.id_for_label }}">{{ form.sitemap_status }} Show sitemap</label>
+      </div>
+    </div>
+    <footer class="ur-form-actions"><a class="ws-button" href="{{ back_url }}">Back</a><button class="ws-button ws-button--primary" type="submit">Save</button></footer>
+  </form>
+</section>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/workspace.js' %}" defer></script>{% endblock %}

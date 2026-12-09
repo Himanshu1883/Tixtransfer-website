@@ -1,0 +1,496 @@
+{
+  "andrea-bocelli-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Andrea Bocelli",
+      "href": ""
+    }
+  ],
+  "beyonce-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Beyonce",
+      "href": ""
+    }
+  ],
+  "coldplay-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Coldplay",
+      "href": ""
+    }
+  ],
+  "dave-chappelle-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Dave Chappelle",
+      "href": ""
+    }
+  ],
+  "ed-sheeran-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Ed Sheeran",
+      "href": "https://www.1boxoffice.com/en/ed-sheeran-tickets"
+    }
+  ],
+  "kevin-hart-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Kevin Hart",
+      "href": ""
+    }
+  ],
+  "lady-gaga-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Lady Gaga",
+      "href": ""
+    }
+  ],
+  "taylor-swift-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Taylor Swift",
+      "href": ""
+    }
+  ],
+  "celine-dion-tickets": [
+    {
+      "label": "Pop",
+      "href": "https://www.1boxoffice.com/en/pop-tickets"
+    },
+    {
+      "label": "Celine Dion",
+      "href": ""
+    }
+  ],
+  "john-legend-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " John Legend Tickets ",
+      "href": ""
+    }
+  ],
+  "alicia-keys-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Alicia Keys",
+      "href": ""
+    }
+  ],
+  "tom-jones-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Tom Jones Tickets ",
+      "href": ""
+    }
+  ],
+  "james-blunt-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " James Blunt Tickets ",
+      "href": ""
+    }
+  ],
+  "chris-tucker-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Chris Tucker",
+      "href": ""
+    }
+  ],
+  "hans-zimmer-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Hans Zimmer",
+      "href": ""
+    }
+  ],
+  "bassem-youssef-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Bassem Youssef",
+      "href": ""
+    }
+  ],
+  "oasis-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Oasis",
+      "href": ""
+    }
+  ],
+  "christina-aguilera-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Christina Aguilera",
+      "href": "https://www.1boxoffice.com/en/christina-aguilera-tickets"
+    },
+    {
+      "label": "Christina Aguilera",
+      "href": ""
+    }
+  ],
+  "katy-perry-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Katy Perry Tickets ",
+      "href": ""
+    }
+  ],
+  "jennifer-lopez-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Jennifer Lopez Tickets ",
+      "href": ""
+    }
+  ],
+  "sting-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Sting Tickets ",
+      "href": ""
+    }
+  ],
+  "lewis-capaldi-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Lewis Capaldi",
+      "href": ""
+    }
+  ],
+  "john-mayer-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "John Mayer",
+      "href": ""
+    }
+  ],
+  "ricky-martin-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Ricky Martin",
+      "href": ""
+    }
+  ],
+  "mariah-carey-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Mariah Carey",
+      "href": ""
+    }
+  ],
+  "enrique-iglesias-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Enrique Iglesias Tickets ",
+      "href": ""
+    }
+  ],
+  "shakira-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Shakira",
+      "href": ""
+    }
+  ],
+  "asap-rocky-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "A$AP Rocky",
+      "href": ""
+    }
+  ],
+  "russell-peters-tickets": [
+    {
+      "label": "Stand Up Comedy",
+      "href": "https://www.1boxoffice.com/en/stand-up-comedy-tickets"
+    },
+    {
+      "label": "Russell Peters",
+      "href": ""
+    }
+  ],
+  "professor-brian-cox-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Professor Brian Cox Tickets ",
+      "href": ""
+    }
+  ],
+  "counting-crows-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " Counting Crows Tickets ",
+      "href": ""
+    }
+  ],
+  "flow-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " FLOW Tickets ",
+      "href": ""
+    }
+  ],
+  "bts-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/en/"
+    },
+    {
+      "label": "Music & Show Tickets",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets"
+    },
+    {
+      "label": "Concerts",
+      "href": "https://www.1boxoffice.com/en/music-and-show-tickets/en/concert-tickets"
+    },
+    {
+      "label": " BTS Tickets ",
+      "href": ""
+    }
+  ],
+  "abba-voyage-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "ABBA Voyage London",
+      "href": ""
+    }
+  ],
+  "alabama-shakes-tickets": [
+    {
+      "label": "Alternative & Indie",
+      "href": "https://www.1boxoffice.com/en/alternative-indie-tickets"
+    },
+    {
+      "label": "Alabama Shakes",
+      "href": "https://www.1boxoffice.com/en/alabama-shakes-tickets"
+    },
+    {
+      "label": "Alabama Shakes",
+      "href": ""
+    }
+  ],
+  "hannah-cohen-tickets": [
+    {
+      "label": "Alternative & Indie",
+      "href": "https://www.1boxoffice.com/en/alternative-indie-tickets"
+    },
+    {
+      "label": "Hannah Cohen",
+      "href": "https://www.1boxoffice.com/en/hannah-cohen-tickets"
+    },
+    {
+      "label": "Hannah Cohen",
+      "href": ""
+    }
+  ],
+  "fadel-chaker-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Fadel Chaker",
+      "href": ""
+    }
+  ],
+  "max-amini-tickets": [
+    {
+      "label": "Home",
+      "href": "https://www.1boxoffice.com/"
+    },
+    {
+      "label": "Stand Up Comedy",
+      "href": "https://www.1boxoffice.com/en/stand-up-comedy-tickets"
+    },
+    {
+      "label": "Max Amini",
+      "href": ""
+    }
+  ],
+  "kanye-west-tickets": [
+    {
+      "label": "Concert",
+      "href": "https://www.1boxoffice.com/en/concert-tickets"
+    },
+    {
+      "label": "Kanye West",
+      "href": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{% comment %}Edit actions for accordion / nav rows (CMS nav item and/or catalog entity).{% endcomment %}
+<span class="nav-acc__actions">
+  {% if node.extra.admin_edit_url %}
+    <a class="nav-acc__edit" href="{{ node.extra.admin_edit_url }}" onclick="event.stopPropagation()">Edit catalog</a>
+  {% endif %}
+  {% if node.id and node.extra.source != 'catalog' %}
+    <span class="nav-status{% if not node.is_visible %} nav-status--hidden{% endif %}">{% if node.is_visible %}Visible{% else %}Hidden{% endif %}</span>
+    <button class="nav-acc__edit" type="submit" form="topbar-nav-action" formaction="{% url 'dashboard:cms-nav-item-visibility' node.id %}" name="visible" value="{% if node.is_visible %}0{% else %}1{% endif %}" onclick="event.stopPropagation()">{% if node.is_visible %}Hide{% else %}Show{% endif %}</button>
+    <a class="nav-acc__edit" href="{% url 'dashboard:cms-nav-item-edit' node.id %}" onclick="event.stopPropagation()">Edit</a>
+    <a class="nav-acc__edit nav-acc__edit--danger" href="{% url 'dashboard:cms-nav-item-delete' node.id %}" onclick="event.stopPropagation()">Delete</a>
+  {% endif %}
+</span>

@@ -1,0 +1,40 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}Login &amp; signup{% endblock %}
+{% block subtitle %}Modal copy for login, sign up, forgot password, and reset password — consumed by the storefront CMS API.{% endblock %}
+{% block content %}
+<div class="be pui-layout">
+  <div class="be-blocks pui-toolbar" role="toolbar">
+    <span class="be-blocks__label">Tools</span>
+    <a class="hp-se-pill-link hp-se-pill-link--primary" href="{% url 'dashboard:cms-page-settings' 'auth' %}">Page slug &amp; SEO</a>
+    <span class="be-muted pui-toolbar__note">API: /api/cms/auth/</span>
+  </div>
+  <div class="cms-grid pui-grid">
+    <div>
+      {% for section in sections %}
+        <section class="cms-panel" id="section-{{ section.key }}">
+          <div class="cms-panel-head">
+            <div>
+              <div class="cms-kicker">{{ section.key }}</div>
+              <div>{{ section.heading|default:section.key }}{% if not section.is_visible %} <span class="hp-ws-pill">Hidden</span>{% endif %}</div>
+            </div>
+            <div class="cms-actions">
+              <a class="hp-se-pill-link" href="{% url 'dashboard:cms-auth-section-edit' section.pk %}">Edit copy</a>
+            </div>
+          </div>
+          {% if section.subheading %}
+            <p class="be-muted cms-section-copy">{{ section.subheading }}</p>
+          {% endif %}
+        </section>
+      {% empty %}
+        <p class="be-muted">No modals configured yet.</p>
+      {% endfor %}
+    </div>
+    <aside class="cms-preview">
+      <div class="cms-kicker">API preview (published)</div>
+      <pre class="be-muted" style="font-size:11px;white-space:pre-wrap;max-height:70vh;overflow:auto">{{ preview_json }}</pre>
+    </aside>
+  </div>
+</div>
+{% endblock %}

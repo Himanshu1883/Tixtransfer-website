@@ -1,0 +1,11 @@
+REFUND FAILED — {{ booking.booking_no }}
+
+The refund of {{ booking.total|money:booking.currency }} could not be made.
+Reason: {{ error }}
+Requested by: {{ requested_by|default:"system" }}
+
+Customer: {{ customer_name|default:"—" }} · {{ booking.email }}
+Event: {{ event_name }}{% if event_date %} · {{ event_date }}{% endif %}
+Tickets: {{ booking.quantity }} x {{ seat }}
+
+Refund it in Stripe, or try again from the order page{% if admin_url %}: {{ admin_url }}{% else %}.{% endif %}

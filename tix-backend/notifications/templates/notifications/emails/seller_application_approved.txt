@@ -1,0 +1,8 @@
+Hi {{ application.first_name }},
+
+Good news — your application to sell tickets with 1BoxOffice has been approved.
+
+Our team will be in touch shortly with the next steps for setting up your seller account.
+
+Thank you for joining our seller community.
+The 1BoxOffice team

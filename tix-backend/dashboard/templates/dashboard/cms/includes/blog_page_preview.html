@@ -1,0 +1,155 @@
+{% load cms_preview static %}
+<link rel="stylesheet" href="{% static 'dashboard/venues-directory-preview.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/company-pages-preview.css' %}">
+{% with page=preview %}
+<div class="hp-preview bl-preview" data-hp-preview>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% for section in page.sections %}
+    {% if section.is_visible and section.key == 'hero' %}
+      {% with hero_bg=section|hero_bg_url %}
+      <section class="bl-hero{% if hero_bg %} bl-hero--bg{% endif %}" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}"{% if hero_bg %} style="--bl-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+        <div class="bl-hero__copy">
+          {% if section.subheading %}<p class="bl-hero__eyebrow">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h1 class="bl-hero__title">{{ section.heading }}</h1>{% endif %}
+        </div>
+        {% if page.breadcrumbs %}
+          <nav class="bl-hero__crumbs" aria-label="Breadcrumb">
+            {% for crumb in page.breadcrumbs %}
+              {% if not forloop.first %}<span class="bl-hero__crumb-sep">/</span>{% endif %}
+              <span class="bl-hero__crumb">{{ crumb.label }}</span>
+            {% endfor %}
+          </nav>
+        {% endif %}
+      </section>
+      {% endwith %}
+    {% endif %}
+  {% endfor %}
+
+  <section class="bl-main">
+    {% for section in page.sections %}
+      {% if section.is_visible and section.key == 'hero' and section.body %}
+        <div class="bl-intro" id="hp-preview-block-{{ section.key }}-intro">{{ section.body|linebreaks }}</div>
+      {% endif %}
+    {% endfor %}
+
+    {% for section in page.sections %}
+      {% if section.is_visible and section.key == 'articles' %}
+        <div id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if blog_show_search and section.extra.search_placeholder %}
+            <div class="bl-search-row">
+              <div class="bl-search">{{ section.extra.search_placeholder }}</div>
+              <span class="bl-search-btn">Search</span>
+            </div>
+          {% endif %}
+          {% if section.extra.categories %}
+            <div class="bl-cats" role="tablist" aria-label="Blog topics">
+              {% for cat in section.extra.categories %}
+                <span class="bl-cat{% if forloop.first %} bl-cat--active{% endif %}">{{ cat.label }}</span>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% endfor %}
+
+    {% if blog_featured %}
+      <article class="bl-feature-card">
+        <div class="bl-feature-card__media">
+          {% if blog_featured.image_url %}<img src="{{ blog_featured.image_url }}" alt="" loading="lazy">{% endif %}
+        </div>
+        <div class="bl-card__body">
+          {% if blog_featured.badge %}<span class="bl-badge">{{ blog_featured.badge }}</span>{% endif %}
+          <strong>{{ blog_featured.title }}</strong>
+          {% if blog_featured.excerpt %}<p class="vp-muted">{{ blog_featured.excerpt }}</p>{% endif %}
+          {% if blog_featured.date %}<p class="bl-date">{{ blog_featured.date }}</p>{% endif %}
+        </div>
+      </article>
+    {% endif %}
+
+    {% for upd in page.sections %}
+      {% if upd.is_visible and upd.key == 'updates' %}
+        <div class="bl-updates" id="hp-preview-block-{{ upd.key }}" data-hp-section-key="{{ upd.key }}">
+          <div>
+            {% if upd.heading %}<h2 class="bl-updates__title">{{ upd.heading }}</h2>{% endif %}
+            {% if upd.body %}<p class="bl-updates__body">{{ upd.body }}</p>{% endif %}
+          </div>
+          <div class="bl-update-links">
+            {% for item in upd.items %}
+              <span class="bl-update-link bl-update-link--{{ item.extra.variant|default:'default' }}">{{ item.title }}</span>
+            {% empty %}
+              <p class="vp-muted">Add update links.</p>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+
+    {% if blog_posts %}
+      <div class="bl-grid">
+        {% for post in blog_posts %}
+          <article class="bl-card">
+            <div class="bl-card__media">
+              {% if post.image_url %}<img src="{{ post.image_url }}" alt="" loading="lazy">{% endif %}
+              {% if post.topic_label %}<span class="bl-topic">{{ post.topic_label }}</span>{% endif %}
+            </div>
+            <div class="bl-card__body">
+              <div class="bl-card__meta">
+                {% if post.badge %}<span class="bl-badge">{{ post.badge }}</span>{% endif %}
+                {% if post.date %}<span class="bl-date">{{ post.date }}</span>{% endif %}
+              </div>
+              <strong>{{ post.title }}</strong>
+              {% if post.excerpt %}<p class="vp-muted bl-excerpt">{{ post.excerpt }}</p>{% endif %}
+              <span class="bl-readmore">Read More →</span>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="vp-muted">No published blog posts yet. Add a post below or run scrape_blog_archive.</p>
+    {% endif %}
+
+    {% if blog_total_pages > 1 %}
+      <nav class="bl-pager" aria-label="Blog pagination">
+        <span class="bl-pager__btn is-disabled">Previous</span>
+        {% for item in blog_pagination_items %}
+          {% if item == 'ellipsis' %}
+            <span class="bl-pager__ellipsis">…</span>
+          {% else %}
+            <span class="bl-pager__num{% if item == 1 %} is-active{% endif %}">{{ item }}</span>
+          {% endif %}
+        {% endfor %}
+        <span class="bl-pager__btn{% if not blog_has_next %} is-disabled{% endif %}">Next</span>
+      </nav>
+    {% endif %}
+  </section>
+
+  {% for section in page.sections %}
+    {% if section.is_visible and section.key == 'newsletter' %}
+      <section class="fp-closing bl-newsletter" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+        <div class="fp-closing__block">
+          {% if section.heading %}<h3>{{ section.heading }}</h3>{% endif %}
+          {% if section.body %}<p>{{ section.body }}</p>{% endif %}
+          <form class="fp-newsletter-form" onsubmit="return false;">
+            <input type="email" placeholder="{{ section.extra.placeholder|default:'Enter your email…' }}" aria-label="Email">
+            <button type="submit">{{ section.cta_label|default:'Subscribe' }}</button>
+          </form>
+        </div>
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endwith %}

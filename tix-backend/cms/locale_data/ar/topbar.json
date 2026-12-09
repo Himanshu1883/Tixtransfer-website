@@ -1,0 +1,73 @@
+{
+  "page": {
+    "title": "شريط الموقع العلوي",
+    "seo_title": "1BoxOffice",
+    "seo_description": "شراء وبيع تذاكر الرياضة والحفلات والفعاليات الحية",
+    "extra": {
+      "locale_label": "AR",
+      "utility_tagline": "أفضل سوق لتذاكر الفعاليات الحية منذ 2006. كل طلب مضمون بنسبة 150%. قد تختلف الأسعار عن القيمة الاسمية.",
+      "search_placeholder": "ابحث عن فريق أو فنان أو فعالية أو مدينة…"
+    }
+  },
+  "menus": {
+    "utility": {"label": "شريط الأدوات"},
+    "primary": {"label": "التنقل الرئيسي"},
+    "actions": {"label": "إجراءات الرأس"}
+  },
+  "nav_items": {
+    "reviews": {"label": "المراجعات"},
+    "track-order": {"label": "تتبع الطلب"},
+    "help": {"label": "المساعدة"},
+    "locale-en": {"label": "English"},
+    "locale-ar": {"label": "العربية"},
+    "football-tickets": {
+      "label": "تذاكر كرة القدم",
+      "extra": {
+        "mega_column_labels": {
+          "tournaments": "البطولات",
+          "teams": "الفرق",
+          "events": "الفعاليات"
+        }
+      }
+    },
+    "music-show-tickets": {
+      "label": "تذاكر الموسيقى والعروض",
+      "extra": {
+        "mega_column_labels": {
+          "categories": "الفئات",
+          "performers": "الفنانون",
+          "events": "الفعاليات"
+        }
+      }
+    },
+    "music-concert": {"label": "حفلات"},
+    "music-concert-overview": {"label": "نظرة عامة على الفئة"},
+    "sports-tickets": {
+      "label": "تذاكر رياضية",
+      "extra": {
+        "mega_column_labels": {
+          "tournaments": "البطولات",
+          "teams": "الفرق",
+          "events": "الفعاليات"
+        }
+      }
+    },
+    "more-tickets": {"label": "المزيد من التذاكر"},
+    "more-browse-by": {"label": "تصفح حسب"},
+    "more-browse-by-venues": {"label": "الملاعب"},
+    "more-browse-by-cities": {"label": "المدن"},
+    "more-browse-by-countries": {"label": "الدول"},
+    "more-help": {"label": "المساعدة"},
+    "more-help-track-order": {"label": "تتبع الطلب"},
+    "more-help-faqs": {"label": "الأسئلة الشائعة"},
+    "more-help-contact-us": {"label": "اتصل بنا"},
+    "more-help-whatsapp-support": {"label": "دعم واتساب"},
+    "more-marketplace": {"label": "السوق"},
+    "more-marketplace-sell-tickets": {"label": "بيع التذاكر"},
+    "more-marketplace-buyer-guarantee": {"label": "ضمان المشتري"},
+    "more-marketplace-about-1boxoffice": {"label": "عن 1BoxOffice"},
+    "more-marketplace-blog": {"label": "المدونة"},
+    "sell-tickets": {"label": "بيع التذاكر"},
+    "login": {"label": "تسجيل الدخول"}
+  }
+}

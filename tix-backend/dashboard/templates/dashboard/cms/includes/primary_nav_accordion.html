@@ -1,0 +1,264 @@
+{% comment %}
+  Nested accordion for primary nav — same tree as GET /api/cms/navigation/ (catalog + CMS children).
+{% endcomment %}
+<div class="nav-acc-tree" data-nav-acc-tree>
+  <ul class="nav-sortable-list nav-sortable-list--roots" data-nav-sortable data-nav-sortable-parent="">
+  {% for sport in primary_nav %}
+    <li class="nav-sortable-list__wrap" data-nav-id="{{ sport.id }}" data-nav-root data-nav-label="{{ sport.label }}">
+    <span class="nav-sortable-row__handle nav-sortable-row__handle--root" draggable="true" title="Drag to reorder menu">⋮⋮</span>
+    <details class="nav-acc nav-acc--sport" id="nav-root-{{ sport.id }}" data-nav-section>
+      <summary class="nav-acc__summary">
+        <span class="nav-acc__title">{{ sport.label }}</span>
+        <span class="nav-acc__meta muted">
+          {% if sport.extra.mega == 'category_tournament_cascade' %}
+          Catalog · categories → tournaments → events
+        {% elif sport.extra.mega == 'tournament_cascade' or sport.extra.mega == 'football_cascade' %}
+            Catalog · tournaments → teams → matches
+          {% elif sport.extra.mega == 'music_category_cascade' %}
+            Catalog · categories → performers → events
+          {% elif sport.extra.mega == 'performer_cascade' %}
+            Catalog · performers → events
+          {% elif sport.extra.mega == 'column_mega' %}
+            CMS · {{ sport.children|length }} column{{ sport.children|length|pluralize }}
+          {% elif sport.extra.mega == 'category_list' %}
+            Catalog · categories
+          {% elif sport.children %}
+            {{ sport.children|length }} link{{ sport.children|length|pluralize }}
+          {% else %}
+            Leaf link
+          {% endif %}
+        </span>
+        {% include "dashboard/cms/includes/nav_row_actions.html" with node=sport %}
+      </summary>
+      <div class="nav-acc__body">
+        <p class="nav-acc__href muted">{{ sport.href }}</p>
+
+        {% if sport.extra.mega == 'tournament_cascade' or sport.extra.mega == 'football_cascade' or sport.extra.mega == 'music_category_cascade' or sport.extra.mega == 'performer_cascade' %}
+          {% include "dashboard/cms/includes/mega_column_titles_panel.html" %}
+        {% endif %}
+        {% if sport.extra.mega == 'category_tournament_cascade' or sport.extra.mega == 'football_cascade' or sport.extra.mega == 'tournament_cascade' or sport.extra.mega == 'music_category_cascade' or sport.extra.mega == 'performer_cascade' %}
+          {% include "dashboard/cms/includes/nav_category_panel.html" %}
+        {% elif sport.extra.mega == 'tournament_cascade' or sport.extra.mega == 'football_cascade' %}
+          {% include "dashboard/cms/includes/catalog_tournament_order_panel.html" %}
+          <details class="nav-acc nav-acc--preview">
+            <summary class="muted">Preview full catalog tree (teams &amp; matches)</summary>
+          {% if sport.children %}
+            {% for tournament in sport.children %}
+              <details class="nav-acc nav-acc--tournament">
+                <summary class="nav-acc__summary">
+                  <span class="nav-acc__title">{{ tournament.label }}</span>
+                  <span class="nav-acc__meta muted">{{ tournament.children|length }} team{{ tournament.children|length|pluralize }}</span>
+                  {% include "dashboard/cms/includes/nav_row_actions.html" with node=tournament %}
+                </summary>
+                <div class="nav-acc__body">
+                  <p class="nav-acc__href muted">{{ tournament.href }}</p>
+                  {% for team in tournament.children %}
+                    <details class="nav-acc nav-acc--team">
+                      <summary class="nav-acc__summary">
+                        <span class="nav-acc__title">{{ team.label }}</span>
+                        <span class="nav-acc__meta muted">{{ team.children|length }} match{{ team.children|length|pluralize:"es" }}</span>
+                        {% include "dashboard/cms/includes/nav_row_actions.html" with node=team %}
+                      </summary>
+                      <div class="nav-acc__body">
+                        <p class="nav-acc__href muted">{{ team.href }}</p>
+                        {% for match in team.children %}
+                          <div class="nav-acc nav-acc--match nav-acc--match-row">
+                            <div class="nav-acc__summary nav-acc__summary--leaf">
+                              <span class="nav-acc__title">{{ match.label }}</span>
+                              {% include "dashboard/cms/includes/nav_row_actions.html" with node=match %}
+                            </div>
+                            <p class="nav-acc__href muted nav-acc__href--inline">{{ match.href }}</p>
+                          </div>
+                        {% empty %}
+                          <p class="muted">No upcoming matches for this team in the catalog.</p>
+                        {% endfor %}
+                      </div>
+                    </details>
+                  {% empty %}
+                    <p class="muted">No teams found for this tournament.</p>
+                  {% endfor %}
+                </div>
+              </details>
+            {% endfor %}
+          {% else %}
+            <p class="muted">No tournaments in the catalog yet. Sync events to populate this menu.</p>
+          {% endif %}
+          </details>
+        {% elif sport.extra.mega == 'music_category_cascade' %}
+          {% include "dashboard/cms/includes/music_category_panel.html" with panel=sport.music_category_panel %}
+          <details class="nav-acc nav-acc--preview" open>
+            <summary class="muted">Manage artists &amp; events</summary>
+          {% if sport.children %}
+            {% for category in sport.children %}
+              <details class="nav-acc nav-acc--tournament"{% if forloop.first %} open{% endif %}>
+                <summary class="nav-acc__summary">
+                  <span class="nav-acc__title">{{ category.label }}</span>
+                  <span class="nav-acc__meta muted">{{ category.children|length }} performer{{ category.children|length|pluralize }}</span>
+                  {% include "dashboard/cms/includes/nav_row_actions.html" with node=category %}
+                </summary>
+                <div class="nav-acc__body">
+                  <p class="nav-acc__href muted">{{ category.href }}</p>
+                  {% if category.extra.source == "cms" %}
+                    {% include "dashboard/cms/includes/nav_catalog_picker_embed.html" with nav_item_id=category.id nav_catalog_picker_kinds=music_category_picker_kinds %}
+                  {% endif %}
+                  {% include "dashboard/cms/includes/music_performer_column_panel.html" %}
+                  {% for performer in category.children %}
+                    <details class="nav-acc nav-acc--team">
+                      <summary class="nav-acc__summary">
+                        <span class="nav-acc__title">{{ performer.label }}</span>
+                        <span class="nav-acc__meta muted">{{ performer.children|length }} event{{ performer.children|length|pluralize }}</span>
+                        {% include "dashboard/cms/includes/nav_row_actions.html" with node=performer %}
+                      </summary>
+                      <div class="nav-acc__body">
+                        <p class="nav-acc__href muted">{{ performer.href }}</p>
+                        {% for match in performer.children %}
+                          <div class="nav-acc nav-acc--match nav-acc--match-row">
+                            <div class="nav-acc__summary nav-acc__summary--leaf">
+                              <span class="nav-acc__title">{{ match.label }}</span>
+                              {% include "dashboard/cms/includes/nav_row_actions.html" with node=match %}
+                            </div>
+                            <p class="nav-acc__href muted nav-acc__href--inline">{{ match.href }}</p>
+                          </div>
+                        {% empty %}
+                          <p class="muted">No upcoming events for this performer.</p>
+                        {% endfor %}
+                      </div>
+                    </details>
+                  {% empty %}
+                    <p class="muted">No performers for this category in the catalog.</p>
+                  {% endfor %}
+                </div>
+              </details>
+            {% endfor %}
+          {% else %}
+            <p class="muted">No categories yet. Add or import categories above, then sync events.</p>
+          {% endif %}
+          </details>
+        {% elif sport.extra.mega == 'performer_cascade' %}
+          {% if sport.children %}
+            {% for performer in sport.children %}
+              <details class="nav-acc nav-acc--tournament">
+                <summary class="nav-acc__summary">
+                  <span class="nav-acc__title">{{ performer.label }}</span>
+                  <span class="nav-acc__meta muted">{{ performer.children|length }} event{{ performer.children|length|pluralize }}</span>
+                  {% include "dashboard/cms/includes/nav_row_actions.html" with node=performer %}
+                </summary>
+                <div class="nav-acc__body">
+                  <p class="nav-acc__href muted">{{ performer.href }}</p>
+                  {% for match in performer.children %}
+                    <div class="nav-acc nav-acc--match nav-acc--match-row">
+                      <div class="nav-acc__summary nav-acc__summary--leaf">
+                        <span class="nav-acc__title">{{ match.label }}</span>
+                        {% include "dashboard/cms/includes/nav_row_actions.html" with node=match %}
+                      </div>
+                      <p class="nav-acc__href muted nav-acc__href--inline">{{ match.href }}</p>
+                    </div>
+                  {% empty %}
+                    <p class="muted">No upcoming events for this performer.</p>
+                  {% endfor %}
+                </div>
+              </details>
+            {% endfor %}
+          {% else %}
+            <p class="muted">No performers in the catalog yet. Sync events to populate this menu.</p>
+          {% endif %}
+        {% elif sport.extra.mega == 'column_mega' %}
+          {% if primary_menu %}
+            <div class="cms-actions" style="margin:8px 0;">
+              <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ primary_menu.pk }}&parent={{ sport.id }}">Add empty column</a>
+            </div>
+          {% endif %}
+          <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ sport.id }}">
+            {% for column in sport.children %}
+              <li class="nav-sortable-list__wrap nav-sortable-list__wrap--column" draggable="true" data-nav-id="{{ column.id }}">
+                <span class="nav-sortable-row__handle" title="Drag column">⋮⋮</span>
+                <details class="nav-acc nav-acc--tournament" open>
+                  <summary class="nav-acc__summary">
+                    <span class="nav-acc__title">{{ column.label }}</span>
+                    <span class="nav-acc__meta muted">{{ column.children|length }} link{{ column.children|length|pluralize }}</span>
+                    {% include "dashboard/cms/includes/nav_row_actions.html" with node=column %}
+                  </summary>
+                  <div class="nav-acc__body">
+                    <p class="nav-acc__href muted">View all → {{ column.href }}</p>
+                    {% include "dashboard/cms/includes/nav_catalog_picker_embed.html" with nav_item_id=column.id nav_catalog_picker_kinds=column_mega_picker_kinds %}
+                    <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ column.id }}">
+                      {% for link in column.children %}
+                        <li class="nav-sortable-row" draggable="true" data-nav-id="{{ link.id }}">
+                          <span class="nav-sortable-row__handle" title="Drag link">⋮⋮</span>
+                          <div class="nav-sortable-row__main">
+                            <span class="nav-sortable-row__title">{{ link.label }}</span>
+                            <span class="muted nav-sortable-row__meta">{{ link.href }}</span>
+                          </div>
+                          <div class="nav-sortable-row__actions">
+                            {% include "dashboard/cms/includes/nav_row_actions.html" with node=link %}
+                          </div>
+                        </li>
+                      {% empty %}
+                        <li class="muted">No links — search the catalog above.</li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </details>
+              </li>
+            {% empty %}
+              <li class="muted">No columns yet. Search the catalog or add an empty column.</li>
+            {% endfor %}
+          </ul>
+        {% elif sport.extra.mega == 'category_list' %}
+          <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ sport.id }}">
+          {% for child in sport.children %}
+            <li class="nav-sortable-row" draggable="true" data-nav-id="{{ child.id }}">
+              <span class="nav-sortable-row__handle">⋮⋮</span>
+              <div class="nav-sortable-row__main">
+                <span class="nav-sortable-row__title">{{ child.label }}</span>
+                <span class="muted nav-sortable-row__meta">{{ child.href }}</span>
+              </div>
+              <div class="nav-sortable-row__actions">{% include "dashboard/cms/includes/nav_row_actions.html" with node=child %}</div>
+            </li>
+          {% empty %}
+            <li class="muted">No categories in the catalog.</li>
+          {% endfor %}
+          </ul>
+        {% elif sport.children %}
+          <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ primary_menu.pk }}&parent={{ sport.id }}">Add link</a>
+          <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ sport.id }}">
+          {% for child in sport.children %}
+            <li class="nav-sortable-list__wrap" draggable="true" data-nav-id="{{ child.id }}">
+              <span class="nav-sortable-row__handle">⋮⋮</span>
+              <details class="nav-acc nav-acc--cms">
+                <summary class="nav-acc__summary nav-acc__summary--leaf">
+                  <span class="nav-acc__title">{{ child.label }}</span>
+                  {% include "dashboard/cms/includes/nav_row_actions.html" with node=child %}
+                </summary>
+                <div class="nav-acc__body nav-acc__body--leaf">
+                  <p class="nav-acc__href muted">{{ child.href }}</p>
+                  {% if child.children %}
+                    <ul class="nav-sortable-list" data-nav-sortable data-nav-sortable-parent="{{ child.id }}">
+                      {% for sub in child.children %}
+                        <li class="nav-sortable-row" draggable="true" data-nav-id="{{ sub.id }}">
+                          <span class="nav-sortable-row__handle">⋮⋮</span>
+                          <div class="nav-sortable-row__main">
+                            <span class="nav-sortable-row__title">{{ sub.label }}</span>
+                          </div>
+                          <div class="nav-sortable-row__actions">{% include "dashboard/cms/includes/nav_row_actions.html" with node=sub %}</div>
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  {% endif %}
+                </div>
+              </details>
+            </li>
+          {% endfor %}
+          </ul>
+        {% else %}
+          <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ primary_menu.pk }}&parent={{ sport.id }}">Add link</a>
+          <p class="muted">No links yet. Add a link below or edit this menu’s settings.</p>
+        {% endif %}
+      </div>
+    </details>
+    </li>
+  {% empty %}
+    <p class="muted">Primary menu is empty.</p>
+  {% endfor %}
+  </ul>
+</div>

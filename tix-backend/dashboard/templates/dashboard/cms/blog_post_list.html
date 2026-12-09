@@ -1,0 +1,49 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block main_class %} main--blog{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/blog-editor.css' %}?v=20261116-blog-workspace">{% endblock %}
+{% block heading %}Blog &amp; News{% endblock %}
+{% block subtitle %}Create articles, save drafts, and publish updates to the storefront blog.{% endblock %}
+{% block top_actions %}
+  <a class="btn secondary" href="{% url 'dashboard:blog-layout' %}">Blog page layout</a>
+  <a class="btn" href="{% url 'dashboard:blog-post-add' %}">+ Write new post</a>
+{% endblock %}
+{% block content %}
+<nav class="bl-list-tabs" aria-label="Filter posts">
+  {% for key, label, count in status_tabs %}
+    <a href="?status={{ key }}{% if search %}&amp;q={{ search|urlencode }}{% endif %}" class="{% if status == key %}is-active{% endif %}">{{ label }} <small>{{ count }}</small></a>
+  {% endfor %}
+</nav>
+<form method="get" class="table-wrap bl-list-search">
+  <input type="hidden" name="status" value="{{ status }}">
+  <input class="input" type="search" name="q" aria-label="Search blog posts" value="{{ search }}" placeholder="Search title, author, category or excerpt…">
+  <button class="btn" type="submit">Search</button>
+  {% if search %}<a class="btn secondary" href="?status={{ status }}">Clear</a>{% endif %}
+</form>
+
+<div class="bl-list-grid">
+  {% if page_obj.number == 1 and not search %}
+    <a class="bl-new-card" href="{% url 'dashboard:blog-post-add' %}"><span>+</span>Write a new post</a>
+  {% endif %}
+  {% for post in posts %}
+    <a class="bl-list-card" href="{% url 'dashboard:blog-post-edit' post.pk %}">
+      <div class="bl-list-card__media">
+        {% if post.image_url %}<img src="{{ post.image_url }}" alt="" loading="lazy">{% endif %}
+        <div class="bl-list-card__flags">
+          {% if post.is_published %}<span class="is-live">Published</span>{% else %}<span>Draft</span>{% endif %}
+          {% if post.is_featured %}<span class="is-feat">★ Featured</span>{% endif %}
+        </div>
+      </div>
+      <div class="bl-list-card__body">
+        <strong>{{ post.title }}</strong>
+        <small>{{ post.category_label|default:"No category" }} · {{ post.published_at|date:"d M Y"|default:"No date" }}{% if not post.content_html %} · card only{% endif %}</small>
+      </div>
+    </a>
+  {% empty %}
+    <p class="muted">No posts match.</p>
+  {% endfor %}
+</div>
+{% if page_obj.paginator.num_pages > 1 %}
+  {% include "dashboard/includes/directory_pagination.html" with result_label="posts" %}
+{% endif %}
+{% endblock %}

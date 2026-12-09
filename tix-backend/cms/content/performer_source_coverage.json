@@ -1,0 +1,356 @@
+[
+  {
+    "slug": "abba-voyage-tickets",
+    "url": "https://www.1boxoffice.com/en/abba-voyage-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "01be6c41341c6af84aa7698fc75d84f43485d0329698710fbe1d783a0e126923"
+  },
+  {
+    "slug": "alabama-shakes-tickets",
+    "url": "https://www.1boxoffice.com/en/alabama-shakes-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "183593cd60677ac867cf705c3d0d443cdae29de190bd13b5b1e84f80b05699d8"
+  },
+  {
+    "slug": "alicia-keys-tickets",
+    "url": "https://www.1boxoffice.com/en/alicia-keys-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "c0380d05d2e258e1de7c4945f89326c8a52c7495fc1a76e6a0ad8a48398579d3"
+  },
+  {
+    "slug": "andrea-bocelli-tickets",
+    "url": "https://www.1boxoffice.com/en/andrea-bocelli-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 3,
+    "sha256": "9706519d24121e0d25790b4fb39755611b4f72c2fcab8bf321d205ef9cccd4b4"
+  },
+  {
+    "slug": "asap-rocky-tickets",
+    "url": "https://www.1boxoffice.com/en/asap-rocky-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 4,
+    "sha256": "08cd5201491ce27f1b3f74734cb616290a1ad86fe0f7e61730c7f27b0f40fe22"
+  },
+  {
+    "slug": "basketball-team-tickets",
+    "url": "https://www.1boxoffice.com/en/basketball-team-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "bassem-youssef-tickets",
+    "url": "https://www.1boxoffice.com/en/bassem-youssef-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "c9afb361012af37e00c4ba44f9fa3e9e0f98f810f78c27848926ae56f801c93e"
+  },
+  {
+    "slug": "beyonce-tickets",
+    "url": "https://www.1boxoffice.com/en/beyonce-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "fe34b13d202eb910fdedf723dbfaa6126e5c5f5a1e1f96a755b204a65210eb03"
+  },
+  {
+    "slug": "bts-tickets",
+    "url": "https://www.1boxoffice.com/en/bts-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "88053f480b3d390aff928a35cbac9df22308c7553718cba86cd2e874f04e0af6"
+  },
+  {
+    "slug": "celine-dion-tickets",
+    "url": "https://www.1boxoffice.com/en/celine-dion-tickets",
+    "status": "available",
+    "sections": 25,
+    "tables": 8,
+    "sha256": "18bd4f97733cd4746b0fd81082165119876d80bbf9667e1400c02b5c152627c6"
+  },
+  {
+    "slug": "chris-tucker-tickets",
+    "url": "https://www.1boxoffice.com/en/chris-tucker-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "1963e51ef17258ce493e7b0a7a6d489507e08433d6146801700414b436eeec33"
+  },
+  {
+    "slug": "christina-aguilera-tickets",
+    "url": "https://www.1boxoffice.com/en/christina-aguilera-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "57dc6c31a281f5d16410574010d17d72401b4e464e5f4c6785eb75bfa33608b3"
+  },
+  {
+    "slug": "coldplay-tickets",
+    "url": "https://www.1boxoffice.com/en/coldplay-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "5b22c4f7ffc7845204cb423f74cfb8e355d52299d24cd2800db9037f55f4c01d"
+  },
+  {
+    "slug": "counting-crows-tickets",
+    "url": "https://www.1boxoffice.com/en/counting-crows-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "02738764052b8737acf5f5f22b9d71982a3333a47aed39bfc139d8eea6b0740d"
+  },
+  {
+    "slug": "dave-chappelle-tickets",
+    "url": "https://www.1boxoffice.com/en/dave-chappelle-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "3705f9cd7ab781f7a06a59bac1b9eedd3ecc8cacfde7ad91fd07cdc29148ef3f"
+  },
+  {
+    "slug": "ed-sheeran-tickets",
+    "url": "https://www.1boxoffice.com/en/ed-sheeran-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "b78a56a95cae496d592d5e9270cf923fa276d205f07a0c9a83c58fb01c2db763"
+  },
+  {
+    "slug": "enrique-iglesias-tickets",
+    "url": "https://www.1boxoffice.com/en/enrique-iglesias-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "00170861fde71ce2c1ed79a6a8f6be1e1060aa811d401c84e3a6fe09533c8e81"
+  },
+  {
+    "slug": "fadel-chaker-tickets",
+    "url": "https://www.1boxoffice.com/en/fadel-chaker-tickets",
+    "status": "available",
+    "sections": 16,
+    "tables": 4,
+    "sha256": "6eacf70a3dc6118f7831c71f7f164e5b83ae5522db5a900b1eb91116cef53ab3"
+  },
+  {
+    "slug": "flow-tickets",
+    "url": "https://www.1boxoffice.com/en/flow-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "d647420ab18c36da49d96738467887ce60f27f5bd6db79b703435c2e7eaa4ab3"
+  },
+  {
+    "slug": "football-tickets",
+    "url": "https://www.1boxoffice.com/en/football-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "handball-tickets",
+    "url": "https://www.1boxoffice.com/en/handball-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "hannah-cohen-tickets",
+    "url": "https://www.1boxoffice.com/en/hannah-cohen-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "519acff40e5cbf352f0e7b64702e78645590bd8e9c2234cfaadc5472183edabd"
+  },
+  {
+    "slug": "hans-zimmer-tickets",
+    "url": "https://www.1boxoffice.com/en/hans-zimmer-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "2efc3cbb5702f4221878e6317664f4bc8443bf288f5e0d39da037247dbaf04ce"
+  },
+  {
+    "slug": "james-blunt-tickets",
+    "url": "https://www.1boxoffice.com/en/james-blunt-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "88df5cdc023d8951d5073c6a2e78f80b396708bdefbe87461dfd80fac3771ff2"
+  },
+  {
+    "slug": "jennifer-lopez-tickets",
+    "url": "https://www.1boxoffice.com/en/jennifer-lopez-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "c2bb2c526b56464787cd6f081201f597d21faa824df4b440ec4bf51fa5b7cf97"
+  },
+  {
+    "slug": "john-legend-tickets",
+    "url": "https://www.1boxoffice.com/en/john-legend-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "8388147b61a3b5cd75b45fcae88141145a08aade9c711c77faadc675059fa952"
+  },
+  {
+    "slug": "john-mayer-tickets",
+    "url": "https://www.1boxoffice.com/en/john-mayer-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "f41a1da0c7cb3740457aa41ac889c5ee42e553a435ed259aa1052fd0c35e20cc"
+  },
+  {
+    "slug": "kanye-west-tickets",
+    "url": "https://www.1boxoffice.com/en/kanye-west-tickets",
+    "status": "available",
+    "sections": 15,
+    "tables": 5,
+    "sha256": "a3fe9c252d0eb0ebfb19dfc545fcd9814d00479144404d9353a149590f344043"
+  },
+  {
+    "slug": "katy-perry-tickets",
+    "url": "https://www.1boxoffice.com/en/katy-perry-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 1,
+    "sha256": "d9572ae8101c1eac4c7d5565bf57a9593336519ee560c32c3bb6ede9ffd24c14"
+  },
+  {
+    "slug": "kevin-hart-tickets",
+    "url": "https://www.1boxoffice.com/en/kevin-hart-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "65c64956eb2d2a83203103e1a1a8b87f52cd2294da4251b31815726d8a418ee9"
+  },
+  {
+    "slug": "lady-gaga-tickets",
+    "url": "https://www.1boxoffice.com/en/lady-gaga-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "a895c300a9ac061a53d9506bd26be51a4b22a528d05dd79f8f2a457f1bac5232"
+  },
+  {
+    "slug": "lewis-capaldi-tickets",
+    "url": "https://www.1boxoffice.com/en/lewis-capaldi-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 3,
+    "sha256": "d6b01f72360345e5d6e675291460f3ac807735e8c9093a2fbcf36825d5b79da8"
+  },
+  {
+    "slug": "mariah-carey-tickets",
+    "url": "https://www.1boxoffice.com/en/mariah-carey-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "83afdf615111c17b2656e99ff71df5fec82821ddfc0a0302230d8bb4c112d0db"
+  },
+  {
+    "slug": "max-amini-tickets",
+    "url": "https://www.1boxoffice.com/en/max-amini-tickets",
+    "status": "available",
+    "sections": 16,
+    "tables": 8,
+    "sha256": "f4616a14b182b058dfca4cf342352a55a05d3f88009db426a6bc108b1de1b57a"
+  },
+  {
+    "slug": "oasis-tickets",
+    "url": "https://www.1boxoffice.com/en/oasis-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "33a27f0c2b910cf9e8463779730d934fa9227b26524ea833432218eb6828d7f4"
+  },
+  {
+    "slug": "professor-brian-cox-tickets",
+    "url": "https://www.1boxoffice.com/en/professor-brian-cox-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "bb3443eb1a076769c8f19386691906c55a7f40bad202f2ff0c3f7e8e59d23f4e"
+  },
+  {
+    "slug": "ricky-martin-tickets",
+    "url": "https://www.1boxoffice.com/en/ricky-martin-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "d1885cc51e944933fd37470e924d58c081f05aeaf3deca241b2019f78fd1eeb0"
+  },
+  {
+    "slug": "rugby---men's-t20-world-cup-tickets",
+    "url": "https://www.1boxoffice.com/en/rugby---men's-t20-world-cup-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "rugby---men's-tickets",
+    "url": "https://www.1boxoffice.com/en/rugby---men's-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "rugby-team-tickets",
+    "url": "https://www.1boxoffice.com/en/rugby-team-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "russell-peters-tickets",
+    "url": "https://www.1boxoffice.com/en/russell-peters-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 3,
+    "sha256": "388ffe2c0875ed2fbc41f2859a89a1cf196da96d0dff8e86d186d711e1a85fa6"
+  },
+  {
+    "slug": "shakira-tickets",
+    "url": "https://www.1boxoffice.com/en/shakira-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "986183b9b45eada44dbb3e1992e9d0beb122791e4a2bca7fb504e83099349a15"
+  },
+  {
+    "slug": "sports-tickets",
+    "url": "https://www.1boxoffice.com/en/sports-tickets",
+    "status": "excluded",
+    "reason": "Sports entry in upstream artists sitemap"
+  },
+  {
+    "slug": "sting-tickets",
+    "url": "https://www.1boxoffice.com/en/sting-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "079f04fbdd98d47d0ae11992321f9b9ab1bbb8ad5e53290d946bcab55ff309a7"
+  },
+  {
+    "slug": "taylor-swift-tickets",
+    "url": "https://www.1boxoffice.com/en/taylor-swift-tickets",
+    "status": "available",
+    "sections": 13,
+    "tables": 0,
+    "sha256": "911f517441727da13840b97205ac5f94c25a9208e63a546853c331ed5075aa0d"
+  },
+  {
+    "slug": "tom-jones-tickets",
+    "url": "https://www.1boxoffice.com/en/tom-jones-tickets",
+    "status": "not_provided",
+    "sections": 3,
+    "tables": 0,
+    "sha256": "11f4dec670863aa8821850e87c3874ed072ed836acc3e63882b1419e75b884b6"
+  }
+]

@@ -1,0 +1,12 @@
+{% autoescape off %}Hi {{ first_name }},
+
+We're sorry — the seller couldn't complete your booking for {{ event_name }} (order {{ booking.booking_no }}).
+
+{% if refunded %}We've refunded your payment of {{ booking.total|money:booking.currency }} in full. It usually reaches your account within 5–10 working days.{% else %}Our team has been notified and will refund your payment in full and contact you shortly.{% endif %}
+
+{{ booking.quantity }} x {{ seat }} — {{ event_name }}{% if event_date %}, {{ event_date }}{% endif %}
+
+Find other tickets: {{ site_url }}
+
+Team 1BoxOffice
+{% endautoescape %}

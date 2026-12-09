@@ -1,0 +1,200 @@
+{% load cms_preview static %}
+<link rel="stylesheet" href="{% static 'dashboard/venues-directory-preview.css' %}">
+<link rel="stylesheet" href="{% static 'dashboard/company-pages-preview.css' %}">
+{% with page=preview %}
+<div class="hp-preview ab-preview" data-hp-preview>
+  <div class="hp-preview__chrome">
+    <div class="hp-preview__chrome-logo">
+      {% if homepage_logo_url %}
+        <img src="{{ homepage_logo_url }}" alt="1BoxOffice" class="hp-preview__logo-img" data-logo-fallback>
+        <span class="hp-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+      {% else %}
+        <span class="hp-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+      {% endif %}
+    </div>
+    <div class="hp-preview__chrome-actions">
+      <span class="hp-preview__pill hp-preview__pill--outline">Sell Tickets</span>
+      <span class="hp-preview__pill hp-preview__pill--primary">Login</span>
+    </div>
+  </div>
+
+  {% if page.breadcrumbs %}
+    <nav class="hp-preview__breadcrumbs vp-preview__crumbs" aria-label="Breadcrumb">
+      {% for crumb in page.breadcrumbs %}
+        {% if not forloop.last %}
+          <a href="{{ crumb.href }}">{{ crumb.label }}</a>
+          <span class="hp-preview__crumb-sep">/</span>
+        {% else %}
+          <span>{{ crumb.label }}</span>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+
+  {% for section in page.sections %}
+    {% if not section.is_visible %}{% else %}
+
+      {% if section.key == 'hero' %}
+        {% with hero_bg=section|hero_bg_url %}
+        <section class="fp-hero{% if hero_bg %} fp-hero--bg{% endif %}" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}"{% if hero_bg %} style="--fp-hero-bg: url('{{ hero_bg }}')"{% endif %}>
+          {% if section.heading %}<p class="fp-hero__eyebrow">{{ section.heading }}</p>{% endif %}
+          {% if section.subheading %}<h1 class="fp-hero__title">{{ section.subheading }}</h1>{% elif section.heading %}<h1 class="fp-hero__title">{{ section.heading }}</h1>{% endif %}
+        </section>
+        {% endwith %}
+        {% if section.body %}
+          <div class="ab-intro vp-lead" id="hp-preview-block-{{ section.key }}-intro">{{ section.body|linebreaks }}</div>
+        {% endif %}
+
+      {% elif section.key == 'trust-safety' %}
+        <section class="ab-band" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+          <div class="ab-trust-grid">
+            {% for item in section.items|slice:":6" %}
+              <article class="ab-trust-card">
+                <strong>{{ item.title }}</strong>
+                <p>{{ item.body|truncatechars:120 }}</p>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+
+      {% elif section.key == 'premier-league' or section.key == 'la-liga' %}
+        <section class="ab-band ab-band--alt" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+          <div class="ab-teams">
+            {% for item in section.items|slice:":6" %}
+              <span class="ab-team-pill">{{ item.title }}</span>
+            {% empty %}
+              <p class="vp-muted">Add team links.</p>
+            {% endfor %}
+          </div>
+          {% if section.cta_label %}<span class="ab-cta">{{ section.cta_label }}</span>{% endif %}
+        </section>
+
+      {% elif section.key == 'contact' %}
+        <section class="ab-band" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+          <ul class="ab-contact">
+            {% for item in section.items %}
+              <li><strong>{{ item.title }}</strong> <span>{{ item.body }}</span></li>
+            {% endfor %}
+          </ul>
+        </section>
+
+      {% elif section.key == 'why-us' %}
+        <section class="ab-why" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if section.subheading %}<p class="vp-kicker vp-kicker--light">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title vp-title--light">{{ section.heading }}</h2>{% endif %}
+          <div class="ab-why-grid">
+            {% for item in section.items|slice:":3" %}
+              <article><strong>{{ item.title }}</strong><p>{{ item.body|truncatechars:100 }}</p></article>
+            {% endfor %}
+          </div>
+        </section>
+
+      {% elif section.key == 'reviews' %}
+        <section class="ab-band ab-band--alt" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+          {% if section.heading %}<h2 class="vp-title">{{ section.heading }}</h2>{% endif %}
+          <div class="ab-reviews">
+            {% for item in section.items|slice:":3" %}
+              <article class="ab-review">
+                <span class="ab-stars">★★★★★</span>
+                <strong>{{ item.title }}</strong>
+                <p>{{ item.body|truncatechars:160 }}</p>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+
+      {% elif section.key == 'stats' %}
+        <section class="ab-stats" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          <div class="cp-stat-row">
+            {% for item in section.items %}
+              <div class="cp-stat">
+                <span class="cp-stat__value">{{ item.extra.value|default:item.title }}</span>
+                <span class="cp-stat__label">{{ item.title|default:item.body }}</span>
+              </div>
+            {% endfor %}
+          </div>
+        </section>
+
+      {% elif section.key == 'newsletter' %}
+        <section class="fp-closing" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          <div class="fp-closing__block">
+            {% if section.subheading %}<p class="vp-kicker">{{ section.subheading }}</p>{% endif %}
+            {% if section.heading %}<h3>{{ section.heading }}</h3>{% endif %}
+            {% if section.body %}<p>{{ section.body }}</p>{% endif %}
+            <form class="fp-newsletter-form" onsubmit="return false;">
+              <input type="email" placeholder="{{ section.extra.placeholder|default:'Enter your email…' }}" aria-label="Email">
+              <button type="submit">{{ section.cta_label|default:'Subscribe' }}</button>
+            </form>
+          </div>
+        </section>
+
+      {% else %}
+        {% with layout=about_section_layouts|dict_get:section.key %}
+        {% if layout %}
+        <section class="ab-band{% if layout == 'split-dark' or layout == 'regions' %} ab-band--dark{% elif layout == 'values' %} ab-band--alt{% endif %}" id="hp-preview-block-{{ section.key }}" data-hp-section-key="{{ section.key }}">
+          {% with prose_bg=section|hero_bg_url %}
+          {% if layout == 'regions' and prose_bg %}
+            <div class="ab-bg-photo" style="background-image:url('{{ prose_bg }}')" aria-hidden="true"></div>
+          {% endif %}
+          <div class="ab-band__inner">
+            {% if section.subheading %}<p class="vp-kicker{% if layout == 'split-dark' or layout == 'regions' %} vp-kicker--light{% endif %}">{{ section.subheading }}</p>{% endif %}
+            {% if section.heading %}<h2 class="vp-title{% if layout == 'split-dark' or layout == 'regions' %} vp-title--light{% endif %}">{{ section.heading }}</h2>{% endif %}
+
+            {% if layout == 'regions' %}
+              <div class="ab-regions">
+                {% for item in section.items|slice:":8" %}
+                  <article class="ab-region-card">
+                    {% if item.badge %}<span class="ab-region-flag">{{ item.badge }}</span>{% endif %}
+                    <strong>{{ item.title }}</strong>
+                  </article>
+                {% endfor %}
+              </div>
+            {% elif layout == 'services' %}
+              <div class="ab-services">
+                <ul class="ab-service-list">
+                  {% for item in section.items|slice:":5" %}
+                    <li><strong>{{ item.title }}</strong><p>{{ item.body|truncatechars:100 }}</p></li>
+                  {% endfor %}
+                </ul>
+                <div class="ab-service-photo">{% if prose_bg %}<img src="{{ prose_bg }}" alt="">{% endif %}</div>
+              </div>
+            {% elif layout == 'values' %}
+              <div class="ab-values">
+                {% for item in section.items|slice:":6" %}
+                  <article class="ab-value-card"><strong>{{ item.title }}</strong><p>{{ item.body|truncatechars:120 }}</p></article>
+                {% empty %}
+                  {% if section.body %}<div class="vp-copy">{{ section.body|linebreaks }}</div>{% endif %}
+                {% endfor %}
+              </div>
+            {% elif layout == 'closing' %}
+              <div class="ab-closing vp-copy{% if layout == 'split-dark' %} vp-copy--light{% endif %}">{{ section.body|linebreaks }}</div>
+            {% elif layout == 'split' or layout == 'split-dark' %}
+              <div class="vp-intro">
+                <div class="vp-copy{% if layout == 'split-dark' %} vp-copy--light{% endif %}">{% if section.body %}{{ section.body|linebreaks }}{% endif %}</div>
+                <div class="vp-photo">{% if prose_bg %}<img src="{{ prose_bg }}" alt="">{% endif %}</div>
+              </div>
+            {% else %}
+              <div class="vp-intro">
+                <div class="vp-copy">{{ section.body|linebreaks }}</div>
+                {% if prose_bg %}<div class="vp-photo"><img src="{{ prose_bg }}" alt=""></div>{% endif %}
+              </div>
+            {% endif %}
+          </div>
+          {% endwith %}
+        </section>
+        {% endif %}
+        {% endwith %}
+      {% endif %}
+
+    {% endif %}
+  {% endfor %}
+</div>
+{% endwith %}
+

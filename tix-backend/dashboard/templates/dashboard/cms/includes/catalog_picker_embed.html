@@ -1,0 +1,239 @@
+{% comment %}
+  Inline catalog search + multi-select. Requires: section (PageSection), catalog_picker_kinds (list).
+{% endcomment %}
+{% if catalog_picker_kinds %}
+  <div class="catalog-picker catalog-picker--embed" data-catalog-picker data-section-id="{{ section.pk }}">
+    <h4 class="hp-data-panel__tab-title" style="margin-top:12px">Add from catalog</h4>
+    <p class="muted" style="margin:0 0 8px">
+      Search synced tournaments, events, or teams. Type at least 2 characters, select one or more, then click <strong>Add selected</strong>.
+    </p>
+    {% if catalog_picker_kinds|length > 1 %}
+      <div class="toolbar" style="margin-bottom:8px" role="tablist" aria-label="Catalog type">
+        {% for kind in catalog_picker_kinds %}
+          <button type="button" class="btn secondary btn--compact catalog-picker__kind{% if forloop.first %} is-active{% endif %}" data-kind="{{ kind }}">
+            {% if kind == 'event' %}Events{% elif kind == 'tournament' %}Tournaments{% elif kind == 'performer' %}Performers{% elif kind == 'category' %}Categories{% elif kind == 'team' %}Teams{% else %}{{ kind }}{% endif %}
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+    <label class="catalog-picker__search-wrap">
+      <span class="muted">Search</span>
+      <input type="search" class="input catalog-picker__input" placeholder="Type at least 2 characters…" autocomplete="off" data-picker-input>
+    </label>
+    <ul class="catalog-picker__results" data-picker-results hidden></ul>
+    <p class="muted catalog-picker__empty" data-picker-empty hidden>No matches.</p>
+    <form method="post" action="{% if catalog_picker_add_url %}{{ catalog_picker_add_url }}{% else %}{% url 'dashboard:cms-section-catalog-picker-add' section.pk %}{% endif %}" data-picker-add-form style="margin-top:10px">
+      {% csrf_token %}
+      {% if section.catalog_picker_tabs %}
+        <fieldset class="catalog-picker__tabs">
+          <legend>Show in</legend>
+          <label class="catalog-picker__tab"><input type="checkbox" data-picker-tab-all> All</label>
+          {% for tab in section.catalog_picker_tabs %}
+            <label class="catalog-picker__tab"><input type="checkbox" name="tabs" value="{{ tab }}" data-picker-tab> {{ tab }}</label>
+          {% endfor %}
+        </fieldset>
+        <p class="muted catalog-picker__tab-hint" data-picker-tab-hint>Choose one or more tabs, or All, before adding.</p>
+      {% endif %}
+      <input type="hidden" name="entities" value="" data-picker-entities-input>
+      <button type="submit" class="btn" data-picker-add-btn disabled>Add selected (0)</button>
+    </form>
+  </div>
+  <style>
+    .catalog-picker__results {
+      list-style: none;
+      margin: 8px 0 0;
+      padding: 0;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 8px;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+    .catalog-picker__results li { border-bottom: 1px solid var(--border, #e2e8f0); }
+    .catalog-picker__results li:last-child { border-bottom: none; }
+    .catalog-picker__hit {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      padding: 10px 12px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      font: inherit;
+    }
+    .catalog-picker__hit.is-selected { background: var(--surface-muted, #f1f5f9); }
+    .catalog-picker__hit:hover, .catalog-picker__hit:focus { background: var(--surface-muted, #f1f5f9); }
+    .catalog-picker__hit strong { display: block; }
+    .catalog-picker__hit small { color: var(--muted, #64748b); }
+    .catalog-picker__kind.is-active { font-weight: 600; }
+    .catalog-picker__tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 0 0 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 10px;
+      background: #fff;
+    }
+    .catalog-picker__tabs legend {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted, #64748b);
+      padding: 0 6px;
+    }
+    .catalog-picker__tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border: 1px solid var(--border, #e2e8f0);
+      border-radius: 999px;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .catalog-picker__tab:has(input:checked) {
+      border-color: #d3132a;
+      background: #fff5f6;
+    }
+    .catalog-picker__tab-hint { margin: 0 0 8px; }
+  </style>
+  <script>
+  (function () {
+    document.querySelectorAll('[data-catalog-picker]').forEach(function (root) {
+      if (root.dataset.pickerInit) return;
+      root.dataset.pickerInit = '1';
+      var sectionId = root.getAttribute('data-section-id');
+      var searchUrl = '{% url "dashboard:cms-catalog-picker-search" %}';
+      var kinds = [{% for k in catalog_picker_kinds %}'{{ k }}'{% if not forloop.last %}, {% endif %}{% endfor %}];
+      var activeKind = kinds[0] || 'team';
+      var input = root.querySelector('[data-picker-input]');
+      var results = root.querySelector('[data-picker-results]');
+      var empty = root.querySelector('[data-picker-empty]');
+      var addBtn = root.querySelector('[data-picker-add-btn]');
+      var entitiesInput = root.querySelector('[data-picker-entities-input]');
+      var selected = {};
+      var timer = null;
+
+      function selectionKey(row) {
+        return row.entity_type + ':' + row.entity_id;
+      }
+
+      var tabBoxes = root.querySelectorAll('[data-picker-tab]');
+      var allTabs = root.querySelector('[data-picker-tab-all]');
+      var tabHint = root.querySelector('[data-picker-tab-hint]');
+
+      function tabsChosen() {
+        if (!tabBoxes.length) return true;
+        return Array.prototype.some.call(tabBoxes, function (box) { return box.checked; });
+      }
+
+      function syncAddButton() {
+        var count = Object.keys(selected).length;
+        var ready = tabsChosen();
+        addBtn.disabled = count === 0 || !ready;
+        addBtn.textContent = 'Add selected (' + count + ')';
+        entitiesInput.value = JSON.stringify(Object.values(selected));
+        if (tabHint) tabHint.hidden = ready;
+      }
+
+      if (allTabs) {
+        allTabs.addEventListener('change', function () {
+          Array.prototype.forEach.call(tabBoxes, function (box) { box.checked = allTabs.checked; });
+          syncAddButton();
+        });
+      }
+      Array.prototype.forEach.call(tabBoxes, function (box) {
+        box.addEventListener('change', function () {
+          if (allTabs) {
+            allTabs.checked = Array.prototype.every.call(tabBoxes, function (item) { return item.checked; });
+          }
+          syncAddButton();
+        });
+      });
+
+      root.querySelectorAll('.catalog-picker__kind').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeKind = btn.getAttribute('data-kind');
+          root.querySelectorAll('.catalog-picker__kind').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          runSearch();
+        });
+      });
+
+      function runSearch() {
+        var q = (input.value || '').trim();
+        if (q.length < 2) {
+          results.hidden = true;
+          empty.hidden = true;
+          results.innerHTML = '';
+          return;
+        }
+        var url = searchUrl + '?section=' + encodeURIComponent(sectionId) + '&kind=' + encodeURIComponent(activeKind) + '&q=' + encodeURIComponent(q);
+        fetch(url, { credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            var rows = data.results || [];
+            results.innerHTML = '';
+            if (!rows.length) {
+              results.hidden = true;
+              empty.hidden = false;
+              return;
+            }
+            empty.hidden = true;
+            results.hidden = false;
+            rows.forEach(function (row) {
+              var li = document.createElement('li');
+              var btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = 'catalog-picker__hit';
+              var key = selectionKey(row);
+              if (selected[key]) btn.classList.add('is-selected');
+              btn.innerHTML = '<input type="checkbox" ' + (selected[key] ? 'checked' : '') + ' tabindex="-1" aria-hidden="true" />' +
+                '<span><strong>' + ({mic:'🎤 ',car:'🏎 ',trophy:'🏆 ',football:'⚽ ',tennis:'🎾 ',ticket:'🎟 '}[row.icon] || '') + escapeHtml(row.title) + '</strong><small>' + escapeHtml(row.subtitle || row.detail || '') + '</small></span>';
+              btn.addEventListener('click', function () {
+                if (selected[key]) {
+                  delete selected[key];
+                  btn.classList.remove('is-selected');
+                  btn.querySelector('input').checked = false;
+                } else {
+                  selected[key] = { entity_type: row.entity_type, entity_id: row.entity_id };
+                  btn.classList.add('is-selected');
+                  btn.querySelector('input').checked = true;
+                }
+                syncAddButton();
+              });
+              li.appendChild(btn);
+              results.appendChild(li);
+            });
+          });
+      }
+
+      function escapeHtml(text) {
+        var div = document.createElement('div');
+        div.textContent = text || '';
+        return div.innerHTML;
+      }
+
+      input.addEventListener('input', function () {
+        clearTimeout(timer);
+        timer = setTimeout(runSearch, 280);
+      });
+      var addForm = root.querySelector('[data-picker-add-form]');
+      if (addForm) {
+        addForm.addEventListener('submit', function (event) {
+          if (!tabsChosen()) {
+            event.preventDefault();
+            if (tabHint) tabHint.hidden = false;
+          }
+        });
+      }
+      syncAddButton();
+    });
+  })();
+  </script>
+{% endif %}

@@ -1,0 +1,285 @@
+{% extends "dashboard/base.html" %}
+{% load static %}
+{% block extra_head %}{% include "dashboard/cms/includes/pages_ui_styles.html" %}{% endblock %}
+{% block heading %}{{ manager_title }}{% endblock %}
+{% block subtitle %}{{ manager_subtitle }}{% if performer_edit_url %} · <a href="{{ performer_edit_url }}">Team card background{% if performer_edit_label %} · {{ performer_edit_label }}{% endif %}</a>{% endif %}{% endblock %}
+{% block top_actions %}
+  {% if not tournament_workspace %}<button type="button" class="btn" id="hp-mgr-save-order" disabled>Save changes</button>{% endif %}
+{% endblock %}
+{% block content %}
+{% if tournament_workspace %}
+{% include "dashboard/cms/includes/tournament_workspace.html" %}
+{% else %}
+{% include "dashboard/cms/includes/homepage_manager_styles.html" %}
+
+<div class="hp-mgr-toolbar">
+  <div class="hp-mgr-actions">
+    {% if section_add_hub %}
+      <a class="btn" href="{% url 'dashboard:cms-section-add' %}?hub={{ section_add_hub }}">+ Add section</a>
+    {% else %}
+      <a class="btn" href="{% url 'dashboard:cms-section-add' %}">+ Add section</a>
+    {% endif %}
+    {% if page_settings_href %}
+      <a class="btn secondary" href="{{ page_settings_href }}">Page SEO</a>
+    {% endif %}
+    {% if entity_reload_copy_url %}
+      <form method="post" action="{{ entity_reload_copy_url }}" style="display:inline" onsubmit="return confirm('Reload all section copy from the tournament template? This overwrites CMS text and tables.');">
+        {% csrf_token %}
+        <button class="btn secondary" type="submit">Reload template copy</button>
+      </form>
+    {% endif %}
+    {% if entity_reset_sections_url %}
+      <form method="post" action="{{ entity_reset_sections_url }}" style="display:inline" onsubmit="return confirm(this.dataset.confirm);" data-confirm="{{ entity_reset_sections_confirm|default:'Reset section structure from the default template? Missing sections are added; replace mode may remove custom sections.' }}">
+        {% csrf_token %}
+        <button class="btn secondary" type="submit">Reset section structure</button>
+      </form>
+    {% endif %}
+    {% if primary_nav %}
+      <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-edit' primary_nav.pk %}">Nav mega settings</a>
+      {% if show_tournament_order %}
+        <a class="btn secondary" href="{% url 'dashboard:cms-nav-catalog-tournaments' primary_nav.pk %}">Tournament order</a>
+      {% endif %}
+      {% if show_music_category_panel %}
+        <a class="btn secondary" href="{% url 'dashboard:cms-nav-item-add' %}?menu={{ music_category_panel.menu_id }}&parent={{ music_category_panel.nav_item_id }}">Add music category</a>
+        <form method="post" action="{% url 'dashboard:cms-nav-sync-music-categories' primary_nav.pk %}" style="display:inline">
+          {% csrf_token %}
+          <button class="btn secondary" type="submit">Import categories from catalog</button>
+        </form>
+      {% endif %}
+    {% endif %}
+    {% if frontend_url %}
+      <a class="btn secondary" href="{{ frontend_url }}" target="_blank" rel="noopener">View live site</a>
+    {% endif %}
+  </div>
+  <div class="hp-mgr-toolbar__meta">
+    {% if cms_page.is_published %}
+      <span class="hp-mgr-badge">● Published</span>
+    {% else %}
+      <span class="hp-mgr-badge hp-mgr-badge--muted">Draft</span>
+    {% endif %}
+    {% if manager_last_saved %}
+      <span class="muted">Last saved {{ manager_last_saved|date:"M j, Y g:i A" }}</span>
+    {% endif %}
+  </div>
+</div>
+
+<div class="hp-mgr-shell">
+  <div class="hp-mgr-main">
+    <div class="hp-mgr-groups" id="hp-mgr-sections" data-reorder-url="{{ sections_reorder_url }}">
+      {% for group in section_groups %}
+        <section class="hp-mgr-group" data-group="{{ group.id }}">
+          <div class="hp-mgr-group__head">
+            <span class="hp-mgr-group__label">{{ group.label }}</span>
+          </div>
+          <div class="hp-mgr-list" data-hp-sortable-list>
+            {% for row in group.rows %}
+              <article
+                class="hp-mgr-card{% if not row.section.is_visible %} hp-mgr-card--hidden{% endif %}"
+                data-section-id="{{ row.section.pk }}"
+                data-initial-visible="{% if row.section.is_visible %}true{% else %}false{% endif %}"
+                draggable="true"
+              >
+                <span class="hp-mgr-card__handle" title="Drag to reorder" aria-hidden="true">⋮⋮</span>
+                <div class="hp-mgr-card__snap" data-section-key="{{ row.section.key }}" aria-hidden="true"></div>
+                <div class="hp-mgr-card__body">
+                  <h3>{{ row.title }}</h3>
+                  <p>{{ row.description|truncatechars:72 }}</p>
+                </div>
+                <div class="hp-mgr-card__actions">
+                  <button
+                    type="button"
+                    class="hp-mgr-toggle{% if row.section.is_visible %} is-on{% endif %}"
+                    aria-label="{% if row.section.is_visible %}Hide section{% else %}Show section{% endif %}"
+                    aria-pressed="{% if row.section.is_visible %}true{% else %}false{% endif %}"
+                  ></button>
+                  <a class="btn secondary btn--compact" href="{% url 'dashboard:cms-section-edit' row.section.pk %}">Edit</a>
+                </div>
+              </article>
+            {% endfor %}
+          </div>
+        </section>
+      {% empty %}
+        <p class="muted">No sections yet. Add a section to get started.</p>
+      {% endfor %}
+    </div>
+    {% if manager_api_note %}
+      <p class="muted hp-mgr-api-note">{{ manager_api_note }}</p>
+    {% endif %}
+    {% if order_panel_sport %}
+      {% include "dashboard/cms/includes/catalog_tournament_order_panel.html" with sport=order_panel_sport %}
+    {% endif %}
+    {% if show_music_category_panel %}
+      {% include "dashboard/cms/includes/music_category_panel.html" with panel=music_category_panel %}
+    {% endif %}
+    {% if blog_posts_panel %}
+      {% include "dashboard/cms/includes/blog_posts_panel.html" %}
+    {% endif %}
+  </div>
+
+  {% include "dashboard/cms/includes/homepage_live_preview.html" with preview_sticky=True preview_kicker=preview_kicker|default:"Live page preview" %}
+</div>
+
+<div class="hp-mgr-toast" id="hp-mgr-toast" role="status"></div>
+{% endif %}
+{% endblock %}
+
+{% block extra_scripts %}
+{% include "dashboard/cms/includes/fixture_pricing_control.html" %}
+{% if not tournament_workspace %}
+{% include "dashboard/cms/includes/homepage_preview_scripts.html" %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var toast = document.getElementById('hp-mgr-toast');
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-visible');
+    setTimeout(function () { toast.classList.remove('is-visible'); }, 2400);
+  }
+
+  function csrfToken() {
+    var match = document.cookie.match(/csrftoken=([^;]+)/);
+    return match ? match[1] : '';
+  }
+
+  function allSectionCards() {
+    return Array.prototype.slice.call(document.querySelectorAll('.hp-mgr-card[data-section-id]'));
+  }
+
+  function collectOrder() {
+    return allSectionCards().map(function (card) { return parseInt(card.dataset.sectionId, 10); });
+  }
+
+  var saveBtn = document.getElementById('hp-mgr-save-order');
+  var reorderRoot = document.getElementById('hp-mgr-sections');
+  var reorderUrl = reorderRoot && reorderRoot.dataset.reorderUrl;
+  var orderDirty = false;
+
+  function cardIsVisible(card) {
+    var toggle = card.querySelector('.hp-mgr-toggle');
+    return toggle && toggle.classList.contains('is-on');
+  }
+
+  function visibilityDirty(card) {
+    var initial = card.dataset.initialVisible === 'true';
+    return cardIsVisible(card) !== initial;
+  }
+
+  function hasUnsavedChanges() {
+    if (orderDirty) return true;
+    return allSectionCards().some(visibilityDirty);
+  }
+
+  function syncSaveButton() {
+    if (saveBtn) saveBtn.disabled = !hasUnsavedChanges();
+  }
+
+  function markDirty() {
+    orderDirty = true;
+    syncSaveButton();
+  }
+
+  function collectVisibilityChanges() {
+    var changes = [];
+    allSectionCards().forEach(function (card) {
+      if (!visibilityDirty(card)) return;
+      changes.push({
+        id: parseInt(card.dataset.sectionId, 10),
+        is_visible: cardIsVisible(card),
+      });
+    });
+    return changes;
+  }
+
+  function saveChanges() {
+    if (!reorderUrl || !hasUnsavedChanges()) return;
+    if (saveBtn) saveBtn.disabled = true;
+    fetch(reorderUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-CSRFToken': csrfToken(),
+      },
+      body: JSON.stringify({
+        order: collectOrder(),
+        visibility: collectVisibilityChanges(),
+      }),
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (!res.ok) throw new Error((res.data && res.data.error) || 'Could not save changes');
+        orderDirty = false;
+        showToast('Changes saved — storefront cache cleared');
+        window.location.reload();
+      })
+      .catch(function (err) {
+        syncSaveButton();
+        showToast(err.message || 'Save failed');
+      });
+  }
+
+  if (saveBtn) saveBtn.addEventListener('click', saveChanges);
+  syncSaveButton();
+
+  var dragCard = null;
+  allSectionCards().forEach(function (card) {
+    card.addEventListener('dragstart', function (e) {
+      dragCard = card;
+      card.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', card.dataset.sectionId);
+    });
+    card.addEventListener('dragend', function () {
+      card.classList.remove('is-dragging');
+      allSectionCards().forEach(function (c) { c.classList.remove('is-drop-target'); });
+      dragCard = null;
+    });
+    card.addEventListener('dragover', function (e) {
+      e.preventDefault();
+      if (!dragCard || dragCard === card) return;
+      card.classList.add('is-drop-target');
+      var list = card.parentElement;
+      var rect = card.getBoundingClientRect();
+      var before = e.clientY < rect.top + rect.height / 2;
+      if (before) {
+        list.insertBefore(dragCard, card);
+      } else {
+        list.insertBefore(dragCard, card.nextSibling);
+      }
+      markDirty();
+    });
+    card.addEventListener('dragleave', function () {
+      card.classList.remove('is-drop-target');
+    });
+    card.addEventListener('drop', function (e) {
+      e.preventDefault();
+      card.classList.remove('is-drop-target');
+      markDirty();
+    });
+
+    var toggle = card.querySelector('.hp-mgr-toggle');
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        var visible = !toggle.classList.contains('is-on');
+        toggle.classList.toggle('is-on', visible);
+        toggle.setAttribute('aria-pressed', visible ? 'true' : 'false');
+        toggle.setAttribute(
+          'aria-label',
+          visible ? 'Hide section (save to apply)' : 'Show section (save to apply)'
+        );
+        card.classList.toggle('hp-mgr-card--hidden', !visible);
+        syncSaveButton();
+        showToast('Unsaved change — press Save changes to publish');
+      });
+    }
+  });
+
+  window.addEventListener('beforeunload', function (e) {
+    if (!hasUnsavedChanges()) return;
+    e.preventDefault();
+    e.returnValue = '';
+  });
+});
+</script>
+{% endif %}
+{% endblock %}

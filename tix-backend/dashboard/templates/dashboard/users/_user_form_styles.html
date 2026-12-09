@@ -1,0 +1,74 @@
+<style>
+  .user-edit-layout {
+    display: grid;
+    gap: 16px;
+    max-width: 720px;
+  }
+  .user-edit-card {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .user-edit-card__head {
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--line);
+    background: #fafbfc;
+  }
+  .user-edit-card__title {
+    margin: 0 0 8px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    word-break: break-all;
+  }
+  .user-edit-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    font-size: 12px;
+  }
+  .user-edit-card__joined { color: var(--muted); }
+  .user-edit-card__body { padding: 18px; }
+  .user-field { margin-bottom: 16px; }
+  .user-field:last-child { margin-bottom: 0; }
+  .user-field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .user-field .input, .user-field select { width: 100%; max-width: 100%; box-sizing: border-box; }
+  .user-field .hint { margin: 6px 0 0; font-size: 11px; color: var(--muted); }
+  .user-field .errorlist { margin: 6px 0 0; padding: 0; list-style: none; font-size: 12px; color: #af1f24; }
+  .user-edit-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 14px 18px;
+    border-top: 1px solid var(--line);
+    background: #fafbfc;
+  }
+  .user-danger {
+    border: 1px solid rgba(175, 31, 36, 0.22);
+    border-radius: var(--radius);
+    background: #fffbfb;
+    padding: 16px 18px;
+  }
+  .user-danger__title { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: #af1f24; }
+  .user-danger__text { margin: 0 0 14px; font-size: 12px; color: var(--muted); line-height: 1.5; max-width: 52ch; }
+  .btn.btn-danger { background: #fff; color: #af1f24; border: 1px solid rgba(175, 31, 36, 0.45); }
+  .btn.btn-danger:hover { background: #af1f24; color: #fff; border-color: #af1f24; }
+  .user-note {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--surface);
+  }
+</style>

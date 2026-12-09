@@ -1,0 +1,2353 @@
+{
+  "format": "performer-images-v1",
+  "pages": [
+    {
+      "slug": "andrea-bocelli-tickets",
+      "source_slug": "andrea-bocelli-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/andrea-bocelli.png",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-20190511-017-2-47f7a9b1.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli 20190511 017-2",
+            "image_credit": {
+              "title": "Andrea Bocelli 20190511 017-2.jpg",
+              "artist": "Jakub Janecki",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-andrea-bocelli-at-teatro-del-silenzio-2026",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-with-piano-premio-faraglioni-2009-83a0a0a4.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli with piano @ Premio Faraglioni 2009",
+            "image_credit": {
+              "title": "Andrea Bocelli with piano @ Premio Faraglioni 2009.JPG",
+              "artist": "Sannita",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-cinema-world-tour-2017-cluj-napoca-35544523086-acec071e.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086",
+            "image_credit": {
+              "title": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086.jpg",
+              "artist": "Nuță Lucian",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-andrea-bocelli-ticket-types-explained",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-with-piano-premio-faraglioni-2009-83a0a0a4.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli with piano @ Premio Faraglioni 2009",
+            "image_credit": {
+              "title": "Andrea Bocelli with piano @ Premio Faraglioni 2009.JPG",
+              "artist": "Sannita",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-delivery-entry",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-20190511-017-2-47f7a9b1.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli 20190511 017-2",
+            "image_credit": {
+              "title": "Andrea Bocelli 20190511 017-2.jpg",
+              "artist": "Jakub Janecki",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-cinema-world-tour-2017-cluj-napoca-35544523086-acec071e.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086",
+            "image_credit": {
+              "title": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086.jpg",
+              "artist": "Nuță Lucian",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-better-value-andrea-bocelli-t",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-with-piano-premio-faraglioni-2009-83a0a0a4.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli with piano @ Premio Faraglioni 2009",
+            "image_credit": {
+              "title": "Andrea Bocelli with piano @ Premio Faraglioni 2009.JPG",
+              "artist": "Sannita",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-20190511-017-2-47f7a9b1.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli 20190511 017-2",
+            "image_credit": {
+              "title": "Andrea Bocelli 20190511 017-2.jpg",
+              "artist": "Jakub Janecki",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-cinema-world-tour-2017-cluj-napoca-35544523086-acec071e.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086",
+            "image_credit": {
+              "title": "Andrea Bocelli \"Cinema World Tour\" 2017 @Cluj-Napoca - 35544523086.jpg",
+              "artist": "Nuță Lucian",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_%22Cinema_World_Tour%22_2017_@Cluj-Napoca_-_35544523086.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-with-piano-premio-faraglioni-2009-83a0a0a4.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli with piano @ Premio Faraglioni 2009",
+            "image_credit": {
+              "title": "Andrea Bocelli with piano @ Premio Faraglioni 2009.JPG",
+              "artist": "Sannita",
+              "license": "CC BY-SA 3.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_with_piano_@_Premio_Faraglioni_2009.JPG",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/andrea-bocelli-20190511-017-2-47f7a9b1.jpg",
+          "extra": {
+            "image_alt": "Andrea Bocelli 20190511 017-2",
+            "image_credit": {
+              "title": "Andrea Bocelli 20190511 017-2.jpg",
+              "artist": "Jakub Janecki",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg"
+            },
+            "image_import": {
+              "query": "\"Andrea Bocelli\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Andrea_Bocelli_20190511_017-2.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "beyonce-tickets",
+      "source_slug": "beyonce-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-7261756c.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg",
+              "illustrative": false,
+              "previous_url": "https://media.1boxoffice.com/backend-uploads/teams/c00184182b9ee447e4288b7be4538037.jpg",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-7261756c.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-the-cowboy-carter-tour",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-beyonce-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-albuns-2003-2009-4798464840-445a5596.jpg",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-7261756c.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-beyonce-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-2-31618174.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona 2",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona 2.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona_2.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona_2.jpg",
+              "illustrative": false,
+              "previous_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-albuns-2003-2009-4798464840-445a5596.jpg",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-beyonce-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-7261756c.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-albuns-2003-2009-4798464840-445a5596.jpg",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-concert-barcelona-7261756c.jpg",
+          "extra": {
+            "image_alt": "Beyonce concert Barcelona",
+            "image_credit": {
+              "title": "Beyonce concert Barcelona.jpg",
+              "artist": "Cornel Pex",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_concert_Barcelona.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/beyonce-live-10-d5ea0b6c.jpg",
+          "extra": {
+            "image_alt": "Beyonce live 10",
+            "image_credit": {
+              "title": "Beyonce live 10.jpg",
+              "artist": "Concert",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg"
+            },
+            "image_import": {
+              "query": "\"Beyoncé\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Beyonce_live_10.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "coldplay-tickets",
+      "source_slug": "coldplay-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/ab05cba6889faa4e4f1cbba16be4e88c.jpeg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/concerto-dei-coldplay-a-milano-098ee03d.jpg",
+          "extra": {
+            "image_alt": "Concerto dei Coldplay a Milano",
+            "image_credit": {
+              "title": "Concerto dei Coldplay a Milano.jpg",
+              "artist": "Saggittarius A",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-the-music-of-the-spheres-world-tour",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-live-in-kai-tak-stadium-5875b8b9.jpg",
+          "extra": {
+            "image_alt": "Coldplay live in Kai Tak Stadium",
+            "image_credit": {
+              "title": "Coldplay live in Kai Tak Stadium.jpg",
+              "artist": "Netaholic13",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-coldplay-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-becca-hatch-ccf6f782.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Becca Hatch",
+            "image_credit": {
+              "title": "Coldplay and Becca Hatch.jpg",
+              "artist": "Avatar5991",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-live-in-kai-tak-stadium-5875b8b9.jpg",
+          "extra": {
+            "image_alt": "Coldplay live in Kai Tak Stadium",
+            "image_credit": {
+              "title": "Coldplay live in Kai Tak Stadium.jpg",
+              "artist": "Netaholic13",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-coldplay-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/concerto-dei-coldplay-a-milano-098ee03d.jpg",
+          "extra": {
+            "image_alt": "Concerto dei Coldplay a Milano",
+            "image_credit": {
+              "title": "Concerto dei Coldplay a Milano.jpg",
+              "artist": "Saggittarius A",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-becca-hatch-ccf6f782.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Becca Hatch",
+            "image_credit": {
+              "title": "Coldplay and Becca Hatch.jpg",
+              "artist": "Avatar5991",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-coldplay-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/concerto-dei-coldplay-a-milano-098ee03d.jpg",
+          "extra": {
+            "image_alt": "Concerto dei Coldplay a Milano",
+            "image_credit": {
+              "title": "Concerto dei Coldplay a Milano.jpg",
+              "artist": "Saggittarius A",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-live-in-kai-tak-stadium-5875b8b9.jpg",
+          "extra": {
+            "image_alt": "Coldplay live in Kai Tak Stadium",
+            "image_credit": {
+              "title": "Coldplay live in Kai Tak Stadium.jpg",
+              "artist": "Netaholic13",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-becca-hatch-ccf6f782.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Becca Hatch",
+            "image_credit": {
+              "title": "Coldplay and Becca Hatch.jpg",
+              "artist": "Avatar5991",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Becca_Hatch.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/concerto-dei-coldplay-a-milano-098ee03d.jpg",
+          "extra": {
+            "image_alt": "Concerto dei Coldplay a Milano",
+            "image_credit": {
+              "title": "Concerto dei Coldplay a Milano.jpg",
+              "artist": "Saggittarius A",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Concerto_dei_Coldplay_a_Milano.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-live-in-kai-tak-stadium-5875b8b9.jpg",
+          "extra": {
+            "image_alt": "Coldplay live in Kai Tak Stadium",
+            "image_credit": {
+              "title": "Coldplay live in Kai Tak Stadium.jpg",
+              "artist": "Netaholic13",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg"
+            },
+            "image_import": {
+              "query": "\"Coldplay\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_live_in_Kai_Tak_Stadium.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "dave-chappelle-tickets",
+      "source_slug": "dave-chappelle-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/680e3e3554425f9784a1722e28d783df.jpg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-30731213878-a0fbff1f.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (30731213878)",
+            "image_credit": {
+              "title": "Dave Chappelle (30731213878).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-dave-chappelles-live-shows",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-42791297960-04633257.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (42791297960)",
+            "image_credit": {
+              "title": "Dave Chappelle (42791297960).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-dave-chappelle-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/oddball-comedy-tour-9594925893-9603c9c5.jpg",
+          "extra": {
+            "image_alt": "Oddball Comedy Tour (9594925893)",
+            "image_credit": {
+              "title": "Oddball Comedy Tour (9594925893).jpg",
+              "artist": "Nelo Hotsuma from Rockwall",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-42791297960-04633257.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (42791297960)",
+            "image_credit": {
+              "title": "Dave Chappelle (42791297960).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-dave-chappelle-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-30731213878-a0fbff1f.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (30731213878)",
+            "image_credit": {
+              "title": "Dave Chappelle (30731213878).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/oddball-comedy-tour-9594925893-9603c9c5.jpg",
+          "extra": {
+            "image_alt": "Oddball Comedy Tour (9594925893)",
+            "image_credit": {
+              "title": "Oddball Comedy Tour (9594925893).jpg",
+              "artist": "Nelo Hotsuma from Rockwall",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-dave-chappelle-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-42791297960-04633257.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (42791297960)",
+            "image_credit": {
+              "title": "Dave Chappelle (42791297960).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-30731213878-a0fbff1f.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (30731213878)",
+            "image_credit": {
+              "title": "Dave Chappelle (30731213878).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/oddball-comedy-tour-9594925893-9603c9c5.jpg",
+          "extra": {
+            "image_alt": "Oddball Comedy Tour (9594925893)",
+            "image_credit": {
+              "title": "Oddball Comedy Tour (9594925893).jpg",
+              "artist": "Nelo Hotsuma from Rockwall",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Oddball_Comedy_Tour_(9594925893).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-42791297960-04633257.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (42791297960)",
+            "image_credit": {
+              "title": "Dave Chappelle (42791297960).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(42791297960).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dave-chappelle-30731213878-a0fbff1f.jpg",
+          "extra": {
+            "image_alt": "Dave Chappelle (30731213878)",
+            "image_credit": {
+              "title": "Dave Chappelle (30731213878).jpg",
+              "artist": "John Bauld from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg"
+            },
+            "image_import": {
+              "query": "\"Dave Chappelle\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dave_Chappelle_(30731213878).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ed-sheeran-tickets",
+      "source_slug": "ed-sheeran-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/532e137458511d2884a0e718c88d0fb4.jpeg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-concert-in-kaunas-378955fe.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran concert in Kaunas",
+            "image_credit": {
+              "title": "Ed Sheeran concert in Kaunas.jpg",
+              "artist": "Jugensas",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-the-ed-sheeran-loop-tour",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-performing-live-b4a2e4f5.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran performing live",
+            "image_credit": {
+              "title": "Ed Sheeran performing live.jpg",
+              "artist": "[1]",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-ed-sheeran-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-ed-sheeran-2021-22e718ee.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Ed Sheeran (2021)",
+            "image_credit": {
+              "title": "Coldplay and Ed Sheeran (2021).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-concert-in-kaunas-378955fe.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran concert in Kaunas",
+            "image_credit": {
+              "title": "Ed Sheeran concert in Kaunas.jpg",
+              "artist": "Jugensas",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-an-ed-sheeran-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-performing-live-b4a2e4f5.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran performing live",
+            "image_credit": {
+              "title": "Ed Sheeran performing live.jpg",
+              "artist": "[1]",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-ed-sheeran-2021-22e718ee.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Ed Sheeran (2021)",
+            "image_credit": {
+              "title": "Coldplay and Ed Sheeran (2021).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-ed-sheeran-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-concert-in-kaunas-378955fe.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran concert in Kaunas",
+            "image_credit": {
+              "title": "Ed Sheeran concert in Kaunas.jpg",
+              "artist": "Jugensas",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-performing-live-b4a2e4f5.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran performing live",
+            "image_credit": {
+              "title": "Ed Sheeran performing live.jpg",
+              "artist": "[1]",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/coldplay-and-ed-sheeran-2021-22e718ee.jpg",
+          "extra": {
+            "image_alt": "Coldplay and Ed Sheeran (2021)",
+            "image_credit": {
+              "title": "Coldplay and Ed Sheeran (2021).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Coldplay_and_Ed_Sheeran_(2021).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-concert-in-kaunas-378955fe.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran concert in Kaunas",
+            "image_credit": {
+              "title": "Ed Sheeran concert in Kaunas.jpg",
+              "artist": "Jugensas",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_concert_in_Kaunas.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/ed-sheeran-performing-live-b4a2e4f5.jpg",
+          "extra": {
+            "image_alt": "Ed Sheeran performing live",
+            "image_credit": {
+              "title": "Ed Sheeran performing live.jpg",
+              "artist": "[1]",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg"
+            },
+            "image_import": {
+              "query": "\"Ed Sheeran\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_performing_live.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kevin-hart-tickets",
+      "source_slug": "kevin-hart-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/c05c56a79e8bb9902ddfd85ab4df8b30.jpg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/161013-d-sv709-090-30193909512-ec1b5300.jpg",
+          "extra": {
+            "image_alt": "161013-D-SV709-090 (30193909512)",
+            "image_credit": {
+              "title": "161013-D-SV709-090 (30193909512).jpg",
+              "artist": "Ash Carter",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-kevin-harts-live-shows",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/kevin-hart-15976362085-65c244cf.jpg",
+          "extra": {
+            "image_alt": "Kevin Hart (15976362085)",
+            "image_credit": {
+              "title": "Kevin Hart (15976362085).jpg",
+              "artist": "Memorial Student Center Texas A&M University",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-kevin-hart-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dwayne-johnson-and-kevin-hart-jumanji-welcome-to-the-jungle-koaloa-ranch-in-hawa-e0722c99.jpg",
+          "extra": {
+            "image_alt": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii",
+            "image_credit": {
+              "title": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii.jpg",
+              "artist": "THX0477",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/kevin-hart-15976362085-65c244cf.jpg",
+          "extra": {
+            "image_alt": "Kevin Hart (15976362085)",
+            "image_credit": {
+              "title": "Kevin Hart (15976362085).jpg",
+              "artist": "Memorial Student Center Texas A&M University",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-kevin-hart-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/161013-d-sv709-090-30193909512-ec1b5300.jpg",
+          "extra": {
+            "image_alt": "161013-D-SV709-090 (30193909512)",
+            "image_credit": {
+              "title": "161013-D-SV709-090 (30193909512).jpg",
+              "artist": "Ash Carter",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dwayne-johnson-and-kevin-hart-jumanji-welcome-to-the-jungle-koaloa-ranch-in-hawa-e0722c99.jpg",
+          "extra": {
+            "image_alt": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii",
+            "image_credit": {
+              "title": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii.jpg",
+              "artist": "THX0477",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-kevin-hart-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/kevin-hart-15976362085-65c244cf.jpg",
+          "extra": {
+            "image_alt": "Kevin Hart (15976362085)",
+            "image_credit": {
+              "title": "Kevin Hart (15976362085).jpg",
+              "artist": "Memorial Student Center Texas A&M University",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/161013-d-sv709-090-30193909512-ec1b5300.jpg",
+          "extra": {
+            "image_alt": "161013-D-SV709-090 (30193909512)",
+            "image_credit": {
+              "title": "161013-D-SV709-090 (30193909512).jpg",
+              "artist": "Ash Carter",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/dwayne-johnson-and-kevin-hart-jumanji-welcome-to-the-jungle-koaloa-ranch-in-hawa-e0722c99.jpg",
+          "extra": {
+            "image_alt": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii",
+            "image_credit": {
+              "title": "Dwayne Johnson and Kevin Hart, Jumanji - Welcome to the Jungle, Koaloa Ranch in Hawaii.jpg",
+              "artist": "THX0477",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson_and_Kevin_Hart,_Jumanji_-_Welcome_to_the_Jungle,_Koaloa_Ranch_in_Hawaii.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/kevin-hart-15976362085-65c244cf.jpg",
+          "extra": {
+            "image_alt": "Kevin Hart (15976362085)",
+            "image_credit": {
+              "title": "Kevin Hart (15976362085).jpg",
+              "artist": "Memorial Student Center Texas A&M University",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_(15976362085).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/161013-d-sv709-090-30193909512-ec1b5300.jpg",
+          "extra": {
+            "image_alt": "161013-D-SV709-090 (30193909512)",
+            "image_credit": {
+              "title": "161013-D-SV709-090 (30193909512).jpg",
+              "artist": "Ash Carter",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg"
+            },
+            "image_import": {
+              "query": "\"Kevin Hart\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:161013-D-SV709-090_(30193909512).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lady-gaga-tickets",
+      "source_slug": "lady-gaga-tickets",
+      "catalog_id": "",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/lady-gaga.jpg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/gagaspurs290722-27-of-39-52251220011-e5ada301.jpg",
+          "extra": {
+            "image_alt": "GagaSpurs290722 (27 of 39) (52251220011)",
+            "image_credit": {
+              "title": "GagaSpurs290722 (27 of 39) (52251220011).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-the-mayhem-ball-tour",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-live-at-roseland-ballroom-p1020514-13744990285-b8750afe.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285)",
+            "image_credit": {
+              "title": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285).jpg",
+              "artist": "aphrodite-in-nyc from new york city",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-lady-gaga-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-8060516140-5ac53d10.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga (8060516140)",
+            "image_credit": {
+              "title": "Lady Gaga (8060516140).jpg",
+              "artist": "cesareb from Italy",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/gagaspurs290722-27-of-39-52251220011-e5ada301.jpg",
+          "extra": {
+            "image_alt": "GagaSpurs290722 (27 of 39) (52251220011)",
+            "image_credit": {
+              "title": "GagaSpurs290722 (27 of 39) (52251220011).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-lady-gaga-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-live-at-roseland-ballroom-p1020514-13744990285-b8750afe.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285)",
+            "image_credit": {
+              "title": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285).jpg",
+              "artist": "aphrodite-in-nyc from new york city",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-8060516140-5ac53d10.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga (8060516140)",
+            "image_credit": {
+              "title": "Lady Gaga (8060516140).jpg",
+              "artist": "cesareb from Italy",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-lady-gaga-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/gagaspurs290722-27-of-39-52251220011-e5ada301.jpg",
+          "extra": {
+            "image_alt": "GagaSpurs290722 (27 of 39) (52251220011)",
+            "image_credit": {
+              "title": "GagaSpurs290722 (27 of 39) (52251220011).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-live-at-roseland-ballroom-p1020514-13744990285-b8750afe.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285)",
+            "image_credit": {
+              "title": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285).jpg",
+              "artist": "aphrodite-in-nyc from new york city",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-8060516140-5ac53d10.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga (8060516140)",
+            "image_credit": {
+              "title": "Lady Gaga (8060516140).jpg",
+              "artist": "cesareb from Italy",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_(8060516140).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-related-pages",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/gagaspurs290722-27-of-39-52251220011-e5ada301.jpg",
+          "extra": {
+            "image_alt": "GagaSpurs290722 (27 of 39) (52251220011)",
+            "image_credit": {
+              "title": "GagaSpurs290722 (27 of 39) (52251220011).jpg",
+              "artist": "Raph_PH",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:GagaSpurs290722_(27_of_39)_(52251220011).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/lady-gaga-live-at-roseland-ballroom-p1020514-13744990285-b8750afe.jpg",
+          "extra": {
+            "image_alt": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285)",
+            "image_credit": {
+              "title": "Lady Gaga Live at Roseland Ballroom P1020514 (13744990285).jpg",
+              "artist": "aphrodite-in-nyc from new york city",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg"
+            },
+            "image_import": {
+              "query": "\"Lady Gaga\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Lady_Gaga_Live_at_Roseland_Ballroom_P1020514_(13744990285).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "taylor-swift-tickets",
+      "source_slug": "taylor-swift-tickets",
+      "catalog_id": "taylor-swift",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://media.1boxoffice.com/backend-uploads/teams/9fcbf65fdca796dfcd3df089f3a73739.jpg",
+          "extra": {}
+        },
+        {
+          "key": "performer-intro-marketplace",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-the-eras-tour-evermore-set-tis-the-damn-season-a9f25ca6.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season",
+            "image_credit": {
+              "title": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season.jpg",
+              "artist": "PassedDown",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-about-taylor-swifts-live-shows",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/red-tour-treacherous-live-in-los-angeles-ceb85f7b.jpg",
+          "extra": {
+            "image_alt": "Red Tour - Treacherous - Live in Los Angeles",
+            "image_credit": {
+              "title": "Red Tour - Treacherous - Live in Los Angeles.jpg",
+              "artist": "Denielle",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-why-taylor-swift-tickets-are-in-demand",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-now-super-saturday-night-img-0772-edited-33159476355-41f4ce46.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355)",
+            "image_credit": {
+              "title": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355).jpg",
+              "artist": "makaiyla willis",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-ticket-prices-by-club",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-the-eras-tour-evermore-set-tis-the-damn-season-a9f25ca6.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season",
+            "image_credit": {
+              "title": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season.jpg",
+              "artist": "PassedDown",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-what-to-expect-at-a-taylor-swift-show",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/red-tour-treacherous-live-in-los-angeles-ceb85f7b.jpg",
+          "extra": {
+            "image_alt": "Red Tour - Treacherous - Live in Los Angeles",
+            "image_credit": {
+              "title": "Red Tour - Treacherous - Live in Los Angeles.jpg",
+              "artist": "Denielle",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-now-super-saturday-night-img-0772-edited-33159476355-41f4ce46.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355)",
+            "image_credit": {
+              "title": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355).jpg",
+              "artist": "makaiyla willis",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-source-tips-for-finding-taylor-swift-tickets",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-the-eras-tour-evermore-set-tis-the-damn-season-a9f25ca6.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season",
+            "image_credit": {
+              "title": "Taylor Swift The Eras Tour Evermore set Tis the Damn Season.jpg",
+              "artist": "PassedDown",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_The_Eras_Tour_Evermore_set_Tis_the_Damn_Season.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-international-buyers",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/red-tour-treacherous-live-in-los-angeles-ceb85f7b.jpg",
+          "extra": {
+            "image_alt": "Red Tour - Treacherous - Live in Los Angeles",
+            "image_credit": {
+              "title": "Red Tour - Treacherous - Live in Los Angeles.jpg",
+              "artist": "Denielle",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\" live",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Red_Tour_-_Treacherous_-_Live_in_Los_Angeles.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "performer-why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/taylor-swift-now-super-saturday-night-img-0772-edited-33159476355-41f4ce46.jpg",
+          "extra": {
+            "image_alt": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355)",
+            "image_credit": {
+              "title": "Taylor Swift NOW Super Saturday Night IMG 0772 edited (33159476355).jpg",
+              "artist": "makaiyla willis",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg"
+            },
+            "image_import": {
+              "query": "\"Taylor Swift\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Taylor_Swift_NOW_Super_Saturday_Night_IMG_0772_edited_(33159476355).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "celine-dion-tickets",
+      "source_slug": "",
+      "catalog_id": "0aa1883c6411f7873cb83dacb17b0afc",
+      "entity_kind": "tournament",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/celine-dion-concert-stage-montreal-3cd5d79b.jpg",
+          "extra": {
+            "image_alt": "Celine Dion Concert Stage @ Montreal",
+            "image_credit": {
+              "title": "Celine Dion Concert Stage @ Montreal.jpg",
+              "artist": "Anirudh Koul",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_Stage_@_Montreal.jpg"
+            },
+            "image_import": {
+              "query": "Celine Dion concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_Stage_@_Montreal.jpg",
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "about",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/celine-dion-concert-singing-taking-chances-2008-ead09234.jpg",
+          "extra": {
+            "image_alt": "Celine Dion Concert Singing 'Taking Chances' 2008",
+            "image_credit": {
+              "title": "Celine Dion Concert Singing 'Taking Chances' 2008.jpg",
+              "artist": "Anirudh Koul",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_Singing_%27Taking_Chances%27_2008.jpg"
+            },
+            "image_import": {
+              "query": "Celine Dion concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_Singing_%27Taking_Chances%27_2008.jpg",
+              "previous_url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/c-fnze-dc-8-52-points-of-call-canada-man-jun89-5578165648-148091c7.jpg",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/celine-dion-concert-laser-lighting-de2c9204.jpg",
+          "extra": {
+            "image_alt": "Celine Dion Concert - Laser Lighting",
+            "image_credit": {
+              "title": "Celine Dion Concert - Laser Lighting.jpg",
+              "artist": "Anirudh Koul",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_-_Laser_Lighting.jpg"
+            },
+            "image_import": {
+              "query": "Celine Dion concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Celine_Dion_Concert_-_Laser_Lighting.jpg",
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "bts-tickets",
+      "source_slug": "",
+      "catalog_id": "2a79ea27c279e471f4d180b08d62b00a",
+      "entity_kind": "tournament",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/bts-in-concert-at-wembley-stadium-2-june-2019-01-1e72f165.jpg",
+          "extra": {
+            "image_alt": "BTS in concert at Wembley Stadium, 2 June 2019 01",
+            "image_credit": {
+              "title": "BTS in concert at Wembley Stadium, 2 June 2019 01.jpg",
+              "artist": "NenehTrainer",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_in_concert_at_Wembley_Stadium,_2_June_2019_01.jpg"
+            },
+            "image_import": {
+              "query": "BTS concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_in_concert_at_Wembley_Stadium,_2_June_2019_01.jpg",
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "verified-reviews",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/bts-performing-dna-during-the-love-yourself-concert-in-nagoya-13-january-2019-02-1c7d7daf.jpg",
+          "extra": {
+            "image_alt": "BTS performing \"DNA\" during the Love Yourself concert in Nagoya, 13 January 2019 02",
+            "image_credit": {
+              "title": "BTS performing \"DNA\" during the Love Yourself concert in Nagoya, 13 January 2019 02.jpg",
+              "artist": "I DARE U JK",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_performing_%22DNA%22_during_the_Love_Yourself_concert_in_Nagoya,_13_January_2019_02.jpg"
+            },
+            "image_import": {
+              "query": "\"BTS\" concert",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_performing_%22DNA%22_during_the_Love_Yourself_concert_in_Nagoya,_13_January_2019_02.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "why-us",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/bts-performing-fake-love-at-speak-yourself-at-rose-bowl-pasadena-4-5-may-2019-02-fb7695b5.jpg",
+          "extra": {
+            "image_alt": "BTS performing \"Fake Love\" at Speak Yourself at Rose Bowl, Pasadena, 4-5 May 2019 02",
+            "image_credit": {
+              "title": "BTS performing \"Fake Love\" at Speak Yourself at Rose Bowl, Pasadena, 4-5 May 2019 02.jpg",
+              "artist": "I DARE U JK",
+              "license": "CC BY 3.0",
+              "license_url": "https://creativecommons.org/licenses/by/3.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_performing_%22Fake_Love%22_at_Speak_Yourself_at_Rose_Bowl,_Pasadena,_4-5_May_2019_02.jpg"
+            },
+            "image_import": {
+              "query": "BTS live performance",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:BTS_performing_%22Fake_Love%22_at_Speak_Yourself_at_Rose_Bowl,_Pasadena,_4-5_May_2019_02.jpg",
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jane-mcdonald-tickets",
+      "source_slug": "",
+      "catalog_id": "b24d516bb65a5a58079f0f3526c87c57",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/wakefield-stars-jane-mcdonald-entertainer-geographorguk-2735092-d6f5eac1.jpg",
+          "extra": {
+            "image_alt": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092",
+            "image_credit": {
+              "title": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092.jpg",
+              "artist": "Mike Kirby",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg"
+            },
+            "image_import": {
+              "query": "\"Jane McDonald\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "about",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/wakefield-stars-jane-mcdonald-entertainer-geographorguk-2735092-d6f5eac1.jpg",
+          "extra": {
+            "image_alt": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092",
+            "image_credit": {
+              "title": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092.jpg",
+              "artist": "Mike Kirby",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg"
+            },
+            "image_import": {
+              "query": "\"Jane McDonald\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/wakefield-stars-jane-mcdonald-entertainer-geographorguk-2735092-d6f5eac1.jpg",
+          "extra": {
+            "image_alt": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092",
+            "image_credit": {
+              "title": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092.jpg",
+              "artist": "Mike Kirby",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg"
+            },
+            "image_import": {
+              "query": "\"Jane McDonald\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/wakefield-stars-jane-mcdonald-entertainer-geographorguk-2735092-d6f5eac1.jpg",
+          "extra": {
+            "image_alt": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092",
+            "image_credit": {
+              "title": "Wakefield Stars- Jane McDonald, entertainer - geograph.org.uk - 2735092.jpg",
+              "artist": "Mike Kirby",
+              "license": "CC BY-SA 2.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg"
+            },
+            "image_import": {
+              "query": "\"Jane McDonald\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Wakefield_Stars-_Jane_McDonald,_entertainer_-_geograph.org.uk_-_2735092.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "russell-peters-tickets",
+      "source_slug": "",
+      "catalog_id": "0e095e054ee94774d6a496099eb1cf6a",
+      "entity_kind": "artist",
+      "sections": [
+        {
+          "key": "hero",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/junoawards2009-russellpeters-85f66f07.jpg",
+          "extra": {
+            "image_alt": "JunoAwards2009-RussellPeters",
+            "image_credit": {
+              "title": "JunoAwards2009-RussellPeters.jpg",
+              "artist": "Shayne Kaye",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPeters.jpg"
+            },
+            "image_import": {
+              "query": "\"Russell Peters\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPeters.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "about",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/harland-williams-norman-jewison-lynne-st-david-jewison-and-russell-peters-at-the-456a153f.jpg",
+          "extra": {
+            "image_alt": "Harland Williams, Norman Jewison, Lynne St. David-Jewison and Russell Peters at the 2012 CFC in L.A. event. (48198975317)",
+            "image_credit": {
+              "title": "Harland Williams, Norman Jewison, Lynne St. David-Jewison and Russell Peters at the 2012 CFC in L.A. event. (48198975317).jpg",
+              "artist": "Canadian Film Centre from Toronto, Canada",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Harland_Williams,_Norman_Jewison,_Lynne_St._David-Jewison_and_Russell_Peters_at_the_2012_CFC_in_L.A._event._(48198975317).jpg"
+            },
+            "image_import": {
+              "query": "\"Russell Peters\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:Harland_Williams,_Norman_Jewison,_Lynne_St._David-Jewison_and_Russell_Peters_at_the_2012_CFC_in_L.A._event._(48198975317).jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "how-to-buy",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/junoawards2009-russellpetersandbryanadams-18d31f9d.jpg",
+          "extra": {
+            "image_alt": "JunoAwards2009-RussellPetersandBryanAdams",
+            "image_credit": {
+              "title": "JunoAwards2009-RussellPetersandBryanAdams.jpg",
+              "artist": "Shayne Kaye",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPetersandBryanAdams.jpg"
+            },
+            "image_import": {
+              "query": "\"Russell Peters\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPetersandBryanAdams.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        },
+        {
+          "key": "faqs",
+          "url": "https://listmyticket.s3.eu-west-2.amazonaws.com/backend-uploads/v3/cms/junoawards2009-russellpeters-85f66f07.jpg",
+          "extra": {
+            "image_alt": "JunoAwards2009-RussellPeters",
+            "image_credit": {
+              "title": "JunoAwards2009-RussellPeters.jpg",
+              "artist": "Shayne Kaye",
+              "license": "CC BY 2.0",
+              "license_url": "https://creativecommons.org/licenses/by/2.0",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPeters.jpg"
+            },
+            "image_import": {
+              "query": "\"Russell Peters\"",
+              "strategy": "related-web-v1",
+              "source_page": "https://commons.wikimedia.org/wiki/File:JunoAwards2009-RussellPeters.jpg",
+              "illustrative": false,
+              "previous_url": "",
+              "library_managed": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

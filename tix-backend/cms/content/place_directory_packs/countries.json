@@ -1,0 +1,272 @@
+{
+  "slug": "countries",
+  "seo_title": "Country Tickets — Browse by Destination | 1BoxOffice",
+  "seo_description": "Browse tickets by country. Group major competitions, tours and festivals so one destination can anchor your calendar.",
+  "breadcrumbs": [
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/categories/more",
+      "label": "More Tickets"
+    },
+    {
+      "href": "/countries",
+      "label": "Countries"
+    }
+  ],
+  "hero": {
+    "heading": "Browse by Country",
+    "subheading": "Country tickets",
+    "background_image_url": "https://images.pexels.com/photos/1486222/pexels-photo-1486222.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "extra": {
+      "heading_tag": "h1",
+      "search_endpoint": "/api/search/",
+      "search_placeholder": "Search by country name…"
+    }
+  },
+  "sections": [
+    {
+      "key": "stats",
+      "sort_order": 20,
+      "heading": "",
+      "subheading": "",
+      "body": "",
+      "extra": {
+        "layout": "stat_row",
+        "source": "cms"
+      },
+      "items": [
+        {
+          "title": "Countries listed",
+          "extra": {
+            "value": "6+",
+            "entity_type": "stat"
+          },
+          "sort_order": 10
+        },
+        {
+          "title": "Live events",
+          "extra": {
+            "value": "24,000+",
+            "entity_type": "stat"
+          },
+          "sort_order": 20
+        },
+        {
+          "title": "Leagues covered",
+          "extra": {
+            "value": "10+",
+            "entity_type": "stat"
+          },
+          "sort_order": 30
+        },
+        {
+          "title": "Years experience",
+          "extra": {
+            "value": "20+",
+            "entity_type": "stat"
+          },
+          "sort_order": 40
+        }
+      ]
+    },
+    {
+      "key": "content-intro",
+      "sort_order": 25,
+      "heading": "Country directory",
+      "subheading": "Plan your trip",
+      "body": "Planning a longer trip? Country browsing groups major competitions, tours and festivals so one destination can anchor your whole calendar. Whether you are planning a Premier League tour of England, a La Liga weekend in Spain, or NFL and World Cup 2026 dates in the United States, start from the country and drill down to cities and venues.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "entity-grid",
+      "sort_order": 30,
+      "heading": "Search by country",
+      "subheading": "Sort by",
+      "body": "",
+      "extra": {
+        "layout": "entity_grid",
+        "source": "catalog",
+        "sort_label": "A to Z"
+      }
+    },
+    {
+      "key": "european-football",
+      "sort_order": 40,
+      "heading": "European Football & Sport",
+      "subheading": "",
+      "body": "England, Spain, Italy, Germany and France group domestic leagues, European nights and arena tours.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "world-cup-beyond",
+      "sort_order": 50,
+      "heading": "World Cup 2026 & Beyond",
+      "subheading": "",
+      "body": "The United States hosts World Cup 2026 dates alongside NFL, NBA and stadium concerts.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "how-to-browse",
+      "sort_order": 60,
+      "heading": "How to Browse by Country",
+      "subheading": "How to browse",
+      "body": "",
+      "extra": {
+        "layout": "steps",
+        "source": "cms"
+      },
+      "steps": [
+        [
+          "Search by country",
+          "Find the destination, then open its card of competitions and cities."
+        ],
+        [
+          "Drill into cities",
+          "Country pages link through to the cities where the events are played."
+        ],
+        [
+          "Open a venue",
+          "From a city, move to the stadium or arena when you know the ground."
+        ]
+      ]
+    },
+    {
+      "key": "how-to-buy",
+      "sort_order": 70,
+      "heading": "How to Buy Country Tickets on 1BoxOffice",
+      "subheading": "How to buy",
+      "body": "",
+      "extra": {
+        "layout": "steps",
+        "source": "cms"
+      },
+      "steps": [
+        [
+          "Choose the country",
+          "Start from the destination that anchors the trip."
+        ],
+        [
+          "Compare leagues and tours",
+          "Football, sport, concerts and festivals sit in one view."
+        ],
+        [
+          "Pick a city or venue",
+          "Narrow to the ground once the dates are fixed."
+        ],
+        [
+          "Complete checkout",
+          "Every order includes the 150% money-back guarantee."
+        ]
+      ]
+    },
+    {
+      "key": "buying-tips",
+      "sort_order": 80,
+      "heading": "Tips for Buying by Country",
+      "subheading": "Smart buying",
+      "body": "Browse by country when planning a longer trip. Browse by city when the destination and dates are already fixed.",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "reviews",
+      "sort_order": 90,
+      "heading": "What Fans Say About Us",
+      "subheading": "Verified Reviews",
+      "body": "",
+      "extra": {
+        "rating": "4.0",
+        "source": "Trustpilot",
+        "rating_label": "Rated 4.0 / 5",
+        "review_count": 330,
+        "content_source": "cms"
+      }
+    },
+    {
+      "key": "faqs",
+      "sort_order": 100,
+      "heading": "Frequently Asked Questions About Country Tickets",
+      "subheading": "FAQ",
+      "body": "",
+      "extra": {
+        "source": "cms"
+      }
+    },
+    {
+      "key": "why-us",
+      "sort_order": 110,
+      "heading": "Why Fans Choose 1boxoffice For Live Event Tickets",
+      "subheading": "Our Benefits",
+      "body": "",
+      "extra": {
+        "layout": "benefits_grid",
+        "source": "cms"
+      },
+      "items": [
+        {
+          "title": "20+ Years Online",
+          "body": "We have been online helping fans for more than 20+ years.",
+          "sort_order": 10
+        },
+        {
+          "title": "SSL Secure Checkout",
+          "body": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "sort_order": 20
+        },
+        {
+          "title": "Fast Secure Delivery",
+          "body": "All tickets are guaranteed to be delivered on time so you don't miss the events!",
+          "sort_order": 30
+        },
+        {
+          "title": "150% Ticket Guarantee",
+          "body": "Your tickets are guaranteed no matter what.",
+          "sort_order": 40
+        },
+        {
+          "title": "Trusted and Verified Tickets",
+          "body": "Providing your audience with a secure and reliable experience.",
+          "sort_order": 50
+        },
+        {
+          "title": "Top-rated Support and Transparency",
+          "body": "Clear updates from checkout through to the day of the event.",
+          "sort_order": 60
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    [
+      "How do I browse tickets by country?",
+      "Open the Countries directory to search popular destinations. Each country page groups football, sport, concerts and festivals with verified resale listings."
+    ],
+    [
+      "Which countries are covered?",
+      "The directory includes England, Spain, Italy, Germany, France, the United States and more. New destinations are added as listings grow."
+    ],
+    [
+      "Can I plan a multi-city trip within one country?",
+      "Yes. Country pages link to featured cities so you can compare London, Manchester and Liverpool in England, or Madrid and Barcelona in Spain."
+    ],
+    [
+      "Are country tickets guaranteed?",
+      "Yes. Every order on 1BoxOffice includes our 150% money-back guarantee if the ticket fails to grant entry."
+    ],
+    [
+      "Should I browse by country or city?",
+      "Browse by country when planning a longer trip or comparing leagues. Browse by city when your travel dates and destination are already fixed."
+    ]
+  ],
+  "hero_heading": "Browse by Country"
+}

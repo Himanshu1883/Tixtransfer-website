@@ -1,0 +1,46 @@
+{% if blog_posts_panel %}
+<section class="catalog-order-panel" id="blog-posts-panel">
+  <div class="catalog-order-panel__head">
+    <div>
+      <div class="catalog-order-panel__title">Blog posts</div>
+      <p class="muted catalog-order-panel__copy">
+        {{ blog_posts_published }} published · {{ blog_posts_total }} total.
+        These are the cards, featured story and article pages on /blog.
+      </p>
+    </div>
+    <div class="cms-actions">
+      <a class="btn" href="{% url 'dashboard:blog-post-add' %}">+ Write new post</a>
+      <a class="btn secondary" href="{% url 'dashboard:blog-posts' %}">Manage all</a>
+    </div>
+  </div>
+  <div class="table-wrap" style="margin:0">
+    <table>
+      <tbody>
+        {% for post in blog_posts_panel_rows %}
+          <tr>
+            <td style="width:64px">
+              {% if post.image_url %}<img src="{{ post.image_url }}" alt="" loading="lazy" style="width:56px;height:36px;object-fit:cover;border-radius:6px;display:block">{% endif %}
+            </td>
+            <td>
+              <strong>{{ post.title }}</strong>
+              {% if post.is_featured %}<span class="hp-mgr-badge">★ Featured</span>{% endif %}
+              <div class="muted" style="font-size:11px">{{ post.category_label|default:"No category" }} · {{ post.published_at|date:"d M Y"|default:"No date" }}</div>
+            </td>
+            <td>
+              {% if post.is_published %}<span class="hp-mgr-badge">Published</span>{% else %}<span class="hp-mgr-badge hp-mgr-badge--muted">Draft</span>{% endif %}
+            </td>
+            <td>
+              <a class="btn secondary btn--compact" href="{% url 'dashboard:blog-post-edit' post.pk %}">Edit</a>
+            </td>
+          </tr>
+        {% empty %}
+          <tr><td colspan="4" class="muted">No posts yet. Choose Write new post to create your first article.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if blog_posts_total > blog_posts_panel_rows|length %}
+    <p class="muted catalog-order-panel__copy" style="margin-top:8px">Showing {{ blog_posts_panel_rows|length }} of {{ blog_posts_total }}. Open Manage all to edit the rest.</p>
+  {% endif %}
+</section>
+{% endif %}

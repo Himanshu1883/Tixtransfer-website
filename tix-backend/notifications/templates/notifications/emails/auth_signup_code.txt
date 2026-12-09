@@ -1,0 +1,11 @@
+Hi {{ display_name }},
+
+Thanks for joining 1BoxOffice. Use this one-time code to complete your registration:
+
+    {{ code }}
+
+This code expires in {{ expires_minutes }} minutes.
+
+If you did not create an account, you can ignore this email.
+
+Team 1BoxOffice

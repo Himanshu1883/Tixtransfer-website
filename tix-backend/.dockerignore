@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+staticfiles/
+.git/
+.gitignore
+*.sqlite3
+.DS_Store
+
+.env.*
+frontend/
+private_media/
+media/
+var/

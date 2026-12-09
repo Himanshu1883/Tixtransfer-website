@@ -1,0 +1,66 @@
+{% extends "dashboard/base.html" %}
+{% block heading %}Manage user{% endblock %}
+{% block subtitle %}{{ managed_user.email }}{% endblock %}
+{% block top_actions %}
+  <a class="btn secondary" href="{% url 'dashboard:users' %}">Back to users</a>
+{% endblock %}
+{% block content %}
+{% include "dashboard/users/_user_form_styles.html" %}
+
+<div class="user-edit-layout">
+  <form method="post" class="user-edit-card">
+    {% csrf_token %}
+    {% if form.non_field_errors %}
+      <div style="margin:18px 18px 0;padding:10px 12px;border-radius:var(--radius);background:rgba(175,31,36,.08);color:#af1f24;font-size:12px">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <div class="user-edit-card__head">
+      <h2 class="user-edit-card__title">{{ managed_user.name|default:managed_user.email }}</h2>
+      <div class="user-edit-card__meta">
+        <span class="user-pill user-pill--role-user">Storefront customer</span>
+        {% if managed_user.is_active %}
+          <span class="user-pill user-pill--active">Active</span>
+        {% else %}
+          <span class="user-pill user-pill--inactive">Inactive</span>
+        {% endif %}
+        <span class="user-edit-card__joined">Joined {{ managed_user.created_at|date:"M j, Y" }}</span>
+      </div>
+    </div>
+    <div class="user-edit-card__body">
+      {% for field in form %}
+        {% if field.name != 'password' %}
+          <div class="user-field">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% if field.help_text %}<p class="hint">{{ field.help_text }}</p>{% endif %}
+            {{ field.errors }}
+          </div>
+        {% endif %}
+      {% endfor %}
+      <div class="user-field">
+        <label for="{{ form.password.id_for_label }}">New password</label>
+        {{ form.password }}
+        <p class="hint">Leave blank to keep the current password.</p>
+        {{ form.password.errors }}
+      </div>
+    </div>
+    <div class="user-edit-actions">
+      <button class="btn" type="submit">Save changes</button>
+      <a class="btn secondary" href="{% url 'dashboard:users' %}">Cancel</a>
+    </div>
+  </form>
+
+  {% if can_delete %}
+    <div class="user-danger">
+      <h3 class="user-danger__title">Delete account</h3>
+      <p class="user-danger__text">
+        Permanently remove this user. They will lose access immediately and their sessions will be revoked. This cannot be undone.
+      </p>
+      <a class="btn btn-danger" href="{% url 'dashboard:user-delete' managed_user.pk %}">Delete user</a>
+    </div>
+  {% elif is_self %}
+    <div class="user-note">You are editing your own account. You cannot delete yourself from here.</div>
+  {% elif delete_blocked_reason %}
+    <div class="user-note">{{ delete_blocked_reason }}</div>
+  {% endif %}
+</div>
+{% endblock %}

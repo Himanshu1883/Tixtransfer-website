@@ -1,0 +1,17 @@
+New ticket request #{{ ticket_request.pk }}
+
+Event: {{ ticket_request.event_name }}
+Date: {{ ticket_request.event_date }}{% if ticket_request.venue %}
+Venue: {{ ticket_request.venue }}{% endif %}
+Quantity: {{ ticket_request.quantity }}{% if ticket_request.seating_notes %}
+Seating: {{ ticket_request.seating_notes }}{% endif %}{% if ticket_request.budget %}
+Budget: {{ ticket_request.budget }}{% endif %}
+
+Customer: {{ ticket_request.full_name }}
+Email: {{ ticket_request.email }}{% if ticket_request.phone %}
+Phone: {{ ticket_request.phone }}{% endif %}{% if ticket_request.message %}
+
+Message:
+{{ ticket_request.message }}{% endif %}
+
+Reply to the customer directly.

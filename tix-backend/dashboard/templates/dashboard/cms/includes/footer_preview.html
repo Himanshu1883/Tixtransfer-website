@@ -1,0 +1,107 @@
+{% load cms_preview %}
+{% with page=preview %}
+<div class="ft-preview" data-footer-preview>
+  <div class="ft-preview__inner">
+    <div class="ft-preview__brand-panel">
+      {% for section in page.sections %}
+        {% if section.key == 'brand-strip' %}
+          <div class="ft-preview__brand-logo">
+            {% if footer_logo_url %}
+              <img src="{{ footer_logo_url }}" alt="1BoxOffice" class="ft-preview__logo-img" data-logo-fallback>
+              <span class="ft-preview__logo-svg" hidden>{% include "dashboard/includes/logo.svg" %}</span>
+            {% else %}
+              <span class="ft-preview__logo-svg">{% include "dashboard/includes/logo.svg" %}</span>
+            {% endif %}
+          </div>
+          <div class="ft-preview__brand-copy">
+            {% if section.heading %}
+              {% cms_level_heading section.heading section.extra.heading_tag|default:"h3" "ft-preview__brand-title" %}
+            {% endif %}
+            {% if section.subheading %}
+              {% cms_level_heading section.subheading section.extra.subheading_tag|default:"h4" "ft-preview__brand-sub" %}
+            {% endif %}
+          </div>
+          <div class="ft-preview__brand-trust">
+            <span class="ft-preview__stars">★★★★</span>
+            <strong>{{ section.extra.trustpilot_rating|default:"4.0" }}</strong>
+            <span class="ft-preview__muted">on Trustpilot</span>
+          </div>
+          <a class="ft-preview__whatsapp" href="{{ section.extra.whatsapp_href|default:'#' }}" target="_blank" rel="noopener">
+            <span class="ft-preview__wa-icon" aria-hidden="true">&#128172;</span>
+            {{ section.extra.whatsapp_label|default:"WhatsApp Support" }}
+          </a>
+          <div class="ft-preview__payments">
+            {% with pay=page.extra.payment_assets %}
+              {% if pay.visa %}<img src="{{ pay.visa }}" alt="Visa" class="ft-preview__pay-icon">{% endif %}
+              {% if pay.mastercard %}<img src="{{ pay.mastercard }}" alt="Mastercard" class="ft-preview__pay-icon">{% endif %}
+              {% if pay.gpay %}<img src="{{ pay.gpay }}" alt="Google Pay" class="ft-preview__pay-icon">{% endif %}
+            {% endwith %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    {% for section in page.sections %}
+      {% if section.key == 'guarantees' %}
+        <div class="ft-preview__guarantees">
+          {% for item in section.items %}
+            <div class="ft-preview__guarantee">
+              <span class="ft-preview__shield">✓</span>
+              <div>
+                <strong>{{ item.title }}</strong>
+                <span class="ft-preview__muted">{{ item.body }}</span>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endfor %}
+
+    <div class="ft-preview__columns">
+      {% for menu in page.menus %}
+        {% if menu.key != 'quick-links' and menu.key != 'social' %}
+          <div class="ft-preview__col">
+            {% cms_level_heading menu.label column_heading_tag|default:"h4" "ft-preview__col-title" %}
+            <ul>
+              {% for item in menu.items %}
+                <li><a href="{{ item.href }}" target="_blank" rel="noopener">{{ item.label }}</a></li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <div class="ft-preview__bottom">
+      {% for menu in page.menus %}
+        {% if menu.key == 'quick-links' %}
+          <div class="ft-preview__quick">
+            {% for item in menu.items %}
+              <a href="{{ item.href }}" target="_blank" rel="noopener">{{ item.label }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+      {% endfor %}
+      <div class="ft-preview__meta ft-preview__muted">
+        <span>{{ page.extra.locale_label|default:"EN / AR" }}</span>
+        <span>·</span>
+        <span>{{ page.extra.currency_label|default:"GBP £" }}</span>
+        <span>·</span>
+        <span>© {{ page.extra.copyright_name|default:"1BoxOffice" }}</span>
+      </div>
+    </div>
+
+    <p class="ft-preview__offices ft-preview__muted">{{ page.extra.offices_line }}</p>
+
+    <div class="ft-preview__social">
+      {% for menu in page.menus %}
+        {% if menu.key == 'social' %}
+          {% for item in menu.items %}
+            <a href="{{ item.href }}" class="ft-preview__social-btn" target="_blank" rel="noopener" title="{{ item.label }}">{{ item.label|slice:":1" }}</a>
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endwith %}

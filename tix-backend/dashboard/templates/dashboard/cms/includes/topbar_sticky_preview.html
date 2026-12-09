@@ -1,0 +1,11 @@
+{% if preview %}
+<section class="topbar-sticky-preview" id="topbar-sticky-preview" aria-label="Live topbar preview">
+  <div class="topbar-sticky-preview__head">
+    <span class="cms-kicker">Live topbar preview</span>
+    <span class="muted topbar-sticky-preview__hint">Matches the public header — stays pinned while you edit below.</span>
+  </div>
+  <div class="topbar-sticky-preview__body">
+    {% include "dashboard/cms/includes/topbar_preview.html" %}
+  </div>
+</section>
+{% endif %}

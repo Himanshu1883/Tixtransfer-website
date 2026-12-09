@@ -1,0 +1,1476 @@
+{
+  "slug": "serie-a-tickets",
+  "format": "storefront_sections_v1",
+  "seo_title": "Serie A Tickets 2026/27 Season | 1BoxOffice",
+  "seo_description": "Buy Serie A tickets for the 2026/27 season, including the Milan and Rome derbies on 1BoxOffice. Verified sellers, 150% guarantee.",
+  "hero_heading": "Serie A Tickets",
+  "source_sections": [
+    {
+      "key": "hero",
+      "heading": "Serie A Tickets",
+      "body": "Buy Serie A tickets for the 2026/27 season and you are buying into the most tactically revered league in Europe, in the campaign after Inter lifted a record-equalling Scudetto. The champions defend their crown, Napoli chase a response and both Milan derbies at San Siro sit among the hottest tickets on the continent. All 380 matches from the opening weekend of 23 August 2026 to the final round on 30 May 2027 are listed here, with seats available even after club channels sell out.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buy Serie A tickets for the 2026/27 season and you are buying into the most tactically revered league in Europe, in the campaign after Inter lifted a record-equalling Scudetto. The champions defend their crown, Napoli chase a response and both Milan derbies at San Siro sit among the hottest tickets on the continent. All 380 matches from the opening weekend of 23 August 2026 to the final round on 30 May 2027 are listed here, with seats available even after club channels sell out.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "image_url": "https://media.1boxoffice.com/backend-uploads/tournaments/serie-a.jpg"
+    },
+    {
+      "key": "intro-marketplace",
+      "heading": "",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for all 20 clubs, the derby dates that clear inventory first, how Italian clubs release tickets and how to complete a purchase in minutes. To compare Serie A against other leagues and cups first, the full football tickets hub lists every competition we stock.",
+          "level": null,
+          "links": [
+            {
+              "label": "football tickets",
+              "href": "https://www.1boxoffice.com/en/football-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "1BoxOffice has operated as a verified resale marketplace since 2006, backed by a 150% money-back guarantee on every order, and every listing comes from a seller we have checked. This page gives a buyer everything needed before committing: current resale price ranges for all 20 clubs, the derby dates that clear inventory first, how Italian clubs release tickets and how to complete a purchase in minutes. To compare Serie A against other leagues and cups first, the full football tickets hub lists every competition we stock."
+    },
+    {
+      "key": "ticket-prices-by-club",
+      "heading": "Serie A Ticket Prices by Club for 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Serie A ticket prices are among the most accessible of Europe's major leagues, a legacy of Italian clubs pricing to fill grounds rather than to maximise every seat. The two Milan clubs, Juventus, Napoli and Roma sit at the top of the range, a broad middle band follows and the promoted and provincial clubs offer genuine value. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Stadium",
+              "Seating Plan",
+              "Demand Level",
+              "Typical Resale Range"
+            ],
+            [
+              "AC Milan",
+              "San Siro",
+              "San Siro seating plan",
+              "Very high",
+              "£55 – £300+"
+            ],
+            [
+              "Atalanta",
+              "Gewiss Stadium",
+              "Gewiss Stadium seating plan",
+              "High",
+              "£45 – £200+"
+            ],
+            [
+              "Bologna",
+              "Renato Dall'Ara",
+              "Dall'Ara seating plan",
+              "High",
+              "£40 – £180+"
+            ],
+            [
+              "Cagliari",
+              "Unipol Domus",
+              "Unipol Domus seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Como",
+              "Sinigaglia",
+              "Sinigaglia seating plan",
+              "High",
+              "£45 – £190+"
+            ],
+            [
+              "Fiorentina",
+              "Artemio Franchi",
+              "Franchi seating plan",
+              "High",
+              "£40 – £180+"
+            ],
+            [
+              "Frosinone",
+              "Benito Stirpe",
+              "Guide in club page",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Genoa",
+              "Luigi Ferraris",
+              "Ferraris seating plan",
+              "High",
+              "£40 – £170+"
+            ],
+            [
+              "Inter Milan",
+              "San Siro (shared with AC Milan)",
+              "See AC Milan row",
+              "Very high",
+              "£55 – £320+"
+            ],
+            [
+              "Juventus",
+              "Allianz Stadium",
+              "Allianz Stadium seating plan",
+              "Very high",
+              "£55 – £300+"
+            ],
+            [
+              "Lazio",
+              "Stadio Olimpico",
+              "Stadio Olimpico seating plan",
+              "High",
+              "£45 – £200+"
+            ],
+            [
+              "Lecce",
+              "Via del Mare",
+              "Via del Mare seating plan",
+              "Moderate",
+              "£35 – £140+"
+            ],
+            [
+              "Monza",
+              "U-Power Stadium",
+              "U-Power Stadium seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Napoli",
+              "Diego Armando Maradona",
+              "Maradona seating plan",
+              "Very high",
+              "£50 – £260+"
+            ],
+            [
+              "Parma",
+              "Ennio Tardini",
+              "Guide in club page",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Roma",
+              "Stadio Olimpico (shared with Lazio)",
+              "See Lazio row",
+              "Very high",
+              "£50 – £250+"
+            ],
+            [
+              "Sassuolo",
+              "Mapei Stadium",
+              "Mapei Stadium seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Torino",
+              "Grande Torino",
+              "Grande Torino seating plan",
+              "High",
+              "£40 – £180+"
+            ],
+            [
+              "Udinese",
+              "Bluenergy Stadium",
+              "Bluenergy Stadium seating plan",
+              "Moderate",
+              "£35 – £150+"
+            ],
+            [
+              "Venezia",
+              "Pier Luigi Penzo",
+              "Penzo seating plan",
+              "Moderate",
+              "£40 – £170+"
+            ]
+          ],
+          "links": [
+            {
+              "label": "AC Milan",
+              "href": "https://www.1boxoffice.com/en/ac-milan-tickets"
+            },
+            {
+              "label": "San Siro",
+              "href": "https://www.1boxoffice.com/en/san-siro-stadium-tickets"
+            },
+            {
+              "label": "San Siro seating plan",
+              "href": "https://www.1boxoffice.com/en/san-siro-stadium/seating-plan"
+            },
+            {
+              "label": "Atalanta",
+              "href": "https://www.1boxoffice.com/en/atalanta-tickets"
+            },
+            {
+              "label": "Gewiss Stadium",
+              "href": "https://www.1boxoffice.com/en/gewiss-stadium-tickets"
+            },
+            {
+              "label": "Gewiss Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/gewiss-stadium/seating-plan"
+            },
+            {
+              "label": "Bologna",
+              "href": "https://www.1boxoffice.com/en/bologna-tickets"
+            },
+            {
+              "label": "Renato Dall'Ara",
+              "href": "https://www.1boxoffice.com/en/stadio-renato-dall-ara-tickets"
+            },
+            {
+              "label": "Dall'Ara seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-renato-dall-ara/seating-plan"
+            },
+            {
+              "label": "Cagliari",
+              "href": "https://www.1boxoffice.com/en/cagliari-tickets"
+            },
+            {
+              "label": "Unipol Domus",
+              "href": "https://www.1boxoffice.com/en/sardegna-cagliari-tickets"
+            },
+            {
+              "label": "Unipol Domus seating plan",
+              "href": "https://www.1boxoffice.com/en/sardegna-cagliari/seating-plan"
+            },
+            {
+              "label": "Como",
+              "href": "https://www.1boxoffice.com/en/como-fc-tickets"
+            },
+            {
+              "label": "Sinigaglia",
+              "href": "https://www.1boxoffice.com/en/stadio-giuseppe-sinigaglia-tickets"
+            },
+            {
+              "label": "Sinigaglia seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-giuseppe-sinigaglia/seating-plan"
+            },
+            {
+              "label": "Fiorentina",
+              "href": "https://www.1boxoffice.com/en/fiorentina-tickets"
+            },
+            {
+              "label": "Artemio Franchi",
+              "href": "https://www.1boxoffice.com/en/stadio-artemio-franchi-tickets"
+            },
+            {
+              "label": "Franchi seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-artemio-franchi/seating-plan"
+            },
+            {
+              "label": "Frosinone",
+              "href": "https://www.1boxoffice.com/en/frosinone-calcio-tickets"
+            },
+            {
+              "label": "Genoa",
+              "href": "https://www.1boxoffice.com/en/genoa-tickets"
+            },
+            {
+              "label": "Luigi Ferraris",
+              "href": "https://www.1boxoffice.com/en/stadio-luigi-ferraris-tickets"
+            },
+            {
+              "label": "Ferraris seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-luigi-ferraris/seating-plan"
+            },
+            {
+              "label": "Inter Milan",
+              "href": "https://www.1boxoffice.com/en/inter-milan-tickets"
+            },
+            {
+              "label": "Juventus",
+              "href": "https://www.1boxoffice.com/en/juventus-tickets"
+            },
+            {
+              "label": "Allianz Stadium",
+              "href": "https://www.1boxoffice.com/en/allianz-stadium-tickets"
+            },
+            {
+              "label": "Allianz Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/allianz-stadium/seating-plan"
+            },
+            {
+              "label": "Lazio",
+              "href": "https://www.1boxoffice.com/en/lazio-tickets"
+            },
+            {
+              "label": "Stadio Olimpico",
+              "href": "https://www.1boxoffice.com/en/stadio-olimpico-stadium-tickets"
+            },
+            {
+              "label": "Stadio Olimpico seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-olimpico-stadium/seating-plan"
+            },
+            {
+              "label": "Lecce",
+              "href": "https://www.1boxoffice.com/en/lecce-tickets"
+            },
+            {
+              "label": "Via del Mare",
+              "href": "https://www.1boxoffice.com/en/stadio-via-del-mare-tickets"
+            },
+            {
+              "label": "Via del Mare seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-via-del-mare/seating-plan"
+            },
+            {
+              "label": "Monza",
+              "href": "https://www.1boxoffice.com/en/monza-tickets"
+            },
+            {
+              "label": "U-Power Stadium",
+              "href": "https://www.1boxoffice.com/en/stadio-brianteo-tickets"
+            },
+            {
+              "label": "U-Power Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-brianteo/seating-plan"
+            },
+            {
+              "label": "Napoli",
+              "href": "https://www.1boxoffice.com/en/napoli-tickets"
+            },
+            {
+              "label": "Diego Armando Maradona",
+              "href": "https://www.1boxoffice.com/en/diego-armando-maradona-tickets"
+            },
+            {
+              "label": "Maradona seating plan",
+              "href": "https://www.1boxoffice.com/en/diego-armando-maradona/seating-plan"
+            },
+            {
+              "label": "Parma",
+              "href": "https://www.1boxoffice.com/en/parma-tickets"
+            },
+            {
+              "label": "Roma",
+              "href": "https://www.1boxoffice.com/en/as-roma-tickets"
+            },
+            {
+              "label": "Sassuolo",
+              "href": "https://www.1boxoffice.com/en/sassuolo-tickets"
+            },
+            {
+              "label": "Mapei Stadium",
+              "href": "https://www.1boxoffice.com/en/mapei-stadium-citta-del-tricolore-tickets"
+            },
+            {
+              "label": "Mapei Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/mapei-stadium-citta-del-tricolore/seating-plan"
+            },
+            {
+              "label": "Torino",
+              "href": "https://www.1boxoffice.com/en/torino-tickets"
+            },
+            {
+              "label": "Grande Torino",
+              "href": "https://www.1boxoffice.com/en/olympic-grande-torino-stadium-tickets"
+            },
+            {
+              "label": "Grande Torino seating plan",
+              "href": "https://www.1boxoffice.com/en/olympic-grande-torino-stadium/seating-plan"
+            },
+            {
+              "label": "Udinese",
+              "href": "https://www.1boxoffice.com/en/udinese-tickets"
+            },
+            {
+              "label": "Bluenergy Stadium",
+              "href": "https://www.1boxoffice.com/en/stadio-friuli-tickets"
+            },
+            {
+              "label": "Bluenergy Stadium seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-friuli/seating-plan"
+            },
+            {
+              "label": "Venezia",
+              "href": "https://www.1boxoffice.com/en/venezia-fc-tickets"
+            },
+            {
+              "label": "Pier Luigi Penzo",
+              "href": "https://www.1boxoffice.com/en/stadio-pier-luigi-penzo-tickets"
+            },
+            {
+              "label": "Penzo seating plan",
+              "href": "https://www.1boxoffice.com/en/stadio-pier-luigi-penzo/seating-plan"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. The Milan derby, the Rome derby and any visit from a title rival sit far above these baselines. Inter and AC Milan share San Siro and Roma and Lazio share the Stadio Olimpico, so each ground hosts two clubs' fixtures and the linked stadium page covers both.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Serie A ticket prices are among the most accessible of Europe's major leagues, a legacy of Italian clubs pricing to fill grounds rather than to maximise every seat. The two Milan clubs, Juventus, Napoli and Roma sit at the top of the range, a broad middle band follows and the promoted and provincial clubs offer genuine value. The table below sets out typical resale ranges for standard seating at each of the 20 clubs this season. Every row links the club's ticket page with live fixture listings, and where a dedicated venue page exists it links the stadium and its seating plan too.\n\nClub | Stadium | Seating Plan | Demand Level | Typical Resale Range\nAC Milan | San Siro | San Siro seating plan | Very high | £55 – £300+\nAtalanta | Gewiss Stadium | Gewiss Stadium seating plan | High | £45 – £200+\nBologna | Renato Dall'Ara | Dall'Ara seating plan | High | £40 – £180+\nCagliari | Unipol Domus | Unipol Domus seating plan | Moderate | £35 – £150+\nComo | Sinigaglia | Sinigaglia seating plan | High | £45 – £190+\nFiorentina | Artemio Franchi | Franchi seating plan | High | £40 – £180+\nFrosinone | Benito Stirpe | Guide in club page | Moderate | £35 – £140+\nGenoa | Luigi Ferraris | Ferraris seating plan | High | £40 – £170+\nInter Milan | San Siro (shared with AC Milan) | See AC Milan row | Very high | £55 – £320+\nJuventus | Allianz Stadium | Allianz Stadium seating plan | Very high | £55 – £300+\nLazio | Stadio Olimpico | Stadio Olimpico seating plan | High | £45 – £200+\nLecce | Via del Mare | Via del Mare seating plan | Moderate | £35 – £140+\nMonza | U-Power Stadium | U-Power Stadium seating plan | Moderate | £35 – £150+\nNapoli | Diego Armando Maradona | Maradona seating plan | Very high | £50 – £260+\nParma | Ennio Tardini | Guide in club page | Moderate | £35 – £150+\nRoma | Stadio Olimpico (shared with Lazio) | See Lazio row | Very high | £50 – £250+\nSassuolo | Mapei Stadium | Mapei Stadium seating plan | Moderate | £35 – £150+\nTorino | Grande Torino | Grande Torino seating plan | High | £40 – £180+\nUdinese | Bluenergy Stadium | Bluenergy Stadium seating plan | Moderate | £35 – £150+\nVenezia | Pier Luigi Penzo | Penzo seating plan | Moderate | £40 – £170+\n\nPrices reflect typical resale ranges for standard seating and may change as demand and availability shift closer to each match. The Milan derby, the Rome derby and any visit from a title rival sit far above these baselines. Inter and AC Milan share San Siro and Roma and Lazio share the Stadio Olimpico, so each ground hosts two clubs' fixtures and the linked stadium page covers both."
+    },
+    {
+      "key": "average-prices",
+      "heading": "How Much Are Serie A Tickets on Average?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A standard Serie A match ticket on the resale market typically costs between £45 and £110 for regular fixtures, among the lowest entry points of Europe's five major leagues. Matches at San Siro, the Allianz Stadium and the Maradona run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and the Milan and Rome derbies operating on their own scale. The most affordable fixtures across the league start around £35 at promoted and provincial clubs.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Five factors move the price of any given seat. Seat location leads, with central Tribuna positions costing most and the Curve behind each goal costing least. The opposition comes next, since a visit from Inter, Juventus or Napoli lifts every band. Fixture timing matters, with derby rounds and the spring title run-in carrying premiums. Competition context counts, because Italy sends four clubs to the Champions League and European nights shape midweek congestion. Hospitality tiers sit on a separate scale, covered further down this page.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A standard Serie A match ticket on the resale market typically costs between £45 and £110 for regular fixtures, among the lowest entry points of Europe's five major leagues. Matches at San Siro, the Allianz Stadium and the Maradona run higher, with ordinary seats for strong opposition regularly reaching £150 to £250, and the Milan and Rome derbies operating on their own scale. The most affordable fixtures across the league start around £35 at promoted and provincial clubs.\n\nFive factors move the price of any given seat. Seat location leads, with central Tribuna positions costing most and the Curve behind each goal costing least. The opposition comes next, since a visit from Inter, Juventus or Napoli lifts every band. Fixture timing matters, with derby rounds and the spring title run-in carrying premiums. Competition context counts, because Italy sends four clubs to the Champions League and European nights shape midweek congestion. Hospitality tiers sit on a separate scale, covered further down this page."
+    },
+    {
+      "key": "source-the-derbies-of-serie-a-in-202627",
+      "heading": "The Derbies of Serie A in 2026/27",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Italian football measures its calendar in derbies, and four fixtures move resale inventory faster than any others on the schedule. The Derby della Madonnina between Inter and AC Milan is played twice at a shared San Siro, a single stadium changing colours between the two legs, and it is among the most in-demand club fixtures in Europe. The Derby d'Italia pits Inter against Juventus, a rivalry built on decades of title deciders rather than geography.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Rome brings the Derby della Capitale between Roma and Lazio, contested at the Stadio Olimpico the two clubs share, a fixture where the ground splits down the middle and away allocations sell out instantly. The Derby della Mole between Juventus and Torino completes the set, the oldest derby in Italy and a Turin institution. These native derby names carry heavy search demand in their own right, and inventory for all four is thinner than for ordinary fixtures because Italian season ticket holders release fewer seats for the matches that mean most to them.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "If one of these derbies is the reason for your trip, buy as soon as listings appear. For Italian rivalry fixtures prices climb toward kick-off and rarely fall.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Italian football measures its calendar in derbies, and four fixtures move resale inventory faster than any others on the schedule. The Derby della Madonnina between Inter and AC Milan is played twice at a shared San Siro, a single stadium changing colours between the two legs, and it is among the most in-demand club fixtures in Europe. The Derby d'Italia pits Inter against Juventus, a rivalry built on decades of title deciders rather than geography.\n\nRome brings the Derby della Capitale between Roma and Lazio, contested at the Stadio Olimpico the two clubs share, a fixture where the ground splits down the middle and away allocations sell out instantly. The Derby della Mole between Juventus and Torino completes the set, the oldest derby in Italy and a Turin institution. These native derby names carry heavy search demand in their own right, and inventory for all four is thinner than for ordinary fixtures because Italian season ticket holders release fewer seats for the matches that mean most to them.\n\nIf one of these derbies is the reason for your trip, buy as soon as listings appear. For Italian rivalry fixtures prices climb toward kick-off and rarely fall."
+    },
+    {
+      "key": "no-membership",
+      "heading": "Can You Buy Serie A Tickets Without a Membership?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Yes. Membership rules govern club channels, not the resale market. Many Italian clubs require a supporter card, the Tessera del Tifoso, or a club membership to buy directly for certain fixtures, and high-demand matches often clear through season ticket holders and members before any general sale opens. For overseas buyers, the card requirement alone can make club channels impractical.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no supporter card, membership or purchase history is required to buy. This matters most for the derbies and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Yes. Membership rules govern club channels, not the resale market. Many Italian clubs require a supporter card, the Tessera del Tifoso, or a club membership to buy directly for certain fixtures, and high-demand matches often clear through season ticket holders and members before any general sale opens. For overseas buyers, the card requirement alone can make club channels impractical.\n\nA resale marketplace removes those barriers. Listings on 1BoxOffice come from verified sellers, typically season ticket holders releasing seats they cannot use, and no supporter card, membership or purchase history is required to buy. This matters most for the derbies and for matches involving the leading clubs, where club channels rarely reach open sale, and for visitors planning a trip around one specific fixture."
+    },
+    {
+      "key": "when-on-sale",
+      "heading": "When Do Serie A Tickets Go On Sale?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Italian clubs release home tickets in phases, usually opening two to six weeks before each match. Season ticket holders and members come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and Italian clubs often wait for that confirmation before opening sales.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Resale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was unveiled on 5 June 2026, which is why derby and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the derbies.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Italian clubs release home tickets in phases, usually opening two to six weeks before each match. Season ticket holders and members come first, followed by a general sale for any remaining seats, and for high-demand fixtures that general phase can be small or absent. Exact kick-off dates and times are confirmed for broadcast several weeks ahead, and Italian clubs often wait for that confirmation before opening sales.\n\nResale listings do not wait. Seats for the whole 2026/27 season went live once the calendar was unveiled on 5 June 2026, which is why derby and big-match inventory is already trading months ahead of the club windows. Buyers who need specific blocks or several seats together should move early. Value hunters often do better in the final week, when sellers with unsold seats reduce prices, though not for the derbies."
+    },
+    {
+      "key": "sold-out-guide",
+      "heading": "How to Get Tickets for Sold Out Serie A Matches",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sold out notice on an Italian club's site is the start of the search, not the end. Season ticket holders cover the majority of every Serie A ground, and when travel, work or family plans intervene, those supporters list their seats for resale. That released inventory, alongside listings from individual ticket holders, is the supply that fills the resale market after club channels close.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Timing follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on a derby in any section, should take the early one.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "A sold out notice on an Italian club's site is the start of the search, not the end. Season ticket holders cover the majority of every Serie A ground, and when travel, work or family plans intervene, those supporters list their seats for resale. That released inventory, alongside listings from individual ticket holders, is the supply that fills the resale market after club channels close.\n\nTiming follows a two-wave pattern. An early wave of listings arrives when the broadcast schedule confirms the date, since a moved kick-off forces some holders out. A late wave follows in the final days as plans fall through. Flexible buyers can wait for the late wave, while anyone set on a specific section, or on a derby in any section, should take the early one."
+    },
+    {
+      "key": "hospitality",
+      "heading": "Serie A Hospitality and VIP Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Italy's grounds range from the modern hospitality suites at the Allianz Stadium and Gewiss Stadium to the historic surroundings of San Siro. Entry-level packages at most clubs start around £200 to £350 per person for lounge access with a premium seat. Mid-tier experiences with dining run £350 to £700, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,200 for marquee fixtures.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "VIP packages earn their price in three situations. They are frequently the last inventory standing for the Milan and Rome derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Hospitality bundles a premium seat with lounge access, dining and matchday extras, and Italy's grounds range from the modern hospitality suites at the Allianz Stadium and Gewiss Stadium to the historic surroundings of San Siro. Entry-level packages at most clubs start around £200 to £350 per person for lounge access with a premium seat. Mid-tier experiences with dining run £350 to £700, while top-end products at the leading clubs, including pitch-view suites, can exceed £1,200 for marquee fixtures.\n\nVIP packages earn their price in three situations. They are frequently the last inventory standing for the Milan and Rome derbies. They suit corporate entertaining, where the lounge matters as much as the match. And they simplify matchday for international visitors with dedicated entrances, in-seat service and clear arrival instructions. Inclusions vary by club and fixture, so read each listing's notes before ordering."
+    },
+    {
+      "key": "seat-guide",
+      "heading": "Choosing Your Seats at an Italian Stadium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Italian grounds label their stands in a way that rewards knowing four words before you buy. Tribuna is the main lateral stand and the priciest, Distinti the side sections flanking it, and the Curva Nord and Curva Sud are the ends behind each goal where the ultras and the loudest support gather. The logic below holds at every Serie A stadium.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Area",
+              "What It Suits",
+              "Pricing Bracket",
+              "General Guidance"
+            ],
+            [
+              "Tribuna (main stand)",
+              "First-time visitors and the classic view",
+              "Highest standard",
+              "Central Tribuna blocks between the areas give the most balanced view and usually strong cover from sun and rain"
+            ],
+            [
+              "Distinti (side sections)",
+              "Value seekers wanting a strong angle",
+              "Medium",
+              "The sections between Tribuna and the Curve offer good sightlines at a clear discount"
+            ],
+            [
+              "Curva (behind the goal)",
+              "Atmosphere seekers",
+              "Lower to medium",
+              "Home to the ultras and the singing support; expect to stand for the full match and a fierce atmosphere"
+            ],
+            [
+              "Upper tiers",
+              "Budget-conscious buyers",
+              "Lowest",
+              "Italian stadiums are steep, so upper seats keep usable views at the lowest entry price"
+            ],
+            [
+              "Poltrone and hospitality",
+              "Special occasions and groups",
+              "Highest",
+              "Padded central seats and hospitality suites, sold as premium products or packages"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A word of caution on the Curve: they are the heart of Italian matchday culture, but they are standing sections in spirit even where seats exist, and they are no place for visiting colours. First-time buyers and neutrals are safest in the Tribuna or Distinti, where mixed audiences are routine.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Italian grounds label their stands in a way that rewards knowing four words before you buy. Tribuna is the main lateral stand and the priciest, Distinti the side sections flanking it, and the Curva Nord and Curva Sud are the ends behind each goal where the ultras and the loudest support gather. The logic below holds at every Serie A stadium.\n\nArea | What It Suits | Pricing Bracket | General Guidance\nTribuna (main stand) | First-time visitors and the classic view | Highest standard | Central Tribuna blocks between the areas give the most balanced view and usually strong cover from sun and rain\nDistinti (side sections) | Value seekers wanting a strong angle | Medium | The sections between Tribuna and the Curve offer good sightlines at a clear discount\nCurva (behind the goal) | Atmosphere seekers | Lower to medium | Home to the ultras and the singing support; expect to stand for the full match and a fierce atmosphere\nUpper tiers | Budget-conscious buyers | Lowest | Italian stadiums are steep, so upper seats keep usable views at the lowest entry price\nPoltrone and hospitality | Special occasions and groups | Highest | Padded central seats and hospitality suites, sold as premium products or packages\n\nA word of caution on the Curve: they are the heart of Italian matchday culture, but they are standing sections in spirit even where seats exist, and they are no place for visiting colours. First-time buyers and neutrals are safest in the Tribuna or Distinti, where mixed audiences are routine."
+    },
+    {
+      "key": "away-tickets",
+      "heading": "Serie A Away Tickets and Visiting Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Away allocations in Italy are tightly controlled. Visiting clubs receive a designated section, the Settore Ospiti, and for many high-risk fixtures Italian authorities restrict away sales to residents of the visiting club's province or to holders of that club's supporter card. Those away sections rarely reach the resale market, and restrictions can be announced at short notice for derbies and big matches.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "The practical consequence favours neutral and travelling buyers who plan ahead. The home sections of most Italian grounds are open to visitors provided colours stay discreet and behaviour stays measured, though the Curve remain strictly home territory. Fans wanting complete comfort should choose Tribuna or Distinti blocks. Anyone hoping to sit with the away support should first check whether that fixture carries a residency restriction, since these are common in Serie A and enforced at the turnstile.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Away allocations in Italy are tightly controlled. Visiting clubs receive a designated section, the Settore Ospiti, and for many high-risk fixtures Italian authorities restrict away sales to residents of the visiting club's province or to holders of that club's supporter card. Those away sections rarely reach the resale market, and restrictions can be announced at short notice for derbies and big matches.\n\nThe practical consequence favours neutral and travelling buyers who plan ahead. The home sections of most Italian grounds are open to visitors provided colours stay discreet and behaviour stays measured, though the Curve remain strictly home territory. Fans wanting complete comfort should choose Tribuna or Distinti blocks. Anyone hoping to sit with the away support should first check whether that fixture carries a residency restriction, since these are common in Serie A and enforced at the turnstile."
+    },
+    {
+      "key": "delivery-entry",
+      "heading": "Ticket Delivery and Entry at Serie A Stadiums",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Serie A tickets are increasingly digital, though Italy still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Delivery Type",
+              "What to Check"
+            ],
+            [
+              "Mobile transfer",
+              "The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile"
+            ],
+            [
+              "Pass wallet delivery",
+              "Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground"
+            ],
+            [
+              "Named e-ticket PDF",
+              "Common in Italy and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name"
+            ],
+            [
+              "Supporter card entry",
+              "Some sellers provide entry linked to a Tessera or club card; the listing will explain the handover and any collection step"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Carry your passport or photo ID, since Italian stadium security checks identification more routinely than English grounds and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at San Siro and the Stadio Olimpico.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Serie A tickets are increasingly digital, though Italy still uses a mix of formats and the ticket is often tied to a named holder. The delivery method attached to each listing tells you exactly what to expect, so check the listing notes before ordering and follow the seller's instructions once the order is confirmed.\n\nDelivery Type | What to Check\nMobile transfer | The ticket arrives through the club's app or a transfer link; keep your phone charged, as screenshots are rejected at the turnstile\nPass wallet delivery | Tickets load into Apple Wallet or Google Wallet; add them before travelling in case of poor signal around the ground\nNamed e-ticket PDF | Common in Italy and often carrying a holder name; confirm the entry instructions in the listing notes, as ID may be checked against the name\nSupporter card entry | Some sellers provide entry linked to a Tessera or club card; the listing will explain the handover and any collection step\n\nCarry your passport or photo ID, since Italian stadium security checks identification more routinely than English grounds and some tickets are name-matched, and arrive at least 45 minutes early for high-demand fixtures. Bag rules vary by club, with the strictest policies at San Siro and the Stadio Olimpico."
+    },
+    {
+      "key": "how-to-buy",
+      "heading": "How to Buy Serie A Tickets on 1BoxOffice",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Find your fixture Browse the Serie A listings or go straight to a club page from the price table above, then select the match you want to attend.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Create an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.",
+          "level": null,
+          "links": [
+            {
+              "label": "1BoxOffice register",
+              "href": "https://www.1boxoffice.com/en/register"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Select your seat Compare sections, blocks and prices on the listing page, using the Tribuna, Distinti and Curva guidance above to match the area to your budget.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Review your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes, and check for any name-matching or residency note before proceeding.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 5",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Complete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 6",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Track your order Follow delivery progress through the track order page, and contact support if your matchday plans change.",
+          "level": null,
+          "links": [
+            {
+              "label": "track order",
+              "href": "https://www.1boxoffice.com/en/track-order"
+            }
+          ]
+        }
+      ],
+      "body": "The purchase takes a few minutes from search to confirmation. 1BoxOffice has operated since 2006 as a verified marketplace where every order is covered by a 150% money-back guarantee.\n\nStep 1\n\nFind your fixture Browse the Serie A listings or go straight to a club page from the price table above, then select the match you want to attend.\n\nStep 2\n\nCreate an account or log in New buyers can set up an account in under a minute on the 1BoxOffice register page, which keeps your order history and delivery details in one place.\n\nStep 3\n\nSelect your seat Compare sections, blocks and prices on the listing page, using the Tribuna, Distinti and Curva guidance above to match the area to your budget.\n\nStep 4\n\nReview your order Confirm the fixture date, section, quantity and delivery method shown in the listing notes, and check for any name-matching or residency note before proceeding.\n\nStep 5\n\nComplete payment Pay securely by card or supported payment methods, with every completed order protected by the 150% money-back guarantee.\n\nStep 6\n\nTrack your order Follow delivery progress through the track order page, and contact support if your matchday plans change."
+    },
+    {
+      "key": "value-tips",
+      "heading": "Tips for Better-Value Serie A Tickets",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Watch the big clubs away from home. Inter, Juventus or Napoli at a provincial ground costs a fraction of the same fixture at their own stadium, and smaller grounds raise their game for the visit.",
+            "Use the midweek rounds. Serie A schedules several midweek matchdays, and Tuesday to Thursday fixtures consistently price below weekend equivalents.",
+            "Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while April and May matches inherit title, European and relegation stakes.",
+            "Sit in the Distinti. The side sections next to the Tribuna offer strong sightlines at a lower-priced entry point than the main stand for most fixtures.",
+            "Consider the promoted trio. Venezia, Frosinone and Monza offer some of the lowest entry prices in the league, including when the giants visit."
+          ],
+          "links": []
+        }
+      ],
+      "body": "- Watch the big clubs away from home. Inter, Juventus or Napoli at a provincial ground costs a fraction of the same fixture at their own stadium, and smaller grounds raise their game for the visit.\n- Use the midweek rounds. Serie A schedules several midweek matchdays, and Tuesday to Thursday fixtures consistently price below weekend equivalents.\n- Buy in autumn, not spring. Fixtures in August to October carry no table pressure and the softest prices, while April and May matches inherit title, European and relegation stakes.\n- Sit in the Distinti. The side sections next to the Tribuna offer strong sightlines at a lower-priced entry point than the main stand for most fixtures.\n- Consider the promoted trio. Venezia, Frosinone and Monza offer some of the lowest entry prices in the league, including when the giants visit."
+    },
+    {
+      "key": "international-buyers",
+      "heading": "Serie A Tickets for International Fans",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Italy draws one of Europe's strongest travelling audiences, with heavy demand from Germany, the Netherlands, the Nordic countries and the Gulf, and Italian Serie A tickets now reach overseas buyers with none of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Munich, Amsterdam, Riyadh or London receives Serie A match tickets the same way as a buyer in Milan. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying from outside Italy.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Two planning points matter more in Italy than elsewhere. First, some tickets are name-matched and some fixtures carry residency restrictions on the away end, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and Italian stadium offices will not re-seat a split group on matchday. A weekend built around a single Serie A fixture pairs naturally with the host city, and Milan, Turin, Rome and Naples are all served by direct flights from the major hubs. Book the football first and the flights second, because a broadcast selection can still move the kick-off while your ticket stays valid for the rearranged slot.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Italy draws one of Europe's strongest travelling audiences, with heavy demand from Germany, the Netherlands, the Nordic countries and the Gulf, and Italian Serie A tickets now reach overseas buyers with none of the old friction. Mobile transfer and wallet delivery work identically wherever you are based, so a buyer in Munich, Amsterdam, Riyadh or London receives Serie A match tickets the same way as a buyer in Milan. Complete any transfer before you fly and store the ticket offline. Prices are listed in pounds sterling and cards issued anywhere in the world are accepted at checkout, so there is no currency barrier to buying from outside Italy.\n\nTwo planning points matter more in Italy than elsewhere. First, some tickets are name-matched and some fixtures carry residency restrictions on the away end, so read the listing notes carefully and choose home-section seats if you are travelling to support the visiting club. Second, request seats together at the point of purchase, since listings state whether seats are contiguous and Italian stadium offices will not re-seat a split group on matchday. A weekend built around a single Serie A fixture pairs naturally with the host city, and Milan, Turin, Rome and Naples are all served by direct flights from the major hubs. Book the football first and the flights second, because a broadcast selection can still move the kick-off while your ticket stays valid for the rearranged slot."
+    },
+    {
+      "key": "season-overview",
+      "heading": "The 2026/27 Serie A Season",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The 2026/27 campaign is the 125th season of Italy's top flight and the 95th played as a round-robin, opening on the weekend of 23 August 2026 with the final round on 30 May 2027. Inter Milan begin their title defence as champions, Napoli and Roma lead the chase and the calendar runs across 38 matchdays and 380 matches. The fixture list was unveiled on 5 June 2026, so listings for the whole season are already live.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Key Detail",
+              "2026/27 Season"
+            ],
+            [
+              "Opening weekend",
+              "23 August 2026"
+            ],
+            [
+              "Final matchweek",
+              "Sunday 30 May 2027"
+            ],
+            [
+              "Format",
+              "20 clubs, 38 matchdays, 380 matches"
+            ],
+            [
+              "Defending champions",
+              "Inter Milan, 21st title"
+            ],
+            [
+              "Promoted clubs",
+              "Venezia, Frosinone and Monza"
+            ],
+            [
+              "Relegated out",
+              "Cremonese, Hellas Verona and Pisa"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Venezia return as Serie B champions, Frosinone as runners-up and Monza through the play-offs, all three bouncing back after recent seasons in the top flight. They replace Cremonese, Hellas Verona and Pisa. For buyers, the practical effect is three grounds new to the season's rotation, including the compact and atmospheric Penzo in Venice, which concentrate demand whenever one of the giants visits.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "The 2026/27 campaign is the 125th season of Italy's top flight and the 95th played as a round-robin, opening on the weekend of 23 August 2026 with the final round on 30 May 2027. Inter Milan begin their title defence as champions, Napoli and Roma lead the chase and the calendar runs across 38 matchdays and 380 matches. The fixture list was unveiled on 5 June 2026, so listings for the whole season are already live.\n\nKey Detail | 2026/27 Season\nOpening weekend | 23 August 2026\nFinal matchweek | Sunday 30 May 2027\nFormat | 20 clubs, 38 matchdays, 380 matches\nDefending champions | Inter Milan, 21st title\nPromoted clubs | Venezia, Frosinone and Monza\nRelegated out | Cremonese, Hellas Verona and Pisa\n\nVenezia return as Serie B champions, Frosinone as runners-up and Monza through the play-offs, all three bouncing back after recent seasons in the top flight. They replace Cremonese, Hellas Verona and Pisa. For buyers, the practical effect is three grounds new to the season's rotation, including the compact and atmospheric Penzo in Venice, which concentrate demand whenever one of the giants visits."
+    },
+    {
+      "key": "previous-season",
+      "heading": "How the 2025/26 Season Shaped Demand",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inter Milan won the 2025/26 Scudetto, their 21st, sealing it with three matches to spare after a home win over Parma on 3 May 2026. Lautaro Martínez finished as the league's top scorer. Four Italian clubs qualified for the Champions League, with Inter, Napoli, Roma and Como in the league phase, while AC Milan and Juventus reached the Europa League and Atalanta took the Conference League place. The season's highest attendance came at San Siro for Milan against Juventus.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Those outcomes feed directly into 2026/27 pricing, since demand tracks recent success as closely as it tracks the fixture itself. A record-equalling champion defending its crown lifts demand at San Siro, Como's rise adds a fashionable new draw on the shores of Lake Como and four clubs balancing European nights with domestic weekends create the midweek congestion and fixture movement that buyers should plan around.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Inter Milan won the 2025/26 Scudetto, their 21st, sealing it with three matches to spare after a home win over Parma on 3 May 2026. Lautaro Martínez finished as the league's top scorer. Four Italian clubs qualified for the Champions League, with Inter, Napoli, Roma and Como in the league phase, while AC Milan and Juventus reached the Europa League and Atalanta took the Conference League place. The season's highest attendance came at San Siro for Milan against Juventus.\n\nThose outcomes feed directly into 2026/27 pricing, since demand tracks recent success as closely as it tracks the fixture itself. A record-equalling champion defending its crown lifts demand at San Siro, Como's rise adds a fashionable new draw on the shores of Lake Como and four clubs balancing European nights with domestic weekends create the midweek congestion and fixture movement that buyers should plan around."
+    },
+    {
+      "key": "winners-table",
+      "heading": "Serie A Winners by Club",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three clubs dominate the Scudetto roll of honour, and the concentration at the top explains the pricing pattern shown earlier on this page. The leading title counts stand as follows.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Club",
+              "Serie A Titles",
+              "Most Recent"
+            ],
+            [
+              "Juventus",
+              "36 (34 recognised by the league)",
+              "2019/20"
+            ],
+            [
+              "Inter Milan",
+              "21",
+              "2025/26"
+            ],
+            [
+              "AC Milan",
+              "19",
+              "2021/22"
+            ],
+            [
+              "Genoa",
+              "9",
+              "1923/24"
+            ],
+            [
+              "Torino",
+              "7",
+              "1975/76"
+            ],
+            [
+              "Bologna",
+              "7",
+              "1963/64"
+            ]
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Juventus lead the roll of honour, though two of their titles from the mid-2000s were revoked by the Italian federation, which is why the league recognises 34 while the club counts 36. The gap between the three Milan and Turin giants and the rest of the field is the single clearest driver of which fixtures cost most, and it is why any home match for Inter, AC Milan or Juventus should be treated as a probable sell-out when you plan a purchase.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "Three clubs dominate the Scudetto roll of honour, and the concentration at the top explains the pricing pattern shown earlier on this page. The leading title counts stand as follows.\n\nClub | Serie A Titles | Most Recent\nJuventus | 36 (34 recognised by the league) | 2019/20\nInter Milan | 21 | 2025/26\nAC Milan | 19 | 2021/22\nGenoa | 9 | 1923/24\nTorino | 7 | 1975/76\nBologna | 7 | 1963/64\n\nJuventus lead the roll of honour, though two of their titles from the mid-2000s were revoked by the Italian federation, which is why the league recognises 34 while the club counts 36. The gap between the three Milan and Turin giants and the rest of the field is the single clearest driver of which fixtures cost most, and it is why any home match for Inter, AC Milan or Juventus should be treated as a probable sell-out when you plan a purchase."
+    },
+    {
+      "key": "faqs",
+      "heading": "Frequently Asked Questions About Serie A Tickets",
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "1. Who sells verified Serie A tickets online?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "1BoxOffice sells Serie A tickets from verified sellers only, with every order covered by a 150% money-back guarantee, which is the secure route for buyers who cannot access club channels or a supporter card."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "2. Where can I buy Serie A match tickets securely?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Serie A tickets are sold through club channels, which often require a Tessera del Tifoso, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no supporter card needed."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "3. How much are Serie A tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Standard resale seats typically cost £35 to £110 for regular fixtures, rising to £150 to £250 at San Siro, the Allianz Stadium and the Maradona for strong opposition, with exact ranges by club shown in the pricing table on this page."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "4. What is the average price of a Serie A ticket?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Across a full season of resale activity the average standard seat lands between £55 and £95, among the most affordable in Europe's major leagues, pulled up by the giants and down by midweek matches at provincial grounds."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "5. How much are Milan derby and Rome derby tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Derby fixtures sit at the top of the market, so expect standard resale seats from around £150 to £400 for the Derby della Madonnina or the Derby della Capitale, with hospitality often the only availability in the final days."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "6. Can I buy Serie A tickets without a membership or Tessera?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale purchases require no supporter card, club membership or purchase history, which makes the resale market the standard route for non-members and international visitors."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "7. When do Serie A tickets go on sale?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was unveiled on 5 June 2026."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "8. How do I buy away tickets for Italian club matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Away sections in Italy are tightly controlled and often limited to residents of the visiting club's province, so travelling fans without that access usually choose home Tribuna or Distinti seats and keep colours discreet."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "9. Can I buy last minute Serie A tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the Milan and Rome derbies are the exceptions where late availability is thin and prices stay firm."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "10. How do I get tickets for sold out Serie A matches?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "11. Can I buy Serie A tickets for a group?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "12. Are there lower-priced Serie A tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The most affordable routes are autumn fixtures, midweek rounds, Distinti and upper-tier seats and matches at provincial or promoted clubs, where entry starts around £35."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "13. Which area is best to sit in at a Serie A match?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The central Tribuna offers the most balanced view and best cover, the Distinti give strong sightlines at a lower price, and the Curve behind the goals hold the loudest home support but are standing sections in spirit."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "14. What do Serie A hospitality tickets include?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Allianz Stadium and San Siro."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "15. What is included with Serie A VIP tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "VIP tiers add fine dining, central or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "16. How are Serie A tickets delivered?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket PDF, with the exact method stated in each listing's notes, and some Italian tickets carry a holder name checked against ID at entry."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "17. Can international fans buy Serie A tickets?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive Italian football tickets the same way as buyers in Italy, subject to any name-matching on a given fixture."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "18. What is the Scudetto?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The Scudetto is the Serie A championship, named after the small tricolour shield the reigning champions wear on their shirts, and Inter Milan hold it as 2025/26 winners."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "19. Do Serie A ticket prices change with team form?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+          ],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20. When does the 2026/27 Serie A season start?",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "The season opens on the weekend of 23 August 2026 with Inter Milan defending the title, and runs to the final round on Sunday 30 May 2027."
+          ],
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Season dates, fixture details and club information sourced from Lega Serie A's published 2026/27 calendar, club matchday guides and Football Italia's coverage. 1BoxOffice is an independent resale marketplace and is not affiliated with Lega Serie A or any of its member clubs.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "body": "1. Who sells verified Serie A tickets online?\n\n- 1BoxOffice sells Serie A tickets from verified sellers only, with every order covered by a 150% money-back guarantee, which is the secure route for buyers who cannot access club channels or a supporter card.\n\n2. Where can I buy Serie A match tickets securely?\n\n- Serie A tickets are sold through club channels, which often require a Tessera del Tifoso, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no supporter card needed.\n\n3. How much are Serie A tickets?\n\n- Standard resale seats typically cost £35 to £110 for regular fixtures, rising to £150 to £250 at San Siro, the Allianz Stadium and the Maradona for strong opposition, with exact ranges by club shown in the pricing table on this page.\n\n4. What is the average price of a Serie A ticket?\n\n- Across a full season of resale activity the average standard seat lands between £55 and £95, among the most affordable in Europe's major leagues, pulled up by the giants and down by midweek matches at provincial grounds.\n\n5. How much are Milan derby and Rome derby tickets?\n\n- Derby fixtures sit at the top of the market, so expect standard resale seats from around £150 to £400 for the Derby della Madonnina or the Derby della Capitale, with hospitality often the only availability in the final days.\n\n6. Can I buy Serie A tickets without a membership or Tessera?\n\n- Yes, resale purchases require no supporter card, club membership or purchase history, which makes the resale market the standard route for non-members and international visitors.\n\n7. When do Serie A tickets go on sale?\n\n- Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was unveiled on 5 June 2026.\n\n8. How do I buy away tickets for Italian club matches?\n\n- Away sections in Italy are tightly controlled and often limited to residents of the visiting club's province, so travelling fans without that access usually choose home Tribuna or Distinti seats and keep colours discreet.\n\n9. Can I buy last minute Serie A tickets?\n\n- Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the Milan and Rome derbies are the exceptions where late availability is thin and prices stay firm.\n\n10. How do I get tickets for sold out Serie A matches?\n\n- A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from.\n\n11. Can I buy Serie A tickets for a group?\n\n- Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together.\n\n12. Are there lower-priced Serie A tickets?\n\n- The most affordable routes are autumn fixtures, midweek rounds, Distinti and upper-tier seats and matches at provincial or promoted clubs, where entry starts around £35.\n\n13. Which area is best to sit in at a Serie A match?\n\n- The central Tribuna offers the most balanced view and best cover, the Distinti give strong sightlines at a lower price, and the Curve behind the goals hold the loudest home support but are standing sections in spirit.\n\n14. What do Serie A hospitality tickets include?\n\n- Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Allianz Stadium and San Siro.\n\n15. What is included with Serie A VIP tickets?\n\n- VIP tiers add fine dining, central or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price.\n\n16. How are Serie A tickets delivered?\n\n- Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket PDF, with the exact method stated in each listing's notes, and some Italian tickets carry a holder name checked against ID at entry.\n\n17. Can international fans buy Serie A tickets?\n\n- Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive Italian football tickets the same way as buyers in Italy, subject to any name-matching on a given fixture.\n\n18. What is the Scudetto?\n\n- The Scudetto is the Serie A championship, named after the small tricolour shield the reigning champions wear on their shirts, and Inter Milan hold it as 2025/26 winners.\n\n19. Do Serie A ticket prices change with team form?\n\n- Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften.\n\n20. When does the 2026/27 Serie A season start?\n\n- The season opens on the weekend of 23 August 2026 with Inter Milan defending the title, and runs to the final round on Sunday 30 May 2027.\n\nSeason dates, fixture details and club information sourced from Lega Serie A's published 2026/27 calendar, club matchday guides and Football Italia's coverage. 1BoxOffice is an independent resale marketplace and is not affiliated with Lega Serie A or any of its member clubs."
+    },
+    {
+      "key": "source-italian-and-european-competitions",
+      "heading": "Italian and European Competitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Serie A clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Coppa Italia Tickets",
+            "Italian Super Cup Tickets",
+            "UEFA Champions League Tickets",
+            "UEFA Europa League Tickets",
+            "UEFA Conference League Tickets"
+          ],
+          "links": [
+            {
+              "label": "Coppa Italia Tickets",
+              "href": "https://www.1boxoffice.com/en/coppa-italia-tickets"
+            },
+            {
+              "label": "Italian Super Cup Tickets",
+              "href": "https://www.1boxoffice.com/en/italian-super-cup-tickets"
+            },
+            {
+              "label": "UEFA Champions League Tickets",
+              "href": "https://www.1boxoffice.com/en/champions-league-tickets"
+            },
+            {
+              "label": "UEFA Europa League Tickets",
+              "href": "https://www.1boxoffice.com/en/europa-league-tickets"
+            },
+            {
+              "label": "UEFA Conference League Tickets",
+              "href": "https://www.1boxoffice.com/en/conference-league-tickets"
+            }
+          ]
+        }
+      ],
+      "body": "Serie A clubs compete across several competitions each season, and tickets for every one of them are listed on 1BoxOffice.\n\n- Coppa Italia Tickets\n- Italian Super Cup Tickets\n- UEFA Champions League Tickets\n- UEFA Europa League Tickets\n- UEFA Conference League Tickets"
+    },
+    {
+      "key": "reviews",
+      "heading": "We're rated as \"Great\" by our customers!",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Thousands trust 1BoxOffice",
+          "level": null,
+          "links": []
+        }
+      ],
+      "widget": {
+        "data-locale": "en-US",
+        "data-template-id": "54ad5defc6454f065c28af8b",
+        "data-businessunit-id": "5a83f9a5313a1a00014ccc43",
+        "data-style-height": "180px",
+        "data-style-width": "100%",
+        "data-stars": "4,5",
+        "data-theme": "dark"
+      },
+      "body": "Thousands trust 1BoxOffice"
+    },
+    {
+      "key": "why-us",
+      "heading": "Why Fans Choose 1BoxOffice for Football Tickets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Our benefits",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We provide our customers with top-tier resources, infrastructure and support.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "20+ Years Online",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We have been online helping fans for more than 20+ years.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "SSL Secure Checkout",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "We use high levels of data encryption here and do not share your data with any third party vendors!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Fast Secure Delivery",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "All tickets are guaranteed to be delivered on time so you don’t miss the events!",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "150% Ticket Guarantee",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Your tickets are guaranteed no matter what.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Trusted and Verified Tickets",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Providing your audience with a secure and reliable experience.",
+          "level": null,
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "Top-rated Support and Transparency",
+          "level": 3,
+          "links": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ensuring clear communication and collaboration.",
+          "level": null,
+          "links": []
+        }
+      ],
+      "cta_label": "Join Now",
+      "cta_href": "https://www.1boxoffice.com/en/register",
+      "body": "Our benefits\n\nWe provide our customers with top-tier resources, infrastructure and support.\n\n20+ Years Online\n\nWe have been online helping fans for more than 20+ years.\n\nSSL Secure Checkout\n\nWe use high levels of data encryption here and do not share your data with any third party vendors!\n\nFast Secure Delivery\n\nAll tickets are guaranteed to be delivered on time so you don’t miss the events!\n\n150% Ticket Guarantee\n\nYour tickets are guaranteed no matter what.\n\nTrusted and Verified Tickets\n\nProviding your audience with a secure and reliable experience.\n\nTop-rated Support and Transparency\n\nEnsuring clear communication and collaboration."
+    }
+  ],
+  "faqs": [
+    [
+      "1. Who sells verified Serie A tickets online?",
+      "1BoxOffice sells Serie A tickets from verified sellers only, with every order covered by a 150% money-back guarantee, which is the secure route for buyers who cannot access club channels or a supporter card."
+    ],
+    [
+      "2. Where can I buy Serie A match tickets securely?",
+      "Serie A tickets are sold through club channels, which often require a Tessera del Tifoso, or through a verified resale marketplace such as 1BoxOffice, where seats for every fixture are listed with no supporter card needed."
+    ],
+    [
+      "3. How much are Serie A tickets?",
+      "Standard resale seats typically cost £35 to £110 for regular fixtures, rising to £150 to £250 at San Siro, the Allianz Stadium and the Maradona for strong opposition, with exact ranges by club shown in the pricing table on this page."
+    ],
+    [
+      "4. What is the average price of a Serie A ticket?",
+      "Across a full season of resale activity the average standard seat lands between £55 and £95, among the most affordable in Europe's major leagues, pulled up by the giants and down by midweek matches at provincial grounds."
+    ],
+    [
+      "5. How much are Milan derby and Rome derby tickets?",
+      "Derby fixtures sit at the top of the market, so expect standard resale seats from around £150 to £400 for the Derby della Madonnina or the Derby della Capitale, with hospitality often the only availability in the final days."
+    ],
+    [
+      "6. Can I buy Serie A tickets without a membership or Tessera?",
+      "Yes, resale purchases require no supporter card, club membership or purchase history, which makes the resale market the standard route for non-members and international visitors."
+    ],
+    [
+      "7. When do Serie A tickets go on sale?",
+      "Club sales usually open two to six weeks before each match once kick-off times are confirmed, while resale listings for the whole 2026/27 season went live when the calendar was unveiled on 5 June 2026."
+    ],
+    [
+      "8. How do I buy away tickets for Italian club matches?",
+      "Away sections in Italy are tightly controlled and often limited to residents of the visiting club's province, so travelling fans without that access usually choose home Tribuna or Distinti seats and keep colours discreet."
+    ],
+    [
+      "9. Can I buy last minute Serie A tickets?",
+      "Yes, listings stay live until shortly before kick-off and mobile delivery makes same-day purchase practical, though the Milan and Rome derbies are the exceptions where late availability is thin and prices stay firm."
+    ],
+    [
+      "10. How do I get tickets for sold out Serie A matches?",
+      "A sell-out through club channels does not mean no seats exist, because season ticket holders release seats they cannot use to the resale market, which is where most availability for high-demand fixtures comes from."
+    ],
+    [
+      "11. Can I buy Serie A tickets for a group?",
+      "Group purchases work best early in the sales window when blocks of adjacent seats are still listed, and for parties above six people hospitality packages are often the simplest way to keep everyone together."
+    ],
+    [
+      "12. Are there lower-priced Serie A tickets?",
+      "The most affordable routes are autumn fixtures, midweek rounds, Distinti and upper-tier seats and matches at provincial or promoted clubs, where entry starts around £35."
+    ],
+    [
+      "13. Which area is best to sit in at a Serie A match?",
+      "The central Tribuna offers the most balanced view and best cover, the Distinti give strong sightlines at a lower price, and the Curve behind the goals hold the loudest home support but are standing sections in spirit."
+    ],
+    [
+      "14. What do Serie A hospitality tickets include?",
+      "Typical packages combine a premium padded seat with lounge access, food and drink around the match and a dedicated stadium entrance, with the deepest options at the Allianz Stadium and San Siro."
+    ],
+    [
+      "15. What is included with Serie A VIP tickets?",
+      "VIP tiers add fine dining, central or pitch-view positions and in-seat service, sitting above standard hospitality in both experience and price."
+    ],
+    [
+      "16. How are Serie A tickets delivered?",
+      "Most orders arrive digitally by mobile transfer, wallet pass or named e-ticket PDF, with the exact method stated in each listing's notes, and some Italian tickets carry a holder name checked against ID at entry."
+    ],
+    [
+      "17. Can international fans buy Serie A tickets?",
+      "Yes, digital delivery works identically worldwide, so buyers across Europe, the Gulf, Asia and the Americas receive Italian football tickets the same way as buyers in Italy, subject to any name-matching on a given fixture."
+    ],
+    [
+      "18. What is the Scudetto?",
+      "The Scudetto is the Serie A championship, named after the small tricolour shield the reigning champions wear on their shirts, and Inter Milan hold it as 2025/26 winners."
+    ],
+    [
+      "19. Do Serie A ticket prices change with team form?",
+      "Yes, resale prices track form all season, so a title race or relegation fight adds meaning to a fixture and lifts its price weeks ahead, while matches with nothing at stake in May often soften."
+    ],
+    [
+      "20. When does the 2026/27 Serie A season start?",
+      "The season opens on the weekend of 23 August 2026 with Inter Milan defending the title, and runs to the final round on Sunday 30 May 2027."
+    ]
+  ],
+  "source": {
+    "url": "https://www.1boxoffice.com/en/serie-a-tickets",
+    "fetched_at": "2026-10-07T07:08:56.172620+00:00",
+    "sha256": "27d2578768e652e9a621b51fc1c59d0fd9bc8f9206fd9009443c41ae772d111f",
+    "section_count": 22,
+    "editorial_status": "available",
+    "table_count": 5
+  }
+}

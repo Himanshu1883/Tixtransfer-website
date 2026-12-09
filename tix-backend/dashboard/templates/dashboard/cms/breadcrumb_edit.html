@@ -1,0 +1,35 @@
+{% extends 'dashboard/base.html' %}{% load static %}
+{% block title %}{{ title }} · 1BoxOffice{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'dashboard/workspace.css' %}"><link rel="stylesheet" href="{% static 'dashboard/url-redirects.css' %}"><link rel="stylesheet" href="{% static 'dashboard/breadcrumb-manager.css' %}">{% endblock %}
+{% block workspace_topbar %}{% include 'dashboard/includes/workspace_topbar.html' with search_placeholder='Search the admin…' %}{% endblock %}
+{% block content %}
+<nav class="ws-breadcrumb" aria-label="Breadcrumb">{% for crumb in breadcrumbs %}{% if not forloop.first %}<span>/</span>{% endif %}{% if crumb.url %}<a href="{{ crumb.url }}">{{ crumb.label }}</a>{% else %}<span>{{ crumb.label }}</span>{% endif %}{% endfor %}</nav>
+<header class="ws-heading">
+  <div><div class="ws-eyebrow">Breadcrumbs</div><h1>{{ item_name }}</h1><p>{% if is_manual %}This page uses a trail set by an admin.{% else %}This page uses the automatic trail.{% endif %}</p></div>
+  <div class="ws-heading-actions"><a class="ws-button" href="{{ back_url }}">Back</a><button class="ws-button ws-button--primary" type="submit" form="bc-edit">Save trail</button></div>
+</header>
+
+<section class="ws-panel ur-form-panel">
+  <header><div><h2>Breadcrumb trail</h2><p>One step per line: <code>English name | /link | Arabic name</code>. The Arabic name is optional and shows on the Arabic site. Home is always first and added for you. The last step is this page; its link can stay empty.</p></div></header>
+  {% if error %}<div class="ur-alert" role="alert"><p>{{ error }}</p></div>{% endif %}
+  <form id="bc-edit" method="post" novalidate>
+    {% csrf_token %}
+    <div class="ur-field ur-field--wide">
+      <label for="bc-trail">Steps after Home</label>
+      <textarea id="bc-trail" name="trail" rows="6" class="bc-textarea" spellcheck="false">{{ trail_text }}</textarea>
+      <span class="ur-help">Links are paths on this site, such as <code>/music-and-show-tickets</code>. Do not add /en or /ar.</span>
+    </div>
+    <div class="bc-compare">
+      <p><strong>Automatic trail</strong></p>
+      <p class="bc-trail">{{ auto_text }}</p>
+      <details><summary>Copy the automatic steps</summary><pre class="bc-pre">{{ auto_lines }}</pre></details>
+    </div>
+    <footer class="ur-form-actions">
+      <a class="ws-button" href="{{ back_url }}">Back</a>
+      {% if is_manual %}<button class="ws-button" type="submit" name="action" value="reset" onclick="return confirm('Put this page back to the automatic trail?')">Use automatic trail</button>{% endif %}
+      <button class="ws-button ws-button--primary" type="submit" name="action" value="save">Save trail</button>
+    </footer>
+  </form>
+</section>
+{% endblock %}
+{% block extra_scripts %}<script src="{% static 'dashboard/workspace.js' %}" defer></script>{% endblock %}

@@ -1,0 +1,18 @@
+{% autoescape off %}Hi {{ first_name }},
+
+You didn't finish your booking for {{ event_name }}. Tickets sell fast — complete your booking while they're still available.
+
+{{ event_name }}{% if event_date %}
+{{ event_date }}{% endif %}{% if venue %}
+{{ venue }}{% endif %}
+{{ quantity }} x {{ seat }}{% if ticket_type %} · {{ ticket_type }}{% endif %}{% if total %}
+Total: {{ total|money:currency }}{% endif %}
+
+Complete my booking:
+{{ resume_url }}
+
+Prices and availability are confirmed when you reserve your tickets again. The link opens your basket on any device and is valid for 7 days.
+
+Team 1BoxOffice
+{{ site_url }}
+{% endautoescape %}

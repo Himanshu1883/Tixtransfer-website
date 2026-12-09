@@ -1,0 +1,12 @@
+<p style="margin:0 0 6px;font-size:13px;font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;color:#b00505;">Refund failed — action needed</p>
+<h1 style="margin:0 0 12px;font-size:22px;line-height:1.3;color:#111111;">{{ booking.booking_no }}</h1>
+<p style="margin:0 0 14px;">The refund of <strong style="color:#111111;">{{ booking.total|money:booking.currency }}</strong> could not be made.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;border-collapse:collapse;margin:0 0 18px;">
+<tr><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;color:#777777;width:36%;">Reason</td><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;color:#b00505;font-weight:bold;">{{ error }}</td></tr>
+<tr><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;color:#777777;">Requested by</td><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;">{{ requested_by|default:"system" }}</td></tr>
+<tr><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;color:#777777;">Customer</td><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;">{{ customer_name|default:"—" }}<br>{{ booking.email }}</td></tr>
+<tr><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;color:#777777;">Event</td><td style="padding:7px 10px;border-bottom:1px solid #eeeeee;">{{ event_name }}{% if event_date %}<br>{{ event_date }}{% endif %}</td></tr>
+<tr><td style="padding:7px 10px;color:#777777;">Tickets</td><td style="padding:7px 10px;">{{ booking.quantity }} × {{ seat }}</td></tr>
+</table>
+<p style="margin:0 0 16px;">Refund it in Stripe, or try again from the order page.</p>
+{% if admin_url %}<p style="margin:0;"><a href="{{ admin_url }}" style="display:inline-block;background:#111111;color:#ffffff;text-decoration:none;font-size:14px;font-weight:bold;padding:10px 18px;border-radius:8px;">Open order in admin</a></p>{% endif %}

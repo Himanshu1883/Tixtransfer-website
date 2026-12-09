@@ -1,0 +1,10 @@
+Hi {{ first_name }},
+
+We've refunded your payment of {{ booking.total|money:booking.currency }} for {{ event_name }} (order {{ booking.booking_no }}) in full.
+
+Refunds usually reach your account within 5–10 working days, depending on your bank.
+
+If you have any questions, reply to this email.
+
+Team 1BoxOffice
+{{ site_url }}
