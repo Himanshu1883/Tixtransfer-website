@@ -1,0 +1,845 @@
+{
+  "events": [
+    {
+      "title": "Tottenham Hotspur vs Arsenal",
+      "slug": "tottenham-vs-arsenal",
+      "competition": "premier-league",
+      "home": "tottenham",
+      "away": "arsenal",
+      "artist": "",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "venue": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "image": "/images/optimized-stadium-4-640.webp"
+    },
+    {
+      "title": "Chelsea vs Liverpool",
+      "slug": "chelsea-vs-liverpool",
+      "competition": "premier-league",
+      "home": "chelsea",
+      "away": "liverpool",
+      "artist": "",
+      "date": "2026-12-13",
+      "time": "16:30",
+      "venue": "Stamford Bridge",
+      "city": "London",
+      "image": "/images/optimized-stadium-5-640.webp"
+    },
+    {
+      "title": "Manchester City vs Arsenal",
+      "slug": "manchester-city-vs-arsenal",
+      "competition": "premier-league",
+      "home": "manchester-city",
+      "away": "arsenal",
+      "artist": "",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "venue": "Etihad Stadium",
+      "city": "Manchester",
+      "image": "/images/optimized-stadium-6-640.webp"
+    },
+    {
+      "title": "Liverpool vs Manchester United",
+      "slug": "liverpool-vs-manchester-united",
+      "competition": "premier-league",
+      "home": "liverpool",
+      "away": "manchester-united",
+      "artist": "",
+      "date": "2027-01-17",
+      "time": "16:30",
+      "venue": "Anfield",
+      "city": "Liverpool",
+      "image": "/images/optimized-stadium-2-640.webp"
+    },
+    {
+      "title": "Arsenal vs Chelsea",
+      "slug": "arsenal-vs-chelsea",
+      "competition": "premier-league",
+      "home": "arsenal",
+      "away": "chelsea",
+      "artist": "",
+      "date": "2027-02-07",
+      "time": "17:30",
+      "venue": "Emirates Stadium",
+      "city": "London",
+      "image": "/images/optimized-stadium-1-640.webp"
+    },
+    {
+      "title": "Newcastle United vs Manchester United",
+      "slug": "newcastle-vs-manchester-united",
+      "competition": "premier-league",
+      "home": "newcastle",
+      "away": "manchester-united",
+      "artist": "",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "venue": "St James' Park",
+      "city": "Newcastle",
+      "image": "/images/hero-football.jpg"
+    },
+    {
+      "title": "Real Madrid vs FC Barcelona",
+      "slug": "real-madrid-vs-barcelona",
+      "competition": "laliga",
+      "home": "real-madrid",
+      "away": "barcelona",
+      "artist": "",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "venue": "Santiago Bernabéu",
+      "city": "Madrid",
+      "image": "/images/hero-stadium-wide.jpg"
+    },
+    {
+      "title": "Inter Milan vs AC Milan",
+      "slug": "inter-vs-ac-milan",
+      "competition": "serie-a",
+      "home": "inter",
+      "away": "ac-milan",
+      "artist": "",
+      "date": "2027-01-11",
+      "time": "20:45",
+      "venue": "San Siro",
+      "city": "Milan",
+      "image": "/images/optimized-stadium-3-640.webp"
+    },
+    {
+      "title": "Bayern Munich vs Borussia Dortmund",
+      "slug": "bayern-vs-dortmund",
+      "competition": "bundesliga",
+      "home": "bayern",
+      "away": "dortmund",
+      "artist": "",
+      "date": "2027-02-28",
+      "time": "18:30",
+      "venue": "Allianz Arena",
+      "city": "Munich",
+      "image": "/images/coverage-fans.jpg"
+    },
+    {
+      "title": "Arsenal vs Real Madrid",
+      "slug": "arsenal-vs-real-madrid",
+      "competition": "champions-league",
+      "home": "arsenal",
+      "away": "real-madrid",
+      "artist": "",
+      "date": "2027-03-10",
+      "time": "20:00",
+      "venue": "Emirates Stadium",
+      "city": "London",
+      "image": "/images/coverage-champions-league.jpg"
+    },
+    {
+      "title": "Paris Saint-Germain vs Bayern Munich",
+      "slug": "psg-vs-bayern",
+      "competition": "champions-league",
+      "home": "psg",
+      "away": "bayern",
+      "artist": "",
+      "date": "2027-03-17",
+      "time": "21:00",
+      "venue": "Parc des Princes",
+      "city": "Paris",
+      "image": "/images/hero-crowd-tiers.jpg"
+    },
+    {
+      "title": "Oasis — London",
+      "slug": "oasis-london",
+      "competition": "oasis",
+      "home": "",
+      "away": "",
+      "artist": "oasis",
+      "date": "2027-07-25",
+      "time": "19:30",
+      "venue": "Wembley Stadium",
+      "city": "London",
+      "image": "/images/artists-oasis.webp"
+    },
+    {
+      "title": "Metallica",
+      "slug": "metallica-1",
+      "competition": "metallica",
+      "artist": "metallica",
+      "home": "",
+      "away": "",
+      "date": "2027-01-28",
+      "time": "20:00",
+      "venue": "The Sphere in Las Vegas",
+      "city": "Las Vegas",
+      "image": "/images/artists-metallica.webp"
+    },
+    {
+      "title": "Metallica: Life Burns Faster 2 Day Ticket",
+      "slug": "metallica-23",
+      "competition": "metallica",
+      "artist": "metallica",
+      "home": "",
+      "away": "",
+      "date": "2027-01-28",
+      "time": "20:00",
+      "venue": "The Sphere in Las Vegas",
+      "city": "Las Vegas",
+      "image": "/images/artists-metallica.webp"
+    },
+    {
+      "title": "BTS World Tour",
+      "slug": "bts-13",
+      "competition": "bts",
+      "artist": "bts",
+      "home": "",
+      "away": "",
+      "date": "2026-12-12",
+      "time": "Time TBC",
+      "venue": "TM National Stadium",
+      "city": "Kuala Lumpur",
+      "image": "/images/artists-bts.webp"
+    },
+    {
+      "title": "BTS World Tour",
+      "slug": "bts-14",
+      "competition": "bts",
+      "artist": "bts",
+      "home": "",
+      "away": "",
+      "date": "2026-12-13",
+      "time": "Time TBC",
+      "venue": "TM National Stadium",
+      "city": "Kuala Lumpur",
+      "image": "/images/artists-bts.webp"
+    },
+    {
+      "title": "Celine Dion",
+      "slug": "celine-dion-13",
+      "competition": "celine-dion",
+      "artist": "celine-dion",
+      "home": "",
+      "away": "",
+      "date": "2027-05-08",
+      "time": "19:30",
+      "venue": "Plenitude Arena",
+      "city": "Nanterre",
+      "image": "/images/artists-celine-dion.webp"
+    },
+    {
+      "title": "Celine Dion",
+      "slug": "celine-dion-14",
+      "competition": "celine-dion",
+      "artist": "celine-dion",
+      "home": "",
+      "away": "",
+      "date": "2027-05-12",
+      "time": "19:30",
+      "venue": "Plenitude Arena",
+      "city": "Nanterre",
+      "image": "/images/artists-celine-dion.webp"
+    },
+    {
+      "title": "Saudi Arabian Grand Prix Friday Ticket Formula 1",
+      "slug": "formula-1-45",
+      "competition": "formula-1",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-03-19",
+      "time": "08:00 UTC",
+      "venue": "Jeddah Corniche Circuit",
+      "city": "Jeddah",
+      "image": "/images/coverage-formula-1.jpg"
+    },
+    {
+      "title": "Saudi Arabian Grand Prix 2-Day Pass Friday & Saturday Ticket Formula 1",
+      "slug": "formula-1-46",
+      "competition": "formula-1",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-03-19",
+      "time": "08:00 UTC",
+      "venue": "Jeddah Corniche Circuit",
+      "city": "Jeddah",
+      "image": "/images/coverage-formula-1.jpg"
+    },
+    {
+      "title": "Ireland vs England Men's Six Nations 2027",
+      "slug": "six-nations-1",
+      "competition": "six-nations",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-02-05",
+      "time": "20:10 UTC",
+      "venue": "Aviva Stadium",
+      "city": "",
+      "image": "/images/coverage-rugby.png"
+    },
+    {
+      "title": "Scotland vs Italy Men's Six Nations 2027",
+      "slug": "six-nations-2",
+      "competition": "six-nations",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-02-06",
+      "time": "14:10 UTC",
+      "venue": "Scottish Gas Murrayfield Stadium",
+      "city": "",
+      "image": "/images/coverage-rugby.png"
+    },
+    {
+      "title": "Monday Ticket Court 1 Wimbledon 2027",
+      "slug": "wimbledon-1",
+      "competition": "wimbledon",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-06-28",
+      "time": "13:00 UTC",
+      "venue": "All England Lawn Tennis Club Court 1, Wimbledon",
+      "city": "Wimbledon",
+      "image": "/images/optimized-stadium-5-640.webp"
+    },
+    {
+      "title": "Monday Ticket Centre Court Wimbledon 2027",
+      "slug": "wimbledon-2",
+      "competition": "wimbledon",
+      "artist": "",
+      "home": "",
+      "away": "",
+      "date": "2027-06-28",
+      "time": "13:30 UTC",
+      "venue": "All England Lawn Tennis Club Centre Court, Wimbledon",
+      "city": "Wimbledon",
+      "image": "/images/optimized-stadium-5-640.webp"
+    }
+  ],
+  "competitions": [
+    {
+      "name": "Premier League",
+      "slug": "premier-league",
+      "category": "football",
+      "image": "/images/coverage-premier-league.jpg"
+    },
+    {
+      "name": "UEFA Champions League",
+      "slug": "champions-league",
+      "category": "football",
+      "image": "/images/coverage-champions-league.jpg"
+    },
+    {
+      "name": "La Liga",
+      "slug": "laliga",
+      "category": "football",
+      "image": "/images/hero-stadium-wide.jpg"
+    },
+    {
+      "name": "Serie A",
+      "slug": "serie-a",
+      "category": "football",
+      "image": "/images/hero-football.jpg"
+    },
+    {
+      "name": "Bundesliga",
+      "slug": "bundesliga",
+      "category": "football",
+      "image": "/images/coverage-fans.jpg"
+    },
+    {
+      "name": "Ligue 1",
+      "slug": "ligue-1",
+      "category": "football",
+      "image": "/images/hero-crowd-tiers.jpg"
+    },
+    {
+      "name": "Europa League",
+      "slug": "europa-league",
+      "category": "football",
+      "image": "/images/optimized-stadium-4-640.webp"
+    },
+    {
+      "name": "Formula 1",
+      "slug": "formula-1",
+      "category": "motorsport",
+      "image": "/images/coverage-formula-1.jpg"
+    },
+    {
+      "name": "Wimbledon",
+      "slug": "wimbledon",
+      "category": "tennis",
+      "image": "/images/optimized-stadium-5-640.webp"
+    },
+    {
+      "name": "Six Nations",
+      "slug": "six-nations",
+      "category": "rugby",
+      "image": "/images/coverage-rugby.png"
+    }
+  ],
+  "teams": [
+    {
+      "slug": "arsenal",
+      "name": "Arsenal",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Emirates Stadium"
+    },
+    {
+      "slug": "chelsea",
+      "name": "Chelsea",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Stamford Bridge"
+    },
+    {
+      "slug": "liverpool",
+      "name": "Liverpool",
+      "competition": "premier-league",
+      "city": "Liverpool",
+      "venue": "Anfield"
+    },
+    {
+      "slug": "manchester-united",
+      "name": "Manchester United",
+      "competition": "premier-league",
+      "city": "Manchester",
+      "venue": "Old Trafford"
+    },
+    {
+      "slug": "manchester-city",
+      "name": "Manchester City",
+      "competition": "premier-league",
+      "city": "Manchester",
+      "venue": "Etihad Stadium"
+    },
+    {
+      "slug": "tottenham",
+      "name": "Tottenham Hotspur",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Tottenham Hotspur Stadium"
+    },
+    {
+      "slug": "newcastle",
+      "name": "Newcastle United",
+      "competition": "premier-league",
+      "city": "Newcastle",
+      "venue": "St James' Park"
+    },
+    {
+      "slug": "aston-villa",
+      "name": "Aston Villa",
+      "competition": "premier-league",
+      "city": "Birmingham",
+      "venue": "Villa Park"
+    },
+    {
+      "slug": "fulham",
+      "name": "Fulham",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Craven Cottage"
+    },
+    {
+      "slug": "brentford",
+      "name": "Brentford",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Gtech Community Stadium"
+    },
+    {
+      "slug": "ipswich",
+      "name": "Ipswich Town",
+      "competition": "premier-league",
+      "city": "Ipswich",
+      "venue": "Portman Road"
+    },
+    {
+      "slug": "leeds",
+      "name": "Leeds United",
+      "competition": "premier-league",
+      "city": "Leeds",
+      "venue": "Elland Road"
+    },
+    {
+      "slug": "bournemouth",
+      "name": "AFC Bournemouth",
+      "competition": "premier-league",
+      "city": "Bournemouth",
+      "venue": "Vitality Stadium"
+    },
+    {
+      "slug": "brighton",
+      "name": "Brighton & Hove Albion",
+      "competition": "premier-league",
+      "city": "Brighton",
+      "venue": "Amex Stadium"
+    },
+    {
+      "slug": "everton",
+      "name": "Everton",
+      "competition": "premier-league",
+      "city": "Liverpool",
+      "venue": "Hill Dickinson Stadium"
+    },
+    {
+      "slug": "sunderland",
+      "name": "Sunderland",
+      "competition": "premier-league",
+      "city": "Sunderland",
+      "venue": "Stadium of Light"
+    },
+    {
+      "slug": "forest",
+      "name": "Nottingham Forest",
+      "competition": "premier-league",
+      "city": "Nottingham",
+      "venue": "City Ground"
+    },
+    {
+      "slug": "coventry",
+      "name": "Coventry City",
+      "competition": "premier-league",
+      "city": "Coventry",
+      "venue": "Coventry Building Society Arena"
+    },
+    {
+      "slug": "palace",
+      "name": "Crystal Palace",
+      "competition": "premier-league",
+      "city": "London",
+      "venue": "Selhurst Park"
+    },
+    {
+      "slug": "hull",
+      "name": "Hull City",
+      "competition": "premier-league",
+      "city": "Hull",
+      "venue": "MKM Stadium"
+    },
+    {
+      "slug": "barcelona",
+      "name": "FC Barcelona",
+      "competition": "laliga",
+      "city": "Barcelona",
+      "venue": "Spotify Camp Nou"
+    },
+    {
+      "slug": "real-madrid",
+      "name": "Real Madrid",
+      "competition": "laliga",
+      "city": "Madrid",
+      "venue": "Santiago Bernabéu"
+    },
+    {
+      "slug": "atletico-madrid",
+      "name": "Atlético Madrid",
+      "competition": "laliga",
+      "city": "Madrid",
+      "venue": "Cívitas Metropolitano"
+    },
+    {
+      "slug": "bayern",
+      "name": "Bayern Munich",
+      "competition": "bundesliga",
+      "city": "Munich",
+      "venue": "Allianz Arena"
+    },
+    {
+      "slug": "dortmund",
+      "name": "Borussia Dortmund",
+      "competition": "bundesliga",
+      "city": "Dortmund",
+      "venue": "Signal Iduna Park"
+    },
+    {
+      "slug": "leverkusen",
+      "name": "Bayer Leverkusen",
+      "competition": "bundesliga",
+      "city": "Leverkusen",
+      "venue": "BayArena"
+    },
+    {
+      "slug": "inter",
+      "name": "Inter Milan",
+      "competition": "serie-a",
+      "city": "Milan",
+      "venue": "San Siro"
+    },
+    {
+      "slug": "ac-milan",
+      "name": "AC Milan",
+      "competition": "serie-a",
+      "city": "Milan",
+      "venue": "San Siro"
+    },
+    {
+      "slug": "juventus",
+      "name": "Juventus",
+      "competition": "serie-a",
+      "city": "Turin",
+      "venue": "Allianz Stadium"
+    },
+    {
+      "slug": "napoli",
+      "name": "SSC Napoli",
+      "competition": "serie-a",
+      "city": "Naples",
+      "venue": "Stadio Diego Armando Maradona"
+    },
+    {
+      "slug": "roma",
+      "name": "AS Roma",
+      "competition": "serie-a",
+      "city": "Rome",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "slug": "psg",
+      "name": "Paris Saint-Germain",
+      "competition": "ligue-1",
+      "city": "Paris",
+      "venue": "Parc des Princes"
+    },
+    {
+      "slug": "bilbao",
+      "name": "Athletic Club",
+      "competition": "laliga",
+      "city": "Bilbao",
+      "venue": "San Mamés"
+    },
+    {
+      "slug": "betis",
+      "name": "Real Betis",
+      "competition": "laliga",
+      "city": "Seville",
+      "venue": "Benito Villamarín"
+    },
+    {
+      "slug": "valencia",
+      "name": "Valencia CF",
+      "competition": "laliga",
+      "city": "Valencia",
+      "venue": "Mestalla"
+    },
+    {
+      "slug": "villarreal",
+      "name": "Villarreal CF",
+      "competition": "laliga",
+      "city": "Villarreal",
+      "venue": "Estadio de la Cerámica"
+    },
+    {
+      "slug": "sevilla",
+      "name": "Sevilla FC",
+      "competition": "laliga",
+      "city": "Seville",
+      "venue": "Ramón Sánchez Pizjuán"
+    },
+    {
+      "slug": "leipzig",
+      "name": "RB Leipzig",
+      "competition": "bundesliga",
+      "city": "Leipzig",
+      "venue": "Red Bull Arena"
+    },
+    {
+      "slug": "frankfurt",
+      "name": "Eintracht Frankfurt",
+      "competition": "bundesliga",
+      "city": "Frankfurt",
+      "venue": "Deutsche Bank Park"
+    },
+    {
+      "slug": "stuttgart",
+      "name": "VfB Stuttgart",
+      "competition": "bundesliga",
+      "city": "Stuttgart",
+      "venue": "MHPArena"
+    },
+    {
+      "slug": "freiburg",
+      "name": "SC Freiburg",
+      "competition": "bundesliga",
+      "city": "Freiburg",
+      "venue": "Europa-Park Stadion"
+    },
+    {
+      "slug": "mainz",
+      "name": "Mainz 05",
+      "competition": "bundesliga",
+      "city": "Mainz",
+      "venue": "MEWA Arena"
+    },
+    {
+      "slug": "atalanta",
+      "name": "Atalanta",
+      "competition": "serie-a",
+      "city": "Bergamo",
+      "venue": "Bergamo Stadium"
+    },
+    {
+      "slug": "lazio",
+      "name": "Lazio",
+      "competition": "serie-a",
+      "city": "Rome",
+      "venue": "Stadio Olimpico"
+    },
+    {
+      "slug": "bologna",
+      "name": "Bologna",
+      "competition": "serie-a",
+      "city": "Bologna",
+      "venue": "Stadio Renato Dall’Ara"
+    },
+    {
+      "slug": "lyon",
+      "name": "Olympique Lyonnais",
+      "competition": "ligue-1",
+      "city": "Lyon",
+      "venue": "Groupama Stadium"
+    },
+    {
+      "slug": "lens",
+      "name": "RC Lens",
+      "competition": "ligue-1",
+      "city": "Lens",
+      "venue": "Stade Bollaert-Delelis"
+    },
+    {
+      "slug": "lille",
+      "name": "LOSC Lille",
+      "competition": "ligue-1",
+      "city": "Lille",
+      "venue": "Stade Pierre-Mauroy"
+    },
+    {
+      "slug": "porto",
+      "name": "FC Porto",
+      "competition": "europa-league",
+      "city": "Porto",
+      "venue": "Estádio do Dragão"
+    },
+    {
+      "slug": "feyenoord",
+      "name": "Feyenoord",
+      "competition": "europa-league",
+      "city": "Rotterdam",
+      "venue": "De Kuip"
+    },
+    {
+      "slug": "benfica",
+      "name": "Benfica",
+      "competition": "europa-league",
+      "city": "Lisbon",
+      "venue": "Estádio da Luz"
+    },
+    {
+      "slug": "psv",
+      "name": "PSV Eindhoven",
+      "competition": "europa-league",
+      "city": "Eindhoven",
+      "venue": "Philips Stadion"
+    }
+  ],
+  "artists": [
+    {
+      "slug": "oasis",
+      "name": "Oasis",
+      "image": "/images/artists-oasis.webp"
+    },
+    {
+      "slug": "metallica",
+      "name": "Metallica",
+      "image": "/images/artists-metallica.webp"
+    },
+    {
+      "slug": "bts",
+      "name": "BTS",
+      "image": "/images/artists-bts.webp"
+    },
+    {
+      "slug": "olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "image": "/images/artists-olivia-rodrigo.webp"
+    },
+    {
+      "slug": "harry-styles",
+      "name": "Harry Styles",
+      "image": "/images/artists-harry-styles.webp"
+    },
+    {
+      "slug": "celine-dion",
+      "name": "Celine Dion",
+      "image": "/images/artists-celine-dion.webp"
+    },
+    {
+      "slug": "andrea-bocelli",
+      "name": "Andrea Bocelli",
+      "image": "/images/artists-andrea-bocelli.webp"
+    },
+    {
+      "slug": "hans-zimmer",
+      "name": "Hans Zimmer",
+      "image": "/images/artists-hans-zimmer.jpg"
+    }
+  ],
+  "venues": [
+    {
+      "slug": "emirates-stadium",
+      "name": "Emirates Stadium",
+      "city": "London",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-1-640.webp"
+    },
+    {
+      "slug": "anfield",
+      "name": "Anfield",
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-2-640.webp"
+    },
+    {
+      "slug": "old-trafford",
+      "name": "Old Trafford",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-3-640.webp"
+    },
+    {
+      "slug": "tottenham-hotspur-stadium",
+      "name": "Tottenham Hotspur Stadium",
+      "city": "London",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-4-640.webp"
+    },
+    {
+      "slug": "stamford-bridge",
+      "name": "Stamford Bridge",
+      "city": "London",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-5-640.webp"
+    },
+    {
+      "slug": "etihad-stadium",
+      "name": "Etihad Stadium",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "image": "/images/optimized-stadium-6-640.webp"
+    },
+    {
+      "slug": "st-james-park",
+      "name": "St James' Park",
+      "city": "Newcastle",
+      "country": "United Kingdom",
+      "image": "/images/hero-football.jpg"
+    },
+    {
+      "slug": "santiago-bernabeu",
+      "name": "Santiago Bernabéu",
+      "city": "Madrid",
+      "country": "Spain",
+      "image": "/images/hero-stadium-wide.jpg"
+    }
+  ],
+  "hero": "/images/optimized-stadium-3-1600.webp"
+}
